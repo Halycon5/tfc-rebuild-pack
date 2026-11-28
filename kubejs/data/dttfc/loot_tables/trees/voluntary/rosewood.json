@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/rosewood",
+     "name": "dttfc:rosewood_seed",
      "conditions": [
       {
        "condition": "dynamictrees:voluntary_seed_drop_chance",

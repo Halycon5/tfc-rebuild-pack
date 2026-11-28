@@ -1,8 +1,8 @@
 {
   "blazemap.key.maps": "World Map / [Shift] Minimap",
   "blazemap.key.waypoints": "Waypoint / [Shift] Manage",
-  "figura.config.action_wheel_button": "Avatar Action Wheel",
-  "figura.config.popup_button": "Avatar Popup Menu",
+  "figura.config.action_wheel_button": "Avatar Action Wheel (hold)",
+  "figura.config.popup_button": "Avatar Popup Menu (hold)",
   "figura.config.wardrobe_button": "Avatar Wardrobe",
   "iris.keybind.shaderPackSelection": "Shader Packs",
   "iris.keybind.toggleShaders": "Toggle Shaders",
@@ -37,7 +37,7 @@
   "key.tacz.melee.desc": "Gun Melee",
   "key.tacz.refit.desc": "Gun Attachments",
   "key.tacz.reload.desc": "Reload Gun",
-  "key.tacz.zoom.desc": "Scope Zoom",
+  "key.tacz.zoom.desc": "Scope Zoom Level",
   "key.taczaddon.switch_gun.desc": "Quick Switch Gun",
   "key.tconstruct.helmet_interact": "Tinkers Helmet Ability",
   "key.tconstruct.leggings_interact": "Tinkers Leggings Ability",
@@ -47,12 +47,13 @@
   "key.wizards_reborn.bag_menu": "Spell Bag",
   "key.wizards_reborn.next_spell": "Next Spell",
   "key.wizards_reborn.previous_spell": "Previous Spell",
-  "key.wizards_reborn.selection_menu": "Spell Wheel",
+  "key.wizards_reborn.selection_menu": "Spell Wheel (hold)",
   "key.wizards_reborn.spell_sets_toggle": "Spell Sets",
   "pneumaticcraft.armor.options": "Pneumatic Armour Menu",
   "pneumaticcraft.boots.jet_boots": "Jet Boots Thrust",
   "pneumaticcraft.helmet.debugging.drone": "Drone Debugger",
   "pneumaticcraft.helmet.hack": "Pneumatic Hacking",
-  "supplementaries.keybind.quiver": "Quiver: Pick Arrows",
-  "tfc.key.cycle_chisel_mode": "Chisel Mode"
+  "supplementaries.keybind.quiver": "Quiver: Pick Arrows (hold)",
+  "tfc.key.cycle_chisel_mode": "Chisel Mode",
+  "tfc.key.place_block": "Place Item (pit kilns etc.)"
 }

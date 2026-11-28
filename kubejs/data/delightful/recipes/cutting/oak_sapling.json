@@ -2,7 +2,7 @@
  "type": "farmersdelight:cutting",
  "ingredients": [
   {
-   "item": "tfc:wood/sapling/oak"
+   "item": "dttfc:oak_seed"
   }
  ],
  "result": [

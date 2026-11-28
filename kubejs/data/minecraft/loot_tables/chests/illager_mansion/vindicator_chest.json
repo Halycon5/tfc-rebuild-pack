@@ -169,7 +169,7 @@
        "function": "minecraft:set_count"
       }
      ],
-     "name": "minecraft:dark_oak_sapling"
+     "name": "dttfc:blackwood_seed"
     },
     {
      "type": "minecraft:item",

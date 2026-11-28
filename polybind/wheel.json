@@ -1,11 +1,10 @@
 {
   "lastPicks": {
-    "key.keyboard.r": "key.tacz.reload.desc",
-    "key.keyboard.v": "key.tacz.melee.desc",
-    "key.keyboard.x": "key.wizards_reborn.selection_menu",
-    "key.keyboard.b": "key.sophisticatedbackpacks.open_backpack",
-    "key.keyboard.y": "key.mekanism.chest_mode",
-    "key.keyboard.u": "key.estrogen.dash",
-    "key.keyboard.o": "key.origins.view_origin"
+    "key.keyboard.y": "key.tacz.melee.desc",
+    "key.keyboard.u": "tfc.key.cycle_chisel_mode",
+    "key.keyboard.i": "key.curios.open.desc",
+    "key.keyboard.o": "key.estrogen.dash",
+    "key.keyboard.l": "key.thaumcraft.change_focus",
+    "key.keyboard.p": "key.origins.view_origin"
   }
 }

@@ -126,7 +126,7 @@
        "function": "minecraft:set_count"
       }
      ],
-     "name": "minecraft:oak_sapling",
+     "name": "dttfc:oak_seed",
      "weight": 5
     },
     {

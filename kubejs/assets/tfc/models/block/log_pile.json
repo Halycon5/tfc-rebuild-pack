@@ -1,0 +1,7 @@
+{
+ "__comment": "rzlogpile: picks one of rzlogpile:block/log_pile_1..16 from the pile's count state",
+ "loader": "rzlogpile:log_pile",
+ "textures": {
+  "particle": "tfc:block/log_pile_front"
+ }
+}

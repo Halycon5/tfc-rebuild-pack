@@ -91,7 +91,21 @@
     "key.right",
     "key.sneak",
     "key.sprint",
-    "key.use"
+    "key.use",
+    "key.playerlist",
+    "key.pickItem",
+    "supplementaries.keybind.quiver",
+    "figura.config.action_wheel_button",
+    "figura.config.popup_button",
+    "key.wizards_reborn.selection_menu",
+    "key.tacz.aim.desc",
+    "key.tacz.shoot.desc",
+    "key.walljump.walljump",
+    "key.mekanism.key_boost",
+    "pneumaticcraft.boots.jet_boots",
+    "key.rustic_engineer.speed_booster_key",
+    "key.immersiveengineering.magnetEquip",
+    "key.tacz.crawl.desc"
   ],
   "wheel": {
     "activation": "HOLD_RELEASE",

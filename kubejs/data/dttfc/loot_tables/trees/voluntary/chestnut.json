@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/chestnut",
+     "name": "dttfc:chestnut_seed",
      "conditions": [
       {
        "condition": "dynamictrees:voluntary_seed_drop_chance",

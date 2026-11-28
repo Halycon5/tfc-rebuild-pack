@@ -2,7 +2,7 @@
  "type": "farmersdelight:cutting",
  "ingredients": [
   {
-   "item": "tfc:wood/sapling/blackwood"
+   "item": "dttfc:blackwood_seed"
   }
  ],
  "result": [

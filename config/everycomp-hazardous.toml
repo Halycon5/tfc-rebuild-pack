@@ -25,12 +25,12 @@
 	#        "biomesoplenty:redwood"		COMMENT: exclude redwood from Wood Mod for any module
 	#    ]
 	#
-	blacklist = []
+	blacklist = ["tconstruct:.*", "wizards_reborn:.*", "biomesoplenty:.*", "cluttered:.*", "vinery:dark_cherry"]
 
 [leavestype]
 	#Exclude LeavesType from all of Modules
 	#	The example is same as WoodType's
-	blacklist = []
+	blacklist = ["tconstruct:.*", "wizards_reborn:.*", "biomesoplenty:.*", "cluttered:.*", "vinery:.*"]
 
 [block]
 	#Exclude a specific WoodType/LeavesType block
@@ -55,7 +55,7 @@
 	#    ]
 	#    NOTE: This excluded one entryset from all WoodTypes/LeavesTypes
 	#
-	blacklist = []
+	blacklist = ["farmersdelight:cabinet"]
 
 [module]
 	#Exclude Module From Wood-Good, Stone-Zone & Gems-Realm
@@ -64,7 +64,7 @@
 	#        "variantvanillablocks"
 	#    ]
 	#
-	blacklist = []
+	blacklist = ["functionalstorage"]
 
 [other]
 	#Disable all of Supported Mods on EveryCompat's side. This feature is same as Library-Section which do not have any Wood Modules.

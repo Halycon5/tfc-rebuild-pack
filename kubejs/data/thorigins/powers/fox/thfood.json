@@ -1,0 +1,1600 @@
+{
+	"type": "origins:multiple",
+	"name": "fox.thfood.name",
+	"description": "fox.thfood.description",
+	"badges": [
+		{
+			"type": "origins:keybind",
+			"text": "origin.thorigin.passive",
+			"sprite": "minecraft:textures/item/bread.png"
+		},
+		{
+			"type": "origins:keybind",
+			"sprite": "origins:textures/gui/badge/info.png",
+			"text": "thfood.info"
+		}
+	],
+	"ticks_20": {
+		"type": "origins:action_over_time",
+		"interval": 20,
+		"entity_action": {
+			"type": "origins:feed",
+			"food": 20,
+			"saturation": 20
+		},
+		"condition": {
+			"type": "origins:gamemode",
+			"gamemode": "creative"
+		}
+	},
+	"grant_effect": {
+		"type": "origins:resource",
+		"min": 0,
+		"max": 1,
+		"max_action": {
+			"type": "origins:and",
+			"actions": [
+				{
+					"type": "origins:change_resource",
+					"resource": "*:*_grant_effect",
+					"change": -1
+				},
+				{
+					"type": "origins:execute_command",
+					"command": "/advancement grant @s only thorigins:fox_origin/berry_effect"
+				},
+				{
+					"type": "origins:choice",
+					"actions": [
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "strength",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "absorption",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "haste",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:heal",
+								"amount": 4
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "jump_boost",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "speed",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "luck",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "resistance",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "saturation",
+									"amplifier": 0,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						},
+						{
+							"weight": 10,
+							"element": {
+								"type": "origins:apply_effect",
+								"effect": {
+									"effect": "regeneration",
+									"amplifier": 1,
+									"duration": 600,
+									"show_particles": false,
+									"is_ambient": false
+								}
+							}
+						}
+					]
+				}
+			]
+		}
+	},
+	"berry_00": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/blackberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/blackberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_01": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/blueberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/blueberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_02": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/bunchberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/bunchberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_03": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/cloudberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/cloudberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_04": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/cranberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/cranberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_05": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/elderberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/elderberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_06": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/gooseberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/gooseberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_07": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/raspberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/raspberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_08": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/snowberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/snowberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_09": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/strawberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/strawberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_10": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "tfc:food/wintergreen_berry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "tfc:food/wintergreen_berry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_11": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "minecraft:sweet_berries"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "minecraft:sweet_berries"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_12": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:blackberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:blackberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_13": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:blueberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:blueberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_14": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:cloudberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:cloudberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_15": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:cranberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:cranberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_16": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:elderberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:elderberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_17": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:huckleberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:huckleberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_18": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:juniperberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:juniperberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_19": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:mulberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:mulberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_20": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:raspberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:raspberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_21": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:strawberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:strawberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_22": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2crops:wolfberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2crops:wolfberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_23": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "pamhc2trees:gooseberryitem"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "pamhc2trees:gooseberryitem"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_24": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "delightful:salmonberries"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "delightful:salmonberries"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_25": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "farm_and_charm:strawberry"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "farm_and_charm:strawberry"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"berry_26": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "createcafe:mana_berries"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 20,
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "createcafe:mana_berries"
+						},
+						"preferred_slot": "mainhand"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"other_fox_foods": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"tag": "thorigins:fox_food"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"inverted": true,
+					"ingredient": {
+						"item": "minecraft:glow_berries"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"inverted": true,
+					"ingredient": {
+						"tag": "rzpack:berries"
+					}
+				}
+			]
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"weight": 75,
+					"element": {
+						"type": "origins:nothing"
+					}
+				},
+				{
+					"weight": 5,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"glow_berries": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"item": "glow_berries"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 1.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"entity_action": {
+			"type": "origins:choice",
+			"actions": [
+				{
+					"element": {
+						"type": "origins:nothing"
+					},
+					"weight": 70
+				},
+				{
+					"element": {
+						"type": "origins:give",
+						"stack": {
+							"item": "glow_berries"
+						},
+						"preferred_slot": "mainhand"
+					},
+					"weight": 20
+				},
+				{
+					"weight": 10,
+					"element": {
+						"type": "origins:change_resource",
+						"resource": "*:*_grant_effect",
+						"change": 1
+					}
+				}
+			]
+		}
+	},
+	"regen_foods": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": {
+				"tag": "thorigins:regen_food"
+			}
+		},
+		"food_modifier": {
+			"operation": "addition",
+			"value": 2.0
+		},
+		"saturation_modifier": {
+			"operation": "addition",
+			"value": 5.0
+		},
+		"prevent_effects": true,
+		"entity_action": {
+			"type": "origins:apply_effect",
+			"effect": {
+				"effect": "regeneration",
+				"amplifier": 0,
+				"duration": 60,
+				"show_icon": true,
+				"show_particles": true,
+				"is_ambient": false
+			}
+		}
+	},
+	"no_effect_foods": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:ingredient",
+			"ingredient": [
+				{
+					"item": "minecraft:apple"
+				},
+				{
+					"item": "minecraft:rotten_flesh"
+				}
+			]
+		},
+		"prevent_effects": true
+	},
+	"disliked_foods": {
+		"type": "origins:modify_food",
+		"item_condition": {
+			"type": "origins:and",
+			"conditions": [
+				{
+					"type": "origins:ingredient",
+					"inverted": true,
+					"ingredient": {
+						"tag": "thorigins:neutral_food"
+					}
+				},
+				{
+					"type": "origins:ingredient",
+					"ingredient": {
+						"tag": "thorigins:disliked_food"
+					}
+				}
+			]
+		},
+		"food_modifier": {
+			"operation": "multiply_base",
+			"value": -0.5
+		},
+		"saturation_modifier": {
+			"operation": "multiply_base",
+			"value": -0.5
+		},
+		"condition": {
+			"type": "origins:resource",
+			"resource": "*:fox/universal_settings_food_nerfs",
+			"compare_to": 1,
+			"comparison": "=="
+		}
+	}
+}

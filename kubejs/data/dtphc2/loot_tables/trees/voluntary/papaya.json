@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "pamhc2trees:papaya_sapling",
+     "name": "dtphc2:papaya_seed",
      "conditions": [
       {
        "condition": "dynamictrees:voluntary_seed_drop_chance",

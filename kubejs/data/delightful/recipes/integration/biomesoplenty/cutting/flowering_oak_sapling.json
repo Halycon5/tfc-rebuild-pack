@@ -1,0 +1,21 @@
+{
+ "type": "farmersdelight:cutting",
+ "ingredients": [
+  {
+   "item": "dynamictrees:bop_flowering_oak_seed"
+  }
+ ],
+ "result": [
+  {
+   "item": "minecraft:stick"
+  },
+  {
+   "chance": 0.25,
+   "item": "delightful:acorn"
+  }
+ ],
+ "tool": {
+  "type": "farmersdelight:tool_action",
+  "action": "axe_dig"
+ }
+}

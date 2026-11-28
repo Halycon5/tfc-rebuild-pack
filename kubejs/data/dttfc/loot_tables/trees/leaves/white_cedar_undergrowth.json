@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/white_cedar",
+     "name": "dttfc:white_cedar_seed",
      "conditions": [
       {
        "condition": "dynamictrees:seasonal_seed_drop_chance"

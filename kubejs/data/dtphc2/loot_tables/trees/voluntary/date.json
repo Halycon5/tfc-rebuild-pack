@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "pamhc2trees:date_sapling",
+     "name": "dtphc2:date_seed",
      "conditions": [
       {
        "condition": "dynamictrees:voluntary_seed_drop_chance",

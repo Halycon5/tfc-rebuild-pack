@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/douglas_fir",
+     "name": "dttfc:douglas_fir_seed",
      "conditions": [
       {
        "condition": "dynamictrees:seasonal_seed_drop_chance"

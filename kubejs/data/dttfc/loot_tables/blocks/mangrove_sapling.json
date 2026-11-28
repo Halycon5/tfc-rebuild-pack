@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/mangrove"
+     "name": "dttfc:mangrove_seed"
     }
    ],
    "conditions": [

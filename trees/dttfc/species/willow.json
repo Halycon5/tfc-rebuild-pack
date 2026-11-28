@@ -7,7 +7,7 @@
    "sapling_item": "tfc:wood/sapling/willow",
    "replace_sapling_when_placed": true,
    "replace_sapling_when_grown": true,
-   "can_craft_sapling_to_seed": false,
+   "can_craft_sapling_to_seed": true,
    "can_craft_seed_to_sapling": false
   }
  ],

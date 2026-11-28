@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "tfc:wood/sapling/maple"
+     "name": "dttfc:maple_seed"
     }
    ],
    "conditions": [

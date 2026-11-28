@@ -56,7 +56,10 @@ function rzoSetScore(server, player, objective, value) {
   let sb = server.getScoreboard()
   let obj = sb.getObjective(objective)
   if (!obj) return
-  sb.getOrCreatePlayerScore(player.getScoreboardName(), obj).setScore(Math.round(value))
+  // 2026-11-28: getScoreboardName() isn't reachable on ServerPlayer from KubeJS here (TypeError every tick); the profile name is the same string
+  let name = player.username            // KubeJS's own player name property (documented for 1.20 KubeJS 6)
+  if (!name) name = player.getGameProfile().getName()
+  sb.getOrCreatePlayerScore(String(name), obj).setScore(Math.round(value))
 }
 
 PlayerEvents.tick(event => {
