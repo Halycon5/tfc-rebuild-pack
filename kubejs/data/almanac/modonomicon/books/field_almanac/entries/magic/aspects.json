@@ -1,0 +1,36 @@
+{
+  "category": "almanac:magic",
+  "name": "Aspects",
+  "description": "Scanning",
+  "icon": {
+    "item": "thaumcraft:thaumometer"
+  },
+  "x": 2,
+  "y": -2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:magic/magic_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "thaumcraft:thaumometer"
+      },
+      "text": "Every TFC item, rock, plant, metal, food and animal has aspects. Scan them with the thaumometer (copper tier) to learn them.",
+      "title": ""
+    }
+  ]
+}

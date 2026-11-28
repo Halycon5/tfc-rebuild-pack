@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Embers",
+  "description": "Magitech",
+  "icon": {
+    "item": "embers:ember_crystal"
+  },
+  "x": 6,
+  "y": 4,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/ie_basics",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "Embers is bronze-to-wrought-iron magitech. Its melter and stamper are a second bulk metal line on the same TFC fluids, and dawnstone is mixed in the Embers mixer.",
+      "title": "Embers",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Ancient golems drop the archaic bricks it needs. The Ancient Codex is its reference.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

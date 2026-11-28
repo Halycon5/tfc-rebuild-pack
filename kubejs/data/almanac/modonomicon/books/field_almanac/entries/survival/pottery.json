@@ -1,0 +1,47 @@
+{
+  "category": "almanac:survival",
+  "name": "Clay and Pottery",
+  "description": "Pit kiln",
+  "icon": {
+    "item": "tfc:ceramic/vessel"
+  },
+  "x": 8,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 1,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:survival/fire",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:ceramic/vessel"
+      },
+      "text": "Clay sits along the banks of rivers and lakes; look within a few blocks of fresh water, and for the plants that grow on clay.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Knap clay into a **small vessel**, **jug**, **bowls** and **ingot and tool molds**. Fire them in a **pit kiln**: place the pottery on the ground, cover it with straw and logs, and light it.\n\nA small vessel stores items and is your first way to melt ore. Molds turn that molten metal into ingots and tool heads.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

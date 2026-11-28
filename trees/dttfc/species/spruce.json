@@ -1,8 +1,8 @@
 {
  "family": "dttfc:spruce",
  "can_bone_meal_tree": false,
- "tapering": 0.25,
- "signal_energy": 22.4,
+ "tapering": 0.35,
+ "signal_energy": 32.0,
  "up_probability": 3,
  "lowest_branch_height": 3,
  "growth_rate": 1.44,
@@ -15,6 +15,23 @@
    "replace_sapling_when_grown": true,
    "can_craft_sapling_to_seed": false,
    "can_craft_seed_to_sapling": false
+  }
+ ],
+ "max_branch_radius": 24,
+ "features": [
+  {
+   "name": "bottom_flare",
+   "properties": {
+    "min_radius": 5
+   }
+  },
+  {
+   "name": "roots",
+   "properties": {
+    "min_trunk_radius": 5,
+    "level_limit": 2,
+    "scale_factor": 24
+   }
   }
  ]
 }

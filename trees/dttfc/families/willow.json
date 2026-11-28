@@ -1,0 +1,8 @@
+{
+ "common_species": "dttfc:willow",
+ "common_leaves": "dttfc:willow",
+ "primitive_log": "tfc:wood/log/willow",
+ "primitive_stripped_log": "tfc:wood/stripped_log/willow",
+ "max_branch_radius": 24,
+ "generate_surface_root": true
+}

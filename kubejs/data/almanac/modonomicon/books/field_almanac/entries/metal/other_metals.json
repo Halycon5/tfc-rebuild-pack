@@ -1,0 +1,46 @@
+{
+  "category": "almanac:metal",
+  "name": "Other Metals",
+  "description": "Aluminum, lead, uranium...",
+  "icon": {
+    "item": "immersiveengineering:ingot_aluminum"
+  },
+  "x": 12,
+  "y": 3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:metal/steel",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "TFC-IE Crossover adds **aluminum, lead, uranium, constantan and electrum** as TFC metals (galena, bauxite and uraninite ores). Constantan is copper and nickel; electrum is gold and silver.",
+      "title": "Other Metals",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Firmalife's chromite gives **chromium** and stainless steel. Immersive Geology adds deep minerals (titanium, tungsten, platinum, cobalt and more) that it processes in its own machines.\n\nThaumium and void metal are TFC metals too: they melt and cast like the rest.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

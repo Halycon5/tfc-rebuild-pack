@@ -3,7 +3,7 @@
  "dispatcher": [
   ";roads (parked/roads-src): no trees or undergrowth on road surfaces - merged into the Layer 9a/9f dispatcher by the build thread",
   ";Layer 9a: Dynamic Trees. One tree per 8x8 cell at most (DT crowns need room); foliage sets the chance",
-  "double p = fastExp2(world_traits.`bigglobe:foliage_at_surface`(minModifiableX | 8, minModifiableZ | 8) * 6.0I) * 0.3I",
+  "double p = fastExp2(world_traits.`bigglobe:foliage_at_surface`(minModifiableX | 8, minModifiableZ | 8) * 6.0I) * 0.9I",
   "repeat (4:",
   "int*(",
   "rng = random.nextInt()",

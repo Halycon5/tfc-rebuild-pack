@@ -1,0 +1,47 @@
+{
+  "category": "almanac:metal",
+  "name": "Cast Iron",
+  "description": "Melted iron",
+  "icon": {
+    "item": "tfc:metal/ingot/cast_iron"
+  },
+  "x": 10,
+  "y": -3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:metal/wrought_iron",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:metal/ingot/cast_iron"
+      },
+      "text": "Iron that is simply melted becomes **cast iron**. In the Tinkers smeltery the iron fluid is cast iron too.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Cast iron matters for the Tinkers smeltery controller and for the TFMG coke oven, which is the pack's only coke oven (coal coke and creosote for treated wood).",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

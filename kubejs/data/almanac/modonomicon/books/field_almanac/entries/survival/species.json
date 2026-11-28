@@ -1,0 +1,46 @@
+{
+  "category": "almanac:survival",
+  "name": "Your Species",
+  "description": "Origins",
+  "icon": {
+    "item": "minecraft:player_head"
+  },
+  "x": 0,
+  "y": -3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:survival/welcome",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "When you first join you pick a species (Origins). Human plays like plain TFC. Foxes, Avali, Protogen, Gunsaw, the Vulperans, Salamancii and Lagos each have their own strengths, weaknesses and diets.",
+      "title": "Your Species",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Many species feel TFC's climate: cold-born ones suffer in heat, desert-born ones in the cold. Read your species' power list on the pick screen and plan where you settle around it.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

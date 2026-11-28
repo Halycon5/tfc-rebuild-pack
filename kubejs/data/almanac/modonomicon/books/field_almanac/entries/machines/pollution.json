@@ -1,0 +1,47 @@
+{
+  "category": "almanac:machines",
+  "name": "Pollution",
+  "description": "Smoke has a cost",
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "x": 2,
+  "y": 3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/machines_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "minecraft:campfire"
+      },
+      "text": "Pollution of the Realms is on. Fires, forges, bloomeries, coke ovens, generators and many machines put carbon, sulfur and dust into the air around them.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Respirators and filters protect you. Water, wind, ember and electric machines are clean.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

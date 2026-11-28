@@ -4562,7 +4562,7 @@ hash = "191c5467ad8ebc5d6ca2f573e2c6c3aa17830de530d7de1b8a171bb52e9e0072"
 
 [[files]]
 file = "config/apotheosis/apotheosis.cfg"
-hash = "9665f22f77597b42cf5adc02e351253525fd76dd45b885f258dafbb038a24e26"
+hash = "fec55c790e3c79e8b4d5f43e0be964a5b5dcf09ec265911a647f13cc1b31c78f"
 
 [[files]]
 file = "config/apotheosis/ench.cfg"
@@ -4842,7 +4842,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "edebde1000dc6e9aeeea27eeb5071f65435cbd46d89d0d562073c631ea31039e"
+hash = "168f71ee6e0512f50b8a02c84c36d336d3e771b18cb1c7220fd3a971fae6cc69"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5098,7 +5098,7 @@ hash = "32ce030094c056c5503727775418d25ad31f4ddee30d4264d8cbe7d680474115"
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (104_194_9_34 25595)/lookupHistory.ini"
-hash = "ef834cc6a5cfa8b33b5841aa9fce45c5cc44f7ee74bd1f7c24b40505be3b8269"
+hash = "4b1fe8a86e7695dcbce7bd3c77915fbfc8c2a8a51948c4bcbdbf9b8f21838344"
 
 [[files]]
 file = "config/kittyconfig.json5"
@@ -5178,7 +5178,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "c31239ae2ae8ded48794ac15382a7f623712dacccf13050badbaf4a374ed6b5d"
+hash = "089248ab81d1a5bf21167bb202e598dadb917418a0fede926ea8fef371fcc40e"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5186,7 +5186,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "40e6c9bba47b01622f7c0218a51e5538442835350f20cf764db0275e4f7afd6d"
+hash = "27d7cd3e28993e04407e39d553f185fddd771c78fe19233826c5c8ffc9b130a9"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5410,7 +5410,7 @@ hash = "453bfc015ba48db18892d515e17efeb4cd45499e2ea2394b69a7281480b8fc31"
 
 [[files]]
 file = "config/tconstruct-common.toml"
-hash = "61c7bdbc036667d9e2b58347d17dace1d218549762c8cb616d1c8bf7ee63963a"
+hash = "c934948a0da776534ccc0bfe00e9bbb4c4fdb85e6e7436bac7907256010b9567"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -5639,6 +5639,10 @@ hash = "247dfe5bf4e6c33acadbc90e91a28d74ea25f0c1471264de2ddc0ca1a6ee7bbd"
 [[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/assets/almanac/textures/gui/parchment.png"
+hash = "837b15a8adeef4bc63b7b2b82f7bdde176f2d1f9d138d702746f03ee16ae10da"
 
 [[files]]
 file = "kubejs/assets/avali/sounds.json"
@@ -7965,6 +7969,10 @@ file = "kubejs/assets/yuushya/lang/en_us.json"
 hash = "df9fbc71838573bc4b805b3649dafb02a6568412c73f78e43014fe40408cb202"
 
 [[files]]
+file = "kubejs/client_scripts/almanac/rz_almanac_hide.js"
+hash = "ec220593bde934106cec2abd79edecfbf15ecd3aed678812ceb99ef35dac4f6f"
+
+[[files]]
 file = "kubejs/client_scripts/createground/rz_cg_hide.js"
 hash = "09b2f7ab6028b33586d7d64897f1054c313c584f3a00e27dce75ccc6f6b36c54"
 
@@ -8355,6 +8363,306 @@ hash = "4ede29a21ce4d99c74076e7bb01e8e6cde32e09e9b2ca0dd6cce6ce1eddd4fd9"
 [[files]]
 file = "kubejs/data/afc/recipes/crafting/wood/tualang_support.json"
 hash = "cf1d37081e462cbec5d151f47dd31a3e2aa98a12d4f90a71bb612613a1903345"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/book.json"
+hash = "f5177510feef70983f6f8aa0923630165b5000a11f1733444af93e0071921fc7"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/kitchen.json"
+hash = "c00e46866a98fa92e316d6d5cff517e7053e23d8b29d89c41761b2747a4aea54"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/machines.json"
+hash = "86e5d2e67a6fc2f7fbe3d8403450ae97a65735aca56ccbb987aa8d8f322e226e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/magic.json"
+hash = "55fe3406e1a87fd83e1a4d7f99c1cc3b443f02b2cd391b3c7744d0f873ae93c2"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/metal.json"
+hash = "d287212c00f785259da56b977384d91950dd15fc523d9c8e2dc043db9adbf0eb"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/survival.json"
+hash = "00d9eecbca0ee2b0ac95d2f577b912bd8c62c2a01b5b4cc68eedefcd6480afcc"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/categories/world.json"
+hash = "55ee22d51b9e96fd7a88972083c6bbbf4dd8e4334debfdd4130c6973bf71843e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/cutting.json"
+hash = "e306d2884b4ed022a44aea13d1b79167f302bf33ce7a949d49caabe7c446522f"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/drinks.json"
+hash = "0737597be85e42542d496a5232d8d477ad8eed63d663bce50cbbb3c46bae2d6e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/kitchen_intro.json"
+hash = "b838d5cbbcde1b25ef7fa0ed026b525a4d05dd27fcddfe0920525478d252c6d4"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/mixing.json"
+hash = "5156f1a46e84fd9868c65fc05717388aa4810c0c460668ce37db3cc07adbc6c2"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/nutrition.json"
+hash = "b23eb77d847ee142adfc120330999a304dcffd40ff707bbddc350485c1803b3a"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/oven.json"
+hash = "1269bdd6d51f435c982c831f3ee676b8271f35841bb7992f01b23cbcc5b8483d"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/pot.json"
+hash = "bafe58ddec72696c22960ffc52b213a16e03a306ba10bc99ed6030b9ac5d9d85"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/kitchen/preserve.json"
+hash = "95f8990a032b5b190d08420d6641ad8e509025221bf9774098ad68d194b8d18e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/ae2.json"
+hash = "d128870207e282608037a9c25e0b8ce6d478767eeb43f0c62a478de55b000fb2"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/coke.json"
+hash = "ee8fcd3794a805f8d309e40488d00ab7260dc57c898c5ae0da970d0b3ab12161"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/create_early.json"
+hash = "eb65efb3fe591ed14f7016c8b76042310d032bf3e1ac114fd209376811701537"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/create_heat.json"
+hash = "fef9dd1d3386d3cfa68ccebddfa216ff084f6e64d4693e3c0c634b6eb052eb19"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/create_machines.json"
+hash = "8a6a132e58c340271f5854bad6cf443eae86aa38e83c03a03b7fa26b5c0926ea"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/embers.json"
+hash = "0ba42f3205e337726eff8b8a93fee9304d6cd0958aef0c9c363cdbf0b0d97066"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/guns.json"
+hash = "d268c27e627363c62a3b5e11619113034cbf5cb1d39fd251af80fa28c8fedcc9"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/ie_basics.json"
+hash = "05434328b463355b675bf3ddd59caa94a5566b5fd1d16fb31deeffc3ddfbde82"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/ie_steel.json"
+hash = "7d42ac023012647e643b1e5d926d562506fce83645b137f61b95d54930201393"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/machines_intro.json"
+hash = "1742db408469635f80c27e5048a608de871cf614afc6d29906626a502333fd9d"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/mek_ore.json"
+hash = "445724e76277003b85488bd429807d4f43b1d4ebc0f1a8d47abc7869ea47cda8"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/mekanism.json"
+hash = "4830dd0df1c5672b57469a1b82da68eabe1860e7f4ecc15ce54359d586d1916c"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/nc.json"
+hash = "694d6fd92156ab65c4b3cd36b88208ef534d79ad2a7a7f0481632d0424538d8e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/oil.json"
+hash = "0d00e5acdbdad45ce49036190dff430b01add362bb3566390a2b0128ba23d753"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/pnc.json"
+hash = "246b2046529d9484b87143cf6d7b63a5cf7ce1dd096b6f9e93d366a41e606ec7"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/pollution.json"
+hash = "0c0d948e447c5b4a293b11b4d7d2a1c1816897ddb07e06f454b9b62cc517ad3e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/smeltery.json"
+hash = "a726dbe711bb6b2de3fd63f88d648b98449e76eb5d78256a754ec3e124a12a15"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/tinkers_tools.json"
+hash = "c26144dfba5b60e852ec18a0b80c0e9cbccc31b3d3c12658d200a27224e1398a"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/machines/wooden_cog.json"
+hash = "9fff67a61c3301d7168910562fedf3e025e00176b4e097db44dea01579f795c9"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/apotheosis.json"
+hash = "61bd6a7d6ca8441776532862fab9b1472abf02dbc2b748410d0df71b738c6ef9"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/aspects.json"
+hash = "bdca973dee5aa2a0018ac3574fff4fd74cec13414bfc8dd5118fd4be2b296b34"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/infused_stone.json"
+hash = "e4c23ff351f15395e7b19d1627878548236787b5602198f884390f3e3f088554"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/magic_intro.json"
+hash = "262328c7cf7c8bbe7075f75129d684094d430c98dc0f826c3fdb4cd179fd9834"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/thaumium.json"
+hash = "2a5e2b4cc03edc6e58ea4e0e1232ff131043ae171c67448bed6fadb8414440d1"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/thaumonomicon.json"
+hash = "8d6aaa3ae65fe17db31337ca2a2b3f829a5747155a37fe0820357d911a0610a0"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/theurgy.json"
+hash = "2f4019afbb5791eceefda48c9991049ea56254c7da00af7ee5b30e1348eed9c8"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/tinkerer.json"
+hash = "807ef7949e13e6cb26f536b3da741da6791648aed626eb1940458ede75f1ef93"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/magic/wizards.json"
+hash = "42d90484150b0106d92689125bf20843764c4063c3ae4bef2f0a7860cf782e9e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/anvils.json"
+hash = "f9404b2844c199c6c6e3a313cf312f21059ee0c8d4bd52e9dbd31c92a083879e"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/black_steel.json"
+hash = "e2707a0fb8fbecc31048cc5630b2cd3fbe487536b7a294fee32c091a4f0c8439"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/blue_red_steel.json"
+hash = "f0cee3ef0455034b4bcfbb81774312a22c643e08bbe85e98eba815bd647ed286"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/bronze.json"
+hash = "f2ae3e5635ec881584c8fee89657dfe7a0359945f6d7fbfe40b02cad0a24e02b"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/cast_iron.json"
+hash = "c68af016a634b122e8b75009c78e77de5991b26b6b84edcf3b07d7e48f94870d"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/copper.json"
+hash = "2f48ea5ec3afcbcc5e67d2f645014296ef938ef9b252486ac45554807eafb82c"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/metal_intro.json"
+hash = "93d8f92a9a35e9bf3e45d0df5201b25a4ee0202c0987e1d02251098bb1881181"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/other_metals.json"
+hash = "9d891c7e9039bca195b1e6f45b8067f3a67c14aa40967b361a77da3ab64ea970"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/pewter.json"
+hash = "fae346cfaf1b5ba8b033ef548d0368c6607d4727af932489737d21f98a3dc333"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/prospecting.json"
+hash = "e591bcafd99a949a6b93e782d8b4fca8ee406295eb3d88f94e32415434f1417f"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/smeltery_link.json"
+hash = "0af3f45a578ca86340bd655aa5ef2a11f1acc5604c6c72c33c7ef636c4507dbf"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/steel.json"
+hash = "b5c4003efe79edcfce54adf65deda567328e09f8aa57d7ca6b89c28b93c8f70b"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/wrought_iron.json"
+hash = "2abb15c58716e81bd7f40d08bde6f8c70192f36072279b2e9383708e28a2c2f5"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/climate.json"
+hash = "63ce40a2df24b5d192ab08418716abc4ef209064ff649719dac6e5b08b56baa5"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/farming.json"
+hash = "986582f78dd0611f2de922bc621a6c646a341cf2dc8ea300750f84531d788f57"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/fire.json"
+hash = "5bdab96ec04108202fd6fb2e9d94fbc9267516ff6125ffce07223e5347a7761c"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/first_day.json"
+hash = "226d408664705b3a7f7394a60544744b385c2e04749f18f8404ae6dcebd8b714"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/food_water.json"
+hash = "bb339a08ec204b66ab2e3b3071c0e7e62cd86232bd6ba7b0482a08f460a651d3"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/knapping.json"
+hash = "ff77aff6d7c331c19f8c7a848dbd861b3c739033388bf0dbd49fb1742a5e2a74"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/pottery.json"
+hash = "e430bcb64ad3bc420b2124dd5993ce99894c6556288df6d86f31c9f07a39ff62"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/species.json"
+hash = "4c4466fe5c14b0215c8d3225fd5a57eb49f3bca91bfee7d43c0a974dff8e3cb1"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/storage.json"
+hash = "8c03c281321103c39a2a20631d2db755bf085a7fbf582b3d09dd7c3631904271"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/trees.json"
+hash = "0e2b9e19fc39786a844657ee02d5e83e6ab4bf67f4efc46db60b5147b1ed6777"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/survival/welcome.json"
+hash = "95ce2e7040b548337f18d1d1001d23ddd09ab2092b4df2b0cd171c8f86cd9682"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/craters.json"
+hash = "273647f2aceb65196e203559eabd6135c775b4e25dba9dd3a1c9f2cf95ac29a1"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/death.json"
+hash = "a3dbf6acf5d150c46c626e2a3440e58fd896bd36aea1cd50837b46ad734ebda2"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/elytra.json"
+hash = "306762199d677a509fe47e833ce10e64df979c73200e887de3a186c07fa28bcc"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/maids.json"
+hash = "48eb8202de3fd5d276a4b478600368f75fe4a485c698bab593773e93d7e13ae8"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/nether_subs.json"
+hash = "7ca393c5ead7626ba619afae20e3ce36bc5167952255f29d141c7b27535edc51"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/structures.json"
+hash = "b809a5e7afd513294f16c4d540b287912a757906e764183ede3976dc4bb375e9"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/weather.json"
+hash = "42001a45fb64dc9610048923c7d8d4a32fc7cf6323e297a86bf86ad0ef6a6d18"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/world_intro.json"
+hash = "d8a84a73e2904026a216ccb069605ce34e5e349ba5ad6a16931f2636a0aefebe"
 
 [[files]]
 file = "kubejs/data/apotheosis/affix_loot_entries/overworld/chainmail_boots.json"
@@ -9614,7 +9922,7 @@ hash = "64dfec5dc6d14f4c75fa334633ea91bdfa4417b4f949f7cbeb6bc1d24f6ce02b"
 
 [[files]]
 file = "kubejs/data/bigglobe/worldgen/bigglobe_column_value/overworld/foliage_feature.json"
-hash = "0ea336bead8f08f139b5550084bceac657bbaa0c164e32f8f2f459d37687ea63"
+hash = "00c7f42e37a07dc6cd7ec7eb3676ca1f98eaff3bf26bd983236e46bfb6676daa"
 
 [[files]]
 file = "kubejs/data/bigglobe/worldgen/bigglobe_column_value/overworld/raw/foliage.json"
@@ -9670,7 +9978,7 @@ hash = "02c79909be7d3887189a083338c6441c0b33c1749fe36078bcf4b636cf8e8c8e"
 
 [[files]]
 file = "kubejs/data/bigglobe/worldgen/bigglobe_feature_dispatchers/overworld/trees.json"
-hash = "588fcc83a9028fc38973cbda34bc20dd48e4699742264edc1bafb87f8170c79b"
+hash = "7418542f31ca823e6101c262b23c286300e0e087e85939d26d15f909358d924f"
 
 [[files]]
 file = "kubejs/data/bigglobe/worldgen/bigglobe_layers/overworld/filler_and_underground.json"
@@ -91658,7 +91966,7 @@ hash = "a089e736d9958967aad5946095dd7a5bdc50323c80f52e7eb3abe84b8a3d7bd0"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/bigglobe_column_value/overworld/undergrowth_feature.json"
-hash = "c4be70f838197229b65276884ca2f4731ad1901c71d64f91157ad097f3be1214"
+hash = "df113bb690f2091dbe12d9286f9c08e576bf99abcd6167d4fafc4b0d7aee894f"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/bigglobe_decision_tree/overworld/gravel/andesite.json"
@@ -92401,8 +92709,256 @@ file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/flame_of_the_f
 hash = "d125ebd7aef1a6f385ef03efa2856d05329439d9a6d8cc5def7650a4081d691e"
 
 [[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_acacia_koa.json"
+hash = "b349c7bdc9e610ff625457de2edecb2b6cd884bba10e29504974798a93dde165"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_atlas_cedar.json"
+hash = "1684fa88b1f355425c1cfa9c189fae5b0e44f89a2cf11cb8429719ee2425cadc"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_bald_cypress.json"
+hash = "b6f438749e35e1694b850c195272a2e339b78f8bebc1247de0b54a616613619e"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_balsam_fir.json"
+hash = "f02080b7088ad96b8a6296d3d883014090ee67b1f9c83957a24328e35eeed6f1"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_baobab.json"
+hash = "914d800c3a7385b51d763b6459c6cce805468741afe5623537ccfd1f45581f28"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_bigleaf_maple.json"
+hash = "a8107425f66aaa522211cfc1607e4392ec30c1cb55ebd0ed1ccfb31b9284e6cf"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_black_oak.json"
+hash = "2d0c6b0831dc447ad024b888ab44cc4697f9250827f34447d0b0a02cf6b06d16"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_black_spruce.json"
+hash = "966e9b0b9c72ee6001efb78fdfdfb29b710d701cf21b11a571d772b49db34b14"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_coast_redwood.json"
+hash = "4368a1ae877ae9a2f4fe97bc36b766c2fd7ce3ae46e818b20a4140ee4441e7e3"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_coast_spruce.json"
+hash = "a837fa0a7364b39abb510285d729a37457aa8a07ce1ce51ae573c498a97b08ca"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_cypress.json"
+hash = "7d41b3a593969ebe0a70088942d9d36f14b45ec950665467cc19020d6684f67d"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_acacia.json"
+hash = "6ad386c773ac88d06522d1056e47d09ca85850210c9b18932f1e8cdbf5c8c0e2"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_ash.json"
+hash = "45e5cfae7030c851a8fdbc7a8190d7a8251ff3863698324004b83e851d1459d9"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_aspen.json"
+hash = "50f01603984dc8fe61bd70d3aac4d12a4e008c48ad127387ada6d5b136759832"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_birch.json"
+hash = "d4ea4e123cadf058a10606c33d5df1564c0ed4418ac45cbfa472f030c194ae8d"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_blackwood.json"
+hash = "53f2dbeaf601f4e146e43adb6c949fd9962ffe7ddfa99a95d821b084c5bf710d"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_chestnut.json"
+hash = "bbecd50f155601622aa4cc23223de38c80e535f382278162f12603e38b9cde7d"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_douglas_fir.json"
+hash = "e0fbff1a15ba039b670a7ef8dc36ccbe9ba23f026df0fa87def323f152de199e"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_hickory.json"
+hash = "c7df7b9e7a14483cf76539135734f751afb08b4b625e7b11b5e76a260f836bda"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_kapok.json"
+hash = "0b6253632d9cc72da620d63fe7af6ffd02338fcf0334c051c0de7e3cd8aa7765"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_maple.json"
+hash = "8ff029710eb38619bb6a1da3b5d58151c4dad408ecc66433e75ce768037c3fcc"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_oak.json"
+hash = "6c69e4f3a7da9157163cf39d0ec467d055a30050d83208e4ac1a26d36b211429"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_pine.json"
+hash = "301791bf1bc726cc36e7825789612240f54fad720e84260a3be08bcadd7161b7"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_rosewood.json"
+hash = "ade4a1bb8c890db05ba5e647e6d62825218e90f31e65bd9f07e5ce15cbeac0f1"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_sequoia.json"
+hash = "a80f54e9dad0e8fd3253a0e4cee1b37488edea20c2f2bb84433d27e9a7283249"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_spruce.json"
+hash = "4f75002fe5d8f1ded6a48eb478e40a216a5c9b57fce01f2abe804417cabf9212"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_sycamore.json"
+hash = "db66fc6b0d9fe73f032c3326cc6fccaa9b89dcad4009b914db0a9d11a539bbd1"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_white_cedar.json"
+hash = "4b808350a1041811f24678a0ee66eaf8333df9009d1d1cad4e864842196032f8"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_dttfc_willow.json"
+hash = "5fb4e2c8961e382c7d109a3bd9ecde60a7209393379d3974058ae9ee6554fe7a"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_eucalyptus.json"
+hash = "8caec29a6a3f4b132a682ff52d98bd871273feae8411e9d65cbc07cc8e5863c7"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_fig.json"
+hash = "95b7e556185b268a9596792c244876ea916ba7825b72e223565da362d5ef864a"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_flame_of_the_forest.json"
+hash = "1891cb2815a7e15f82ee6c76ac6ab877bef9643ddf37347d201fb8d4ff359cff"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_giant_rosewood.json"
+hash = "78660cb336c14846594846765c6f4c0bf7845743bc383cf9d49990d869d369f3"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_gum_arabic.json"
+hash = "3ad958f06009ba7d72cf9d93f9596a3bb8b48353e9cbac80317e1b7ae55ecbc0"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_hevea.json"
+hash = "68bcb8ad9926a161ab6302e4d2d83cc255c7be614a12fa68f4aa370340f15118"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_horsetail_ironwood.json"
+hash = "012f900738d116bf273716892bf39769b0452a965c29c5bcb463dce6d1063c09"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_ipe.json"
+hash = "2724993e5eb757d825a2b2a0e72a7ed9625edeb5da6ef34dbd5d8abb67a95483"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_iroko_teak.json"
+hash = "1887b0aa88cd38a4b7a0cb4a93993bd83ed020808c7e55152b6461bf5ed3e899"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_ironwood.json"
+hash = "d303a4cd3203f74ec6337b6d0f903dc8e56c80319d7246a00c9dec8c5c37c783"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_lebombo_ironwood.json"
+hash = "38b594a38644159fe18af4ab75b90ffdec774359b7093fee77506604f11e8ac3"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_live_oak.json"
+hash = "81d1d2858a0cac67eef8d99cea5dc00138d836f56a785aff2b77ad4799087691"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_mahogany.json"
+hash = "634c26d4df08d94a2bee22514d307acfe7e577e76acd15ad0d28f9e5236e333a"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_mountain_ash.json"
+hash = "8daf821b3de7b8a237df4a68743b3bd82e267444f51e60ea1e2b80fa2406a3c4"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_mountain_fir.json"
+hash = "7600267e191b1de144795338ed0e1def6fedf3d40098572a3122c25018b363da"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_mpingo_blackwood.json"
+hash = "c7cca6aaaded22acc38913fd8dbbc071ded66e23f9bed1ffc37f32feca669eac"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_poplar.json"
+hash = "34851c59c4fb95ae1047b16faa89438340ecd4bb4b87664bbdf707079bfc9ced"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_rainbow_eucalyptus.json"
+hash = "61077139831f485bb962e5840e426f902e8f9cba031c1e3b17c6a408ca49200b"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_red_pine.json"
+hash = "d39a71fbd4d910cb023aff752c2139291c07e0278d5f82c2fe86a9aeb7aa5e1e"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_red_silk_cotton.json"
+hash = "d17bfe7e0e73e26d23b382cfe2ce7c0031c18a8fe03eefe4567129cf53cb99e8"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_redcedar.json"
+hash = "ecd85cb2bfb9027e65d0febc2cf33613814361c2311aa3601ff0d01427af0304"
+
+[[files]]
 file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_rosewood.json"
 hash = "0f47b502948b9be58700f943507e129fc63cd9e494a0cc799a531a3cf1ae5a59"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_rubber_fig.json"
+hash = "fcf7e65173936a2b6ec18bc849cb4e0b180c39d258924a67f42c6488f548e6bd"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_sapele_mahogany.json"
+hash = "9c03ec7b212cd4a175969ac84a4229e7bcb536dfc208bfdb139f43aaf0aea8ea"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_scrub_hickory.json"
+hash = "93f43f128b7a84e7d634a3bba16beeb1077dd4e3cc74bb97f0f54d215bafaf90"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_sitka_spruce.json"
+hash = "eda5ad722749685b4616848e71f5051fec8a474f9d6154d63d63f56c3b0f7330"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_small_leaf_mahogany.json"
+hash = "a4c34f02f6ce8a2be3a5cf06394cf5c0fe108ce9edb43567def6eada2b6339c7"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_stone_pine.json"
+hash = "3f6099f6d2a1ea891f1d4f762f5963820f2523b9e34f28e5d79fbf43e7b28d8c"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_tamarack.json"
+hash = "99768d6ef6d7a6f5bc409f19d5577bf9c35b28ce33fe5849738e38cbb22b3735"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_teak.json"
+hash = "d5044d957c32b39128e08d056196fa10b63f6d2ede77dbe038f3d5e341b8000d"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_tualang.json"
+hash = "cec68664f85acf43fcf8912ba3737e7aebb731857a59fd1c98fef9e034b80763"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_weeping_cypress.json"
+hash = "74a7c960e98b4f0a9e55628ca81575e580532448743e9d32fa1d2083878521f1"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_weeping_maple.json"
+hash = "e0ca3f619287754b7736958af3fed9dcd70f100d5c6fabe8b0e1539f9a4f7184"
+
+[[files]]
+file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/giant_weeping_willow.json"
+hash = "2c3f6fd13284992456e942e23e0e0956b6aa831443dc6d3ff9268363bff4c16e"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/configured_feature/dt/rztrees/grapefruit.json"
@@ -117709,6 +118265,10 @@ file = "kubejs/data/yuushya/recipes/wood/raw_warped_wood.json"
 hash = "ea72f725d2dcf954fcef38e94eb0b49d9197b36fb2b51874e7fb8b26413679fc"
 
 [[files]]
+file = "kubejs/server_scripts/almanac/rz_almanac.js"
+hash = "6a4eff6a3c02ebe64748b96d09b3fb5539f5059ac024b03824dcc03183b6b9be"
+
+[[files]]
 file = "kubejs/server_scripts/claymake/rz_claymake_tags.js"
 hash = "b59c46a8150da48434515f44089bedb04494ed492a5632dd1722d8dc9691e665"
 
@@ -118886,8 +119446,8 @@ file = "mods/rzmusic-1.0.0.jar"
 hash = "6c1ce5faae6f8d1e27ecf16df8a5741e1439bfe160492091385d911d33f018ed"
 
 [[files]]
-file = "mods/rzrender-1.2.1.jar"
-hash = "4a4f1ceabafee76e598c14c9445767715a97f0ea1557d48fb419c450f12c9785"
+file = "mods/rzrender-1.3.0.jar"
+hash = "298fdb40ca05d038c97a20f2dfce5dc3413f97978d0cd5c0090639d1bf73f551"
 
 [[files]]
 file = "mods/rzstructures-1.3.0.jar"
@@ -118895,7 +119455,7 @@ hash = "5ffd6673ce598bc51eb55063fa38c54cb7aadb180e255d7ea90e4271a931cee2"
 
 [[files]]
 file = "mods/rztrees-1.0.0.jar"
-hash = "60e374326f630713dbacf9b7d0aa6a09b20707d49428f2b98cff7c8262fbbf6b"
+hash = "31c6152eb455fe94fd5288f0c857db1890a273a696036b7786795561d0c9f49b"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
@@ -139162,15 +139722,15 @@ hash = "8faaa22c783a76ddbdc199fe9c87b06fef43e7f8c19639d72ff2a327800b75c8"
 
 [[files]]
 file = "trees/dtphc2/species/coconut.json"
-hash = "6cf7d378748aa9fd3f815a90df677d90c5db94f1ad6309935f9abd4d7664554b"
+hash = "da14d3b5a7a990cf2ac2b6369d043c677c701b8213229bc442804ccecb98fcc3"
 
 [[files]]
 file = "trees/dtphc2/species/date.json"
-hash = "799d5deca3361940429804f242fbf469d1101ca5f6561f873b030b8aedcb45df"
+hash = "d8e248153a08a2c9f3013b59e0af01c7607fe902efa1657d26b4cee3f9470fad"
 
 [[files]]
 file = "trees/dtphc2/species/dragon_fruit.json"
-hash = "46ea2af457e089f2d473d4d1c84e0bf59cb4a1dadd80dc210d5f2320667f7695"
+hash = "fc27224547f79947ba18c80f2e17806d3eea2681f169c0b31fd7ce2fd758f781"
 
 [[files]]
 file = "trees/dtphc2/species/durian.json"
@@ -139198,7 +139758,7 @@ hash = "cacdbd42b10e8ca920500bfea32724f36579be25572bb7d21e4ec060b9b3204f"
 
 [[files]]
 file = "trees/dtphc2/species/papaya.json"
-hash = "7b2bea73a2f7c8be1940af9b5b1e7b00fff40d92c9023d255db41f4b0b7877bb"
+hash = "9c09407545c9729772413adcce9ed26cf091e4c8a11e64bb718ff3cbe7671b5a"
 
 [[files]]
 file = "trees/dtphc2/species/pawpaw.json"
@@ -139247,6 +139807,78 @@ hash = "9e133cc1e4a32c46ec60069fc0e274e960d0578f3b8c75d2e76d052aefb50e47"
 [[files]]
 file = "trees/dtphc2/species/walnut.json"
 hash = "8b4a66d4a5b45490b66d7abe2e4c83ebfc053dcc88f3fb776f22987a5c2a4241"
+
+[[files]]
+file = "trees/dttfc/families/acacia.json"
+hash = "718ee410681facb78aae8abb80e0a20d8a22582028a1b55725f80f0c52977803"
+
+[[files]]
+file = "trees/dttfc/families/ash.json"
+hash = "1110ead9dcb68a57b7e088cde0419c78d7bbc39ef286321b246bfaa893d4f8c8"
+
+[[files]]
+file = "trees/dttfc/families/aspen.json"
+hash = "273e48cd345ca5cf1f8afcbee98ae8cbf433ae2c689c8216f33227a2a4b9fd30"
+
+[[files]]
+file = "trees/dttfc/families/birch.json"
+hash = "d90154c8f310abd055726b6f2dd729dc8e19172b7b51fcd06e0b5993c12ac254"
+
+[[files]]
+file = "trees/dttfc/families/blackwood.json"
+hash = "a8a1bbb501d7cdc9c9e5ca90d190504f55486fa8052c71c28820aa365b95afd5"
+
+[[files]]
+file = "trees/dttfc/families/chestnut.json"
+hash = "5a858287ada8b08b68b58b02996528531093947e6283d720ea4de317e429a2cc"
+
+[[files]]
+file = "trees/dttfc/families/douglas_fir.json"
+hash = "016a52a4c75ab7a2837b1b9857dcfe38e9748400632ac88a3412e548ade98ada"
+
+[[files]]
+file = "trees/dttfc/families/hickory.json"
+hash = "94a087c765573f0f64ff5dea2f28a599c61d8b071d6a1581eab927735a9081a1"
+
+[[files]]
+file = "trees/dttfc/families/kapok.json"
+hash = "983f6f98984a45fa66545e73a37acb9d2d9e933498f2e33c1865baa4af5a3c74"
+
+[[files]]
+file = "trees/dttfc/families/maple.json"
+hash = "48b2324e99c59de8351970428a79deeb895555f57a138e64c59e9f8691c42aee"
+
+[[files]]
+file = "trees/dttfc/families/oak.json"
+hash = "ca4de6df0eb2d1199490d74658e08bb379981412967687adf0d84fa94625c85b"
+
+[[files]]
+file = "trees/dttfc/families/pine.json"
+hash = "582a2eaf24b545072f3f4f7cc6f9cadc27eac68750d3e56bf8d18d8da9f9a620"
+
+[[files]]
+file = "trees/dttfc/families/rosewood.json"
+hash = "3ac3a7342e6796d28e4fd4f461e84ad74e3131d1acaa82dd5043a9a01d0ab1cd"
+
+[[files]]
+file = "trees/dttfc/families/sequoia.json"
+hash = "bc8edf6ff88134346902ecb8ea84a3ac506c7d414dff51af4faf7eb013ef42ce"
+
+[[files]]
+file = "trees/dttfc/families/spruce.json"
+hash = "6dc618e2eb535c68ea2de2653e5e65809daa9bd337361d01bf28cc086ff844db"
+
+[[files]]
+file = "trees/dttfc/families/sycamore.json"
+hash = "a17b3583416318ab7b5a45731d582947bf9c9b667c48bc47b8c8a48723647f61"
+
+[[files]]
+file = "trees/dttfc/families/white_cedar.json"
+hash = "8ed260db9055e74bb2476e36f7ce739944737da936cfbbedd61a68f02f152315"
+
+[[files]]
+file = "trees/dttfc/families/willow.json"
+hash = "cf5665e03e8ff95e307e4fb21000c913c88f87bc6a8aa9072901c8b5496cf68b"
 
 [[files]]
 file = "trees/dttfc/jo_codes/acacia.txt"
@@ -139330,7 +139962,7 @@ hash = "92d6a3da2de86bf07f5379c50f4ee31209fc9db6f67713a09a01b09181596558"
 
 [[files]]
 file = "trees/dttfc/species/acacia.json"
-hash = "205d5c771579b57700acf783c83f8c6ce4689c64411ff634243222712defbe48"
+hash = "66061a5be0cedefc5f470b5673f41fe0704ac01b3374e4d90968248ae1a273b0"
 
 [[files]]
 file = "trees/dttfc/species/acacia_undergrowth.json"
@@ -139338,7 +139970,7 @@ hash = "e91169dc7f1e7a6e6f95593edc8cfcd48e638a44e8d6d3f86cac008193a75b58"
 
 [[files]]
 file = "trees/dttfc/species/ash.json"
-hash = "0068714e75b3c8d9fcf046fe3e38535f6557c3bc3b21863cb4d80e76a83a6605"
+hash = "0babd652d21755be4517ec37ff515313c28647ceddbc60086b35df87247a38a6"
 
 [[files]]
 file = "trees/dttfc/species/ash_undergrowth.json"
@@ -139346,7 +139978,7 @@ hash = "e8d3da7bdbad37fcc58fdda23c87a50d3c09ce44569a2ac5a14d054e87eefc08"
 
 [[files]]
 file = "trees/dttfc/species/aspen.json"
-hash = "ea81a2d820dd52ef20e596b178e8de427f7a250cd5a33ca24d75fb7f5ef1a336"
+hash = "d1ca19af4ae05b6424e8a86ac40b252b5a5e80c8e3ec258029e13641c21bbb04"
 
 [[files]]
 file = "trees/dttfc/species/aspen_undergrowth.json"
@@ -139354,7 +139986,7 @@ hash = "88b4edfb9fec84a628c8a457529449c7d7a23d1718d7b7982b01d9bdd45b18bc"
 
 [[files]]
 file = "trees/dttfc/species/birch.json"
-hash = "15d891bcebbd49a776e188be3bec5568db14f8453c0351b420740d6798b95d54"
+hash = "91ee9e0d046bc33b6ecdc19e9da5179e6ba89bb5d2b3d8f007218aaf86ca7801"
 
 [[files]]
 file = "trees/dttfc/species/birch_undergrowth.json"
@@ -139362,7 +139994,7 @@ hash = "c6a3d9314bf986402c8fdffc241af9d673f7b9a36680b3b8c9b6e612aa39a575"
 
 [[files]]
 file = "trees/dttfc/species/blackwood.json"
-hash = "eac064c1569cca868cd43ee5b750ed444042324bca5c36fd7ae3fbfc21d4fdd1"
+hash = "684dc67a639367dfaf6c3da3ad99d00d31ddd81172056ad14bcf400e6ff1bcc4"
 
 [[files]]
 file = "trees/dttfc/species/blackwood_undergrowth.json"
@@ -139370,7 +140002,7 @@ hash = "34be40f71968da354afd94751dbc95cf47758d01102973848de56ebf3a4e1d6f"
 
 [[files]]
 file = "trees/dttfc/species/chestnut.json"
-hash = "1f516bfc94d4d77298bc2f17da8c7d20a626a55c065bfa5334da2f8b16956d03"
+hash = "fd68e6c245dceaabe66ec93af746ebc5a0e2b5355b201389f5ca4d1202ba78a1"
 
 [[files]]
 file = "trees/dttfc/species/chestnut_undergrowth.json"
@@ -139378,7 +140010,7 @@ hash = "8565a26222b60722bb40292c80ec2a1c913a619e3a2517e7cb979e514f4fefbc"
 
 [[files]]
 file = "trees/dttfc/species/douglas_fir.json"
-hash = "6bd98e5f824a112c4d338c5017424714ea927e617e9c00df4bdacdad8f1c9033"
+hash = "18de28c6705b90aaac79014901f7f9d5c3b78e1d86f09e82922c695cf06fb9e2"
 
 [[files]]
 file = "trees/dttfc/species/douglas_fir_undergrowth.json"
@@ -139386,7 +140018,7 @@ hash = "dcd1832f864476793c160ee751d9f85f2faf0c7712cb2d3fad2f5ecbd3123bb0"
 
 [[files]]
 file = "trees/dttfc/species/hickory.json"
-hash = "ca65a2d7371915662db214ab47922828e51ce3b4e48f906168d08f7fa5347fc4"
+hash = "c9a5b1a4f19c3df05ae8d43d7cf474c444f6ce007896264ca1dcb6b17393239b"
 
 [[files]]
 file = "trees/dttfc/species/hickory_undergrowth.json"
@@ -139394,7 +140026,7 @@ hash = "b5e393d295b6174e251c856cc103ff2ea696cba01dd2241914ff819f83b326ab"
 
 [[files]]
 file = "trees/dttfc/species/kapok.json"
-hash = "eaefc0bb81ed510598a7ee324f0168732f3b17834160bcb2d169b91caf97a7ce"
+hash = "73680a1f0e06deec60a598cc36fdfe0058ab5ac2806d2ea3ffea9bc1b487b5d1"
 
 [[files]]
 file = "trees/dttfc/species/kapok_undergrowth.json"
@@ -139402,11 +140034,11 @@ hash = "32dededf71be771f596ba5da05f6326f25c3b554100c2ba5067c52d6fffad0b5"
 
 [[files]]
 file = "trees/dttfc/species/mangrove.json"
-hash = "d8dbbd267073abd13baa382c01ea857f80d7edf9eafec9735834eaecc1a7972b"
+hash = "6b9ef6b3aa59bf2dae35e16776ca76ad372beb60686d21a6e5fddc29c8dab68d"
 
 [[files]]
 file = "trees/dttfc/species/maple.json"
-hash = "3dd74f30c7a9ea8a59659d5d500f7062753e04bb95f41330431495dc9a6a81ff"
+hash = "135ec29a50878b66466d0b8c89d10a0a6de1e364a9aebd8ce0bec86297275d08"
 
 [[files]]
 file = "trees/dttfc/species/maple_undergrowth.json"
@@ -139414,7 +140046,7 @@ hash = "355740e9840a4f4b025bef3847f67c2d5c71c24a0270a60b9517718e97d586e2"
 
 [[files]]
 file = "trees/dttfc/species/oak.json"
-hash = "a6a4dde233f5e43257c778226c213f674bdc98d539070b993fb08f7cbdf3eaf0"
+hash = "68104bfc27edbaadfd104cb2a3dbbd6f1a0bc43281811dbcfbcb3e2867aeee53"
 
 [[files]]
 file = "trees/dttfc/species/oak_undergrowth.json"
@@ -139422,11 +140054,11 @@ hash = "89679d92e876cf9d71002e986a5635d4890bf920487bb6158468f2692f2a6dff"
 
 [[files]]
 file = "trees/dttfc/species/palm.json"
-hash = "0035258ab6489f9f2b91e63f920508af64421e4699c0bc5411f03c3544382bf0"
+hash = "98f96e2b823bd91bfad4c4b3a8b2dfc99203f13774333e5fd27ca86319d2fc20"
 
 [[files]]
 file = "trees/dttfc/species/pine.json"
-hash = "93efdec82aa88193be38f5db30696aec841440d40944076f2cecab5b664e0abe"
+hash = "1f90ba50a5665a26b82a49cc9a198956eabacc937249f37da476b108f52c3f08"
 
 [[files]]
 file = "trees/dttfc/species/pine_undergrowth.json"
@@ -139434,11 +140066,11 @@ hash = "187cb12539b60d5487e9bc56fe9d146f051450feb960f801735a4d4fb3289276"
 
 [[files]]
 file = "trees/dttfc/species/rosewood.json"
-hash = "029e1bbc35ca164d16f1c7d728a14abe4afa3d809a107c2a14a1142fad89874f"
+hash = "9e8ce0e980770068de34d1ff211304c20f287e90e4d5de58a9b49b57b959fc22"
 
 [[files]]
 file = "trees/dttfc/species/sequoia.json"
-hash = "eeec3944608faa22134e76912d480b69bc77dd831dba57ba80ae5b23323faf33"
+hash = "d2d110caa2b10a67cd5f89ec13c01221e9cb1c1732229f9a322ed05094f0405f"
 
 [[files]]
 file = "trees/dttfc/species/sequoia_undergrowth.json"
@@ -139446,7 +140078,7 @@ hash = "aaa8eeac8b57af877662ec7711640b3065a41cb492a2bfc56b6dd349aedb86a1"
 
 [[files]]
 file = "trees/dttfc/species/spruce.json"
-hash = "6d2f110dd950c64569592beceda4bc39af5334f89626ebd12de30ca53c66a34a"
+hash = "48cc1ee14fc1d448488b5fa9a8fee7b0adc323cb87d6be83a0eee6247f1d2f34"
 
 [[files]]
 file = "trees/dttfc/species/spruce_undergrowth.json"
@@ -139454,11 +140086,11 @@ hash = "d0fd1378b150efbade4d290f99a8f0c4f8fef7c8209f182e1c7a12859ba8d202"
 
 [[files]]
 file = "trees/dttfc/species/sycamore.json"
-hash = "bd6d800ad9c1853f89dea2648f89f01544d8ceded0673a52bb9ffb51df25c972"
+hash = "85b0987effa0130e8b9809890230cc29a825a099f19c78c7865394a511a034dc"
 
 [[files]]
 file = "trees/dttfc/species/white_cedar.json"
-hash = "effadc8dccace8d710b0141bbee14fe8b00950f666f9480323b042404167fb5d"
+hash = "9956e0537cf3313417762fcf6a89937da9dcd753c632fc61ba1c5373d7282702"
 
 [[files]]
 file = "trees/dttfc/species/white_cedar_undergrowth.json"
@@ -139466,7 +140098,7 @@ hash = "45f292e4c5203bd8a661b6f98a66cf81bd2734b0e84afddcc48c314e7c41870f"
 
 [[files]]
 file = "trees/dttfc/species/willow.json"
-hash = "8da35414c745f0f40b002c2e7c79b16a21298d2371fe595e3b0bfcf9174627a8"
+hash = "b5ff0b4eff135179e060e5f710d8bc6fadffe31b716418e06eb68bbcb80a9c22"
 
 [[files]]
 file = "trees/dttfc/species/willow_undergrowth.json"

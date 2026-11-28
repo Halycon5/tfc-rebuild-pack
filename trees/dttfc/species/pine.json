@@ -11,6 +11,24 @@
    "can_craft_seed_to_sapling": false
   }
  ],
- "signal_energy": 22.4,
- "growth_rate": 1.6
+ "signal_energy": 32.0,
+ "growth_rate": 1.6,
+ "tapering": 0.42,
+ "max_branch_radius": 24,
+ "features": [
+  {
+   "name": "bottom_flare",
+   "properties": {
+    "min_radius": 5
+   }
+  },
+  {
+   "name": "roots",
+   "properties": {
+    "min_trunk_radius": 5,
+    "level_limit": 2,
+    "scale_factor": 24
+   }
+  }
+ ]
 }

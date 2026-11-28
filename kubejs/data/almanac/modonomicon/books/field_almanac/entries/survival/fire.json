@@ -1,0 +1,47 @@
+{
+  "category": "almanac:survival",
+  "name": "Fire",
+  "description": "Firepit and firestarter",
+  "icon": {
+    "item": "tfc:firestarter"
+  },
+  "x": 6,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:survival/knapping",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:firestarter"
+      },
+      "text": "There are no vanilla furnaces or campfires in this pack. **All heat is TFC heat.**",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Make a firestarter from sticks, throw sticks and kindling such as straw on the ground, and work the firestarter on them to light a **firepit**. Feed it logs. A firepit cooks food, boils a pot and heats small items.\n\nLater you build a charcoal forge for metal. Charcoal comes from a covered, lit log pile (charcoal pit).",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

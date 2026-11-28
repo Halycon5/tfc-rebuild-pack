@@ -1,0 +1,14 @@
+{
+  "background": "almanac:textures/gui/parchment.png",
+  "background_width": 512,
+  "background_height": 512,
+  "background_parallax_layers": [],
+  "background_texture_zoom_multiplier": 1.0,
+  "entry_textures": "modonomicon:textures/gui/entry_textures.png",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "name": "Kitchen",
+  "show_category_button": true,
+  "sort_number": 3
+}

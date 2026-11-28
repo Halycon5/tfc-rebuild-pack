@@ -1,0 +1,58 @@
+{
+  "category": "almanac:metal",
+  "name": "The Bronzes",
+  "description": "Alloying",
+  "icon": {
+    "item": "tfc:metal/ingot/bronze"
+  },
+  "x": 6,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 1,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:metal/anvils",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:metal/ingot/bronze"
+      },
+      "text": "Alloys are made by melting the right mix together in a **small vessel or crucible** (or later the Tinkers smeltery). Main ones:",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "- **Bronze**: about 90 percent copper, 10 percent tin\n- **Bismuth bronze**: copper, zinc and bismuth\n- **Black bronze**: copper, silver and gold\n- **Brass**: about 90 percent copper, 10 percent zinc",
+      "title": "",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Each has a range; the Field Guide lists them. The bronzes make tier II tools and the bronze anvil, which you need for wrought iron.\n\nRose gold, sterling silver and the weak steels are made the same way later.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

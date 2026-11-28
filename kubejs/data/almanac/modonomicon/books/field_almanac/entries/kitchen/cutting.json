@@ -1,0 +1,47 @@
+{
+  "category": "almanac:kitchen",
+  "name": "Cutting Board",
+  "description": "Knife work",
+  "icon": {
+    "item": "farmersdelight:cutting_board"
+  },
+  "x": 2,
+  "y": -2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:kitchen/kitchen_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "farmersdelight:cutting_board"
+      },
+      "text": "Place a cutting board, put the ingredient on it and use a knife (any TFC knife) on it. Slicing, mincing and butchering go here.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Some knife recipes with several inputs are done in the crafting grid instead; the knife is not used up.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

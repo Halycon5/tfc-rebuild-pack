@@ -1,0 +1,47 @@
+{
+  "category": "almanac:kitchen",
+  "name": "Mixing and Grinding",
+  "description": "Bowl and quern",
+  "icon": {
+    "item": "firmalife:mixing_bowl"
+  },
+  "x": 4,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:kitchen/pot",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "firmalife:mixing_bowl"
+      },
+      "text": "The Firmalife **mixing bowl** takes up to five items and one fluid: doughs, batters, juices, sauces. Bigger mixes are crafted in the grid.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "The TFC **quern** grinds grain into flour, spices, nut butters, sugar and powders (it also grinds Thaumcraft's salis mundus).",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

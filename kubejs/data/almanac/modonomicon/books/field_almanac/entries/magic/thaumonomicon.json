@@ -1,0 +1,47 @@
+{
+  "category": "almanac:magic",
+  "name": "Getting the Thaumonomicon",
+  "description": "Bookshelf ritual",
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "x": 2,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:magic/magic_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "minecraft:bookshelf"
+      },
+      "text": "Thaumcraft's wand only accepts the vanilla bookshelf, so any **TFC bookshelf crafts 1:1 into one**. Use a wand on it to get the Thaumonomicon.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Wand caps start at iron, and the crucible comes from a cauldron ritual, so Thaumcraft opens at wrought iron.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

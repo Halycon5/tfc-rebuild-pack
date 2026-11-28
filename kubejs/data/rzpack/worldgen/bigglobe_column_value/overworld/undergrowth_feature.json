@@ -932,6 +932,7 @@
   "int pick = i1",
   "if ((i2 >= 0) && (w2 > (w1 * 0.25L)) && (cs.nextInt(100) < 25): pick = i2)",
   "boolean alpine = (`bigglobe:overworld/exact_surface_y` > 260.0L)",
+  "boolean giant = (cs.nextInt(100) < 15)",
   "if (pick == 0: return('rzpack:dt/dttfc/acacia_undergrowth'))",
   "if (pick == 1: return('rzpack:dt/rztrees/acacia_koa_undergrowth'))",
   "if (pick == 2: return('rzpack:dt/dttfc/ash_undergrowth'))",

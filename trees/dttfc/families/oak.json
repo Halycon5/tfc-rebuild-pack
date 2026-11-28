@@ -1,0 +1,8 @@
+{
+ "common_species": "dttfc:oak",
+ "common_leaves": "dttfc:oak",
+ "primitive_log": "tfc:wood/log/oak",
+ "primitive_stripped_log": "tfc:wood/stripped_log/oak",
+ "max_branch_radius": 24,
+ "generate_surface_root": true
+}

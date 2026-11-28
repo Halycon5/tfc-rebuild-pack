@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Guns",
+  "description": "TaCZ by era",
+  "icon": {
+    "item": "tacz:gun_smith_table"
+  },
+  "x": 12,
+  "y": 4,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/ie_steel",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "The gun smith table needs steel and a steel anvil. Old lever, bolt and break-action guns and revolvers are steel; modern pistols and rifles are black steel; snipers and machine guns blue steel; launchers and the minigun red steel.",
+      "title": "Guns",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Cartridges use brass and lead. Gunpowder needs TFC saltpeter.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

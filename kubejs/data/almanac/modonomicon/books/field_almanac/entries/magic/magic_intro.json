@@ -1,0 +1,51 @@
+{
+  "category": "almanac:magic",
+  "name": "The Magic Path",
+  "description": "Overview",
+  "icon": {
+    "item": "thaumcraft:thaumonomicon"
+  },
+  "x": 0,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 1,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "thaumcraft:thaumonomicon"
+      },
+      "text": "Magic sits beside Create and Tinkers, below IE's steel:",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "- **Copper**: the thaumometer\n- **Wrought iron**: Thaumcraft proper, Theurgy\n- **Thaumium**: Wizard's Reborn, Theurgy's reformation\n- **Steel**: Apotheosis enchanting, tool levelling",
+      "title": "",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "The **Thaumonomicon** is still needed: it is Thaumcraft's research. This Almanac only shows how to get into each mod.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

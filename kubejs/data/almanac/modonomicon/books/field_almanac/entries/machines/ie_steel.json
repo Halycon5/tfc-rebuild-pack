@@ -1,0 +1,64 @@
+{
+  "category": "almanac:machines",
+  "name": "IE Multiblocks",
+  "description": "Steel tier",
+  "icon": {
+    "item": "immersiveengineering:heavy_engineering"
+  },
+  "x": 10,
+  "y": 2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/ie_basics",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    },
+    {
+      "entry": "almanac:machines/coke",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "immersiveengineering:heavy_engineering"
+      },
+      "text": "Heavy engineering blocks, steel scaffolding and the press molds need steel, which opens the **crusher, metal press, arc furnace and excavator**.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "The crusher turns a TFC ore piece into ore powder by grade; the **arc furnace** turns 20 powder into an ingot, about twice what a crucible gives. The metal press makes TFC sheets (two ingots) and rods. The arc furnace also makes steel from wrought iron and coke dust.",
+      "title": "",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "The excavator digs IE mineral veins (TFC ores).",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

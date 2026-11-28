@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Mekanism",
+  "description": "Steel and osmium",
+  "icon": {
+    "item": "mekanism:metallurgic_infuser"
+  },
+  "x": 12,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 1,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/ie_steel",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "The gate is the **metallurgic infuser**: an IE furnace heater, TFC steel sheets, osmium and redstone. Circuits and alloys run through it, so every Mekanism machine sits at steel, after IE.",
+      "title": "Mekanism",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Osmium is Metallum's native osmium ore, smelted in the bloomery.\n\nNo machine alloying, no precision sawmill and no energized smelter here. Thermal evaporation boils TFC salt water into brine.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

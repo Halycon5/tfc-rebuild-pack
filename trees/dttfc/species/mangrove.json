@@ -3,7 +3,7 @@
  "family": "dttfc:mangrove",
  "can_bone_meal_tree": false,
  "tapering": 0.25,
- "signal_energy": 28.0,
+ "signal_energy": 40.0,
  "up_probability": 8,
  "lowest_branch_height": 2,
  "growth_rate": 0.96,

@@ -1,0 +1,47 @@
+{
+  "category": "almanac:metal",
+  "name": "Black Steel",
+  "description": "Tier V",
+  "icon": {
+    "item": "tfc:metal/ingot/black_steel"
+  },
+  "x": 12,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:metal/steel",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:metal/ingot/black_steel"
+      },
+      "text": "Melt **weak steel** (steel, nickel and black bronze), cast it, then weld it with pig iron and work the result into **black steel**.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Black steel makes tier V tools, the black steel anvil and modern guns.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

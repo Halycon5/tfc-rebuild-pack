@@ -1,0 +1,47 @@
+{
+  "category": "almanac:machines",
+  "name": "Applied Energistics",
+  "description": "Storage network",
+  "icon": {
+    "item": "ae2:controller"
+  },
+  "x": 14,
+  "y": -2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/mekanism",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "ae2:controller"
+      },
+      "text": "AE2 sits at the Mekanism tier: the inscriber and charger need Mekanism steel casing.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "**Certus quartz** is nether quartz (from IE quartz geodes) in a Mekanism purification chamber. The **inscriber presses** can be crafted (TFC steel sheets around the processor material) or found inside a rare **meteor crater**. **Sky stone** comes from the Mekanism combiner (basalt cobble and powdered obsidian) or from the crater.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

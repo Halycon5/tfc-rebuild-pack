@@ -1,0 +1,8 @@
+{
+ "common_species": "dttfc:ash",
+ "common_leaves": "dttfc:ash",
+ "primitive_log": "tfc:wood/log/ash",
+ "primitive_stripped_log": "tfc:wood/stripped_log/ash",
+ "max_branch_radius": 24,
+ "generate_surface_root": true
+}

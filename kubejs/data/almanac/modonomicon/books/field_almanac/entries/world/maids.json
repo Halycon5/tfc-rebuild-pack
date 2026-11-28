@@ -1,0 +1,46 @@
+{
+  "category": "almanac:world",
+  "name": "Hired Help",
+  "description": "Maids",
+  "icon": {
+    "item": "rzpack:maid_contract"
+  },
+  "x": 2,
+  "y": 2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:world/world_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "Hire a maid with a **Hiring Contract**: paper, a feather, black dye, a gold ingot and a wrought iron ingot. Use it on the ground and a maid appears, already working for you.",
+      "title": "Hired Help",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "If a maid dies she drops a **Film**; use it on the ground to bring her back with her gear. Up to 8 maids per player. The Housekeeper's Handbook covers their jobs.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

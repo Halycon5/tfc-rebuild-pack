@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Tinkers' Tools",
+  "description": "Cast, not built",
+  "icon": {
+    "item": "tconstruct:pick_head"
+  },
+  "x": 6,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/smeltery",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "Metal tool parts are **cast only**, and they mine at the TFC tier of their metal (copper up to red steel). New materials were added for bismuth bronze, black bronze and the black, blue and red steels.",
+      "title": "Tinkers' Tools",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Tinkers' slime content does not exist in this world and is hidden.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

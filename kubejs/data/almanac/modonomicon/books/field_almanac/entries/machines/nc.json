@@ -1,0 +1,47 @@
+{
+  "category": "almanac:machines",
+  "name": "NuclearCraft",
+  "description": "The top",
+  "icon": {
+    "item": "nuclearcraft:fission_reactor_controller"
+  },
+  "x": 16,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/mek_ore",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "nuclearcraft:fission_reactor_controller"
+      },
+      "text": "NuclearCraft is the top tier: basic plating, which every NC machine needs, takes Mekanism infused alloy.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Its elements come from IG minerals, Mekanism lithium (from brine) and Crossover uranium. It has its own radiation instead of pollution.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

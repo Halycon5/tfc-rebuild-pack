@@ -1,0 +1,36 @@
+{
+  "category": "almanac:machines",
+  "name": "PneumaticCraft",
+  "description": "Compressed iron",
+  "icon": {
+    "item": "pneumaticcraft:ingot_iron_compressed"
+  },
+  "x": 8,
+  "y": 4,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/ie_basics",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "pneumaticcraft:ingot_iron_compressed"
+      },
+      "text": "PneumaticCraft sits at the IE tier. **Compressed iron** comes from TFC wrought iron blown up in an explosion. Its refinery takes Immersive Petroleum crude.",
+      "title": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "category": "almanac:metal",
+  "name": "Anvils and Smithing",
+  "description": "Working and welding",
+  "icon": {
+    "item": "tfc:metal/anvil/copper"
+  },
+  "x": 4,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:metal/copper",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:metal/anvil/copper"
+      },
+      "text": "Hammer a raw igneous rock to make a rock anvil. On an anvil you **work** hot metal into sheets, rods and tool heads, and **weld** two pieces together.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Weld copper ingots into double ingots and those make a **copper anvil**. Each anvil tier can work its own metal and lower. The TFC Field Guide has every anvil recipe and the hit sequence rules.\n\nBellows make a forge burn hotter; you will want them before iron.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

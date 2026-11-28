@@ -1,0 +1,40 @@
+{
+  "category": "almanac:world",
+  "name": "The World",
+  "description": "What is out there",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 0,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 1,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "minecraft:compass"
+      },
+      "text": "There is **no Nether and no End**: portals are off. The overworld is everything.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Structures, roads and loot are built from TFC rock and wood and give TFC items.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

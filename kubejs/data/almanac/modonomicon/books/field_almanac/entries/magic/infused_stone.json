@@ -1,0 +1,58 @@
+{
+  "category": "almanac:magic",
+  "name": "Infused Stone",
+  "description": "Shards by rock",
+  "icon": {
+    "item": "thaumcraft:shard_fire"
+  },
+  "x": 4,
+  "y": -2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:magic/aspects",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "thaumcraft:shard_fire"
+      },
+      "text": "Shards come from infused stone, a TFC ore inside TFC rock. Each primal has rocks it favours:",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "- **Aer**: rhyolite, dacite, andesite\n- **Ignis**: basalt, gabbro\n- **Aqua**: limestone, chalk, dolomite, claystone\n- **Terra**: shale, conglomerate, granite, chert\n- **Ordo**: quartzite, marble, gneiss, slate\n- **Perditio**: schist, phyllite, diorite",
+      "title": "",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Rare traces appear in every other rock. Aura nodes are on the surface, about one per 36 chunks.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

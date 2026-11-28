@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Coke Oven",
+  "description": "TFMG, cast iron",
+  "icon": {
+    "item": "tfmg:coke_oven"
+  },
+  "x": 8,
+  "y": -3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/create_machines",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "The TFMG coke oven is the **only** coke oven. It needs cast iron and Create industrial iron. Bituminous coal or lignite becomes **coal coke** plus creosote; logs become charcoal plus creosote.",
+      "title": "Coke Oven",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Coke superheats the firebox and feeds IE and TFMG. Creosote makes **IE treated wood**, so treated wood also arrives at this tier.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

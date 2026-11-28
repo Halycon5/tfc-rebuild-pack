@@ -1,0 +1,47 @@
+{
+  "category": "almanac:kitchen",
+  "name": "Cooking Pot",
+  "description": "Survivor's Delight",
+  "icon": {
+    "item": "farmersdelight:cooking_pot"
+  },
+  "x": 2,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:kitchen/kitchen_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "farmersdelight:cooking_pot"
+      },
+      "text": "The Farmer's Delight cooking pot sits over **TFC heat** (a firepit, or a Survivor's Delight stove). Water, milk or cooking oil go in as the pot's fluid.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Soups, stews and most of Pam's pot, saucepan and skillet dishes cook here. Survivor's Delight also adds TFC-metal skillets and TFC-wood cabinets.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

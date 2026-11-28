@@ -3,7 +3,7 @@
  "family": "dttfc:palm",
  "can_bone_meal_tree": false,
  "tapering": 0.2,
- "signal_energy": 14.0,
+ "signal_energy": 20.0,
  "growth_rate": 1.28,
  "growth_logic_kit": "dttfc:diagonal_palm",
  "soil_longevity": 2,

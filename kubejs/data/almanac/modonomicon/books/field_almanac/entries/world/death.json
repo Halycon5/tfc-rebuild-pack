@@ -1,0 +1,36 @@
+{
+  "category": "almanac:world",
+  "name": "Death",
+  "description": "Graves",
+  "icon": {
+    "item": "tombstone:grave_dust"
+  },
+  "x": 2,
+  "y": 4,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:world/world_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tombstone:grave_dust"
+      },
+      "text": "When you die your things go into a grave where you fell. Go back and open it to get them back.",
+      "title": ""
+    }
+  ]
+}

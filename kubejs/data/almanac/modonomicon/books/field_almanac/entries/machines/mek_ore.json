@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Ore Processing",
+  "description": "2x to 5x",
+  "icon": {
+    "item": "mekanism:enrichment_chamber"
+  },
+  "x": 14,
+  "y": 0,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/mekanism",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "Mekanism works TFC ore pieces: the enrichment chamber gives 2x, purification 3x, injection 4x, dissolution 5x (for iron, copper, gold, tin, lead, uranium and osmium).",
+      "title": "Ore Processing",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Every chain ends in **TFC ore powder**, which you turn into ingots in IE's arc furnace.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

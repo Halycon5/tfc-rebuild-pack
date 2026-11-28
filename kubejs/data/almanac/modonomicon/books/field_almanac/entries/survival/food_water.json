@@ -1,0 +1,47 @@
+{
+  "category": "almanac:survival",
+  "name": "Food and Water",
+  "description": "Thirst, decay, nutrition",
+  "icon": {
+    "item": "tfc:ceramic/jug"
+  },
+  "x": 4,
+  "y": 3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:survival/first_day",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "tfc:ceramic/jug"
+      },
+      "text": "You need water as well as food: drink from fresh water with an empty hand, or carry a jug. Salt water does not quench thirst.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Food **decays** over time. Cooking, salting, drying and sealing in jars or barrels slow it down.\n\nTFC tracks five food groups: grain, fruit, vegetables, protein and dairy. Eating a varied diet raises your **maximum health**. Almost every dish in the pack has real TFC nutrition, so the kitchen mods are worth the effort.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

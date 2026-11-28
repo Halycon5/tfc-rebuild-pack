@@ -1,0 +1,35 @@
+{
+  "category": "almanac:kitchen",
+  "name": "Preserving",
+  "description": "Barrels, drying, salting",
+  "icon": {
+    "item": "tfc:wood/barrel/oak"
+  },
+  "x": 4,
+  "y": 2,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:kitchen/pot",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "The TFC **sealed barrel** does fermenting, brining, pickling and yogurt. Salt and brine meats, dry fruit and herbs on a Firmalife drying mat, and seal jams in jars.\n\nPreserved food decays much more slowly, which matters on long trips.",
+      "title": "Preserving",
+      "use_markdown_in_title": false
+    }
+  ]
+}

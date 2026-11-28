@@ -1,0 +1,47 @@
+{
+  "category": "almanac:machines",
+  "name": "Wooden Cog",
+  "description": "Create before metal",
+  "icon": {
+    "item": "create:water_wheel"
+  },
+  "x": 2,
+  "y": -3,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/machines_intro",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "item": {
+        "item": "create:water_wheel"
+      },
+      "text": "Wooden Cog makes Create TFC-aware. Shafts, cogwheels, water wheels, the millstone and the basin come early. Belts use leather.",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "Water wheels and later windmills are your first rotation. Create's fans use Wooden Cog's TFC-aware processing.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}

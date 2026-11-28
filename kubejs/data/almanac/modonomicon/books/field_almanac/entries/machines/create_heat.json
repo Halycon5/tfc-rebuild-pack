@@ -1,0 +1,46 @@
+{
+  "category": "almanac:machines",
+  "name": "Heat for Create",
+  "description": "Brazier and firebox",
+  "icon": {
+    "item": "create:blaze_burner"
+  },
+  "x": 8,
+  "y": -5,
+  "background_u_index": 0,
+  "background_v_index": 0,
+  "hide_while_locked": false,
+  "show_when_any_parent_unlocked": false,
+  "parents": [
+    {
+      "entry": "almanac:machines/create_machines",
+      "draw_arrow": true,
+      "line_enabled": true,
+      "line_reversed": false
+    }
+  ],
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": true,
+      "text": "There are no blazes. The low heat source is the **Brick Brazier**. The blaze burner is replaced by the **Draught Firebox** (fire bricks, TFC bellows and a wrought iron sheet). Feed it fuel to heat; **coal coke superheats** it.",
+      "title": "Heat for Create",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "A heated mixer with **Molten Metals** melts pack ingots, nuggets and sheets into the TFC metal fluids (iron and steel need superheat). Its molds fill from a spout and cool under a washing fan. It does not alloy.",
+      "title": "",
+      "use_markdown_in_title": false
+    }
+  ]
+}
