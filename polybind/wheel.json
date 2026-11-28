@@ -1,5 +1,11 @@
 {
   "lastPicks": {
-    "key.keyboard.t": "key.chat"
+    "key.keyboard.r": "key.tacz.reload.desc",
+    "key.keyboard.v": "key.tacz.melee.desc",
+    "key.keyboard.x": "key.wizards_reborn.selection_menu",
+    "key.keyboard.b": "key.sophisticatedbackpacks.open_backpack",
+    "key.keyboard.y": "key.mekanism.chest_mode",
+    "key.keyboard.u": "key.estrogen.dash",
+    "key.keyboard.o": "key.origins.view_origin"
   }
 }

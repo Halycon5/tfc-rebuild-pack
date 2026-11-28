@@ -1,0 +1,77 @@
+# Species (single keys, no ring)
+key_key.origins.primary_active:key.keyboard.g
+key_key.origins.secondary_active:key.keyboard.h
+key_figura.config.action_wheel_button:key.keyboard.j
+
+# R - Held item: reload / mode
+key_key.tacz.reload.desc:key.keyboard.r
+key_key.thaumcraft.change_focus:key.keyboard.r
+key_key.mekanism.mode:key.keyboard.r
+key_key.aetherworks.mode_change:key.keyboard.r
+key_tfc.key.cycle_chisel_mode:key.keyboard.r
+key_key.immersivepetroleum.projector.flip:key.keyboard.r
+key_key.immersiveengineering.chemthrowerSwitch:key.keyboard.r
+key_key.immersivefarming.desc:key.keyboard.r
+
+# V - Guns and arrows
+key_key.tacz.melee.desc:key.keyboard.v
+key_key.tacz.zoom.desc:key.keyboard.v
+key_key.tacz.fire_select.desc:key.keyboard.v
+key_key.tacz.inspect.desc:key.keyboard.v
+key_key.tacz.refit.desc:key.keyboard.v
+key_key.tacz.interact.desc:key.keyboard.v
+key_key.taczaddon.switch_gun.desc:key.keyboard.v
+key_supplementaries.keybind.quiver:key.keyboard.v
+
+# X - Magic
+key_key.wizards_reborn.selection_menu:key.keyboard.x
+key_key.wizards_reborn.next_spell:key.keyboard.x
+key_key.wizards_reborn.previous_spell:key.keyboard.x
+key_key.wizards_reborn.spell_sets_toggle:key.keyboard.x
+key_key.wizards_reborn.bag_menu:key.keyboard.x
+key_key.thaumcraft.misc_toggle:key.keyboard.x
+
+# B - Bags
+key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
+key_key.curios.open.desc:key.keyboard.b
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.b
+
+# Y - Armour modes
+key_key.mekanism.chest_mode:key.keyboard.y
+key_key.mekanism.feet_mode:key.keyboard.y
+key_key.mekanism.key_hud:key.keyboard.y
+key_pneumaticcraft.armor.options:key.keyboard.y
+key_key.tconstruct.helmet_interact:key.keyboard.y
+key_key.tconstruct.leggings_interact:key.keyboard.y
+
+# U - Gadgets
+key_key.estrogen.dash:key.keyboard.u
+key_key.thaumcraft.hover:key.keyboard.u
+key_key.rustic_engineer.turn_glider:key.keyboard.u
+key_key.rustic_engineer.turn_goggles:key.keyboard.u
+key_pneumaticcraft.helmet.hack:key.keyboard.u
+key_pneumaticcraft.helmet.debugging.drone:key.keyboard.u
+
+# O - Looks and settings
+key_key.origins.view_origin:key.keyboard.o
+key_figura.config.wardrobe_button:key.keyboard.o
+key_figura.config.popup_button:key.keyboard.o
+key_iris.keybind.shaderPackSelection:key.keyboard.o
+key_key.fancytoasts.config_menu:key.keyboard.o
+
+# Map (single keys)
+key_blazemap.key.maps:key.keyboard.m
+key_blazemap.key.waypoints:key.keyboard.n
+
+# Unbound (dead, dev-only or hidden content)
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
+key_placebo.toggleTrails:key.keyboard.unknown
+key_placebo.toggleWings:key.keyboard.unknown
+key_simpleclouds.key.openGenPreviewer:key.keyboard.unknown
+key_simpleclouds.key.openDebug:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.unknown
+key_key.touhou_little_maid.stt_chat.desc:key.keyboard.unknown
+key_key.touhou_little_maid.dismount.desc:key.keyboard.unknown
+key_key.mekanism.head_mode:key.keyboard.unknown
+key_key.mekanism.legs_mode:key.keyboard.unknown
