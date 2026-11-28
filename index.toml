@@ -119458,8 +119458,8 @@ file = "mods/rzmusic-1.0.0.jar"
 hash = "6c1ce5faae6f8d1e27ecf16df8a5741e1439bfe160492091385d911d33f018ed"
 
 [[files]]
-file = "mods/rzrender-1.2.4.jar"
-hash = "ded8b53a5ffb4b28b013163c96476bbc233900d4ee85e4d814ab6a84e8889e24"
+file = "mods/rzrender-1.2.5.jar"
+hash = "3ede84f345644583f3999eed8f6b2f2b80ed1c3f06efeb9043881ab470f8e468"
 
 [[files]]
 file = "mods/rzstructures-1.3.0.jar"
