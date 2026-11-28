@@ -1,5 +1,5 @@
 // Layer 12 tech add-ons: items folded into the pack metals, retired ores, second coke ovens, add-on metal tools
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('create_new_age:copper_wire')
   e.hide('create_new_age:thorium')
   e.hide('create_new_age:thorium_ore')

@@ -1,5 +1,5 @@
 // Layer 6: items folded into TFC/IE or retired (incl. every non-osmium TFC Metallum item)
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('mekanism:advanced_sawing_factory')
   e.hide('mekanism:advanced_smelting_factory')
   e.hide('mekanism:basic_sawing_factory')

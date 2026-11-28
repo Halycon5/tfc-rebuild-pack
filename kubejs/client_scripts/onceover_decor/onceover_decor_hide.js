@@ -1,5 +1,5 @@
 // Once-over (decor generators): hidden items. Generated - do not edit by hand.
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('cluttered:tarrey_town_planter_blue')
   e.hide('cluttered:tarrey_town_planter_red')
   e.hide('engineersdecor:sign_decor')

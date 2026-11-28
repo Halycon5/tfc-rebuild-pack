@@ -1,5 +1,5 @@
 // Once-over (decor) world follow-up: items that never generate under Big Globe. Generated - do not edit by hand.
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('serene_shrubbery:blanketflower_1_flower')
   e.hide('serene_shrubbery:blanketflower_double')
   e.hide('serene_shrubbery:blanketflower_quad')

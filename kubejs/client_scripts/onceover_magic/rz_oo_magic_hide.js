@@ -1,5 +1,5 @@
 // Once-over (magic), generated: items that can never exist in this pack
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   // structure or eldritch-only blocks (Big Globe places no TC structures, no Outer Lands)
   e.hide('thaumcraft:ancient_doorway')
   e.hide('thaumcraft:ancient_lock')

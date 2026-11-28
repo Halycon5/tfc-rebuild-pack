@@ -1,6 +1,6 @@
 // Once-over pass, food mods: items with no source in this TFC world (JEI only; nothing is removed). Reasons in onceover_food_log.md.
-JEIEvents.hideItems(event => {
-  [
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(event => {
+  ;[
     "aquaculture:arrau_turtle_spawn_egg",
     "aquaculture:box_turtle_spawn_egg",
     "aquaculture:starshell_turtle_spawn_egg",

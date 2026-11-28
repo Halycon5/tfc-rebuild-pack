@@ -1,6 +1,6 @@
 // Layer 2a (generated): duplicates folded into their canon item, retired stations/tools, old crop blocks.
-JEIEvents.hideItems(event => {
-  [
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(event => {
+  ;[
     'bakery:apple_pie',
     'bakery:apple_pie_slice',
     'bakery:baker_station',

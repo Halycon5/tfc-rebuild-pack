@@ -1,5 +1,5 @@
 // Once-over (tech + NC): dead items (their recipes need absent mods, or nothing makes or uses them)
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('appliedpneumatics:air_cell_1m')
   e.hide('appliedpneumatics:air_cell_4m')
   e.hide('appliedpneumatics:air_cell_16m')

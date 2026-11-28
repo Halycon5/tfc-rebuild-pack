@@ -1,6 +1,6 @@
 // Layer 9c cleanup (generated from parked/l9c_triage.json): vanilla items no recipe in the pack makes and the TFC world never
 // gives (vanilla ores, logs/leaves/saplings, iron/gold/diamond tools and armour, corals, spawn eggs, ...). JEI only - nothing is removed.
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('minecraft:acacia_leaves')
   e.hide('minecraft:acacia_log')
   e.hide('minecraft:acacia_sapling')

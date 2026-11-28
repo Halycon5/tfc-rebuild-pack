@@ -1,6 +1,6 @@
 // Layer 8 (generated): BoP woods/sands/duplicates, IG ores TFC already has, IG copies of pack metals, IG items nothing can make
-JEIEvents.hideItems(event => {
-  [
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(event => {
+  ;[
     'biomesoplenty:barley',
     'biomesoplenty:black_sand',
     'biomesoplenty:black_sandstone',
@@ -1262,7 +1262,7 @@ JEIEvents.hideItems(event => {
   ].forEach(i => event.hide(i))
 })
 JEIEvents.hideFluids(event => {
-  [
+  ;[
     'immersivegeology:fluid_aluminum',
     'immersivegeology:fluid_bronze',
     'immersivegeology:fluid_chromium',

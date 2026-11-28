@@ -1,5 +1,5 @@
 // Layer 3a: items folded into TFC or retired
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('create:brass_block')
   e.hide('create:brass_ingot')
   e.hide('create:brass_sheet')

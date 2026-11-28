@@ -1,5 +1,5 @@
 // Layer 7: Thaumcraft items folded into the pack canon or retired (worldgen replaced)
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('thaumcraft:amber_ore')
   e.hide('thaumcraft:cinnabar_ore')
   e.hide('thaumcraft:copper_nugget')

@@ -1,5 +1,5 @@
 // Makeover guns: PM bullet heads that nothing makes or uses
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('prma:small_iron_head')
   e.hide('prma:long_iron_head')
   e.hide('prma:small_brass_head')

@@ -1,5 +1,5 @@
 // Layer 9a/9g (generated): DT branches/tools, every sapling (the DT seed is the item now), DT seeds of trees that never grow here.
-JEIEvents.hideItems(event => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(event => {
   event.hide(/^(dynamictrees|dttfc|dtphc2|rztrees|dynamictreesplus):.*_branch$/)
   event.hide('dtphc2:almond_seed')
   event.hide('dtphc2:apricot_seed')

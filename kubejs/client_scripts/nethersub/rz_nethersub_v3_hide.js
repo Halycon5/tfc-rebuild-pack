@@ -1,5 +1,5 @@
 // nethersub v3 hides
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide("create_new_age:overcharged_iron")
   e.hide("create_new_age:overcharged_gold")
   e.hide("create_new_age:overcharged_diamond")

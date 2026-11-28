@@ -1,5 +1,5 @@
 // Layer 4: items folded into TFC or retired
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('immersiveengineering:alloybrick')
   e.hide('immersiveengineering:armor_steel_boots')
   e.hide('immersiveengineering:armor_steel_chestplate')

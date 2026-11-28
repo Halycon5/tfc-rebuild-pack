@@ -1,5 +1,5 @@
 // onceover_create (generated): Create-family items with no source in this pack
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('fxntstorage:cs/biomesoplenty/empyreal_simple_storage_box')
   e.hide('fxntstorage:cs/biomesoplenty/empyreal_storage_trim')
   e.hide('fxntstorage:cs/biomesoplenty/hellbark_simple_storage_box')

@@ -1,7 +1,7 @@
 // Layer 2c (generated): Pam duplicates folded into their canon item, Pam's grid tools, gardens, duplicate fruit trees,
 // (Pam's wild crops were hidden here until Layer 8 placed them).
-JEIEvents.hideItems(event => {
-  [
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(event => {
+  ;[
     'pamhc2crops:agaveseeditem',
     'pamhc2crops:alfalfaseeditem',
     'pamhc2crops:aloeseeditem',

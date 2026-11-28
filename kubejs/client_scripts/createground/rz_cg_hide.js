@@ -1,5 +1,5 @@
 // createground (generated): andesite alloy + its metal decor, blaze-burner leftovers, whimsy
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('create:andesite_alloy')
   e.hide('create:andesite_alloy_block')
   e.hide('testosterone:incomplete_andesite_alloy')

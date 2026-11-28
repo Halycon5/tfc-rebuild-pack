@@ -7981,128 +7981,132 @@ file = "kubejs/assets/yuushya/lang/en_us.json"
 hash = "df9fbc71838573bc4b805b3649dafb02a6568412c73f78e43014fe40408cb202"
 
 [[files]]
+file = "kubejs/client_scripts/aaa_rz_jei_fast.js"
+hash = "33afe4b757ac841e9ac136e348b99f68f9f2e3de2e560d668bec59318b19f38a"
+
+[[files]]
 file = "kubejs/client_scripts/almanac/rz_almanac_hide.js"
-hash = "ec220593bde934106cec2abd79edecfbf15ecd3aed678812ceb99ef35dac4f6f"
+hash = "11f479489201df30b8fbbea2df57243f45d74d3253d461101867b37e1e0dcea5"
 
 [[files]]
 file = "kubejs/client_scripts/createground/rz_cg_hide.js"
-hash = "09b2f7ab6028b33586d7d64897f1054c313c584f3a00e27dce75ccc6f6b36c54"
+hash = "cdd48b91b8470b331823f488aa83e8f4cdbff685d3523ff80460301a1eae97ef"
 
 [[files]]
 file = "kubejs/client_scripts/feedback/rz_fb_hide.js"
-hash = "aaccd56f6f85e71aea5e73be3684eb11eb94497045c9e6e1eac997b462f578f6"
+hash = "02fed5789581ec650bc128936fbb2f63a97a14edcbfe17ff276abf92555689fc"
 
 [[files]]
 file = "kubejs/client_scripts/magic/rz_l12_hide.js"
-hash = "202d49c9102f47436f71a2f919f2b48d88dd0417e3007c084d1d54bf82223436"
+hash = "f9711b6c75d159fffb2da652ea521a118a304a1aa04ae4b38e3e2d10bb924297"
 
 [[files]]
 file = "kubejs/client_scripts/maids/rz_maids_hide.js"
-hash = "c7b9a6954e53204d5da9db65d2b06144a2bed88b08d278d06e12c4f7eb1b76e4"
+hash = "120b3da0e3ca67a7ca163887a964c0174cce437a5de70ba9e6305f4d7c51f165"
 
 [[files]]
 file = "kubejs/client_scripts/makeover_guns/rz_makeover_guns_hide.js"
-hash = "5594e987a11d36ae934410b1d5b2f3f6958d16019ab45beb7717608d57994855"
+hash = "9252dd79c0aa3a5c7e73732f65c2be4270fc4c70c55462ca98e70c4fb7a675ec"
 
 [[files]]
 file = "kubejs/client_scripts/nethersub/rz_nethersub_hide.js"
-hash = "cccb7c261859f5d8e81d8d8e8222bcdce2ee4f73deaa80e0ab547083fc7d7187"
+hash = "9dd02641a9542504579704e43b46d6687619a63b55906ee29ccec61f68818978"
 
 [[files]]
 file = "kubejs/client_scripts/nethersub/rz_nethersub_v3_hide.js"
-hash = "8bb099fc7c69639720225f019704a801f1195d9900d50d2c5496726db3ed45d1"
+hash = "7502d7a567781593f651c98da8fee12754dccd10a0980038928dbaa4dc707a0c"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_create/rz_oc_hide.js"
-hash = "3f96b8c5252d99b4b10f827e362a63071729350b9ca9841fb1f9c220cc7dbb56"
+hash = "89bd87b7895e1a3abc81049f6f826504ce3d0fc43c5b126d283998a88a4ae808"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_decor/onceover_decor_hide.js"
-hash = "ae54f8485f489932853aa5573bf9a1b68be0eb4766d93f19b84859eabc6f6c19"
+hash = "517b5e7d14883ed66afda7419ff739cf33f19a274ccc431cc9ed53438c3a4ff3"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_decor/onceover_decor_world_hide.js"
-hash = "ecfe4b783912ac6062c1bee0f80b21e76cb3c51b2933df5830ab2b679e4e6977"
+hash = "20066d6fb84437f05dc3ba27c5bd2fd03063b46c791a2679fa7fc78660bedd04"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_food/rz_of_food_hide.js"
-hash = "5d5ac6862e856ac1857b28d20f82ad0824ebca750fd618879f5a50cf2b835f30"
+hash = "a751e29aa121d3a2fe6703edf3fcfeb7e310122a4bedf18f1ee9072cb0f69b5e"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_ig/rz_oo_ig_hide.js"
-hash = "424d910b4695647a9448c3cf307b361e1f43dfc112a542474c5cbae7f6c53c6f"
+hash = "3b4141cb7cf020805a974af9b64cd9910abac3efe47ff56c12a326e11dff60f8"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_magic/rz_oo_magic_hide.js"
-hash = "dfb9b49e26530726be94be99aa654eb46e5628b93c4f642d6366646086675a9b"
+hash = "c8ee696b4cf12a9add5ecbbd8725b2b3a9a1d12023f7c18baa1e8861f71f70a1"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_rest/rz_oo_rest_hide.js"
-hash = "6250fc644910cdde01eb6dd3ec043bcbd04f217468b4978b735e62cda5ac98f8"
+hash = "c888c11864bba16ebf4e316ecb1c0157ec8efd90cd1089d3f9ba48bdedcc1a95"
 
 [[files]]
 file = "kubejs/client_scripts/onceover_tech/rz_onceover_tech_hide.js"
-hash = "57ffbf050aaadf6a426821b2018808f2cdd6ec346c100da31f3f8c31c6f1f22c"
+hash = "97dfafbece444b6f22c8a6dbc238686066bd3b8606e4b1e8e0d94827c6089c2c"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l10_hide.js"
-hash = "3f0a9e4a10bf71399788cd6fffded67834b5a7fb643c6733db80763b69bc0823"
+hash = "cad7868732952fd31463f5f3519a8539300eb2e70b4545013bc78f6a9a9e5006"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l2_hide.js"
-hash = "20f7ad6814b587882a67717a96e760766b56a4344ada0f9dfea8fd88fd06cdc7"
+hash = "151094c452b2cf2cda5ddfbc8d931d24089ce52ef084ab738965840abb21ccd8"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l2c_hide.js"
-hash = "ed432d6ab9609ff3fcdf0afd2dacc3174d2ba90cb1d2f12af7fbdc3300a6b262"
+hash = "4c03b506bbf1dcd82929e0f1faeed09037bfe8d9aa8c5ce9b26620ba6db0810e"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l3a_hide.js"
-hash = "52be720565fe4ac964fff8dd90637f4dd4165f894973c6e5dab12c29387d1ef2"
+hash = "7622f846e9ca92b908501f0bd0ed369dc59b7235df801df3edcda6e40f935b62"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l3b_hide.js"
-hash = "49443b0d30df73e6c401a2a04c6f57b1038159eaa1d3c5730624ba5293c41230"
+hash = "626c17ccb42fad712f3202af0563151c84e124907dc1bb20b0964a1e69633ea0"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l3c_hide.js"
-hash = "220d3260fb8e27cdd47f28bdb34ab89674783c8a8eb62e2c1db88aaadfcb6d3b"
+hash = "9a1f882848c4462010499bb3cf5a0f9eec298b2e681a17ef98ca4dd174c50d73"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l4_hide.js"
-hash = "2a4058ae3d35a284b2b3a1b1a399121f4511e0e2f4fb513ab1a81391f85528fc"
+hash = "2a1a5997835d4eaf36d06333a2b8af4d773455afa5b03d57ea417fd25eaea5e3"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l6_hide.js"
-hash = "11d08adf9388090f388d29d0018fc1bde79165858935362e9cb786c57f0edaf4"
+hash = "9d54df001b308040854bf3a8142721abc490ecf6e74cc4710fe08ff613e35771"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l7_hide.js"
-hash = "9ae90c995fcbef524d5f5a56641cc82c315ad67ed41ae28f22809b09709426cb"
+hash = "16efa11fdd8ac8ee1fe93ad62025dd84c5beda68f6f569793504abe0e8432873"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l8_hide.js"
-hash = "80eb0eda175490a55496817ead602a63c71af32adc617e580117d016ce650e70"
+hash = "6fc2a0d7a22a9e7d51e909679f13df9e2790b2abc9243de87ec8b1b79097099c"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l9_hide.js"
-hash = "b4e89bb6d8ce28b8f5a8f2ec481a7823147a07c9b3751f1ca99c15b95e41db0e"
+hash = "6d7d10a87163ee69a1e5aee66d1c864423d214c231f15ee0ff5af8594fdd4e00"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l9b_hide.js"
-hash = "c107345cf011fa35a9f2205daba15e86cefa49a8ebdda71a82a8658edda1d6d7"
+hash = "965dcc5a0073cae5638e660baddf45efbcc6ea0d77c9f3a847bb8b3dd02df9bd"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l9c_hide.js"
-hash = "e28de1735d57b8c7ed98ed2c6c0154cd1fa37a53b74403ec55ac42b2bada6c28"
+hash = "5f1b110fb10b6e68387c81b37696fed2494112c82b4de5837ecd8cc0a1763c59"
 
 [[files]]
 file = "kubejs/client_scripts/techaddons/rz_l12_hide.js"
-hash = "088ecfdf17df5d50316c40263cead33c3efdfee27aab62db840849d4541d0336"
+hash = "3429f3d1bb55b862ff2149dcda12fac6f6b0dc6337cf79484469a791a7a5a846"
 
 [[files]]
 file = "kubejs/client_scripts/tfcdecor/tfcdecor_hide.js"
-hash = "f630f49bd0f4973aa02fc120e282e941c3e262a67eb043f3a84bef12bee0843a"
+hash = "bd3f0ab037df18e511e0d1d43e998b7164a193c381f8b8e736dc9a1d363f6c7b"
 
 [[files]]
 file = "kubejs/config/client.properties"
@@ -84961,6 +84965,10 @@ file = "kubejs/data/rzpack/tags/fluids/vinegar.json"
 hash = "0395d82951c6ac3e4e3d8cd30c3d8753dbfc11484edfaea5542903e40b326895"
 
 [[files]]
+file = "kubejs/data/rzpack/tags/items/jei_hidden.json"
+hash = "7dc0609b75b6cf561a7024e0bfb6dc250c1b4ef50b9a39a82f4f458e256e123e"
+
+[[files]]
 file = "kubejs/data/rzpack/tags/items/unbaked.json"
 hash = "5fe6639e24164286cc3257dfe8b80c588f566dcfdddd4fe9350b1d86b112bcf9"
 
@@ -120107,7 +120115,7 @@ metafile = true
 
 [[files]]
 file = "mods/Firmalife-1.20.1-2.1.28-rz.jar"
-hash = "40d38c9a59b60d956c9f2b87f62399c47a2021ef82bb80fc9023a394fad01351"
+hash = "9a288ea1a4dbeabe80dcb08cef705bbe3e612cb3087c4410c171423aee2e5129"
 
 [[files]]
 file = "mods/Forge-projectatmosphere-0.9.4-orderfix.jar"
@@ -120966,8 +120974,8 @@ file = "mods/rzmusic-1.0.0.jar"
 hash = "6c1ce5faae6f8d1e27ecf16df8a5741e1439bfe160492091385d911d33f018ed"
 
 [[files]]
-file = "mods/rzrender-1.2.5.jar"
-hash = "3ede84f345644583f3999eed8f6b2f2b80ed1c3f06efeb9043881ab470f8e468"
+file = "mods/rzrender-1.2.6.jar"
+hash = "f11d87699bd5b8ce6f9835a348fdad8ccd9e12496620a7576520f710ea361bf2"
 
 [[files]]
 file = "mods/rzstructures-1.3.0.jar"

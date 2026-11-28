@@ -13,7 +13,7 @@ JEIEvents.hideFluids(e => {
   e.hide('tconstruct:molten_tin')
   e.hide('tconstruct:molten_zinc')
 })
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('tconstruct:molten_brass_bucket')
   e.hide('tconstruct:molten_bronze_bucket')
   e.hide('tconstruct:molten_copper_bucket')

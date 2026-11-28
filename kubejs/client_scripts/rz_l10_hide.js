@@ -1,5 +1,5 @@
 // Layer 10: items folded into the pack metals or retired ores
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('embers:copper_nugget')
   e.hide('embers:copper_plate')
   e.hide('embers:deepslate_lead_ore')

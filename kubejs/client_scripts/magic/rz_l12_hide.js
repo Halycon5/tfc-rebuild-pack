@@ -1,5 +1,5 @@
 // Layer 12 magic (generated): retired items
-JEIEvents.hideItems(e => {
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
   e.hide('theurgy:alchemical_sulfur_acacia_log')
   e.hide('theurgy:alchemical_sulfur_allthemodium')
   e.hide('theurgy:alchemical_sulfur_almond')
