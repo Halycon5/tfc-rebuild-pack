@@ -92006,7 +92006,7 @@ hash = "7fe93dbbba220c4bcdf538c0e0cd13f76139c0c5c4f6655d808c8d78af807647"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/bigglobe_feature_dispatchers/overworld/tfc_surface_life.json"
-hash = "cc107110802f75bacb1cf2be8b260b851f00bc5d96115ed213a5f63b2dbfd393"
+hash = "aa9fc5187866141837a0394c9793d3fb137a4151a7ac4cfad514d7fbfbefa162"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/bigglobe_feature_dispatchers/overworld/tfc_veins.json"
@@ -93578,7 +93578,7 @@ hash = "8fa5054abdc49ebdf10bd6d9bb8b2c07d03fb974418c89685dc9ce2493edb267"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/configured_feature/life/tfc/plant/sea_palm_patch.json"
-hash = "0577f389b3f1580e5ce9f4c80eddf9034ebb74c60e2061a58e076310b407208c"
+hash = "c15ff6463eec7a40be897da3fad2e991a48dc866bd087955132bf1e7d84864f5"
 
 [[files]]
 file = "kubejs/data/rzpack/worldgen/configured_feature/life/tfc/plant/silver_spurflower_patch.json"
