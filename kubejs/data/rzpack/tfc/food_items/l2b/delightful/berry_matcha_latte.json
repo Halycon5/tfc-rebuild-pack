@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "delightful:berry_matcha_latte"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 4.0,
+ "water": 2.5,
+ "fruit": 0.6,
+ "dairy": 0.6,
+ "__from": "delightful:food/berry_matcha_latte"
+}

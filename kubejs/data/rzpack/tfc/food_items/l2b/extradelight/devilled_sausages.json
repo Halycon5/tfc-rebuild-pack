@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:devilled_sausages"
+ },
+ "hunger": 5,
+ "saturation": 2.5,
+ "decay_modifier": 2.0,
+ "fruit": 0.31,
+ "vegetables": 0.51,
+ "protein": 0.3,
+ "__from": "extradelight:cooking/devilled_sausages"
+}

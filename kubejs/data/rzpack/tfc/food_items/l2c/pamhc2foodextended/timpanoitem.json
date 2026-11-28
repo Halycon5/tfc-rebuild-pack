@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:timpanoitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 4.4,
+ "fruit": 0.12,
+ "vegetables": 1.89,
+ "protein": 2.84,
+ "dairy": 0.14,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/timpanoitem"
+}

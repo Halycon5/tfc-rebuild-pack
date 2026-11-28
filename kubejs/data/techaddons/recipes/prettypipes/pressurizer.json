@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SHS",
+  "HCH",
+  "SHS"
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "H": {
+   "item": "prettypipes:high_speed_module"
+  },
+  "C": {
+   "item": "immersiveengineering:component_steel"
+  }
+ },
+ "result": {
+  "item": "prettypipes:pressurizer"
+ }
+}

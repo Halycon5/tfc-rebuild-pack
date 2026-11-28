@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/anvil/copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 1400
+ },
+ "temperature": 1080,
+ "time": 200
+}

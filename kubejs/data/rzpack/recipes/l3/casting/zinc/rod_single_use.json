@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/rod"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 50
+ },
+ "result": "tfc:metal/rod/zinc",
+ "cooling_time": 37,
+ "cast_consumed": true
+}

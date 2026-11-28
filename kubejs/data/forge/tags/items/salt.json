@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:powder/salt"
+  ],
+  "remove": [
+    "extradelight:salt"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material_fluid",
+ "fluid": {
+  "fluid": "tfc:metal/pig_iron",
+  "amount": 100
+ },
+ "output": "tconstruct:pig_iron",
+ "temperature": 1535
+}

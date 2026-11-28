@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:injecting",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:hydrogen_chloride"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc_metallum_modern:ore/poor_native_osmium"
+  }
+ },
+ "output": {
+  "count": 12,
+  "item": "mekanism:shard_osmium"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/boron"
+ },
+ "result_item": {
+  "item": "nuclearcraft:boron_ingot"
+ },
+ "temperature": 1200
+}

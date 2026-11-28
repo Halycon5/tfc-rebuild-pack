@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "item": "tfc_ie_addon:ore/poor_galena"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_lead",
+  "count": 1,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/lead"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 10
+}

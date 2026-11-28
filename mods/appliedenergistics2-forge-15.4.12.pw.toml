@@ -1,0 +1,13 @@
+name = "appliedenergistics2-forge-15.4.12"
+filename = "appliedenergistics2-forge-15.4.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar"
+hash-format = "sha512"
+hash = "16c00668c82fc77d166f2917e38e940ef85bb80b05307c0da5d8ecd9f1de9dfb01c7d8fab32da84df1707c4eb3b5993634e794143243694ab66ae59289530457"
+
+[update]
+[update.modrinth]
+mod-id = "XxWD5pD3"
+version = "QRpVsqDI"

@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:ocean",
+   "required": false
+  },
+  {
+   "id": "bigglobe:shallow_ocean",
+   "required": false
+  },
+  {
+   "id": "bigglobe:deep_ocean",
+   "required": false
+  }
+ ]
+}

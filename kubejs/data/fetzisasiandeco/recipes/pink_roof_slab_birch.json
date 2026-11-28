@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:pink_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/birch"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:pink_roof_slab_birch",
+  "count": 6
+ }
+}

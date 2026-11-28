@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:source_berry_ice_cream"
+ },
+ "hunger": 4,
+ "saturation": 1.2,
+ "decay_modifier": 1.5,
+ "fruit": 0.75,
+ "dairy": 0.75
+}

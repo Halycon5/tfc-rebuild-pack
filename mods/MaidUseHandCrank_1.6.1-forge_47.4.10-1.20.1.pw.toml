@@ -1,0 +1,13 @@
+name = "MaidUseHandCrank_1.6.1-forge_47.4.10-1.20.1"
+filename = "MaidUseHandCrank_1.6.1-forge_47.4.10-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kVNtrRcL/versions/aYR5F40k/MaidUseHandCrank_1.6.1-forge_47.4.10-1.20.1.jar"
+hash-format = "sha512"
+hash = "d74392d5c2f762d948ab58642337998a089eda0896ec2c9e7fd91b632dc0b4e6f5114a34f3c1bfc88d346024d233bb9343faa2cc948e46e21b8339123c07116b"
+
+[update]
+[update.modrinth]
+mod-id = "kVNtrRcL"
+version = "aYR5F40k"

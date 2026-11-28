@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO",
+  "/ /"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/stripped_log/blackwood"
+  },
+  "O": {
+   "item": "tfc:wood/planks/blackwood"
+  },
+  "/": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:dark_oak_handrail",
+  "count": 6
+ }
+}

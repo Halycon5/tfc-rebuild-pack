@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/plate"
+ },
+ "fluid": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 200
+ },
+ "result": "tfc_ie_addon:metal/sheet/lead",
+ "cooling_time": 76
+}

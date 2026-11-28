@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "rzpack:unfired_seared_faucet"
+ },
+ "result_item": {
+  "item": "tconstruct:seared_faucet"
+ },
+ "temperature": 1399
+}

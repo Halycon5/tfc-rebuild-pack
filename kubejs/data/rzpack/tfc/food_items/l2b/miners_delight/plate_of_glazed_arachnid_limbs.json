@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "miners_delight:plate_of_glazed_arachnid_limbs"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5
+}

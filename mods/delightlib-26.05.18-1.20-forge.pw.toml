@@ -1,0 +1,13 @@
+name = "delightlib-26.05.18-1.20-forge"
+filename = "delightlib-26.05.18-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rmDY6fYt/versions/1lt5savO/delightlib-26.05.18-1.20-forge.jar"
+hash-format = "sha512"
+hash = "096c39645f7d328b86b07a1dbc17c09efc294ddffdea918e867fb7f52038041534593f1fc58397cf087678178acf771386e5cafe64481c80f3f2a2a943bd37b5"
+
+[update]
+[update.modrinth]
+mod-id = "rmDY6fYt"
+version = "1lt5savO"

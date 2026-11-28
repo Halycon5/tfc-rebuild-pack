@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:muffin_sweet_berry"
+ },
+ "hunger": 5,
+ "saturation": 1.9,
+ "decay_modifier": 1.2,
+ "water": 0.42,
+ "grain": 0.13,
+ "fruit": 0.1,
+ "protein": 0.12,
+ "dairy": 0.23,
+ "__from": "rzpack:l2/oven/extradelight/oven/muffin_sweet_berry"
+}

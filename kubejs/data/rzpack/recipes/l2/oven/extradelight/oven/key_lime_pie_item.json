@@ -1,0 +1,24 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "type": "forge:partial_nbt",
+      "item": "rzpack:unbaked/pie_dish",
+      "nbt": {
+        "RzBake": "extradelight:key_lime_pie_item"
+      }
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:key_lime_pie_item",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

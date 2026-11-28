@@ -1,0 +1,16 @@
+{
+ "ingredient": [
+  {
+   "item": "immersivegeology:poor_ore_smithsonite"
+  },
+  {
+   "item": "immersivegeology:normal_ore_smithsonite"
+  },
+  {
+   "item": "immersivegeology:rich_ore_smithsonite"
+  }
+ ],
+ "heat_capacity": 1.143,
+ "forging_temperature": 252,
+ "welding_temperature": 336
+}

@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:riceball"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 2.51,
+ "water": 1.25,
+ "grain": 0.4,
+ "vegetables": 0.2,
+ "protein": 0.8,
+ "__from": "extradelight:crafting/riceball"
+}

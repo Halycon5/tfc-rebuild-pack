@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:sliced_beetroot_item"
+ },
+ "hunger": 3,
+ "saturation": 1.0,
+ "decay_modifier": 0.7,
+ "vegetables": 0.5,
+ "__from": "extradelight:cutting/sliced_beetroot_knife"
+}

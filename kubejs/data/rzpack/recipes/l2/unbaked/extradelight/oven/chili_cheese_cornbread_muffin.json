@@ -1,0 +1,62 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:corn/meal"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "firmalife:food/butter"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:egg_mix"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cheese"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:processed/chili"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/muffin_tin",
+      "count": 1,
+      "nbt": {
+        "RzBake": "extradelight:chili_cheese_cornbread_muffin",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.extradelight.chili_cheese_cornbread_muffin\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

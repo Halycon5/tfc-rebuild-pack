@@ -1,0 +1,13 @@
+name = "wizards_reborn-1.20.1-0.3.2"
+filename = "wizards_reborn-1.20.1-0.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/axZDcOCH/versions/vVRrXJJV/wizards_reborn-1.20.1-0.3.2.jar"
+hash-format = "sha512"
+hash = "87881cd2b6c68a6ec032d4ecb507adc01baeaebb8613ed24365761d259497638648f686df416b2398c2f97c06d4d3cb59c43f2490a9f6f75013692e1c33d239f"
+
+[update]
+[update.modrinth]
+mod-id = "axZDcOCH"
+version = "vVRrXJJV"

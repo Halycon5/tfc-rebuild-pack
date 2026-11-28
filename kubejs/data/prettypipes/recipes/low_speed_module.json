@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "SMS",
+  " R "
+ ],
+ "key": {
+  "X": {
+   "item": "tfc:brass_mechanisms"
+  },
+  "S": {
+   "tag": "forge:sheets/wrought_iron"
+  },
+  "M": {
+   "item": "prettypipes:blank_module"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  }
+ },
+ "result": {
+  "item": "prettypipes:low_speed_module"
+ }
+}

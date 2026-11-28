@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "item": "tfc:metal/ingot/brass"
+  },
+  "S": {
+   "item": "tfc:metal/sheet/brass"
+  }
+ },
+ "pattern": [
+  "S",
+  "I",
+  "S"
+ ],
+ "result": {
+  "count": 4,
+  "item": "create_connected:brass_chute"
+ },
+ "show_notification": true
+}

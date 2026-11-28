@@ -1,0 +1,27 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:icecream"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/coffeebean"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:cocoapowder"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:mochaicecreamitem",
+  "count": 1
+ }
+}

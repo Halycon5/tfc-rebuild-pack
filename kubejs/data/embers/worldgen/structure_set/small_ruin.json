@@ -1,0 +1,14 @@
+{
+ "placement": {
+  "type": "minecraft:random_spread",
+  "salt": 193826405,
+  "separation": 4,
+  "spacing": 12
+ },
+ "structures": [
+  {
+   "structure": "embers:small_ruin",
+   "weight": 1
+  }
+ ]
+}

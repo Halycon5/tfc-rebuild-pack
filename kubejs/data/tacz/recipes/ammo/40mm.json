@@ -1,0 +1,29 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:40mm_casing"
+   },
+   "count": 6
+  },
+  {
+   "item": {
+    "item": "prma:high_power_ammunition_gunpowder"
+   },
+   "count": 6
+  },
+  {
+   "item": {
+    "item": "prma:40mm_slug"
+   },
+   "count": 6
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "explosives",
+  "id": "tacz:40mm",
+  "count": 6
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

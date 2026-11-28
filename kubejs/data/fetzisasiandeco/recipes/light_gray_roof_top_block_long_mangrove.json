@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  _",
+  "## ",
+  "OO "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:light_gray_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/mangrove"
+  },
+  "_": {
+   "item": "fetzisasiandeco:light_gray_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:light_gray_roof_top_block_long_mangrove",
+  "count": 4
+ }
+}

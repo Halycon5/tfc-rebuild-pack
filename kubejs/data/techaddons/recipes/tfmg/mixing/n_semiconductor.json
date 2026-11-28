@@ -1,0 +1,16 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "tfc:powder/sulfur"
+  },
+  {
+   "item": "immersivegeology:ingot_silicon"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfmg:n_semiconductor"
+  }
+ ]
+}

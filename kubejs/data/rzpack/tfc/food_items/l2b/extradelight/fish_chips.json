@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:fish_chips"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.08,
+ "grain": 0.48,
+ "vegetables": 0.24,
+ "protein": 0.77,
+ "__from": "extradelight:crafting/fish_and_chips"
+}

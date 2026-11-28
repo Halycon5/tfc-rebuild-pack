@@ -1,0 +1,38 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/lemon"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rawchicken"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:butter"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "rzpack:unbaked/dish",
+   "count": 1,
+   "nbt": {
+    "RzBake": "pamhc2foodextended:lemonchickenitem",
+    "display": {
+     "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.pamhc2foodextended.lemonchickenitem\"}], \"italic\": false}"
+    }
+   }
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

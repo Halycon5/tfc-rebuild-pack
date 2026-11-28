@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:raisinsitem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 2.5,
+ "water": 2.0,
+ "fruit": 0.5,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/raisinsitem"
+}

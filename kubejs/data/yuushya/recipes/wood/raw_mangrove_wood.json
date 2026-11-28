@@ -1,0 +1,8 @@
+{
+ "type": "stonecutting",
+ "ingredient": {
+  "item": "tfc:wood/log/mangrove"
+ },
+ "result": "yuushya:raw_mangrove_wood",
+ "count": 1
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cantaloupejuiceitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 3.25,
+ "water": 10.0,
+ "fruit": 0.9,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/cantaloupejuiceitem"
+}

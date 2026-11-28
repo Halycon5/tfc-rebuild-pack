@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "minecraft:bricks"
+ },
+ "result_item": {
+  "item": "cluttered:antique_bricks"
+ },
+ "temperature": 1200
+}

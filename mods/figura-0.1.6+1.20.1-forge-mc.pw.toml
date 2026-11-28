@@ -1,0 +1,13 @@
+name = "figura-0.1.6+1.20.1-forge-mc"
+filename = "figura-0.1.6+1.20.1-forge-mc.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s9gIPDom/versions/LXMnmMxn/figura-0.1.6%2B1.20.1-forge-mc.jar"
+hash-format = "sha512"
+hash = "23da82bc376779e69bb139fbbdc218506a0b4ed8fe03a86ab82794aa9a69836fb0ede47a0150c1a9e4c017ec4dc30e552a9944bc552ab1450a1d16aad15a4a1e"
+
+[update]
+[update.modrinth]
+mod-id = "s9gIPDom"
+version = "LXMnmMxn"

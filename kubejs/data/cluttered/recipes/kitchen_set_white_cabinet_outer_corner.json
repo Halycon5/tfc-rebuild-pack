@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "d": {
+   "item": "minecraft:white_dye"
+  },
+  "g": {
+   "item": "tfc:poured_glass"
+  },
+  "p": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "pattern": [
+  "pg",
+  "dc",
+  "pg"
+ ],
+ "result": {
+  "item": "cluttered:kitchen_set_white_cabinet_outer_corner"
+ },
+ "show_notification": false
+}

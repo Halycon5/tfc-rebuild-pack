@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "item": "tfc:gem/amethyst"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_amethyst",
+  "count": 1,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/amethyst"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 10
+}

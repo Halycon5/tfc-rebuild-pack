@@ -1,0 +1,24 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "item": "tfc:rock/raw/granite"
+  },
+  {
+   "tag": "railways:binding_agents"
+  },
+  {
+   "fluidTag": "minecraft:water",
+   "amount": 1000
+  }
+ ],
+ "results": [
+  {
+   "fluid": "railways:paint",
+   "nbt": "{Color:\"granite\"}",
+   "railways:amount": 81000,
+   "railways:amount:unit": 81000
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+	"type": "bigglobe:noise",
+	"params": {
+		"type": "double",
+		"is_3d": false
+	},
+	"seed": "rzpack_geo_thick_4",
+	"grid": {
+		"type": "sum",
+		"layers": [
+			{
+				"type": "cubic",
+				"scale": 512,
+				"amplitude": 0.5
+			},
+			{
+				"type": "cubic",
+				"scale": 256,
+				"amplitude": 0.3
+			},
+			{
+				"type": "cubic",
+				"scale": 96,
+				"amplitude": 0.2
+			}
+		]
+	}
+}

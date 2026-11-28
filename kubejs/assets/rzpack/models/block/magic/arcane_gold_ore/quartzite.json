@@ -1,0 +1,8 @@
+{
+ "parent": "rzpack:block/magic/ore_overlay",
+ "textures": {
+  "stone": "tfc:block/rock/raw/quartzite",
+  "particle": "tfc:block/rock/raw/quartzite",
+  "ore": "rzpack:block/magic/arcane_gold_ore_overlay"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:baked_alaska_serving"
+ },
+ "hunger": 3,
+ "saturation": 0.9,
+ "decay_modifier": 1.5
+}

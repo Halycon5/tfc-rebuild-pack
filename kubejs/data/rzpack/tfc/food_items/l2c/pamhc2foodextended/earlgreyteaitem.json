@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:earlgreyteaitem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 2.2,
+ "water": 10.0,
+ "fruit": 0.5,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/earlgreyteaitem"
+}

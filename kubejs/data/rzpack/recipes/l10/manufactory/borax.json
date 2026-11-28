@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:manufactory",
+ "input": [
+  {
+   "item": "tfc:ore/borax"
+  }
+ ],
+ "output": [
+  {
+   "count": 2,
+   "item": "nuclearcraft:borax_dust"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

@@ -1,0 +1,20 @@
+{
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "minecraft:potato"
+ },
+ "render": {
+  "type": "crop",
+  "block": "minecraft:potatoes"
+ },
+ "results": [
+  {
+   "count": 2,
+   "item": "minecraft:potato"
+  }
+ ],
+ "soil": {
+  "tag": "tfc:dirt"
+ },
+ "time": 800
+}

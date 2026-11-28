@@ -1,0 +1,13 @@
+name = "gemsrealm-1.20-2.9.9-forge"
+filename = "gemsrealm-1.20-2.9.9-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v259p1An/versions/NXs2oCVM/gemsrealm-1.20-2.9.9-forge.jar"
+hash-format = "sha512"
+hash = "ee003a1404ae2cadac35dbd538f454235ed712a3314a311b22e351c300548df8b6b8859537414386f47e6737e5d6fa042388e9ad7c586532be24f47e4e01d41a"
+
+[update]
+[update.modrinth]
+mod-id = "v259p1An"
+version = "NXs2oCVM"

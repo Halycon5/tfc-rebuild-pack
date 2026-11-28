@@ -1,0 +1,55 @@
+{
+ "type": "immersiveengineering:mineral_mix",
+ "dimensions": [
+  "minecraft:overworld"
+ ],
+ "fail_chance": 0.1,
+ "ores": [
+  {
+   "chance": 0.5,
+   "output": {
+    "item": "firmalife:ore/poor_chromite"
+   }
+  },
+  {
+   "chance": 0.35,
+   "output": {
+    "item": "tfc:ore/poor_magnetite"
+   }
+  },
+  {
+   "chance": 0.1,
+   "output": {
+    "tag": "forge:poor_ore/vanadinite"
+   }
+  },
+  {
+   "chance": 0.05,
+   "output": {
+    "item": "tfc:ore/normal_magnetite"
+   }
+  }
+ ],
+ "sample_background": "minecraft:deepslate",
+ "spoils": [
+  {
+   "chance": 0.2,
+   "output": {
+    "item": "tfc:rock/gravel/granite"
+   }
+  },
+  {
+   "chance": 0.5,
+   "output": {
+    "item": "tfc:rock/cobble/granite"
+   }
+  },
+  {
+   "chance": 0.3,
+   "output": {
+    "item": "tfc:rock/cobble/slate"
+   }
+  }
+ ],
+ "weight": 15
+}

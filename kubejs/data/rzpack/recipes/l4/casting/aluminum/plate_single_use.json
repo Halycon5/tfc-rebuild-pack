@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/plate"
+ },
+ "fluid": {
+  "fluid": "tfc_ie_addon:metal/aluminum",
+  "amount": 200
+ },
+ "result": "tfc_ie_addon:metal/sheet/aluminum",
+ "cooling_time": 78,
+ "cast_consumed": true
+}

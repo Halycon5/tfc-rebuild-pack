@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "immersivegeology:rich_ore_acanthite"
+ },
+ "result": {
+  "fluid": "tfc:metal/silver",
+  "amount": 35
+ },
+ "temperature": 961,
+ "time": 30,
+ "rate": "metal"
+}

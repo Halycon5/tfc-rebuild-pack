@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/sterling_silver"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "count": 4,
+   "item": "create_new_age:overcharged_diamond_wire"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:blood_chocolate_syrup_bottle"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 0.3,
+ "__from": "rzpack:l2/mixing/extradelight/mixing/blood_chocolate"
+}

@@ -1,0 +1,20 @@
+{
+ "type": "nuclearcraft:rock_crusher",
+ "input": [
+  {
+   "item": "tfc:rock/cobble/dacite",
+   "count": 12
+  }
+ ],
+ "output": [
+  {
+   "tag": "forge:dusts/chromium"
+  },
+  {
+   "tag": "forge:dusts/coal"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sourcreamandonionpotatochipsitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "water": 0.5,
+ "vegetables": 1.75,
+ "protein": 0.4,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/sourcreamandonionpotatochipsitem"
+}

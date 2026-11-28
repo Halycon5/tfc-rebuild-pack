@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/manganese_dioxide"
+ },
+ "result_item": {
+  "item": "nuclearcraft:manganese_dioxide_ingot"
+ },
+ "temperature": 1200
+}

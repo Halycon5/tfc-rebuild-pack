@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "p": {
+   "item": "tfc:wood/planks/sycamore"
+  },
+  "s": {
+   "item": "tfc:wood/planks/oak_slab"
+  }
+ },
+ "pattern": [
+  "pcp",
+  "sss",
+  "pcp"
+ ],
+ "result": {
+  "item": "cluttered:havana_cabinet"
+ },
+ "show_notification": false
+}

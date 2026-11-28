@@ -1,0 +1,31 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "item": "tinkers_delight:jinhua_ham"
+  },
+  {
+   "item": "tfc:metal/block/gold"
+  },
+  {
+   "item": "tinkers_delight:mushroom_gold_block"
+  },
+  {
+   "item": "tinkers_delight:gildedfern"
+  },
+  {
+   "item": "tinkers_delight:gildedfern"
+  },
+  {
+   "item": "tinkers_delight:awakened_ancient_yeast"
+  }
+ ],
+ "result": {
+  "item": "tinkers_delight:awakened_jinhua_ham"
+ },
+ "container": {
+  "item": "tconstruct:seared_channel"
+ },
+ "experience": 0.35,
+ "cookingtime": 200
+}

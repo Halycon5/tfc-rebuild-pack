@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "item": "immersiveengineering:concrete"
+  },
+  "D": {
+   "item": "minecraft:magenta_dye"
+  }
+ },
+ "pattern": [
+  "CCC",
+  "CDC",
+  "CCC"
+ ],
+ "result": {
+  "count": 8,
+  "item": "tfmg:magenta_concrete"
+ },
+ "show_notification": true
+}

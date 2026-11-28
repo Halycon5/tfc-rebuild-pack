@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:merveilleuxitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.0,
+ "water": 0.5,
+ "grain": 0.4,
+ "protein": 0.3,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/merveilleuxitem"
+}

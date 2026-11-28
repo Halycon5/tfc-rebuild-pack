@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/double_ingot/zinc"
+ },
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 200
+ },
+ "temperature": 420,
+ "time": 47
+}

@@ -1,0 +1,11 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "extradelight:corn_husk"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:dried_corn_husk"
+    }
+  }
+}

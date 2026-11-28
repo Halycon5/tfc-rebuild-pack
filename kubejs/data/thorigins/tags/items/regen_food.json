@@ -1,0 +1,177 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "tfc:food/bluegill",
+      "required": false
+    },
+    {
+      "id": "tfc:food/calamari",
+      "required": false
+    },
+    {
+      "id": "tfc:food/chicken",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cod",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_bluegill",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_calamari",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_chicken",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_cod",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_crappie",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_duck",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_frog_legs",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_grouse",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_lake_trout",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_largemouth_bass",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_peafowl",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_pheasant",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_quail",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_rabbit",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_rainbow_trout",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_salmon",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_shellfish",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_smallmouth_bass",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_tropical_fish",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_turkey",
+      "required": false
+    },
+    {
+      "id": "tfc:food/crappie",
+      "required": false
+    },
+    {
+      "id": "tfc:food/duck",
+      "required": false
+    },
+    {
+      "id": "tfc:food/frog_legs",
+      "required": false
+    },
+    {
+      "id": "tfc:food/grouse",
+      "required": false
+    },
+    {
+      "id": "tfc:food/lake_trout",
+      "required": false
+    },
+    {
+      "id": "tfc:food/largemouth_bass",
+      "required": false
+    },
+    {
+      "id": "tfc:food/peafowl",
+      "required": false
+    },
+    {
+      "id": "tfc:food/pheasant",
+      "required": false
+    },
+    {
+      "id": "tfc:food/quail",
+      "required": false
+    },
+    {
+      "id": "tfc:food/rabbit",
+      "required": false
+    },
+    {
+      "id": "tfc:food/rainbow_trout",
+      "required": false
+    },
+    {
+      "id": "tfc:food/salmon",
+      "required": false
+    },
+    {
+      "id": "tfc:food/shellfish",
+      "required": false
+    },
+    {
+      "id": "tfc:food/smallmouth_bass",
+      "required": false
+    },
+    {
+      "id": "tfc:food/tropical_fish",
+      "required": false
+    },
+    {
+      "id": "tfc:food/turkey",
+      "required": false
+    },
+    {
+      "id": "firmalife:raw_honey",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_egg",
+      "required": false
+    },
+    {
+      "id": "tfc:food/boiled_egg",
+      "required": false
+    }
+  ]
+}

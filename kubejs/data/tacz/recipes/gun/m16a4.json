@@ -1,0 +1,51 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/black_steel"
+   },
+   "count": 4
+  },
+  {
+   "item": {
+    "tag": "forge:rods/black_steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "create:precision_mechanism"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:component_steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 3
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:m16a4"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

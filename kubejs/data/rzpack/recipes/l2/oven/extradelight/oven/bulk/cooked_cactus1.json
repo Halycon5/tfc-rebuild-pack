@@ -1,0 +1,20 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "extradelight:cactus"
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:cooked_cactus",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

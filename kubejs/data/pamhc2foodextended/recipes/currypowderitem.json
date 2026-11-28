@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:tool_grinder"
+  },
+  {
+   "tag": "forge:crops/spiceleaf"
+  },
+  {
+   "tag": "forge:crops/mustardseeds"
+  },
+  {
+   "tag": "forge:spices/groundcinnamon"
+  }
+ ],
+ "result": {
+  "item": "extradelight:curry_powder",
+  "count": 1
+ }
+}

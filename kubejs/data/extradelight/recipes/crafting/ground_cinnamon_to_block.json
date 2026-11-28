@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    },
+    {
+      "item": "firmalife:spice/ground_cinnamon"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:ground_cinnamon_sack"
+  }
+}

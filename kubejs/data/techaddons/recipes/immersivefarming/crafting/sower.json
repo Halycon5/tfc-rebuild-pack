@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "sss",
+  "pcp",
+  "wpw"
+ ],
+ "key": {
+  "p": {
+   "tag": "forge:treated_wood"
+  },
+  "s": {
+   "tag": "forge:rods/treated_wood"
+  },
+  "w": {
+   "item": "immersivefarming:wheel"
+  },
+  "c": {
+   "tag": "forge:chests/wooden"
+  }
+ },
+ "result": {
+  "item": "immersivefarming:sower"
+ }
+}

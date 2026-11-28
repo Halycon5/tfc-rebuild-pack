@@ -1,0 +1,18 @@
+{
+ "type": "script",
+ "dispatcher": [
+  ";Layer 7: infused stone (Thaumcraft shards) as TFC veins of per-rock blocks; each primal has an affinity rock group",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_air_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_air_trace')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_fire_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_fire_trace')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_water_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_water_trace')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_earth_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_earth_trace')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_order_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_order_trace')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_entropy_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l7_entropy_trace')"
+ ]
+}

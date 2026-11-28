@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:dark_chocolate_syrup_bottle"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.0,
+ "__from": "extradelight:create_mixing/dark_chocolate"
+}

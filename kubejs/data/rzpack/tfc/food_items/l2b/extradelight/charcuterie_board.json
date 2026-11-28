@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:charcuterie_board"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 1.5
+}

@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "extradelight:cheese_sandwich"
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:grilled_cheese",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

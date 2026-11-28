@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:calamari_roll"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 1.2,
+ "water": 1.25,
+ "grain": 0.4,
+ "protein": 0.52,
+ "__from": "rusticdelight:calamari_roll"
+}

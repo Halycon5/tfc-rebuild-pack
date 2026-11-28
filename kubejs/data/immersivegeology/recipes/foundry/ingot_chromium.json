@@ -1,0 +1,13 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 1152,
+ "input": {
+  "amount": 100,
+  "tag": "forge:chromium"
+ },
+ "mold": "immersivegeology:mold_ingot_graphite",
+ "result": {
+  "item": "firmalife:metal/ingot/chromium"
+ },
+ "time": 3
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:miso_soup"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.12,
+ "water": 20.0,
+ "vegetables": 0.73,
+ "__from": "extradelight:cooking/miso_soup"
+}

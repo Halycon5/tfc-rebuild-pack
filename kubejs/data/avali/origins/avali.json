@@ -1,0 +1,29 @@
+{
+  "powers": [
+    "avali:flap",
+    "origins:more_exhaustion",
+    "avali:born_in_snow",
+    "avali:fragile_frame",
+    "avali:no_shield",
+    "avali:good_ears",
+    "avali:master_archer",
+    "avali:small",
+    "avali:jump",
+    "avali:longfall",
+    "avali:speed",
+    "avali:velocity",
+    "avali:energy",
+    "avali:extra_reach",
+    "avali:slow_fall",
+    "avali:wings",
+    "avali:avalon_cold"
+  ],
+  "icon": {
+    "item": "minecraft:egg",
+    "tag": "{CustomModelData:7340001}"
+  },
+  "order": 11,
+  "impact": 2,
+  "name": "Avali",
+  "description": "Fluffy little pack raptors from icy Avalon. Glide and boost on small wings, sharp ears but poor eyesight; fragile, and miserable in the heat. (Avali by RyuujinZERO, CC BY-SA; datapack: Avali Origin Definitive Edition.)"
+}

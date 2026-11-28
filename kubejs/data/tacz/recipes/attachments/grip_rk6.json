@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:rods/steel"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:grip_rk6"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

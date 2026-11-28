@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "c:crops/chili/dried"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:chili_powder",
+      "count": 1
+    }
+  }
+}

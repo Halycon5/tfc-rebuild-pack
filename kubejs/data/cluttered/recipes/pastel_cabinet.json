@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "p": {
+   "item": "minecraft:pink_dye"
+  },
+  "w": {
+   "item": "afc:wood/planks/ironwood"
+  }
+ },
+ "pattern": [
+  " p ",
+  "wcw",
+  " p "
+ ],
+ "result": {
+  "item": "cluttered:pastel_cabinet"
+ },
+ "show_notification": false
+}

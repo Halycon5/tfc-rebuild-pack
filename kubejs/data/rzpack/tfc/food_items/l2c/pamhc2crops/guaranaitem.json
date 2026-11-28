@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:guaranaitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "water": 1,
+ "decay_modifier": 2.0,
+ "fruit": 0.5
+}

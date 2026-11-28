@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "immersiveengineering:concrete"
+  },
+  "P": {
+   "item": "tfmg:industrial_pipe"
+  }
+ },
+ "pattern": [
+  "BPB",
+  "BPB",
+  "BPB"
+ ],
+ "result": {
+  "count": 4,
+  "item": "tfmg:concrete_smokestack"
+ },
+ "show_notification": true
+}

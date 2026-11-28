@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "item": "minecraft:pink_concrete"
+  },
+  "w": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/pink"
+  }
+ },
+ "pattern": [
+  "www",
+  "cwc",
+  "Q  "
+ ],
+ "result": {
+  "item": "cluttered:lovely_love_seat_basic"
+ },
+ "show_notification": false
+}

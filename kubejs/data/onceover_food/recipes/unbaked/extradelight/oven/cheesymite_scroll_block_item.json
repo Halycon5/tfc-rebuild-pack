@@ -1,0 +1,74 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cheese"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cheese"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cheese"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:yeast_spread"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:butter"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:dough"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/square_pan",
+      "count": 1,
+      "nbt": {
+        "RzBake": "extradelight:cheesymite_scroll_block_item",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"text\": \"Cheesymite Scrolls\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

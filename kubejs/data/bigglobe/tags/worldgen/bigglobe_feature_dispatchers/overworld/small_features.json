@@ -1,0 +1,16 @@
+{
+ "replace": true,
+ "values": [
+  "bigglobe:overworld/glow_lichen",
+  "bigglobe:overworld/surface_materials",
+  "rzpack:overworld/tfc_clay",
+  "rzpack:overworld/worldfix_airbrush",
+  "rzpack:overworld/l7_trees",
+  "rzpack:overworld/l7_surface",
+  "rzpack:overworld/l8_trees",
+  "rzpack:overworld/l8_surface",
+  "rzpack:overworld/l12_surface",
+  "rzpack:overworld/tfc_surface_life",
+  "rzpack:overworld/l2_wild"
+ ]
+}

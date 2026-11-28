@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/plate"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/tin",
+  "amount": 200
+ },
+ "result": "tfc:metal/sheet/tin",
+ "cooling_time": 71,
+ "cast_consumed": true
+}

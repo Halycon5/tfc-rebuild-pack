@@ -1,0 +1,11 @@
+{
+ "biomes": [
+  "bigglobe:generic_cave",
+  "bigglobe:lush_cave",
+  "bigglobe:dripping_cave"
+ ],
+ "type": "minecraft:drowned",
+ "weight": 20,
+ "minCount": 2,
+ "maxCount": 4
+}

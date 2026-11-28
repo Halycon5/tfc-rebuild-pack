@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:grilledskewersitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.0,
+ "vegetables": 2.2,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/grilledskewersitem"
+}

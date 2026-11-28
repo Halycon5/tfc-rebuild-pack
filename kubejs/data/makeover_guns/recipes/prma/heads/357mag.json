@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/lead"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:357mag_head",
+   "count": 12
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "type": "create:sandpaper_polishing",
+ "ingredients": [
+  {
+   "tag": "forge:storage_blocks/coal_coke"
+  }
+ ],
+ "results": [
+  {
+   "item": "create_netherless:coal_rod"
+  }
+ ]
+}

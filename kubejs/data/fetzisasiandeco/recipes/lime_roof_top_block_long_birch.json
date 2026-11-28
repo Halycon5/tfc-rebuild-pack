@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  _",
+  "## ",
+  "OO "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:lime_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/birch"
+  },
+  "_": {
+   "item": "fetzisasiandeco:lime_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:lime_roof_top_block_long_birch",
+  "count": 4
+ }
+}

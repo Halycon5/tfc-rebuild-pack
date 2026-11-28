@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:corn_flakes_cereal"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.0,
+ "grain": 0.8,
+ "dairy": 0.6,
+ "__from": "extradelight:crafting/corn_flakes_cereal"
+}

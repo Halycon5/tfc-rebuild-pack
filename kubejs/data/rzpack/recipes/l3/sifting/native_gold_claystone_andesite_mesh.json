@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/native_gold/claystone"
+  },
+  {
+   "item": "createsifter:andesite_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_native_gold",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/claystone",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/claystone",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/amethyst",
+   "chance": 0.053
+  }
+ ],
+ "processingTime": 300
+}

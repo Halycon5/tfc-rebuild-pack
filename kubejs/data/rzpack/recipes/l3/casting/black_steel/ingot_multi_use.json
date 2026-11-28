@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/ingot"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/black_steel",
+  "amount": 100
+ },
+ "result": "tfc:metal/ingot/black_steel",
+ "cooling_time": 66
+}

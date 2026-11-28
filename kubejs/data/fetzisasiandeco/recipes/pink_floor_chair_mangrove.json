@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/mangrove_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:pink_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:pink_floor_chair_mangrove",
+  "count": 1
+ }
+}

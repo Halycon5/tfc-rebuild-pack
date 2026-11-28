@@ -1,0 +1,27 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/strawberry"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/oat_grain"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "farm_and_charm:oatmeal_with_strawberries",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": {
+      "tag": "tfc:milks"
+    },
+    "amount": 100
+  }
+}

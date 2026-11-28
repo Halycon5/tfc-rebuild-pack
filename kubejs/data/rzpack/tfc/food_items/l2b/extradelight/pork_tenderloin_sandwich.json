@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:pork_tenderloin_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.44,
+ "water": 0.25,
+ "grain": 1.38,
+ "vegetables": 0.37,
+ "protein": 1.09,
+ "__from": "extradelight:crafting/pork_tenderloin_sandwich"
+}

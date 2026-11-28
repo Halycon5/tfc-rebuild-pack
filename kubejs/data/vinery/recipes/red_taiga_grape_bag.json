@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "grape_bag",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "firmalife:food/red_grapes"
+    }
+  },
+  "result": {
+    "item": "vinery:red_taiga_grape_bag"
+  }
+}

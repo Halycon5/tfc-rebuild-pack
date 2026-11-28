@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cookie_dough/sugar"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cocoa/powder"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:chocolate_cookie_dough",
+    "count": 1
+  }
+}

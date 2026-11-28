@@ -1,0 +1,23 @@
+{
+ "type": "bigglobe:script",
+ "config": {
+  "script": [
+   ";worldfix: 2-4 twigs of this tree's wood and sometimes a stick, on open ground within 5 blocks of the trunk",
+   "int n = random.nextInt(3) + 2",
+   "repeat (n + 1:",
+   "\tint x = originX + random.nextInt(11) - 5",
+   "\tint z = originZ + random.nextInt(11) - 5",
+   "\tint y = world_traits.`bigglobe:y_level_on_surface`(x, z)",
+   "\tif (isYLevelValid(y - 1) && isYLevelValid(y):",
+   "\t\tBlockState under = getBlockState(x, y - 1, z)",
+   "\t\tBlockState here = getBlockState(x, y, z)",
+   "\t\tif (here.isReplaceable() && !here.hasLava() && !under.isReplaceable() && !under.isIn('#minecraft:sand') && !under.isIn('#minecraft:leaves'):",
+   "\t\t\tif (random.nextInt(n + 1) == 0: placeBlockState(x, y, z, 'tfc:groundcover/stick[fluid=empty]'))",
+   "\t\t\telse (placeBlockState(x, y, z, 'tfc:wood/twig/mangrove[fluid=empty]'))",
+   "\t\t)",
+   "\t)",
+   ")",
+   "return(true)"
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/double_ingot/uranium"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/uranium",
+  "amount": 200
+ },
+ "temperature": 1250,
+ "time": 81
+}

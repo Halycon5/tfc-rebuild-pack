@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:cherry_blossom_pancake"
+ },
+ "hunger": 2,
+ "saturation": 0.08,
+ "decay_modifier": 1.5,
+ "grain": 0.06,
+ "fruit": 0.06,
+ "__from": "rusticdelight:cherry_blossom_pancake_from_cherry_blossom_pancakes"
+}

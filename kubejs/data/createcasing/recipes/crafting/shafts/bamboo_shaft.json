@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "A",
+  "A"
+ ],
+ "key": {
+  "A": {
+   "item": "afc:wood/stripped_log/ipe"
+  }
+ },
+ "result": {
+  "item": "createcasing:bamboo_shaft",
+  "count": 8
+ }
+}

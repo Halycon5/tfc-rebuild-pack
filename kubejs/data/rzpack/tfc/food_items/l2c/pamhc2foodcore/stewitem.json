@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:stewitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.34,
+ "water": 20.0,
+ "vegetables": 1.35,
+ "protein": 0.93,
+ "__from": "rzpack:l2c/cooking/pamhc2foodcore/stewitem"
+}

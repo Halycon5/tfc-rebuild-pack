@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "miners_delight:baked_squid"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "protein": 1.2,
+ "__from": "miners_delight:baked_squid_campfire"
+}

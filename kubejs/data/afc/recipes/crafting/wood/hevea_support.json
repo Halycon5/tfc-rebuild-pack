@@ -1,0 +1,44 @@
+{
+  "type": "lychee:block_interacting",
+  "item_in": {
+    "tag": "tfc:axes"
+  },
+  "block_in": "afc:wood/stripped_wood/hevea",
+  "post": [
+    {
+      "type": "damage_item"
+    },
+    {
+      "type": "place",
+      "contextual": [
+        {
+          "type": "chance",
+          "chance": 0.8
+        }
+      ],
+      "block": "air"
+    },
+    {
+      "type": "drop_item",
+      "contextual": [
+        {
+          "type": "chance",
+          "chance": 0.4
+        }
+      ],
+      "item": "afc:wood/support/hevea",
+      "count": 1
+    },
+    {
+      "type": "drop_item",
+      "contextual": [
+        {
+          "type": "chance",
+          "chance": 0.8
+        }
+      ],
+      "item": "afc:wood/support/hevea",
+      "count": 1
+    }
+  ]
+}

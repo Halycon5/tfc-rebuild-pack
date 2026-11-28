@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "G": {
+   "item": "create:metal_girder"
+  }
+ },
+ "pattern": [
+  "A  ",
+  "GGG",
+  "  A"
+ ],
+ "result": {
+  "count": 6,
+  "item": "bits_n_bobs:girder_strut"
+ }
+}

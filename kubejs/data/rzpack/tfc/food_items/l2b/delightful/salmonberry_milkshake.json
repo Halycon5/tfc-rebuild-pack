@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "delightful:salmonberry_milkshake"
+ },
+ "hunger": 4,
+ "saturation": 1.27,
+ "decay_modifier": 3.06,
+ "water": 10.0,
+ "fruit": 0.16,
+ "dairy": 0.36,
+ "__from": "delightful:food/salmonberry_milkshake"
+}

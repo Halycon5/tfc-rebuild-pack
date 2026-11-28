@@ -1,0 +1,9 @@
+{
+ "biomes": [
+  "bigglobe:frozen_cave"
+ ],
+ "type": "minecraft:skeleton",
+ "weight": 20,
+ "minCount": 2,
+ "maxCount": 4
+}

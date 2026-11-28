@@ -1,0 +1,13 @@
+name = "embersrekindled-1.20.1-1.4.7"
+filename = "embersrekindled-1.20.1-1.4.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eMWmEr1R/versions/QNWjEwxw/embersrekindled-1.20.1-1.4.7.jar"
+hash-format = "sha512"
+hash = "6b94e06390c9929496e8676f7b9f158345e942369cbf6efa4550f9387c09abf613223e7cbd9a63799913d3d167cd9304bf27db317997a2b6fb6e8bbe1934f9af"
+
+[update]
+[update.modrinth]
+mod-id = "eMWmEr1R"
+version = "QNWjEwxw"

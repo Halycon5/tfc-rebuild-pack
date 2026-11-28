@@ -1,0 +1,39 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:pasta"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/spiceleaf"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:cheese"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:pastagardeniaitem",
+  "count": 1
+ },
+ "fluid_ingredient": {
+  "ingredient": {
+   "tag": "rzpack:cooking_oil"
+  },
+  "amount": 100
+ }
+}

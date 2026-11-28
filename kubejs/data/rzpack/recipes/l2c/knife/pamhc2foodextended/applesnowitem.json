@@ -1,0 +1,38 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:meringue"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:butter"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/apple"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodextended:applesnowitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

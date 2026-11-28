@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:nuts/sunflowerseeds"
+ },
+ "result": {
+  "item": "pamhc2foodextended:sunflowerseedsbutteritem",
+  "count": 1
+ }
+}

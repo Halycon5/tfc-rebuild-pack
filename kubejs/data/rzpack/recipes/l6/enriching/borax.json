@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/borax"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/flux",
+  "count": 6
+ }
+}

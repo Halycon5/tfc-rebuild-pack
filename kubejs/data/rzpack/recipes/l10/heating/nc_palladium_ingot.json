@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/palladium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:palladium_ingot"
+ },
+ "temperature": 1200
+}

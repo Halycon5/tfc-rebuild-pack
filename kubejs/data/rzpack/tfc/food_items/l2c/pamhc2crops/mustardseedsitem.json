@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:mustardseedsitem"
+ },
+ "hunger": 1,
+ "saturation": 0.5,
+ "decay_modifier": 0.4,
+ "grain": 0.25,
+ "protein": 0.25
+}

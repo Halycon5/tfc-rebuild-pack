@@ -1,0 +1,9 @@
+{
+ "biomes": [
+  "bigglobe:sandy_cave"
+ ],
+ "type": "minecraft:zombie",
+ "weight": 19,
+ "minCount": 2,
+ "maxCount": 4
+}

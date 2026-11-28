@@ -1,0 +1,18 @@
+{
+	"placement": {
+		"type": "minecraft:random_spread",
+		"salt": 389564243,
+		"separation": 8,
+		"exclusion_zone": {
+			"other_set": "minecraft:villages",
+			"chunk_count": 4
+		},
+		"spacing": 18
+	},
+	"structures": [
+		{
+			"structure": "eugene:camp",
+			"weight": 1
+		}
+	]
+}

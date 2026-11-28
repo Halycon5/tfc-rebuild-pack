@@ -1,0 +1,56 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "farmersdelight:pie_crust"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:processed/apple"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:processed/apple"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:processed/apple"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "farmersdelight:pie_crust"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/pie_dish",
+      "count": 1,
+      "nbt": {
+        "RzBake": "farmersdelight:apple_pie",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"block.farmersdelight.apple_pie\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

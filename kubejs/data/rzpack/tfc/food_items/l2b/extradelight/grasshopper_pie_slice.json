@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:grasshopper_pie_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 1.5,
+ "grain": 0.19,
+ "__from": "extradelight:cutting/grasshopper_pie_knife"
+}

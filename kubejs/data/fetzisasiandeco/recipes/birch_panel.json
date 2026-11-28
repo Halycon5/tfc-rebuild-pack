@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "#  "
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/birch_trapdoor"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:birch_panel",
+  "count": 2
+ }
+}

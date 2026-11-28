@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "vinery:chorus_wine"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "fruit": 2.0,
+ "__from": "vinery:wine_fermentation/chorus_wine"
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:bell_pepper_slice_orange"
+ },
+ "hunger": 3,
+ "saturation": 0.5,
+ "decay_modifier": 2.5,
+ "vegetables": 0.5,
+ "__from": "rusticdelight:cutting/bell_pepper_orange"
+}

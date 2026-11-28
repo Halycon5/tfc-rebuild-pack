@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/chain/blue_steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/blue_steel",
+  "amount": 6
+ },
+ "temperature": 1540,
+ "time": 16
+}

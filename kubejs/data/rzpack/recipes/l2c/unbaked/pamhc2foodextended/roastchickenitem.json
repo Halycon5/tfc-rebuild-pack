@@ -1,0 +1,32 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rawchicken"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:spices/saltandpepper"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "rzpack:unbaked/dish",
+   "count": 1,
+   "nbt": {
+    "RzBake": "pamhc2foodextended:roastchickenitem",
+    "display": {
+     "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.pamhc2foodextended.roastchickenitem\"}], \"italic\": false}"
+    }
+   }
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

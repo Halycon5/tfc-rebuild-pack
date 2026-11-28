@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:deep_ocean",
+   "required": false
+  }
+ ]
+}

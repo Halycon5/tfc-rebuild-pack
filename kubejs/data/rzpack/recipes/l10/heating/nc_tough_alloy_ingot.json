@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/tough_alloy"
+ },
+ "result_item": {
+  "item": "nuclearcraft:tough_alloy_ingot"
+ },
+ "temperature": 1200
+}

@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "item": "tfc:ore/ruby"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_ruby",
+  "count": 2,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/ruby"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 20
+}

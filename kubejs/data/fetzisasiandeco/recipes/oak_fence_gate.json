@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "tfc:wood/planks/oak"
+ },
+ "result": "fetzisasiandeco:oak_fence_gate",
+ "count": 1
+}

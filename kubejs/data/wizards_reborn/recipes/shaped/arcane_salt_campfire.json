@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "salt_campfire",
+ "pattern": [
+  " S ",
+  "SXS",
+  "###"
+ ],
+ "key": {
+  "#": {
+   "item": "wizards_reborn:arcane_wood_log"
+  },
+  "X": {
+   "item": "tfc:powder/salt"
+  },
+  "S": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "result": {
+  "item": "wizards_reborn:arcane_salt_campfire"
+ }
+}

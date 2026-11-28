@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " R ",
+  "MPM",
+  " S "
+ ],
+ "key": {
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "tfc:brass_mechanisms"
+  },
+  "P": {
+   "item": "prettypipes:pipe"
+  },
+  "S": {
+   "tag": "forge:sheets/any_bronze"
+  }
+ },
+ "result": {
+  "item": "prettypipes:blank_module"
+ }
+}

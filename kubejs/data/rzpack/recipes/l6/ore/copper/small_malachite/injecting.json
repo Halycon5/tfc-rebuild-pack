@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:injecting",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:hydrogen_chloride"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/small_malachite"
+  }
+ },
+ "output": {
+  "count": 8,
+  "item": "mekanism:shard_copper"
+ }
+}

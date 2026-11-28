@@ -1,0 +1,14 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "tag": "c:crops/chili"
+  },
+  "result": {
+    "modifiers": [
+      "tfc:copy_food"
+    ],
+    "stack": {
+      "item": "extradelight:dried_chili"
+    }
+  }
+}

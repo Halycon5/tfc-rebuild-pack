@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "salt_torch",
+ "pattern": [
+  "X",
+  "#"
+ ],
+ "key": {
+  "#": {
+   "tag": "wizards_reborn:cork_bamboo_planks"
+  },
+  "X": {
+   "item": "tfc:powder/salt"
+  }
+ },
+ "result": {
+  "item": "wizards_reborn:cork_bamboo_salt_torch",
+  "count": 4
+ }
+}

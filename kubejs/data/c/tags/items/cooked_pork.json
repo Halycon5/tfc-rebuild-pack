@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:bacon_and_eggs",
+    "tfc:food/cooked_pork"
+  ],
+  "remove": [
+    "farm_and_charm:bacon_with_eggs",
+    "minecraft:cooked_porkchop"
+  ]
+}

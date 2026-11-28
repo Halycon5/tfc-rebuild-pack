@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/hsla_steel"
+ },
+ "result_item": {
+  "item": "nuclearcraft:hsla_steel_ingot"
+ },
+ "temperature": 1200
+}

@@ -1,0 +1,16 @@
+{
+  "TaskCrossBowAttack": true,
+  "TaskMilk": true,
+  "TaskTridentAttack": true,
+  "TaskNormalFarm": true,
+  "TaskSugarCane": true,
+  "TaskMelon": true,
+  "TaskCocoa": true,
+  "TaskHoney": true,
+  "TaskGrass": true,
+  "TaskTorch": true,
+  "TaskFeedAnimal": true,
+  "TaskFishing": true,
+  "TaskExtinguishing": true,
+  "TaskShears": true
+}

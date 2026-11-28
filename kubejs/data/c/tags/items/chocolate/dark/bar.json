@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/dark_chocolate"
+  ],
+  "remove": [
+    "extradelight:dark_chocolate_bar"
+  ]
+}

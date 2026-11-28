@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "miners_delight:beetroot_soup_cup"
+ },
+ "hunger": 3,
+ "saturation": 0.45,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "vegetables": 1.5
+}

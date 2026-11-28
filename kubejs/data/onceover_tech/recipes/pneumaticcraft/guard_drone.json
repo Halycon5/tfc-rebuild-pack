@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "R": {
+   "item": "pneumaticcraft:turbine_rotor"
+  },
+  "S": {
+   "item": "tfc:metal/sword/wrought_iron"
+  }
+ },
+ "pattern": [
+  " R ",
+  "RSR",
+  " R "
+ ],
+ "result": {
+  "item": "pneumaticcraft:guard_drone"
+ },
+ "show_notification": true
+}

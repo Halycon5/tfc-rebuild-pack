@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/nickel_stairs"
+ },
+ "result": {
+  "fluid": "tfc:metal/nickel",
+  "amount": 75
+ },
+ "temperature": 1453,
+ "time": 54
+}

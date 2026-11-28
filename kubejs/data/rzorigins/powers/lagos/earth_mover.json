@@ -1,0 +1,13 @@
+{
+  "type": "origins:modify_break_speed",
+  "block_condition": {
+    "type": "origins:in_tag",
+    "tag": "minecraft:mineable/shovel"
+  },
+  "modifier": {
+    "operation": "multiply_base",
+    "value": 0.3
+  },
+  "name": "Earth-Mover",
+  "description": "Burrowers: you dig soil, sand and gravel 30% faster."
+}

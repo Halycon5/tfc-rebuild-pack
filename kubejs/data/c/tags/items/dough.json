@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/wheat_dough"
+  ],
+  "remove": [
+    "farm_and_charm:dough"
+  ]
+}

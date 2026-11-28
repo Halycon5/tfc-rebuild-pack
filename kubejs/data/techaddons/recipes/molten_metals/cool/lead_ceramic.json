@@ -1,0 +1,17 @@
+{
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "item": "molten_metals:molten_lead_ceramic_ingot_mold"
+  }
+ ],
+ "results": [
+  {
+   "item": "immersiveengineering:ingot_lead"
+  },
+  {
+   "item": "molten_metals:ceramic_ingot_mold",
+   "chance": 0.8
+  }
+ ]
+}

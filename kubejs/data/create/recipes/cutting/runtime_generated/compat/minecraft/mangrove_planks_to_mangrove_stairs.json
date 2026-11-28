@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/mangrove"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:mangrove_stairs"
+  }
+ ],
+ "processingTime": 50
+}

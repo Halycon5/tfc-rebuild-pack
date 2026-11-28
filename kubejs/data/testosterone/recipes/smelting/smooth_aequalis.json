@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "testosterone:aequalis"
+ },
+ "result_item": {
+  "item": "testosterone:smooth_aequalis"
+ },
+ "temperature": 1000
+}

@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "tag": "tconstruct:melting/copper/tools_costing_1"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 100,
+  "unit_size": 10
+ },
+ "temperature": 1080,
+ "time": 53
+}

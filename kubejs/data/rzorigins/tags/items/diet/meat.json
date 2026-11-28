@@ -1,0 +1,843 @@
+{
+  "replace": false,
+  "values": [
+    "#tfc:foods/meats",
+    "#origins:meat",
+    {
+      "id": "aquaculture:fish_fillet_cooked",
+      "required": false
+    },
+    {
+      "id": "aquaculture:fish_fillet_raw",
+      "required": false
+    },
+    {
+      "id": "bakery:grilled_bacon_sandwich",
+      "required": false
+    },
+    {
+      "id": "bakery:grilled_salmon_sandwich",
+      "required": false
+    },
+    {
+      "id": "brewery:fried_chicken",
+      "required": false
+    },
+    {
+      "id": "brewery:half_chicken",
+      "required": false
+    },
+    {
+      "id": "brewery:pork_knuckle",
+      "required": false
+    },
+    {
+      "id": "brewery:sausage",
+      "required": false
+    },
+    {
+      "id": "delightful:caviar",
+      "required": false
+    },
+    {
+      "id": "delightful:cooked_venison_chops",
+      "required": false
+    },
+    {
+      "id": "delightful:mutton_pie_slice",
+      "required": false
+    },
+    {
+      "id": "delightful:salmon_and_roe_blini",
+      "required": false
+    },
+    {
+      "id": "delightful:venison_chops",
+      "required": false
+    },
+    {
+      "id": "delightful:venison_stew",
+      "required": false
+    },
+    {
+      "id": "delightful:venison_stew_cup",
+      "required": false
+    },
+    {
+      "id": "delightfulburgers:basic_burger",
+      "required": false
+    },
+    {
+      "id": "delightfulburgers:double_patty_burger",
+      "required": false
+    },
+    {
+      "id": "delightfulsandwich:cooked_cod_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulsandwich:cooked_salmon_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulsandwich:ham_sandwich",
+      "required": false
+    },
+    {
+      "id": "delightfulsandwich:mutton_sandwich",
+      "required": false
+    },
+    {
+      "id": "extradelight:bacon_egg_cheese_sandwich",
+      "required": false
+    },
+    {
+      "id": "extradelight:bacon_egg_pie_slice",
+      "required": false
+    },
+    {
+      "id": "extradelight:bacon_egg_sandwich",
+      "required": false
+    },
+    {
+      "id": "extradelight:baked_cod_serving",
+      "required": false
+    },
+    {
+      "id": "extradelight:blood_chocolate_dipped_bacon",
+      "required": false
+    },
+    {
+      "id": "extradelight:chicken_fried_steak",
+      "required": false
+    },
+    {
+      "id": "extradelight:chicken_parm",
+      "required": false
+    },
+    {
+      "id": "extradelight:chicken_stew",
+      "required": false
+    },
+    {
+      "id": "extradelight:dark_chocolate_dipped_bacon",
+      "required": false
+    },
+    {
+      "id": "extradelight:fish_chips",
+      "required": false
+    },
+    {
+      "id": "extradelight:fish_flakes",
+      "required": false
+    },
+    {
+      "id": "extradelight:fish_sauce_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:fried_fish",
+      "required": false
+    },
+    {
+      "id": "extradelight:jerky",
+      "required": false
+    },
+    {
+      "id": "extradelight:lamb_stew",
+      "required": false
+    },
+    {
+      "id": "extradelight:meat_pie_slice",
+      "required": false
+    },
+    {
+      "id": "extradelight:meatloaf",
+      "required": false
+    },
+    {
+      "id": "extradelight:meatloaf_sandwich",
+      "required": false
+    },
+    {
+      "id": "extradelight:milk_chocolate_dipped_bacon",
+      "required": false
+    },
+    {
+      "id": "extradelight:pickled_fish_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:pickled_sausage_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:pork_stew",
+      "required": false
+    },
+    {
+      "id": "extradelight:pork_tenderloin",
+      "required": false
+    },
+    {
+      "id": "extradelight:salami_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:salisbury_steak",
+      "required": false
+    },
+    {
+      "id": "extradelight:soy_glazed_salmon_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:unripe_salami_item",
+      "required": false
+    },
+    {
+      "id": "extradelight:white_chocolate_dipped_bacon",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:bacon",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:bacon_with_eggs",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:baked_lamb_ham",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:chicken_parts",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:chicken_wrapped_in_bacon",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:lamb_ham",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:minced_beef",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:potato_with_roast_meat",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:sausage_with_oat_patty",
+      "required": false
+    },
+    {
+      "id": "farm_and_charm:stuffed_chicken",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:bacon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:beef_patty",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cod_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_cod_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooked_salmon_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:minced_beef",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:mutton_chops",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:salmon_slice",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:smoked_ham",
+      "required": false
+    },
+    {
+      "id": "minecraft:beef",
+      "required": false
+    },
+    {
+      "id": "minecraft:chicken",
+      "required": false
+    },
+    {
+      "id": "minecraft:cod",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_beef",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_chicken",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_cod",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_mutton",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_porkchop",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_rabbit",
+      "required": false
+    },
+    {
+      "id": "minecraft:cooked_salmon",
+      "required": false
+    },
+    {
+      "id": "minecraft:mutton",
+      "required": false
+    },
+    {
+      "id": "minecraft:porkchop",
+      "required": false
+    },
+    {
+      "id": "minecraft:pufferfish",
+      "required": false
+    },
+    {
+      "id": "minecraft:rabbit",
+      "required": false
+    },
+    {
+      "id": "minecraft:salmon",
+      "required": false
+    },
+    {
+      "id": "minecraft:spider_eye",
+      "required": false
+    },
+    {
+      "id": "minecraft:tropical_fish",
+      "required": false
+    },
+    {
+      "id": "miners_delight:baked_cod_stew_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:baked_squid",
+      "required": false
+    },
+    {
+      "id": "miners_delight:baked_tentacles",
+      "required": false
+    },
+    {
+      "id": "miners_delight:bat_rolls",
+      "required": false
+    },
+    {
+      "id": "miners_delight:bat_soup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:bat_soup_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:bat_wing",
+      "required": false
+    },
+    {
+      "id": "miners_delight:beef_stew_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:bowl_of_stuffed_squid",
+      "required": false
+    },
+    {
+      "id": "miners_delight:cave_hamburger",
+      "required": false
+    },
+    {
+      "id": "miners_delight:chicken_soup_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:fish_stew_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:glow_squid",
+      "required": false
+    },
+    {
+      "id": "miners_delight:rabbit_stew_cup",
+      "required": false
+    },
+    {
+      "id": "miners_delight:silverfish_eggs",
+      "required": false
+    },
+    {
+      "id": "miners_delight:smoked_bat_wing",
+      "required": false
+    },
+    {
+      "id": "miners_delight:squid",
+      "required": false
+    },
+    {
+      "id": "miners_delight:squid_sandwich",
+      "required": false
+    },
+    {
+      "id": "miners_delight:tentacles_on_a_stick",
+      "required": false
+    },
+    {
+      "id": "miners_delight:weird_caviar",
+      "required": false
+    },
+    {
+      "id": "moredelight:chicken_sandwich_with_egg_and_tomato",
+      "required": false
+    },
+    {
+      "id": "moredelight:cooked_rice_with_beef",
+      "required": false
+    },
+    {
+      "id": "moredelight:cooked_rice_with_porkchop",
+      "required": false
+    },
+    {
+      "id": "moredelight:creamy_pasta_with_chicken_cuts",
+      "required": false
+    },
+    {
+      "id": "moredelight:creamy_pasta_with_ham",
+      "required": false
+    },
+    {
+      "id": "moredelight:diced_potatoes_with_beef",
+      "required": false
+    },
+    {
+      "id": "moredelight:diced_potatoes_with_porkchop",
+      "required": false
+    },
+    {
+      "id": "moredelight:hamburger_with_egg",
+      "required": false
+    },
+    {
+      "id": "moredelight:loaded_hamburger",
+      "required": false
+    },
+    {
+      "id": "moredelight:porkchop_sandwich",
+      "required": false
+    },
+    {
+      "id": "moredelight:simple_hamburger",
+      "required": false
+    },
+    {
+      "id": "moredelight:steak_sandwich",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:baked_tentacle_on_a_stick",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:cooked_stuffed_cod",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:cut_tentacles",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:tentacle_on_a_stick",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:basichamburgeritem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:beefjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:beefpotpieitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chickenjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chickennuggetitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:chocolatebaconitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundfishitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundmuttonitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundporkitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:cookedgroundrabbititem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:epicbaconitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:fishjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:fishsticksitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:groundchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:groundfishitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:groundmuttonitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:groundporkitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:groundrabbititem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:meatloafitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:muttonjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:porkjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodcore:rabbitjerkyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:apricotglazedporkitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:baconmushroomburgeritem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:baconpancakesitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:baconwrappedchiliitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:baconwrappeddatesitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:batteredsausageitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:beefwellingtonitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:breadedporkchopitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickenalfredoitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickenandwafflesitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickenbiscuititem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickencordonbleuitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickenkatsuitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickennoodlesoupitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:chickentendersitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:creamofchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:fishdinneritem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:fishlettucewrapitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:gourmetbeefpattyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:gourmetmuttonpattyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:gourmetporkpattyitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:honeylemonlambitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:lambwithmintsauceitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:leekbaconsoupitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:lemonchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:maplecandiedbaconitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:maplesausageitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:mashedpotatoeschickenbiscuititem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:meatfeastpizzaitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:oystersauceitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:pepperoniitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:porklettucewrapitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:porkrindsitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:ranchfriedchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:roastchickenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:salisburysteakitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:sauerbratenitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:sausagebeanmeltitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:schnitzelitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:steakandchipsitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:steaktartareitem",
+      "required": false
+    },
+    {
+      "id": "pamhc2foodextended:sushiitem",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:calamari_roll",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:calamari_slice",
+      "required": false
+    },
+    {
+      "id": "rusticdelight:cooked_calamari_slice",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:bratwurst",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:fish_soup",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:fish_soup_tomato",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:four_meats_pizza",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:kiev_cutlets",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:ramen_with_bacon",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:ramen_with_beef",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:ramen_with_chevon",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:raw_bratwurst",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:raw_kiev_cutlets",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:raw_takoyaki",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:raw_tandoori_chicken",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:takoyaki",
+      "required": false
+    },
+    {
+      "id": "tfc_gourmet:tandoori_chicken",
+      "required": false
+    },
+    {
+      "id": "wizards_reborn:fried_shrimp",
+      "required": false
+    },
+    {
+      "id": "wizards_reborn:shrimp",
+      "required": false
+    }
+  ]
+}

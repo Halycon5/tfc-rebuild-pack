@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:noodle_soup_cup"
+ },
+ "hunger": 5,
+ "saturation": 1.31,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "grain": 0.75,
+ "vegetables": 0.75
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_metallum_modern:metal/block/osmium_stairs"
+ },
+ "result": {
+  "fluid": "tfc_metallum_modern:metal/osmium",
+  "amount": 75
+ },
+ "temperature": 1535,
+ "time": 55
+}

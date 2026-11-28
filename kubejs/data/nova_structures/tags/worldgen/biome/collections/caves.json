@@ -1,0 +1,29 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:generic_cave",
+   "required": false
+  },
+  {
+   "id": "bigglobe:dripping_cave",
+   "required": false
+  },
+  {
+   "id": "bigglobe:lush_cave",
+   "required": false
+  },
+  {
+   "id": "bigglobe:sandy_cave",
+   "required": false
+  },
+  {
+   "id": "bigglobe:frozen_cave",
+   "required": false
+  },
+  {
+   "id": "bigglobe:mushroom_cave",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "thaumcraft:infusion",
+ "central": {
+  "item": "thaumcraft:magic_mirror"
+ },
+ "components": [
+  {
+   "tag": "forge:rods/wooden"
+  },
+  {
+   "item": "minecraft:compass"
+  },
+  {
+   "item": "minecraft:map"
+  }
+ ],
+ "aspects": {
+  "instrumentum": 16,
+  "iter": 16
+ },
+ "instability": 5,
+ "result": {
+  "item": "thaumcraft:hand_mirror"
+ },
+ "research": "MIRRORHAND"
+}

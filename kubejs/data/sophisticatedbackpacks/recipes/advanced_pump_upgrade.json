@@ -1,0 +1,34 @@
+{
+ "type": "sophisticatedcore:upgrade_next_tier",
+ "conditions": [
+  {
+   "type": "sophisticatedcore:item_enabled",
+   "itemRegistryName": "sophisticatedbackpacks:advanced_pump_upgrade"
+  }
+ ],
+ "key": {
+  "M": {
+   "item": "tfc:brass_mechanisms"
+  },
+  "A": {
+   "tag": "forge:sheets/gold"
+  },
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "P": {
+   "item": "sophisticatedbackpacks:pump_upgrade"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  }
+ },
+ "pattern": [
+  "MAM",
+  "SPS",
+  "RRR"
+ ],
+ "result": {
+  "item": "sophisticatedbackpacks:advanced_pump_upgrade"
+ }
+}

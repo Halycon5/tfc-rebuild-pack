@@ -1,0 +1,7 @@
+{
+	"biomes": [],
+	"type": "minecraft:parrot",
+	"weight": 120,
+	"minCount": 2,
+	"maxCount": 4
+}

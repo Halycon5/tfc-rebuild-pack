@@ -1,0 +1,29 @@
+{
+ "type": "script",
+ "dispatcher": [
+  ";Layer 8: Immersive Geology minerals TFC lacks, in IG's own TFC-rock ore blocks (IG chose the host rocks), + Firmalife chromite",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_acanthite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_anatase')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_apatite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_chalcocite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_chalcopyrite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_cobaltite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_cuprite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_fluorite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_ilmenite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_millerite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_molybdenite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_monazite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_platinum')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_pyrolusite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_scheelite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_smithsonite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_thorianite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_thorite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_vanadinite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_wolframite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/ig_zircon')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/fl_normal_chromite')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/fl_deep_chromite')"
+ ]
+}

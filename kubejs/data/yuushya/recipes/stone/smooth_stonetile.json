@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AA",
+  "AA"
+ ],
+ "key": {
+  "A": {
+   "tag": "tfc:rock/smooth"
+  }
+ },
+ "result": {
+  "item": "yuushya:smooth_stonetile",
+  "count": 4
+ }
+}

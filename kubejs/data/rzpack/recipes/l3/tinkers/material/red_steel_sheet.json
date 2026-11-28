@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "tag": "forge:sheets/red_steel"
+ },
+ "material": "rzpack:red_steel",
+ "value": 2,
+ "needed": 1
+}

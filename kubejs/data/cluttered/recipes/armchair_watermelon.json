@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "g": {
+   "item": "tfc:plant/tulip_pink"
+  },
+  "p": {
+   "tag": "minecraft:planks"
+  },
+  "w": {
+   "item": "tfc:wool_cloth"
+  }
+ },
+ "pattern": [
+  "www",
+  "gwg",
+  "ppp"
+ ],
+ "result": {
+  "item": "cluttered:armchair_watermelon"
+ },
+ "show_notification": false
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "0": {
+   "tag": "everycomp:cluttered/sycamore_planks"
+  },
+  "1": {
+   "item": "tfc:wool_cloth"
+  },
+  "2": {
+   "tag": "forge:rods/wooden"
+  }
+ },
+ "pattern": [
+  "202",
+  "010",
+  "202"
+ ],
+ "result": {
+  "item": "everycomp:bdl/cluttered/sycamore_frame_1"
+ },
+ "show_notification": true
+}

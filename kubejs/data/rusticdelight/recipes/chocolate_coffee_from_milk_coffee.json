@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_coffee"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "herbalbrews:milk_coffee"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    }
+  ],
+  "result": {
+    "item": "rusticdelight:chocolate_coffee"
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "BBB",
+  "ACA"
+ ],
+ "key": {
+  "A": {
+   "item": "afc:wood/planks/mahogany_slab"
+  },
+  "B": {
+   "item": "afc:wood/planks/mahogany_trapdoor"
+  },
+  "C": {
+   "item": "minecraft:bookshelf"
+  }
+ },
+ "result": {
+  "item": "storagedelight:crimson_drawer_with_books"
+ },
+ "show_notification": true
+}

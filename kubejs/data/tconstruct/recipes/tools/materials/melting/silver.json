@@ -1,0 +1,15 @@
+{
+ "type": "tconstruct:material_melting",
+ "conditions": [
+  {
+   "type": "mantle:tag_filled",
+   "tag": "forge:ingots/silver"
+  }
+ ],
+ "input": "tconstruct:silver",
+ "result": {
+  "fluid": "tfc:metal/silver",
+  "amount": 100
+ },
+ "temperature": 961
+}

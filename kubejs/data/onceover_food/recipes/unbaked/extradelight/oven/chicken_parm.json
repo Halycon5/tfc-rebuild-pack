@@ -1,0 +1,38 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "brewery:fried_chicken"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "firmalife:food/tomato_sauce"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cheese"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/tray",
+      "count": 1,
+      "nbt": {
+        "RzBake": "extradelight:chicken_parm",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"text\": \"Chicken Parmesan\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

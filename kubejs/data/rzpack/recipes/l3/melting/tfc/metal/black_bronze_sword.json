@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "item": "tfc:metal/sword/black_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 200,
+  "unit_size": 10
+ },
+ "temperature": 1070,
+ "time": 75
+}

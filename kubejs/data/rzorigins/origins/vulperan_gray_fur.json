@@ -1,0 +1,18 @@
+{
+  "name": "Gray-fur Vulperan",
+  "description": "Smallish, layered grey fur, no defining trait and every trait a little: adaptable, discreet, underestimated, and dangerous when cornered. (Milk's Vulpera)",
+  "icon": {
+    "item": "minecraft:gray_wool"
+  },
+  "impact": 1,
+  "order": 34,
+  "powers": [
+    "rzorigins:vulperan/digitigrade",
+    "rzorigins:vulperan/fox_senses",
+    "rzorigins:vulperan/blooming",
+    "rzorigins:vulperan/gray_fur/build",
+    "rzorigins:vulperan/gray_fur/adaptable",
+    "rzorigins:vulperan/gray_fur/cornered",
+    "rzorigins:vulperan/gray_fur/unremarkable"
+  ]
+}

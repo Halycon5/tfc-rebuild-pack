@@ -1,0 +1,17 @@
+{
+	"type": "minecraft:random_patch",
+	"config": {
+		"tries": 1,
+		"xz_spread": 0,
+		"y_spread": 0,
+		"feature": {
+			"feature": "tfc:coral_reef",
+			"placement": [
+				{
+					"type": "minecraft:heightmap",
+					"heightmap": "OCEAN_FLOOR_WG"
+				}
+			]
+		}
+	}
+}

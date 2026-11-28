@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "tag": "forge:sheets/blue_steel"
+ },
+ "material": "rzpack:blue_steel",
+ "value": 2,
+ "needed": 1
+}

@@ -1,0 +1,13 @@
+name = "kjscauto-0.9.0-forge"
+filename = "kjscauto-0.9.0-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1p8fuwKb/versions/2KKFuJ0d/kjscauto-0.9.0-forge.jar"
+hash-format = "sha512"
+hash = "3f12812d3418bb08c6ad2bb727eb7d5bfe93e422583afeefdee88c15338824fe3f93f2f082ebc4d9f09e20853f19932b1b6845c82f5be62250219377d991fbf7"
+
+[update]
+[update.modrinth]
+mod-id = "1p8fuwKb"
+version = "2KKFuJ0d"

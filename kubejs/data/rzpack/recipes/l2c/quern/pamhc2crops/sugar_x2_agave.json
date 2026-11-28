@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/agave"
+ },
+ "result": {
+  "item": "minecraft:sugar",
+  "count": 1
+ }
+}

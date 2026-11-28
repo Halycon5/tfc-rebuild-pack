@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:sugar_cookie_dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/berries"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:sweet_berry_cookie_dough",
+    "count": 1
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rawchicken"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/orange"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/ginger"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/garlic"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:sugar"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:spices/blackpepper"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/peanut"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "pamhc2foodextended:kungpaochickenitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

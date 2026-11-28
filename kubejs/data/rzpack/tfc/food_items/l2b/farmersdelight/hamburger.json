@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:hamburger"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.03,
+ "water": 2.5,
+ "grain": 0.97,
+ "vegetables": 2.6,
+ "protein": 1.35,
+ "__from": "farmersdelight:hamburger"
+}

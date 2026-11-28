@@ -1,0 +1,13 @@
+{
+  "replace": true,
+  "values": [
+    "bigglobe:overworld/core_lava_spillage",
+    "rzpack:overworld/tfc_veins",
+    "rzpack:overworld/l2_veins",
+    "rzpack:overworld/l4_veins",
+    "rzpack:overworld/l6_veins",
+    "rzpack:overworld/l7_veins",
+    "rzpack:overworld/l8_veins",
+    "rzpack:overworld/l12_veins"
+  ]
+}

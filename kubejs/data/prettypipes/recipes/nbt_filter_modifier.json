@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "RMR",
+  " R "
+ ],
+ "key": {
+  "X": {
+   "item": "tfc:lens"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "prettypipes:blank_module"
+  }
+ },
+ "result": {
+  "item": "prettypipes:nbt_filter_modifier"
+ }
+}

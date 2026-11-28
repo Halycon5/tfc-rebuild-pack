@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "TGT",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "item": "afc:wood/planks/ironwood_slab"
+  },
+  "T": {
+   "item": "afc:wood/planks/ironwood_trapdoor"
+  },
+  "G": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "storagedelight:glass_warped_cabinet"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:cabbage_wrapped_elder_guardian"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.25,
+ "water": 2.5,
+ "vegetables": 2.6,
+ "__from": "oceansdelight:cabbage_wrapped_elder_guardian"
+}

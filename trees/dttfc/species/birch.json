@@ -1,0 +1,19 @@
+{
+ "family": "dttfc:birch",
+ "can_bone_meal_tree": false,
+ "tapering": 0.1,
+ "signal_energy": 19.6,
+ "up_probability": 4,
+ "lowest_branch_height": 4,
+ "growth_rate": 2.0,
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/birch",
+   "sapling_item": "tfc:wood/sapling/birch",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ]
+}

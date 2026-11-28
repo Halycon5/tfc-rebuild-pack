@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_native_silver"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/native_silver",
+  "count": 10
+ }
+}

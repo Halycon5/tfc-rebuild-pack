@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:threebeansaladitem"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 3.1,
+ "water": 0.5,
+ "vegetables": 3.5,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/threebeansaladitem"
+}

@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "item": "tfc:ore/rich_garnierite"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_nickel",
+  "count": 3,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/nickel"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 30
+}

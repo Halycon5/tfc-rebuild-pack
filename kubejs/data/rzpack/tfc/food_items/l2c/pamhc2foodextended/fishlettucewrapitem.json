@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:fishlettucewrapitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.49,
+ "vegetables": 0.8,
+ "protein": 0.75,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/fishlettucewrapitem"
+}

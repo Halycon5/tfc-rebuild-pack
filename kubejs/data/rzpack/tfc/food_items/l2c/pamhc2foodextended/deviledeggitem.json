@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:deviledeggitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 3.87,
+ "water": 5.67,
+ "fruit": 0.23,
+ "vegetables": 1.0,
+ "protein": 1.84,
+ "dairy": 0.28,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/deviledeggitem"
+}

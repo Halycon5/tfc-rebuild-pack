@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cheesytacotortillachipsitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.08,
+ "water": 0.5,
+ "grain": 0.6,
+ "vegetables": 0.4,
+ "protein": 0.15,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/cheesytacotortillachipsitem"
+}

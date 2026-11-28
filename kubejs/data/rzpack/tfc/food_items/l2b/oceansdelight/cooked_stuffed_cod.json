@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:cooked_stuffed_cod"
+ },
+ "hunger": 2,
+ "saturation": 1.0,
+ "decay_modifier": 1.2,
+ "protein": 0.75,
+ "__from": "oceansdelight:cooked_stuffed_cod_from_campfire_cooking"
+}

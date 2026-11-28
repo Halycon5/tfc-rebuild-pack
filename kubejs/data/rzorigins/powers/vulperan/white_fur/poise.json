@@ -1,0 +1,10 @@
+{
+  "type": "origins:modify_status_effect_duration",
+  "status_effect": "minecraft:slowness",
+  "modifier": {
+    "operation": "multiply_base",
+    "value": -0.3
+  },
+  "name": "Poise",
+  "description": "Trained composure: slowing effects wear off 30% faster."
+}

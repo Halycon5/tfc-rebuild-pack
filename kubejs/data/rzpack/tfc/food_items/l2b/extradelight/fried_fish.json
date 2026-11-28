@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:fried_fish"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.5,
+ "grain": 0.6,
+ "protein": 0.96,
+ "__from": "extradelight:cooking/fried_fish"
+}

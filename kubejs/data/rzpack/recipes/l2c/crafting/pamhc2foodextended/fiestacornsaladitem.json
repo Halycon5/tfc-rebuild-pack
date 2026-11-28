@@ -1,0 +1,56 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/corn"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/soybean"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/onion"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/lime"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/garlic"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/chilipepper"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "pamhc2foodextended:fiestacornsaladitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

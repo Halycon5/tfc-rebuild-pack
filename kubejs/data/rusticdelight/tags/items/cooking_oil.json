@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "extradelight:cooking_oil"
+  ],
+  "remove": [
+    "rusticdelight:cooking_oil"
+  ]
+}

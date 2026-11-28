@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:pumpkinbreaditem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "vegetables": 0.6,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/pumpkinbreaditem"
+}

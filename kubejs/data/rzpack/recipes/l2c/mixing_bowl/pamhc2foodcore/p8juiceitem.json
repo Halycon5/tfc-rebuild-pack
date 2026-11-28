@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:vegetables"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:vegetables"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodcore:p8juiceitem",
+  "count": 1
+ }
+}

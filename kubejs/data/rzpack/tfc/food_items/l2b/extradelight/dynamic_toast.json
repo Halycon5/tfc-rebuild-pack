@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:dynamic_toast"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.6,
+ "grain": 0.8,
+ "dairy": 0.8,
+ "__from": "extradelight:crafting/dynamic_toast/dynamic_toast_butter"
+}

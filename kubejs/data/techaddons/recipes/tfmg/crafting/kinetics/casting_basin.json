@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfc:ceramic/fire_brick"
+  },
+  "C": {
+   "tag": "forge:ingots/cast_iron"
+  },
+  "P": {
+   "item": "tfmg:cast_iron_pipe"
+  }
+ },
+ "pattern": [
+  "BPB",
+  "CBC",
+  "CCC"
+ ],
+ "result": {
+  "item": "tfmg:casting_basin"
+ },
+ "show_notification": true
+}

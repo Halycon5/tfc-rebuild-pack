@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " L ",
+  "BMB",
+  " R "
+ ],
+ "key": {
+  "L": {
+   "item": "tfc:lens"
+  },
+  "B": {
+   "tag": "forge:sheets/brass"
+  },
+  "M": {
+   "item": "tfc:brass_mechanisms"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  }
+ },
+ "result": {
+  "item": "projectatmosphere:barometer"
+ }
+}

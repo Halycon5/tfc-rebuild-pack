@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# "
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/birch"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:roof_small_birch",
+  "count": 6
+ }
+}

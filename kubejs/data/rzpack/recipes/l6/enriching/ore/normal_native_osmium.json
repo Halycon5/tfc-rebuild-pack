@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc_metallum_modern:ore/normal_native_osmium"
+  }
+ },
+ "output": {
+  "item": "tfc_metallum_modern:powder/native_osmium",
+  "count": 10
+ }
+}

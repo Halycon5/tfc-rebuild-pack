@@ -1,0 +1,44 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:raw_sugar_cookie_creeper"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:raw_sugar_cookie_creeper"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:raw_sugar_cookie_creeper"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:raw_sugar_cookie_creeper"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/dish",
+      "count": 1,
+      "nbt": {
+        "RzBake": "extradelight:sugar_cookie_creeper",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.extradelight.sugar_cookie_creeper\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

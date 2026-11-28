@@ -1,0 +1,50 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:groundmeats/groundbeef"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/potato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/carrot"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:dough"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/peas"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "rzpack:unbaked/dish",
+   "count": 1,
+   "nbt": {
+    "RzBake": "pamhc2foodextended:cottagepieitem",
+    "display": {
+     "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.pamhc2foodextended.cottagepieitem\"}], \"italic\": false}"
+    }
+   }
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

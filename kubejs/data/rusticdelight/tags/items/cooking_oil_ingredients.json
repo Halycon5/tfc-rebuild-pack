@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "rzpack:seeds/cotton",
+    "tfc:seeds/pumpkin"
+  ],
+  "remove": [
+    "minecraft:pumpkin_seeds",
+    "rusticdelight:cotton_seeds"
+  ]
+}

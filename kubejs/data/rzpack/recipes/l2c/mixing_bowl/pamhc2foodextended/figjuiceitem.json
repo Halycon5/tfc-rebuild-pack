@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/fig"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/fig"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:figjuiceitem",
+  "count": 1
+ }
+}

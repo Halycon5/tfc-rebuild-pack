@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:stuffedeggplantitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 1.33,
+ "fruit": 0.47,
+ "vegetables": 2.2,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/stuffedeggplantitem"
+}

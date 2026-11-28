@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "item": "tfc:metal/ingot/brass"
+  }
+ },
+ "pattern": [
+  "bbb",
+  "bbb"
+ ],
+ "result": {
+  "count": 16,
+  "item": "createdeco:brass_bars"
+ },
+ "show_notification": true
+}

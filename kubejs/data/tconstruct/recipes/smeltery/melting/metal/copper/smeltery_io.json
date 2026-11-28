@@ -1,0 +1,23 @@
+{
+ "type": "tconstruct:melting",
+ "byproducts": [
+  {
+   "amount": 1000,
+   "fluid": "tconstruct:seared_stone"
+  }
+ ],
+ "ingredient": [
+  {
+   "item": "tconstruct:seared_drain"
+  },
+  {
+   "item": "tconstruct:seared_chute"
+  }
+ ],
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 200
+ },
+ "temperature": 1080,
+ "time": 76
+}

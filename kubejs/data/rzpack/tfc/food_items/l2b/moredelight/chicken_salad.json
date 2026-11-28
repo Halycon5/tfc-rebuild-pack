@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "moredelight:chicken_salad"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.32,
+ "water": 2.5,
+ "grain": 0.25,
+ "vegetables": 3.06,
+ "protein": 1.35,
+ "dairy": 0.23,
+ "__from": "moredelight:chicken_salad"
+}

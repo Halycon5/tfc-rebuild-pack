@@ -1,0 +1,15 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": {
+  "item": "tfc:metal/block/wrought_iron"
+ },
+ "aspects": {
+  "humanus": 4,
+  "motus": 4,
+  "spiritus": 4
+ },
+ "result": {
+  "item": "thaumcraft:golem_iron"
+ },
+ "research": "GOLEMIRON"
+}

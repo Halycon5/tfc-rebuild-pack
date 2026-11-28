@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/iron"
+  }
+ ],
+ "results": [
+  {
+   "count": 3,
+   "item": "prma:long_iron_casing"
+  }
+ ]
+}

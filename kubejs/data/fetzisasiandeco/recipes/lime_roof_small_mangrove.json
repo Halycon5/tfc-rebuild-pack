@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:lime_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/mangrove"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:lime_roof_small_mangrove",
+  "count": 6
+ }
+}

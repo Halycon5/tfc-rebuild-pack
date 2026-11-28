@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": {
+   "tag": "forge:ingots/lead"
+  },
+  "P": {
+   "item": "immersiveengineering:ingot_lead"
+  }
+ },
+ "pattern": [
+  "###",
+  "#P#",
+  "###"
+ ],
+ "result": {
+  "item": "tfc_ie_addon:metal/block/lead"
+ }
+}

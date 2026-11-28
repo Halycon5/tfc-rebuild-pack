@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "tag": "c:meat"
+  },
+  "result": {
+    "item": "extradelight:jerky",
+    "count": 1
+  }
+}

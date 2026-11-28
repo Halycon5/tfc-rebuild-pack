@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/zirconium_molybdenum"
+ },
+ "result_item": {
+  "item": "nuclearcraft:zirconium_molybdenum_ingot"
+ },
+ "temperature": 1200
+}

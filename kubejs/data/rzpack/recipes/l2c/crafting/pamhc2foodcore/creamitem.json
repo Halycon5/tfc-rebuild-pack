@@ -1,0 +1,23 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:fluid_item",
+   "fluid_ingredient": {
+    "ingredient": {
+     "tag": "tfc:milks"
+    },
+    "amount": 100
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "pamhc2foodcore:creamitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

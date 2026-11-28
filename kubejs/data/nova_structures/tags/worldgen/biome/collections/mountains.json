@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:cold_wasteland",
+   "required": false
+  },
+  {
+   "id": "bigglobe:glacier",
+   "required": false
+  },
+  {
+   "id": "bigglobe:cold_plains",
+   "required": false
+  }
+ ]
+}

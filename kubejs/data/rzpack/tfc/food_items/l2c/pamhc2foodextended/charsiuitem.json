@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:charsiuitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.03,
+ "water": 0.62,
+ "grain": 0.12,
+ "vegetables": 3.5,
+ "protein": 1.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/charsiuitem"
+}

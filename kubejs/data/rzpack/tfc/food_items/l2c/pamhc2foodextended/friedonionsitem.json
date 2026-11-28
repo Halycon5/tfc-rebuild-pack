@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:friedonionsitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "vegetables": 0.8,
+ "protein": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/friedonionsitem"
+}

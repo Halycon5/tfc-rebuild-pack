@@ -1,0 +1,13 @@
+name = "tfcmaid-1.0.3-forge-1.20.1"
+filename = "tfcmaid-1.0.3-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iaqlOzBA/versions/gjNSkJKR/tfcmaid-1.0.3-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "7165b47e60a5f3a8104e180f29e562d119b8304187ac78b5d064390902847a8981cf28dd74fb2acbaf9ad675593a1f2ea0a424b1226117a07d20dbe2b6aeddcf"
+
+[update]
+[update.modrinth]
+mod-id = "iaqlOzBA"
+version = "gjNSkJKR"

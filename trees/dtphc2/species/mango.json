@@ -1,0 +1,38 @@
+{
+ "type": "dtphc2:generates_on_extra_soil",
+ "extra_soil_for_worldgen": "sand",
+ "family": "jungle",
+ "tapering": 0.2,
+ "signal_energy": 16.0,
+ "up_probability": 4,
+ "lowest_branch_height": 3,
+ "growth_rate": 0.9,
+ "leaves_properties": "jungle",
+ "generate_seed": true,
+ "generate_sapling": true,
+ "environment_factors": {},
+ "seasonal_fruiting_offset": 0,
+ "inherit_fruiting_offset_to_fruits": true,
+ "perfect_biomes": {
+  "tags": [
+   "#is_jungle",
+   "#is_overworld"
+  ]
+ },
+ "acceptable_soils": [
+  "dirt_like",
+  "sand_like"
+ ],
+ "primitive_saplings": [],
+ "fruits": [
+  "dtphc2:mango"
+ ],
+ "features": [
+  {
+   "name": "fruit",
+   "properties": {
+    "fruit": "dtphc2:mango"
+   }
+  }
+ ]
+}

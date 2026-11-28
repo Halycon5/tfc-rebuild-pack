@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:casting_basin",
+ "fluid": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 100
+ },
+ "result": "tfc:metal/block/cast_iron",
+ "cooling_time": 66
+}

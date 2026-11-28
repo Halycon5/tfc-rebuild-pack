@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "C": {
+   "tag": "forge:ingots/steel"
+  },
+  "P": {
+   "item": "tfmg:cast_iron_pipe"
+  },
+  "S": {
+   "item": "minecraft:flint_and_steel"
+  }
+ },
+ "pattern": [
+  "SPS",
+  "BPB",
+  "CPC"
+ ],
+ "result": {
+  "item": "tfmg:flarestack"
+ },
+ "show_notification": true
+}

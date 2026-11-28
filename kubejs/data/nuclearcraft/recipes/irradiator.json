@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "nuclearcraft",
+ "key": {
+  "C": {
+   "item": "nuclearcraft:chassis"
+  },
+  "F": {
+   "item": "tfc:firepit"
+  },
+  "P": {
+   "item": "nuclearcraft:plate_advanced"
+  },
+  "S": {
+   "item": "nuclearcraft:coil_magnesium_diboride"
+  },
+  "U": {
+   "tag": "forge:chests/wooden"
+  }
+ },
+ "pattern": [
+  "PUP",
+  "SCS",
+  "PFP"
+ ],
+ "result": {
+  "item": "nuclearcraft:irradiator"
+ },
+ "show_notification": true
+}

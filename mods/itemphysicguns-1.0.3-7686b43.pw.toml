@@ -1,0 +1,13 @@
+name = "itemphysicguns-1.0.3-7686b43"
+filename = "itemphysicguns-1.0.3-7686b43.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P5jUo1gr/versions/72ExnjER/itemphysicguns-1.0.3-7686b43.jar"
+hash-format = "sha512"
+hash = "95b32bedf54e15644c813700d6fecf66ca63819a54061125ffd0b5caf7f4a8bdb7987b3085394816e28cf6837009626fb62be986eed6c07b5ca35227ecc1f437"
+
+[update]
+[update.modrinth]
+mod-id = "P5jUo1gr"
+version = "72ExnjER"

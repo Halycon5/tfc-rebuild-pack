@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "createcafe:coffee_beans"
+ },
+ "result_item": {
+  "item": "createcafe:roasted_coffee_beans"
+ },
+ "temperature": 200
+}

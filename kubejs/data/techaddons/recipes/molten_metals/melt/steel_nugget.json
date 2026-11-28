@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "superheated",
+ "ingredients": [
+  {
+   "tag": "forge:nuggets/steel"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/steel",
+   "amount": 10
+  }
+ ]
+}

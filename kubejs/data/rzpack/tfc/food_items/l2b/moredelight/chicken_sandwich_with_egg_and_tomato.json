@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "moredelight:chicken_sandwich_with_egg_and_tomato"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 3.43,
+ "water": 2.5,
+ "grain": 0.99,
+ "vegetables": 1.34,
+ "protein": 2.31,
+ "dairy": 0.37,
+ "__from": "moredelight:chicken_sandwich_with_egg_and_tomato"
+}

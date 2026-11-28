@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "conditions": [
+  {
+   "type": "apotheosis:module",
+   "module": "enchantment"
+  }
+ ],
+ "group": "lemons",
+ "pattern": [
+  " E ",
+  " B ",
+  "CCC"
+ ],
+ "key": {
+  "E": {
+   "item": "minecraft:soul_lantern"
+  },
+  "B": {
+   "item": "apotheosis:deepshelf"
+  },
+  "C": {
+   "item": "thaumcraft:shard_entropy"
+  }
+ },
+ "result": {
+  "item": "apotheosis:soul_touched_deepshelf",
+  "count": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "A",
+  "A"
+ ],
+ "key": {
+  "A": {
+   "item": "tfc:wood/stripped_log/spruce"
+  }
+ },
+ "result": {
+  "item": "createcasing:spruce_shaft",
+  "count": 8
+ }
+}

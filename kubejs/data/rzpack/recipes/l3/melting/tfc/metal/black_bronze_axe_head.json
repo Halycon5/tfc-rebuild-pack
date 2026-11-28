@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/axe_head/black_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 100
+ },
+ "temperature": 1070,
+ "time": 53
+}

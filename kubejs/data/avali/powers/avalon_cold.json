@@ -1,0 +1,50 @@
+{
+  "type": "origins:multiple",
+  "name": "Ammonia Blood",
+  "description": "Built for Avalon's cold: above 18°C (TFC climate) you lose water faster, above 26°C you wilt.",
+  "pant": {
+    "type": "origins:action_over_time",
+    "interval": 200,
+    "condition": {
+      "type": "origins:scoreboard",
+      "objective": "rz_temp",
+      "comparison": ">",
+      "compare_to": 18
+    },
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "rzorigin thirst -1"
+    }
+  },
+  "heatstroke": {
+    "type": "origins:action_over_time",
+    "interval": 40,
+    "condition": {
+      "type": "origins:scoreboard",
+      "objective": "rz_temp",
+      "comparison": ">",
+      "compare_to": 26
+    },
+    "entity_action": {
+      "type": "origins:apply_effect",
+      "effects": [
+        {
+          "effect": "minecraft:slowness",
+          "amplifier": 0,
+          "duration": 60,
+          "show_particles": false,
+          "show_icon": true,
+          "is_ambient": true
+        },
+        {
+          "effect": "minecraft:weakness",
+          "amplifier": 0,
+          "duration": 60,
+          "show_particles": false,
+          "show_icon": true,
+          "is_ambient": true
+        }
+      ]
+    }
+  }
+}

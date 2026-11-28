@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:apricotsmoothieitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "decay_modifier": 3.5,
+ "water": 10.0,
+ "fruit": 1.0,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/apricotsmoothieitem"
+}

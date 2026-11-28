@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "RMR",
+  " R "
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:name_tag"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "prettypipes:blank_module"
+  }
+ },
+ "result": {
+  "item": "prettypipes:tag_filter_modifier"
+ }
+}

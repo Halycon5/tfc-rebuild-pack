@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:glow_berry_cookie_dough"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 1.2,
+ "water": 2.5,
+ "grain": 0.8,
+ "fruit": 0.4,
+ "protein": 0.7,
+ "dairy": 0.8,
+ "__from": "extradelight:create_mixing/glow_berry_cookie_dough"
+}

@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:pavlova_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.6,
+ "decay_modifier": 1.5
+}

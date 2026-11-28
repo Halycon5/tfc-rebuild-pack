@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:pumpkinmuffinitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "grain": 0.64,
+ "vegetables": 0.6,
+ "protein": 0.28,
+ "dairy": 0.24,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/pumpkinmuffinitem"
+}

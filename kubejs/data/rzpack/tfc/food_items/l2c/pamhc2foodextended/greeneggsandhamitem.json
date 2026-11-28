@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:greeneggsandhamitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.2,
+ "water": 0.33,
+ "fruit": 0.47,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/greeneggsandhamitem"
+}

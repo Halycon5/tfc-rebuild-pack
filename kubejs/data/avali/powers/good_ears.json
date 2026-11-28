@@ -1,0 +1,148 @@
+{
+    "type": "origins:multiple",
+    "name": "Sharp ears",
+    "description": "If you stop to and focus, you hear nearby entities",
+    "resource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 20,
+        "hud_render": {
+            "should_render": true,
+            "sprite_location": "avali:textures/gui/resource_bar_points_02.png",
+            "bar_index": 15,
+            "inverted": false,
+            "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_resource",
+                "comparison": "!=",
+                "compare_to": 0
+            }
+        },
+        "max_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_resource",
+            "change": 0,
+            "operation": "set"
+        }
+    },
+    "toggleresource": {
+        "type": "origins:resource",
+        "min": 0,
+        "max": 1,
+        "starting_value": 0,
+        "hud_render": {
+            "should_render": false
+        }
+    },
+    "toggle_p": {
+        "type": "origins:active_self",
+        "entity_action": {
+            "type": "origins:if_else",
+            "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_toggleresource",
+                "comparison": "==",
+                "compare_to": 0
+            },
+            "if_action": {
+                "type": "origins:modify_resource",
+                "resource": "*:*_toggleresource",
+                "modifier": {
+                    "operation": "set_base",
+                    "value": 1
+                }
+            },
+            "else_action": {
+                "type": "origins:modify_resource",
+                "resource": "*:*_toggleresource",
+                "modifier": {
+                    "operation": "set_base",
+                    "value": 0
+                }
+            }
+        },
+        "key": {
+            "key": "key.origins.secondary_active"
+        }
+    },
+    "resetresource": {
+        "type": "origins:action_over_time",
+        "interval": 10,
+        "entity_action": {
+            "type": "origins:modify_resource",
+            "resource": "*:*_resource",
+            "modifier": {
+                "operation": "set_base",
+                "value": 0
+            }
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "*:*_toggleresource",
+            "comparison": "==",
+            "compare_to": 0
+        }
+    },
+    "focus_hud": {
+        "type": "origins:action_over_time",
+        "interval": 1,
+        "entity_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_resource",
+            "change": 1
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "*:*_toggleresource",
+            "comparison": "==",
+            "compare_to": 1
+        }
+    },
+    "focus": {
+        "type": "origins:action_over_time",
+        "interval": 10,
+        "entity_action": {
+            "type": "origins:apply_effect",
+            "effect": {
+                "effect": "minecraft:slowness",
+                "amplifier": 3,
+                "duration": 20,
+                "is_ambient": true,
+                "show_particles": false,
+                "show_icon": false
+            }
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "*:*_toggleresource",
+            "comparison": "==",
+            "compare_to": 1
+        }
+    },
+    "glowww": {
+        "type": "origins:entity_glow",
+        "entity_condition": {
+            "type": "origins:and",
+            "conditions": [
+                {
+                    "type": "origins:living"
+                }
+            ]
+        },
+        "bientity_condition": {
+            "type": "origins:distance",
+            "comparison": "<=",
+            "compare_to": 30
+        },
+        "condition": {
+            "type": "origins:resource",
+            "resource": "*:*_toggleresource",
+            "comparison": "==",
+            "compare_to": 1
+        },
+        "use_teams": false,
+        "red": 1,
+        "green": 1,
+        "blue": 1
+    }
+}

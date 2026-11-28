@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:porklomeinitem"
+ },
+ "hunger": 5,
+ "saturation": 3.8,
+ "decay_modifier": 2.0,
+ "vegetables": 3.5,
+ "protein": 0.83,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/porklomeinitem"
+}

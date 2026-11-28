@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "delightful:mini_melon"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "tfc:food/melon_slice"
+  }
+}

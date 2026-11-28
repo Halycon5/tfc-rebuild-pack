@@ -1,0 +1,13 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 10368,
+ "input": {
+  "amount": 100,
+  "tag": "forge:osmium"
+ },
+ "mold": "immersivegeology:mold_block_graphite",
+ "result": {
+  "item": "tfc_metallum_modern:metal/block/osmium"
+ },
+ "time": 27
+}

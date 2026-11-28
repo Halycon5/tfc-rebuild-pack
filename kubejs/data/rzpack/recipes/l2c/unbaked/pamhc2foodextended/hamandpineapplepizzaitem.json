@@ -1,0 +1,50 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:dough"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rawpork"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/pineapple"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:cheese"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "rzpack:unbaked/dish",
+   "count": 1,
+   "nbt": {
+    "RzBake": "pamhc2foodextended:hamandpineapplepizzaitem",
+    "display": {
+     "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.pamhc2foodextended.hamandpineapplepizzaitem\"}], \"italic\": false}"
+    }
+   }
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

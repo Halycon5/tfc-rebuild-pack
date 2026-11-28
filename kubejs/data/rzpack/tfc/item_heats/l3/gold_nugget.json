@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "minecraft:gold_nugget"
+ },
+ "heat_capacity": 0.1667,
+ "forging_temperature": 636,
+ "welding_temperature": 848
+}

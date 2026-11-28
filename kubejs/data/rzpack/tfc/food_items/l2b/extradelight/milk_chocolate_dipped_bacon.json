@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:milk_chocolate_dipped_bacon"
+ },
+ "hunger": 2,
+ "saturation": 0.3,
+ "decay_modifier": 0.3,
+ "protein": 0.75,
+ "dairy": 0.75
+}

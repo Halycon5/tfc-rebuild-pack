@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:sauerkraut_and_sausage"
+ },
+ "hunger": 5,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "water": 0.75,
+ "fruit": 0.31,
+ "vegetables": 0.98,
+ "protein": 0.6,
+ "__from": "extradelight:cooking/sauerkraut_and_sausage"
+}

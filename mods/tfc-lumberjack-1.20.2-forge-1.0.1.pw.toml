@@ -1,0 +1,13 @@
+name = "tfc-lumberjack-1.20.2-forge-1.0.1"
+filename = "tfc-lumberjack-1.20.2-forge-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MonWgf7D/versions/lPRTZbfS/tfc-lumberjack-1.20.2-forge-1.0.1.jar"
+hash-format = "sha512"
+hash = "1bfbe9888bbeb907abaf57ce6f8c0edea68116acd45ca9ce4034e18a7a4d3c86b159610c74e8e98fe469a49ec538296127dab5c9fa539deca1656d3394aeda49"
+
+[update]
+[update.modrinth]
+mod-id = "MonWgf7D"
+version = "lPRTZbfS"

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:bakedsunchokeitem"
+ },
+ "hunger": 4,
+ "saturation": 1.5,
+ "decay_modifier": 1.5,
+ "water": 1.0,
+ "vegetables": 1.0,
+ "__from": "rzpack:l2c/heating/pamhc2crops/bakedsunchokeitem_campfire"
+}

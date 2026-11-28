@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:ketchup_jar_item"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 3.47,
+ "water": 5.0,
+ "vegetables": 2.4,
+ "__from": "extradelight:cooking/ketchup_jar"
+}

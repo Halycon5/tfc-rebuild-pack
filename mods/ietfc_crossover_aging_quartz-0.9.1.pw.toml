@@ -1,0 +1,13 @@
+name = "ietfc_crossover_aging_quartz-0.9.1"
+filename = "ietfc_crossover_aging_quartz-0.9.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iojrppuX/versions/G431YGno/ietfc_crossover_aging_quartz-0.9.1.jar"
+hash-format = "sha512"
+hash = "f7e994dc1cf10942cd838ba15384a0195317f14d98b3eae5bc78208b12471a47673ff2c1fab2ae237bf2c65f8a0ccbf774601264c5b38f5eb2d6ead6e12264db"
+
+[update]
+[update.modrinth]
+mod-id = "iojrppuX"
+version = "G431YGno"

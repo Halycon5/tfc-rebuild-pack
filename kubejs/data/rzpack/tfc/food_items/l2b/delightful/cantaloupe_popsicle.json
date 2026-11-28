@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:cantaloupe_popsicle"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.0,
+ "fruit": 3.0,
+ "__from": "delightful:food/cantaloupe_popsicle"
+}

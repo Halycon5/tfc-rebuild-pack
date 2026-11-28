@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:fried_dough"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.92,
+ "grain": 0.74,
+ "vegetables": 1.44,
+ "__from": "rusticdelight:fried_dough"
+}

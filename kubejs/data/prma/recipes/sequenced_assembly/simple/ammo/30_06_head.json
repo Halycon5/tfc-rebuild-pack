@@ -1,0 +1,49 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "item": "prma:long_brass_medium_gunpowder_cartridge"
+ },
+ "loops": 1,
+ "results": [
+  {
+   "item": "tacz:ammo",
+   "nbt": {
+    "AmmoId": "tacz:30_06"
+   }
+  }
+ ],
+ "sequence": [
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "prma:30_06_transition"
+    },
+    {
+     "item": "prma:30_06_head"
+    }
+   ],
+   "results": [
+    {
+     "item": "prma:30_06_transition"
+    }
+   ]
+  },
+  {
+   "type": "create:pressing",
+   "ingredients": [
+    {
+     "item": "prma:30_06_transition"
+    }
+   ],
+   "results": [
+    {
+     "item": "prma:30_06_transition"
+    }
+   ]
+  }
+ ],
+ "transitionalItem": {
+  "item": "prma:30_06_transition"
+ }
+}

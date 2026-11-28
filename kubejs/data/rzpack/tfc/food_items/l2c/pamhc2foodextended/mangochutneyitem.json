@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:mangochutneyitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.57,
+ "water": 3.0,
+ "grain": 0.2,
+ "fruit": 0.8,
+ "vegetables": 0.4,
+ "protein": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/mangochutneyitem"
+}

@@ -1,0 +1,37 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/butter"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/eggs"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:nut_butter_cookie_dough",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:nut_butter_fluid",
+    "amount": 250
+  }
+}

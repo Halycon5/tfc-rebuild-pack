@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "tag": "forge:ingots/gold"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_gold",
+  "count": 4,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/gold"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 40
+}

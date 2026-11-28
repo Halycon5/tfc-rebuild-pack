@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:mangrove_chest_boat"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:mangrove_boat"
+    },
+    {
+      "item": "minecraft:chest"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:hoes"
+  }
+}

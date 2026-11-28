@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "rzpack:crop/chili",
+    "rzpack:crop/cucumber",
+    "rzpack:crop/ginger",
+    "rzpack:crop/mallow_root",
+    "rzpack:crop/mint",
+    "rzpack:crop/peanut",
+    "rzpack:crop/lettuce",
+    "rzpack:crop/hops",
+    "rzpack:crop/cotton",
+    "rzpack:crop/dark_bell_pepper",
+    "rzpack:crop/pale_bell_pepper",
+    "rzpack:crop/cantaloupe",
+    "rzpack:crop/cave_carrot",
+    "rzpack:crop/coffee",
+    "rzpack:crop/tea",
+    "rzpack:crop/rooibos",
+    "rzpack:crop/yerba_mate",
+    "rzpack:crop/salmonberry"
+  ]
+}

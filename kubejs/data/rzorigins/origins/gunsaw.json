@@ -1,0 +1,20 @@
+{
+  "name": "Gunsaw (Expie)",
+  "description": "A disposable clone made to be thrown at things too dangerous for people: small, black-furred, orange-eyed, sent to retrieve what others won't. Hardy against poison, keen-nosed, made for the dark, and ruled by feelings that run too hot. (After Casualties: Unknown by Orsoniks; Milk's RZ Gunsaw.)",
+  "icon": {
+    "item": "tfc:metal/saw/copper"
+  },
+  "impact": 2,
+  "order": 20,
+  "powers": [
+    "rzorigins:gunsaw/small",
+    "rzorigins:gunsaw/body",
+    "rzorigins:gunsaw/darkvision",
+    "rzorigins:gunsaw/keen_smell",
+    "rzorigins:gunsaw/hazard_bred",
+    "rzorigins:gunsaw/claws",
+    "rzorigins:gunsaw/amplified_affect",
+    "rzorigins:gunsaw/ill_fitting",
+    "rzorigins:gunsaw/digitigrade"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cornishpastyitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 0.5,
+ "vegetables": 1.55,
+ "protein": 1.13,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/cornishpastyitem"
+}

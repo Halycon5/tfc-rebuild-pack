@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hamandcheesesandwichitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.0,
+ "grain": 0.97,
+ "protein": 1.36,
+ "dairy": 1.38,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/hamandcheesesandwichitem"
+}

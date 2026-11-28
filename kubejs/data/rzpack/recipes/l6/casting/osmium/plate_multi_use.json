@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/plate"
+ },
+ "fluid": {
+  "fluid": "tfc_metallum_modern:metal/osmium",
+  "amount": 200
+ },
+ "result": "tfc_metallum_modern:metal/sheet/osmium",
+ "cooling_time": 94
+}

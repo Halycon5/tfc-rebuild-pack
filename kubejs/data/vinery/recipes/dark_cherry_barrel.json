@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "P": {
+   "item": "tfc:wood/planks/rosewood"
+  },
+  "S": {
+   "item": "tfc:wood/planks/rosewood_slab"
+  }
+ },
+ "pattern": [
+  "PSP",
+  "S S",
+  "PSP"
+ ],
+ "result": {
+  "item": "vinery:dark_cherry_barrel"
+ }
+}

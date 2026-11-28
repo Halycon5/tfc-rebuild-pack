@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "attic",
+ "pattern": [
+  " W",
+  "WG"
+ ],
+ "key": {
+  "W": {
+   "item": "tfc:wood/planks/acacia"
+  },
+  "G": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "mcw_tfc_aio:roofs/acacia_roofs/acacia_planks_attic_roof",
+  "count": 2
+ }
+}

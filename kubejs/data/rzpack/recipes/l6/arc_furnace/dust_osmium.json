@@ -1,0 +1,14 @@
+{
+ "type": "immersiveengineering:arc_furnace",
+ "input": {
+  "item": "mekanism:dust_osmium"
+ },
+ "results": [
+  {
+   "item": "tfc_metallum_modern:metal/ingot/osmium"
+  }
+ ],
+ "additives": [],
+ "time": 100,
+ "energy": 51200
+}

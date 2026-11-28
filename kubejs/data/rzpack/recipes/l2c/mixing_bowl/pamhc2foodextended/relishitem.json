@@ -1,0 +1,15 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/cucumber"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:relishitem",
+  "count": 1
+ }
+}

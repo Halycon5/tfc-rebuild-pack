@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:honey_cookie_dough"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 1.2,
+ "grain": 0.8,
+ "protein": 0.7,
+ "dairy": 0.8,
+ "__from": "extradelight:create_mixing/honey_cookie_dough"
+}

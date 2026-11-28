@@ -1,0 +1,35 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "tag": "forge:gunpowder"
+   },
+   "count": 6
+  },
+  {
+   "item": {
+    "item": "prma:high_power_ammunition_gunpowder"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 3
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "explosives",
+  "id": "tacz:rpg_rocket",
+  "count": 3
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "B  ",
+  "#  "
+ ],
+ "key": {
+  "#": {
+   "tag": "minecraft:planks"
+  },
+  "B": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "furniture:display",
+  "count": 1
+ }
+}

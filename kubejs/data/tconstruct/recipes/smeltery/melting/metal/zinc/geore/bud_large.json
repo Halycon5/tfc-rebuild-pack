@@ -1,0 +1,20 @@
+{
+ "type": "tconstruct:ore_melting",
+ "byproducts": [
+  {
+   "fluid": "tfc:metal/tin",
+   "amount": 300,
+   "rate": "metal"
+  }
+ ],
+ "ingredient": {
+  "tag": "forge:geore_large_buds/zinc"
+ },
+ "rate": "metal",
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 300
+ },
+ "temperature": 420,
+ "time": 58
+}

@@ -1,0 +1,8 @@
+{
+  "ingredient": {
+    "tag": "rzpack:unbaked"
+  },
+  "hunger": 0,
+  "saturation": 0,
+  "decay_modifier": 2
+}

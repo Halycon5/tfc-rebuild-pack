@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "miners_delight:bowl_of_stuffed_squid"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

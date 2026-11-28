@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:food/wheat_bread"
+  }
+ ],
+ "processingTime": 30,
+ "results": [
+  {
+   "count": 4,
+   "item": "moredelight:bread_slice"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " C ",
+  "SMS",
+  " R "
+ ],
+ "key": {
+  "C": {
+   "item": "immersiveengineering:component_steel"
+  },
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "prettypipes:medium_retrieval_module"
+  }
+ },
+ "result": {
+  "item": "prettypipes:high_retrieval_module"
+ }
+}

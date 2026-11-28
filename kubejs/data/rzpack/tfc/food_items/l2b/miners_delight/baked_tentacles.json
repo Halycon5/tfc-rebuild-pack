@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "miners_delight:baked_tentacles"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "decay_modifier": 2.4,
+ "protein": 0.5,
+ "__from": "miners_delight:baked_tentacles_campfire"
+}

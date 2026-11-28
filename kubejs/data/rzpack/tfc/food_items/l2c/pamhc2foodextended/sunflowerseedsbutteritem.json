@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sunflowerseedsbutteritem"
+ },
+ "hunger": 2,
+ "saturation": 0.05,
+ "decay_modifier": 1.5,
+ "__from": "rzpack:l2c/quern/pamhc2foodextended/sunflowerseedsbutteritem"
+}

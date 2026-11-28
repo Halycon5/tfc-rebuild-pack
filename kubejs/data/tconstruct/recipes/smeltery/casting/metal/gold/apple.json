@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "tfc:food/red_apple"
+ },
+ "cast_consumed": true,
+ "cooling_time": 171,
+ "fluid": {
+  "fluid": "tfc:metal/gold",
+  "amount": 800
+ },
+ "result": "minecraft:golden_apple"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "firmalife:metal/double_sheet/stainless_steel"
+ },
+ "result": {
+  "fluid": "firmalife:metal/stainless_steel",
+  "amount": 400
+ },
+ "temperature": 1540,
+ "time": 128
+}

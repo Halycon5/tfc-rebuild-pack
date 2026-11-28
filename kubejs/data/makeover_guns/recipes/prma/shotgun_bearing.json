@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/lead"
+  }
+ ],
+ "processingTime": 80,
+ "results": [
+  {
+   "item": "prma:shotgun_bearing",
+   "count": 16
+  }
+ ]
+}

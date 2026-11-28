@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/sterling_silver_stairs"
+ },
+ "result": {
+  "fluid": "tfc:metal/sterling_silver",
+  "amount": 75
+ },
+ "temperature": 950,
+ "time": 43
+}

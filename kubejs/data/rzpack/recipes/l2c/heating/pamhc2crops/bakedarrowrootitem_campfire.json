@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:crops/arrowroot"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2crops:bakedarrowrootitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

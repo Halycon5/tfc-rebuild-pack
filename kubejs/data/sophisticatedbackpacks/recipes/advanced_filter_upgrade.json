@@ -1,0 +1,27 @@
+{
+ "type": "sophisticatedcore:upgrade_next_tier",
+ "conditions": [
+  {
+   "type": "sophisticatedcore:item_enabled",
+   "itemRegistryName": "sophisticatedbackpacks:advanced_filter_upgrade"
+  }
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "X": {
+   "item": "sophisticatedbackpacks:filter_upgrade"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  }
+ },
+ "pattern": [
+  "SXS",
+  "RRR"
+ ],
+ "result": {
+  "item": "sophisticatedbackpacks:advanced_filter_upgrade"
+ }
+}

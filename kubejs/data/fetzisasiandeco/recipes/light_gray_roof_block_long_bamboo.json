@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##_",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:light_gray_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/ipe"
+  },
+  "_": {
+   "item": "fetzisasiandeco:light_gray_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:light_gray_roof_block_long_bamboo",
+  "count": 6
+ }
+}

@@ -1,0 +1,14 @@
+{
+	"type": "simple_2d",
+	"state": "'bigglobe:cloud'",
+	"after_children": {
+		"file": "bigglobe:world_preset/overworld_skyland_surface_placement"
+	},
+	"valid": {
+		"where": [
+			"false"
+		],
+		"min_y": "floorInt(`bigglobe:overworld/skyland`.bounds.min_y)",
+		"max_y": "higherInt(`bigglobe:overworld/skyland`.bounds.max_y)"
+	}
+}

@@ -1,0 +1,43 @@
+{
+ "family": "spruce",
+ "tapering": 0.25,
+ "signal_energy": 18.0,
+ "up_probability": 4,
+ "lowest_branch_height": 3,
+ "growth_rate": 0.9,
+ "growth_logic_kit": {
+  "name": "conifer",
+  "properties": {
+   "energy_divisor": 4
+  }
+ },
+ "seasonal_fruiting_offset": 1,
+ "inherit_fruiting_offset_to_fruits": true,
+ "leaves_properties": "spruce",
+ "generate_seed": true,
+ "generate_sapling": true,
+ "environment_factors": {
+  "hot": 0.5,
+  "dry": 0.25,
+  "wet": 0.75
+ },
+ "perfect_biomes": {
+  "tags": [
+   "#forge:is_conifer",
+   "#is_overworld"
+  ]
+ },
+ "primitive_saplings": [],
+ "fruits": [
+  "dtphc2:pinenut"
+ ],
+ "features": [
+  {
+   "name": "fruit",
+   "properties": {
+    "fruit": "dtphc2:pinenut"
+   }
+  },
+  "podzol"
+ ]
+}

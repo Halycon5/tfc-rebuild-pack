@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/walnut"
+ },
+ "result": {
+  "item": "pamhc2foodextended:walnutbutteritem",
+  "count": 1
+ }
+}

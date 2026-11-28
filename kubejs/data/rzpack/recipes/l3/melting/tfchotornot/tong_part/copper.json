@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfchotornot:tong_part/copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 100
+ },
+ "temperature": 1080,
+ "time": 53
+}

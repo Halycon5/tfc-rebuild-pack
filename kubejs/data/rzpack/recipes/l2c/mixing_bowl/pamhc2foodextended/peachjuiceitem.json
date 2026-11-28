@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/peach"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/peach"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:peachjuiceitem",
+  "count": 1
+ }
+}

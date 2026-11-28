@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "tfc:food/melon_slice"
+ },
+ "cast_consumed": true,
+ "cooling_time": 54,
+ "fluid": {
+  "fluid": "tfc:metal/gold",
+  "amount": 80
+ },
+ "result": "minecraft:glistering_melon_slice"
+}

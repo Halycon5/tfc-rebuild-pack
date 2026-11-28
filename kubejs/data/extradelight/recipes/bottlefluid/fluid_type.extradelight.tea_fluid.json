@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "item": "herbalbrews:green_tea"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:tea_fluid"
+  }
+}

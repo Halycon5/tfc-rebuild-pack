@@ -1,0 +1,20 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "c:crops/hazelnut/shelled"
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:roasted_hazelnuts",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

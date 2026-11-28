@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:sliced_ginger"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 0.4,
+ "vegetables": 0.5,
+ "__from": "extradelight:cutting/sliced_ginger_knife"
+}

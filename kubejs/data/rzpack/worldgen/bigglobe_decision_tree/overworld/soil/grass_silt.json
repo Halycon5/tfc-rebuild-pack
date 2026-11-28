@@ -1,0 +1,9 @@
+{
+	"result": {
+		"type": "constant",
+		"value": {
+			"surfaceState": "tfc:grass/silt[snowy=false,north=false,east=false,south=false,west=false]",
+			"subsurfaceState": "tfc:dirt/silt"
+		}
+	}
+}

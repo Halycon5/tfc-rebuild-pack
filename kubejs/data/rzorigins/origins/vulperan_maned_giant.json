@@ -1,0 +1,19 @@
+{
+  "name": "Maned Giant",
+  "description": "Eight to nine feet of lean orange fur and a heavy mane, from the frozen south beyond the Empire, which refuses to count you as a person. Druidic tribes, barter, kinship. (Milk's Vulpera)",
+  "icon": {
+    "item": "minecraft:orange_wool"
+  },
+  "impact": 3,
+  "order": 35,
+  "powers": [
+    "rzorigins:vulperan/digitigrade",
+    "rzorigins:vulperan/fox_senses",
+    "rzorigins:vulperan/blooming",
+    "rzorigins:vulperan/maned_giant/giant",
+    "rzorigins:vulperan/maned_giant/power",
+    "rzorigins:vulperan/maned_giant/frozen_south",
+    "rzorigins:vulperan/maned_giant/heat",
+    "rzorigins:vulperan/maned_giant/appetite"
+  ]
+}

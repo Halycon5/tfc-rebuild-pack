@@ -1,0 +1,33 @@
+{
+ "type": "create:mechanical_crafting",
+ "acceptMirrored": true,
+ "key": {
+  "C": {
+   "item": "create:brass_casing"
+  },
+  "D": {
+   "tag": "forge:gems/flawless"
+  },
+  "P": {
+   "tag": "forge:plates/iron"
+  },
+  "R": {
+   "tag": "forge:storage_blocks/redstone"
+  },
+  "S": {
+   "item": "create:shaft"
+  },
+  "d": {
+   "tag": "forge:gems/flawless"
+  }
+ },
+ "pattern": [
+  "dDPPd",
+  "DCRSS",
+  "dDPPd"
+ ],
+ "result": {
+  "count": 2,
+  "item": "create_new_age:reinforced_motor"
+ }
+}

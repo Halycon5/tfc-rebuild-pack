@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "HPP",
+  "PFP",
+  "PPP"
+ ],
+ "key": {
+  "P": {
+   "item": "engineersdecor:metal_bar"
+  },
+  "F": {
+   "item": "tfc:firepit"
+  },
+  "H": {
+   "item": "minecraft:hopper"
+  }
+ },
+ "result": {
+  "item": "engineersdecor:small_lab_furnace",
+  "count": 1
+ }
+}

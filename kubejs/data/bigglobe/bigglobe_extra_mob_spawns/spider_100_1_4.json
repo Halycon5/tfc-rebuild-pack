@@ -1,0 +1,13 @@
+{
+ "biomes": [
+  "bigglobe:generic_cave",
+  "bigglobe:lush_cave",
+  "bigglobe:sandy_cave",
+  "bigglobe:frozen_cave",
+  "bigglobe:dripping_cave"
+ ],
+ "type": "minecraft:spider",
+ "weight": 100,
+ "minCount": 1,
+ "maxCount": 4
+}

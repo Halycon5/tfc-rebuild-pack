@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:stuffedpepperitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "water": 2.5,
+ "vegetables": 1.8,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/stuffedpepperitem"
+}

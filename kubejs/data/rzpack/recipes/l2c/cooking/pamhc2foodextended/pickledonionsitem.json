@@ -1,0 +1,29 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/onion"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:salt"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:vinegar"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodextended:pickledonionsitem",
+  "count": 1
+ },
+ "cookingtime": 200,
+ "experience": 1.0
+}

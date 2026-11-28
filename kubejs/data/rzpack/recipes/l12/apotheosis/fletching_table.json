@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "FF",
+  "PP",
+  "PP"
+ ],
+ "key": {
+  "F": {
+   "item": "minecraft:flint"
+  },
+  "P": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "result": {
+  "item": "minecraft:fletching_table"
+ }
+}

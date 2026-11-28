@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "delightful:mini_melon"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "tfc:food/melon_slice"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

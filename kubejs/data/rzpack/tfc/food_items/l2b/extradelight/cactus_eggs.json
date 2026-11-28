@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:cactus_eggs"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.27,
+ "vegetables": 0.8,
+ "protein": 0.6,
+ "__from": "extradelight:crafting/cooked_cactus"
+}

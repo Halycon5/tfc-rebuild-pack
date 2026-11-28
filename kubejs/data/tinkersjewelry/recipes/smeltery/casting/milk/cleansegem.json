@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "forge:gems/quartz"
+ },
+ "cast_consumed": true,
+ "cooling_time": 94,
+ "fluid": {
+  "amount": 1000,
+  "fluid": "minecraft:milk"
+ },
+ "result": "tinkersjewelry:milky_quartz"
+}

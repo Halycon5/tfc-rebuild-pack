@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "vinery:jo_special_mixture"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 1.5,
+ "protein": 0.75,
+ "__from": "vinery:wine_fermentation/jo_special_mixture"
+}

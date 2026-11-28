@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:jaffa_cake"
+ },
+ "hunger": 5,
+ "saturation": 1.9,
+ "decay_modifier": 1.2,
+ "grain": 0.13,
+ "fruit": 0.2,
+ "protein": 0.12,
+ "dairy": 0.13,
+ "__from": "rzpack:l2/oven/extradelight/oven/jaffa_jelly"
+}

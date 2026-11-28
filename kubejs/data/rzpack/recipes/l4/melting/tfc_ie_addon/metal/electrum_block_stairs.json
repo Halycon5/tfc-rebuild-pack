@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/electrum_stairs"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/electrum",
+  "amount": 75
+ },
+ "temperature": 900,
+ "time": 42
+}

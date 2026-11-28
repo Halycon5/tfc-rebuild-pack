@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  _",
+  "## ",
+  "OO "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:black_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/ironwood"
+  },
+  "_": {
+   "item": "fetzisasiandeco:black_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:black_roof_top_block_long_warped",
+  "count": 4
+ }
+}

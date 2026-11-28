@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:christmas_pudding"
+ },
+ "hunger": 3,
+ "saturation": 0.6,
+ "decay_modifier": 1.5
+}

@@ -1,0 +1,32 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodcore:groundfishitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:flour"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "rzpack:unbaked/dish",
+   "count": 1,
+   "nbt": {
+    "RzBake": "pamhc2foodcore:fishsticksitem",
+    "display": {
+     "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.pamhc2foodcore.fishsticksitem\"}], \"italic\": false}"
+    }
+   }
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

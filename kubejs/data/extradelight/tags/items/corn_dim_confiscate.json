@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "herbalbrews:green_tea",
+    "tfc:food/maize",
+    "tfc:food/maize_grain"
+  ],
+  "remove": [
+    "extradelight:corn_seeds",
+    "extradelight:tea",
+    "extradelight:unshucked_corn"
+  ]
+}

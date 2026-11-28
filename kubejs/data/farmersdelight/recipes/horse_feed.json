@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "minecraft:hay_block"
+      },
+      {
+        "item": "farmersdelight:rice_bale"
+      }
+    ],
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "survivorsdelight:golden_carrot"
+    }
+  ],
+  "result": {
+    "item": "farmersdelight:horse_feed"
+  }
+}

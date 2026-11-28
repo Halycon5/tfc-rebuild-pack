@@ -1,0 +1,27 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:juices/glowberryjuice"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:ices"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rods/wooden"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodcore:glowberrypopsicleitem",
+  "count": 1
+ }
+}

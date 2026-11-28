@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:dhalitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.16,
+ "water": 3.25,
+ "grain": 0.2,
+ "vegetables": 3.5,
+ "protein": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/dhalitem"
+}

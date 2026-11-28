@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:potatoandleeksoupitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.0,
+ "water": 20.0,
+ "vegetables": 1.95,
+ "protein": 0.3,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/potatoandleeksoupitem"
+}

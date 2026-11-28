@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:calamari_soup"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "water": 20.0,
+ "vegetables": 1.5,
+ "protein": 0.44,
+ "dairy": 0.6,
+ "__from": "rusticdelight:cooking/calamari_soup"
+}

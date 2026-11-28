@@ -1,0 +1,13 @@
+name = "ImmersiveConvergence-1.20.1-1.0.0-b96-release"
+filename = "ImmersiveConvergence-1.20.1-1.0.0-b96-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qb6tndiJ/versions/cYo2xHsc/ImmersiveConvergence-1.20.1-1.0.0-b96-release.jar"
+hash-format = "sha512"
+hash = "70d4996320573c0337d103ede59a917f968b30ac5c38fe69b07b421f4181557c00e0e05678e1f4d0eeacddd34485f232f326a1d2727deb4001d85d9b1deca7b9"
+
+[update]
+[update.modrinth]
+mod-id = "qb6tndiJ"
+version = "cYo2xHsc"

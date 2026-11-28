@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "farm_and_charm:wild_ribwort"
+  },
+  "result": {
+    "item": "minecraft:bone_meal",
+    "count": 1
+  }
+}

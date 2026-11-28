@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "tfc:food/mutton"
+    }
+  ],
+  "result": [
+    {
+      "count": 2,
+      "item": "farmersdelight:mutton_chops"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

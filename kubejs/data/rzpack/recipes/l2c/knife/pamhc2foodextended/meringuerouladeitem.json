@@ -1,0 +1,44 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:meringue"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/strawberry"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:jellies/strawberryjelly"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/mango"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodextended:meringuerouladeitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

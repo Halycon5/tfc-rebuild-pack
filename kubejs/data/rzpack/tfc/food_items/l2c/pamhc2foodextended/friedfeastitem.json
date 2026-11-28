@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:friedfeastitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.27,
+ "water": 1.19,
+ "grain": 0.11,
+ "fruit": 0.48,
+ "vegetables": 2.16,
+ "protein": 1.68,
+ "dairy": 0.58,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/friedfeastitem"
+}

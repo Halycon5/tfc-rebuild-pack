@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/poor_native_silver"
+ },
+ "result": {
+  "fluid": "tfc:metal/silver",
+  "amount": 15
+ },
+ "temperature": 961,
+ "time": 20,
+ "rate": "metal"
+}

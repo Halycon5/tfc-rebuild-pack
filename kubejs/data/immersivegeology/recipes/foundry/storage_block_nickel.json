@@ -1,0 +1,13 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 10368,
+ "input": {
+  "amount": 100,
+  "tag": "forge:nickel"
+ },
+ "mold": "immersivegeology:mold_block_graphite",
+ "result": {
+  "item": "tfc:metal/block/nickel"
+ },
+ "time": 27
+}

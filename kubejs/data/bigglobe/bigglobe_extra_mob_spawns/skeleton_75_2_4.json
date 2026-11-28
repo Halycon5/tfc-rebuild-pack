@@ -1,0 +1,7 @@
+{
+ "biomes": [],
+ "type": "minecraft:skeleton",
+ "weight": 75,
+ "minCount": 2,
+ "maxCount": 4
+}

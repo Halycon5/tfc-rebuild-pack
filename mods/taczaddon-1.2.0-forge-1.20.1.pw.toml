@@ -1,0 +1,13 @@
+name = "taczaddon-1.2.0-forge-1.20.1"
+filename = "taczaddon-1.2.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3Ihyt5WL/versions/ObdwJQ6q/taczaddon-1.2.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "0d16f17b056f9a539e25932744db4c02e793610189bfafe38bbac2b3417f10c8d86090ce04c1e9bbf409a0e7c44e46eaa2397ebb98e1b4f3ef2d110206381b64"
+
+[update]
+[update.modrinth]
+mod-id = "3Ihyt5WL"
+version = "ObdwJQ6q"

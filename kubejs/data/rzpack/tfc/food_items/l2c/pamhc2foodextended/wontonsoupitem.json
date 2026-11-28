@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:wontonsoupitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.17,
+ "water": 20.0,
+ "vegetables": 2.8,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/wontonsoupitem"
+}

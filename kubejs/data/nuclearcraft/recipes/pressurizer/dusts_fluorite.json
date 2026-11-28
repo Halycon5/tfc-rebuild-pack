@@ -1,0 +1,16 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "tag": "forge:dusts/fluorite"
+  }
+ ],
+ "output": [
+  {
+   "item": "mekanism:fluorite_gem"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

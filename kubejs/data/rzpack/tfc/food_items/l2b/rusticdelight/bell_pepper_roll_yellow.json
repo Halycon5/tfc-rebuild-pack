@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:bell_pepper_roll_yellow"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 1.2,
+ "water": 1.25,
+ "grain": 0.4,
+ "vegetables": 0.6,
+ "__from": "rusticdelight:bell_pepper_roll_yellow"
+}

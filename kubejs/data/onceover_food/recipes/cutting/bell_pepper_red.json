@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/red_bell_pepper"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "tfc:knives"
+  },
+  "result": [
+    {
+      "stack": {
+        "item": "rusticdelight:bell_pepper_slice_red",
+        "count": 2
+      },
+      "modifiers": [
+        "tfc:copy_food"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/black_steel"
+   },
+   "count": 4
+  },
+  {
+   "item": {
+    "tag": "forge:rods/black_steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "create:precision_mechanism"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:component_steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "tfc:lumber"
+   },
+   "count": 4
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:ak74m"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

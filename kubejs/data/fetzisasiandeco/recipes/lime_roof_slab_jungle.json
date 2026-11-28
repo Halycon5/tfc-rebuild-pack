@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:lime_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/kapok"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:lime_roof_slab_jungle",
+  "count": 6
+ }
+}

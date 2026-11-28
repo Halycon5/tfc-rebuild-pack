@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:congee"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "water": 20.0,
+ "grain": 0.6,
+ "vegetables": 0.4,
+ "__from": "extradelight:cooking/congee"
+}

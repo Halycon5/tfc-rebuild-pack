@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "attic",
+ "pattern": [
+  "WG",
+  " W"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:gray_terracotta"
+  },
+  "G": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "mcw_tfc_aio:roofs/gray_roofs/gray_attic_roof",
+  "count": 2
+ }
+}

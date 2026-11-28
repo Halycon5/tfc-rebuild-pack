@@ -1,0 +1,24 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "type": "forge:partial_nbt",
+      "item": "rzpack:unbaked/dish",
+      "nbt": {
+        "RzBake": "firmalife:food/sugar_cookie"
+      }
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "firmalife:food/sugar_cookie",
+      "count": 28
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

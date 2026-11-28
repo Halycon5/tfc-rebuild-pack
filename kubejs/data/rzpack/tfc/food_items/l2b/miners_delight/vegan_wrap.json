@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "miners_delight:vegan_wrap"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.0,
+ "grain": 0.97,
+ "vegetables": 1.4,
+ "protein": 0.31,
+ "__from": "miners_delight:vegan_wrap"
+}

@@ -1,0 +1,10 @@
+{
+	"type": "bigglobe:script",
+	"params": {
+		"type": "double",
+		"is_3d": false
+	},
+	"script": [
+		"return(`bigglobe:overworld/raw/ocean_adjusted_heightmap` + (170.0L * `rzpack:overworld/road/route`))"
+	]
+}

@@ -1,0 +1,13 @@
+name = "TFCHotOrNot-1.20.1-1.0.13"
+filename = "TFCHotOrNot-1.20.1-1.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6fOyWxrE/versions/5c1Fc17J/TFCHotOrNot-1.20.1-1.0.13.jar"
+hash-format = "sha512"
+hash = "1f1360cabdd509a6aab65c4d3be822adeb45315553293cc80e5d1c77f444dc9e38fd904252c6ef9f60b80ec550792d4b9197c973ebb9ec459c5ba3dd946e0aeb"
+
+[update]
+[update.modrinth]
+mod-id = "6fOyWxrE"
+version = "5c1Fc17J"

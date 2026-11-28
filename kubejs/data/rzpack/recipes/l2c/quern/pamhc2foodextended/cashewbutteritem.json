@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/cashew"
+ },
+ "result": {
+  "item": "pamhc2foodextended:cashewbutteritem",
+  "count": 1
+ }
+}

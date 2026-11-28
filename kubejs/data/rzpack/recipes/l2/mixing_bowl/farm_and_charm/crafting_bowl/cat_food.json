@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "tfc:cat_food"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "tfc:cat_food"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "farm_and_charm:cat_food",
+    "count": 1
+  }
+}

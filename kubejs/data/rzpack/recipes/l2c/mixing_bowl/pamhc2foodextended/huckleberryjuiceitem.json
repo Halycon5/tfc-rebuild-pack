@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/huckleberry"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/huckleberry"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:huckleberryjuiceitem",
+  "count": 1
+ }
+}

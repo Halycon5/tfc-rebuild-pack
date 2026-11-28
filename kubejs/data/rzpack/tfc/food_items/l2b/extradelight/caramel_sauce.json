@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:caramel_sauce"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 0.3,
+ "dairy": 1.4,
+ "__from": "extradelight:cooking/caramel_sauce"
+}

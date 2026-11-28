@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "moredelight:diced_potatoes_with_egg_and_tomato"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.95,
+ "water": 2.5,
+ "vegetables": 2.7,
+ "protein": 1.2,
+ "dairy": 0.2,
+ "__from": "moredelight:cooking/diced_potatoes_with_egg_and_tomato"
+}

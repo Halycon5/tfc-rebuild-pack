@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "G",
+  "R",
+  "I"
+ ],
+ "key": {
+  "G": {
+   "item": "tfc:lamp_glass"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "I": {
+   "tag": "forge:sheets/wrought_iron"
+  }
+ },
+ "result": {
+  "item": "projectatmosphere:thermometer_block"
+ }
+}

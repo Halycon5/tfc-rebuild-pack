@@ -1,0 +1,9 @@
+{
+ "type": "wizards_reborn:arcanum_dust_transmutation",
+ "from": {
+  "item": "tfc:ore/normal_native_gold/rhyolite"
+ },
+ "to": {
+  "item": "rzpack:magic/arcane_gold_ore/rhyolite"
+ }
+}

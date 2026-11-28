@@ -1,0 +1,47 @@
+{
+ "type": "minecraft:tree",
+ "config": {
+  "decorators": [],
+  "dirt_provider": {
+   "type": "minecraft:simple_state_provider",
+   "state": {
+    "Name": "tfc:dirt/loam"
+   }
+  },
+  "foliage_placer": {
+   "type": "pamhc2trees:guava_fruit_placer"
+  },
+  "foliage_provider": {
+   "type": "minecraft:simple_state_provider",
+   "state": {
+    "Name": "tfc:wood/leaves/kapok",
+    "Properties": {
+     "persistent": "true"
+    }
+   }
+  },
+  "force_dirt": false,
+  "ignore_vines": false,
+  "minimum_size": {
+   "type": "minecraft:two_layers_feature_size",
+   "limit": 1,
+   "lower_size": 0,
+   "upper_size": 2
+  },
+  "trunk_placer": {
+   "type": "minecraft:straight_trunk_placer",
+   "base_height": 4,
+   "height_rand_a": 1,
+   "height_rand_b": 2
+  },
+  "trunk_provider": {
+   "type": "minecraft:simple_state_provider",
+   "state": {
+    "Name": "tfc:wood/log/kapok",
+    "Properties": {
+     "axis": "y"
+    }
+   }
+  }
+ }
+}

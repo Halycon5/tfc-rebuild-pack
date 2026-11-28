@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:stuffed_bell_pepper_black"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.89,
+ "water": 0.07,
+ "grain": 0.8,
+ "vegetables": 1.02,
+ "protein": 0.51,
+ "__from": "rusticdelight:cooking/stuffed_bell_pepper_black"
+}

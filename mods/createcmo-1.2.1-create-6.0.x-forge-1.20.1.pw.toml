@@ -1,0 +1,13 @@
+name = "createcmo-1.2.1-create-6.0.x-forge-1.20.1"
+filename = "createcmo-1.2.1-create-6.0.x-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pd8eLyMu/versions/4kMqpiVM/createcmo-1.2.1-create-6.0.x-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "2cf2e3e10034cfcd43e4ecaf8fcee10d7aff5fe7b8bf11106b594fcab18e945994d4e3da97682853ade74f427f8189ca640b92854101ecbb1e30d72943afbf4a"
+
+[update]
+[update.modrinth]
+mod-id = "pd8eLyMu"
+version = "4kMqpiVM"

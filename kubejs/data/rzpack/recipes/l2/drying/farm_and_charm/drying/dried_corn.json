@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "tfc:food/maize"
+  },
+  "result": {
+    "item": "brewery:dried_corn",
+    "count": 1
+  }
+}

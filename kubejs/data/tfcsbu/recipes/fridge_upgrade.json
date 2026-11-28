@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "result": {
+  "item": "tfcsbu:fridge_upgrade",
+  "count": 1
+ },
+ "pattern": [
+  "aba",
+  "cdc",
+  "aca"
+ ],
+ "key": {
+  "a": {
+   "item": "minecraft:snow_block"
+  },
+  "b": {
+   "tag": "tfc:large_vessels"
+  },
+  "c": {
+   "tag": "forge:dusts/redstone"
+  },
+  "d": {
+   "item": "sophisticatedbackpacks:upgrade_base"
+  }
+ }
+}

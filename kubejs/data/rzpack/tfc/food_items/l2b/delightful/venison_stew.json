@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "delightful:venison_stew"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "vegetables": 0.75,
+ "protein": 0.75
+}

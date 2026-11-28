@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:strawberrysodaitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.99,
+ "water": 10.0,
+ "fruit": 0.4,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/strawberrysodaitem"
+}

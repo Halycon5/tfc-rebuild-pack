@@ -1,0 +1,27 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "tfc:metal/knife_blade/steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "tfc:lumber"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:rods/steel"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:bayonet_6h3"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

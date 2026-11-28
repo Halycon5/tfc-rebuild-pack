@@ -1,0 +1,44 @@
+{
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "farmersdelight"
+  },
+  {
+   "type": "forge:not",
+   "value": {
+    "type": "forge:tag_empty",
+    "tag": "createlowheated:delight_included"
+   }
+  }
+ ],
+ "type": "create:mixing",
+ "heatRequirement": "lowheated",
+ "results": [
+  {
+   "item": "tfc_gourmet:fried_rice"
+  }
+ ],
+ "ingredients": [
+  {
+   "item": "minecraft:bowl"
+  },
+  {
+   "tag": "forge:crops/rice"
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "item": "tfc:food/carrot"
+  },
+  {
+   "tag": "forge:crops/onion"
+  },
+  {
+   "amount": 100,
+   "fluid": "minecraft:water",
+   "nbt": {}
+  }
+ ]
+}

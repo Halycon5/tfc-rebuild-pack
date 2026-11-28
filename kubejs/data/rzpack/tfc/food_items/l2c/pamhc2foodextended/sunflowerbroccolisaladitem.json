@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sunflowerbroccolisaladitem"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.84,
+ "water": 1.29,
+ "fruit": 0.23,
+ "vegetables": 0.92,
+ "protein": 1.48,
+ "dairy": 0.08,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/sunflowerbroccolisaladitem"
+}

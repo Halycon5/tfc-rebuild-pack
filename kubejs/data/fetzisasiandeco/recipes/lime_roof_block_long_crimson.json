@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##_",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:lime_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/mahogany"
+  },
+  "_": {
+   "item": "fetzisasiandeco:lime_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:lime_roof_block_long_crimson",
+  "count": 6
+ }
+}

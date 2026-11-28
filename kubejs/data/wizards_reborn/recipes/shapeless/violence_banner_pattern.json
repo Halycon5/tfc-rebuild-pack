@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "banner_pattern",
+ "ingredients": [
+  {
+   "item": "minecraft:paper"
+  },
+  {
+   "item": "tfc:wool_cloth"
+  },
+  {
+   "tag": "wizards_reborn:arcanum"
+  },
+  {
+   "tag": "forge:dyes/red"
+  }
+ ],
+ "result": {
+  "item": "wizards_reborn:violence_banner_pattern",
+  "count": 1
+ }
+}

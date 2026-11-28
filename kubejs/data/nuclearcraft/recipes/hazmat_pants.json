@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "L": {
+   "item": "minecraft:leather_leggings"
+  },
+  "W": {
+   "item": "tfc:wool_cloth"
+  },
+  "Y": {
+   "item": "nuclearcraft:light"
+  }
+ },
+ "pattern": [
+  "YYY",
+  "YLY",
+  "YWY"
+ ],
+ "result": {
+  "item": "nuclearcraft:hazmat_pants"
+ },
+ "show_notification": true
+}

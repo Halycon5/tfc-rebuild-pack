@@ -1,0 +1,113 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "item": "tconstruct:seared_channel"
+ },
+ "loops": 1,
+ "results": [
+  {
+   "item": "tinkers_delight:awakened_jinhua_ham"
+  }
+ ],
+ "transitionalItem": {
+  "item": "tinkers_delight:awakened_jinhua_ham"
+ },
+ "sequence": [
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tinkers_delight:jinhua_ham"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tfc:metal/block/gold"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tinkers_delight:mushroom_gold_block"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tinkers_delight:gildedfern"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tinkers_delight:gildedfern"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    },
+    {
+     "item": "tinkers_delight:awakened_ancient_yeast"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:awakened_jinhua_ham"
+    }
+   ]
+  }
+ ]
+}

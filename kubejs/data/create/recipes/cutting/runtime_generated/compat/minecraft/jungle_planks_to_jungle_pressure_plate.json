@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/kapok"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:jungle_pressure_plate"
+  }
+ ],
+ "processingTime": 50
+}

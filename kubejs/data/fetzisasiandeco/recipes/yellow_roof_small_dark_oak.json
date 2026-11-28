@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:yellow_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/blackwood"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:yellow_roof_small_dark_oak",
+  "count": 6
+ }
+}

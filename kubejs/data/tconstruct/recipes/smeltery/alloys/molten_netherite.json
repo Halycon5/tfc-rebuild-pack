@@ -1,0 +1,18 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "amount": 40,
+   "tag": "tconstruct:molten_debris"
+  },
+  {
+   "fluid": "tfc:metal/gold",
+   "amount": 20
+  }
+ ],
+ "result": {
+  "amount": 10,
+  "tag": "forge:molten_netherite"
+ },
+ "temperature": 1250
+}

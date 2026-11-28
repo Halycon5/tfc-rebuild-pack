@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " a ",
+  "aba",
+  " a "
+ ],
+ "key": {
+  "a": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "b": {
+   "tag": "minecraft:logs"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:gear",
+  "count": 2
+ }
+}

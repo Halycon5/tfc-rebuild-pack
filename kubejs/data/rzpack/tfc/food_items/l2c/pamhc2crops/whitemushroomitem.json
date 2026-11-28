@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:whitemushroomitem"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "water": 1.0,
+ "decay_modifier": 3.0,
+ "vegetables": 0.75,
+ "protein": 0.25
+}

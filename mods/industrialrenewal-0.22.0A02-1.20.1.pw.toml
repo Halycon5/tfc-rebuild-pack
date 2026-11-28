@@ -1,0 +1,13 @@
+name = "industrialrenewal-0.22.0A02-1.20.1"
+filename = "industrialrenewal-0.22.0A02-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XRtfotiG/versions/U1zeUadr/industrialrenewal-0.22.0A02-1.20.1.jar"
+hash-format = "sha512"
+hash = "28c1eb003b067767dcc6acf86087e9a0dc47b32ca31a0b8ddde2fc100ea6b9cd4c066908c1f60c863142b6487e0c5d5070f6f858398c1a6e4ddc6d602f4ea58e"
+
+[update]
+[update.modrinth]
+mod-id = "XRtfotiG"
+version = "U1zeUadr"

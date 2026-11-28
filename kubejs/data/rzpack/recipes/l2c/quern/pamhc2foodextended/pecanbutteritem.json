@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/pecan"
+ },
+ "result": {
+  "item": "pamhc2foodextended:pecanbutteritem",
+  "count": 1
+ }
+}

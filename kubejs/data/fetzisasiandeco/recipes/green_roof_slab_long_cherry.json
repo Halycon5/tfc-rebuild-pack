@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " _ ",
+  "###",
+  "OOO"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:green_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/fig"
+  },
+  "_": {
+   "item": "fetzisasiandeco:green_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:green_roof_slab_long_cherry",
+  "count": 6
+ }
+}

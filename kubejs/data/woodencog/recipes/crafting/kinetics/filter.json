@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ASA"
+ ],
+ "key": {
+  "S": {
+   "item": "tfc:wool_cloth"
+  },
+  "A": {
+   "tag": "forge:plates/iron"
+  }
+ },
+ "result": {
+  "item": "create:filter"
+ }
+}

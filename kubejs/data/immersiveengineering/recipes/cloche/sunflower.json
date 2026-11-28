@@ -1,0 +1,19 @@
+{
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "minecraft:sunflower"
+ },
+ "render": {
+  "type": "generic",
+  "block": "minecraft:sunflower"
+ },
+ "results": [
+  {
+   "item": "minecraft:sunflower"
+  }
+ ],
+ "soil": {
+  "tag": "tfc:dirt"
+ },
+ "time": 480
+}

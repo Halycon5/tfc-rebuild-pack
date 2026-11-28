@@ -1,0 +1,32 @@
+{
+ "family": "oak",
+ "tapering": 0.3,
+ "signal_energy": 12.0,
+ "up_probability": 4,
+ "lowest_branch_height": 4,
+ "growth_rate": 0.8,
+ "leaves_properties": "oak",
+ "generate_seed": true,
+ "generate_sapling": true,
+ "environment_factors": {},
+ "seasonal_fruiting_offset": 1,
+ "inherit_fruiting_offset_to_fruits": true,
+ "perfect_biomes": {
+  "tags": [
+   "#is_forest",
+   "#is_overworld"
+  ]
+ },
+ "primitive_saplings": [],
+ "fruits": [
+  "dtphc2:soursop"
+ ],
+ "features": [
+  {
+   "name": "fruit",
+   "properties": {
+    "fruit": "dtphc2:soursop"
+   }
+  }
+ ]
+}

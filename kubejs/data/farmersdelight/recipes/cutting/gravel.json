@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "chance": 0.1,
+      "item": "minecraft:flint"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:shovels"
+  }
+}

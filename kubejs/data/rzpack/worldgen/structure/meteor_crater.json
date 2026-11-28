@@ -1,0 +1,22 @@
+{
+ "type": "bigglobe:script",
+ "biomes": "#rzpack:has_structure/meteor_crater",
+ "spawn_overrides": {},
+ "step": "surface_structures",
+ "layout": {
+  "template": "rzpack:meteor_crater_placement",
+  "inputs": {
+   "RADIUS": "random.nextInt(40, 72)",
+   "DEPTH": "random.nextDouble(0.2L, 0.3L)",
+   "DATA": [
+    "nbtCompound(",
+    "fluid: 'minecraft:air',",
+    "surface: 'tfc:rock/hardened/basalt[axis=y]',",
+    "subsurface: 'tfc:rock/raw/basalt[axis=y]',",
+    "decorators: '#bigglobe:empty'",
+    ")"
+   ]
+  }
+ },
+ "max_radius_in_chunks": 5
+}

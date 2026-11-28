@@ -1,0 +1,20 @@
+{
+  "type": "cluttered:add_item",
+  "chance": 0.09,
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+    }
+  ],
+  "item": [
+    "dttfc:willow_seed",
+    "dttfc:aspen_seed",
+    "dttfc:rosewood_seed",
+    "dttfc:sycamore_seed",
+    "dttfc:maple_seed",
+    "cluttered:blue_roundhead",
+    "cluttered:fly_agaric"
+  ],
+  "maxSize": 3
+}

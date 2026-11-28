@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/normal_cassiterite"
+ },
+ "result": {
+  "fluid": "tfc:metal/tin",
+  "amount": 25
+ },
+ "temperature": 230,
+ "time": 12,
+ "rate": "metal"
+}

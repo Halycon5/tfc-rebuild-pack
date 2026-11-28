@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/lead_stairs"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 75
+ },
+ "temperature": 500,
+ "time": 32
+}

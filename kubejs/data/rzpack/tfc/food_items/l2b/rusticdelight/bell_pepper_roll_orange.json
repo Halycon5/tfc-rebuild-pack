@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:bell_pepper_roll_orange"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 1.2,
+ "water": 1.25,
+ "grain": 0.4,
+ "fruit": 0.3,
+ "vegetables": 0.3,
+ "__from": "rusticdelight:bell_pepper_roll_orange"
+}

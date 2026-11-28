@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/ingot"
+ },
+ "fluid": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 100
+ },
+ "result": "immersiveengineering:ingot_lead",
+ "cooling_time": 54,
+ "cast_consumed": true
+}

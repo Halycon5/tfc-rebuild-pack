@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "tfc:food/red_apple"
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:roasted_apple",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

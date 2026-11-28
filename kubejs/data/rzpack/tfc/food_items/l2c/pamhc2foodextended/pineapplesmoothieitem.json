@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pineapplesmoothieitem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 0.85,
+ "water": 10.0,
+ "fruit": 0.75,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/pineapplesmoothieitem"
+}

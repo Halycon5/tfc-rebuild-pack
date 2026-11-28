@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "miners_delight:improvised_barbecue_stick"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "fruit": 0.6,
+ "vegetables": 1.35,
+ "protein": 0.75,
+ "__from": "miners_delight:improvised_barbecue_stick"
+}

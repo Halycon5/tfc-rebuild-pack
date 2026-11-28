@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "abc"
+ ],
+ "key": {
+  "a": {
+   "item": "tfc:metal/sheet/wrought_iron"
+  },
+  "b": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "c": {
+   "tag": "forge:nuggets/iron"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:iron_pieces",
+  "count": 4
+ }
+}

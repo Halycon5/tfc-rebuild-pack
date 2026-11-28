@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/red_apple"
+  ],
+  "remove": [
+    "minecraft:apple"
+  ]
+}

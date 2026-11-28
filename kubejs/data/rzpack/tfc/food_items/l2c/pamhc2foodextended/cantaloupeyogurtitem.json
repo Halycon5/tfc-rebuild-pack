@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cantaloupeyogurtitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.6,
+ "water": 1.88,
+ "fruit": 0.45,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/cantaloupeyogurtitem"
+}

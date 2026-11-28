@@ -1,0 +1,13 @@
+name = "tfc_items-1.20.1-forge-1.0.9"
+filename = "tfc_items-1.20.1-forge-1.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YQibRpfp/versions/nbaW8xUi/tfc_items-1.20.1-forge-1.0.9.jar"
+hash-format = "sha512"
+hash = "2cbb8384f061a7e067fcf8612435325e75f4dd1eb328004acb98f6ddf01709bd8b5c525e80e34ce349ea875080543cb210e1568fb2f4909cd869833d12885ad8"
+
+[update]
+[update.modrinth]
+mod-id = "YQibRpfp"
+version = "nbaW8xUi"

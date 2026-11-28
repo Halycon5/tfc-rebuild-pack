@@ -1,0 +1,19 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": [
+  {
+   "item": "tfc:ore/normal_cassiterite"
+  },
+  {
+   "item": "tfc:ore/rich_cassiterite"
+  }
+ ],
+ "aspects": {
+  "metallum": 1,
+  "ordo": 1
+ },
+ "result": {
+  "item": "thaumcraft:cluster_tin"
+ },
+ "research": "PURETIN"
+}

@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:orangegingerbeefitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.3,
+ "water": 6.0,
+ "fruit": 0.4,
+ "vegetables": 2.8,
+ "protein": 1.1,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/orangegingerbeefitem"
+}

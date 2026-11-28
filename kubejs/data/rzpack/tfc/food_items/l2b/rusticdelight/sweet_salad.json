@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:sweet_salad"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 3.39,
+ "water": 5.26,
+ "fruit": 1.21,
+ "vegetables": 1.17,
+ "__from": "rusticdelight:sweet_salad"
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "aba",
+  "bcb",
+  "aba"
+ ],
+ "key": {
+  "a": {
+   "item": "minecraft:string"
+  },
+  "b": {
+   "tag": "forge:nuggets/iron"
+  },
+  "c": {
+   "tag": "minecraft:small_flowers"
+  }
+ },
+ "result": {
+  "item": "textiles_and_trinkets:weaving_essence",
+  "count": 4
+ }
+}

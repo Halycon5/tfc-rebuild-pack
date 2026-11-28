@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/connected_glass_pane/post",
+ "textures": {
+  "edge": "tfc:block/wood/planks/birch",
+  "pane": "create:block/palettes/birch_window"
+ }
+}

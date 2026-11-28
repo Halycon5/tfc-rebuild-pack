@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "vinery:jellie_wine"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 3.03,
+ "water": 10.0,
+ "fruit": 1.4,
+ "protein": 0.6,
+ "__from": "vinery:wine_fermentation/jellie_wine"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/brick_mold/black_steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_steel",
+  "amount": 50
+ },
+ "temperature": 1485,
+ "time": 44
+}

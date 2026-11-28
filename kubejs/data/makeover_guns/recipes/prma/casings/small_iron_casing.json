@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/iron"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:small_iron_casing",
+   "count": 24
+  }
+ ]
+}

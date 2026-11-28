@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "item": "afc:wood/planks/mahogany_fence"
+  },
+  "o": {
+   "item": "minecraft:pink_carpet"
+  },
+  "p": {
+   "item": "afc:wood/planks/ironwood_slab"
+  },
+  "w": {
+   "item": "minecraft:white_carpet"
+  }
+ },
+ "pattern": [
+  "wow",
+  "ppp",
+  "c c"
+ ],
+ "result": {
+  "item": "cluttered:pastel_table"
+ },
+ "show_notification": false
+}

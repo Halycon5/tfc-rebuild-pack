@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "tfc:dirt"
+  }
+ ],
+ "result": {
+  "item": "projectatmosphere:dust",
+  "count": 8
+ }
+}

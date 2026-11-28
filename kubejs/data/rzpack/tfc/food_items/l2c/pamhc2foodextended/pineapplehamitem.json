@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pineapplehamitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 3.0,
+ "fruit": 1.4,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/pineapplehamitem"
+}

@@ -1,0 +1,31 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/oat_flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/oat_flour"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/oat_flour"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "tfc:food/oat_dough",
+    "count": 6
+  },
+  "fluid_ingredient": {
+    "ingredient": "minecraft:water",
+    "amount": 100
+  }
+}

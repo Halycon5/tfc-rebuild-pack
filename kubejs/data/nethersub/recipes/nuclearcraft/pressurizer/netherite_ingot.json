@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "tag": "forge:ingots/red_steel",
+   "count": 2
+  }
+ ],
+ "output": [
+  {
+   "item": "nuclearcraft:netherite_plate"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

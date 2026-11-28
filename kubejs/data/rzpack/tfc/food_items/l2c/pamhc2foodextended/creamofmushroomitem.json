@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:creamofmushroomitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.33,
+ "water": 0.67,
+ "vegetables": 0.73,
+ "protein": 0.37,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/creamofmushroomitem"
+}

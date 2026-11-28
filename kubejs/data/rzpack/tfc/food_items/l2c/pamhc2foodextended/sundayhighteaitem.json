@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sundayhighteaitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.73,
+ "water": 10.0,
+ "grain": 0.78,
+ "fruit": 0.4,
+ "vegetables": 0.51,
+ "protein": 0.61,
+ "dairy": 1.26,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/sundayhighteaitem"
+}

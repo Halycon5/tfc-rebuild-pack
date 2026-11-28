@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/native_copper/chert"
+  },
+  {
+   "item": "createsifter:andesite_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_native_copper",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/chert",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/chert",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/ruby",
+   "chance": 0.053
+  }
+ ],
+ "processingTime": 300
+}

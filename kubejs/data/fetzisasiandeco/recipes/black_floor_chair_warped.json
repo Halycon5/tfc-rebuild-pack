@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/ironwood_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:black_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:black_floor_chair_warped",
+  "count": 1
+ }
+}

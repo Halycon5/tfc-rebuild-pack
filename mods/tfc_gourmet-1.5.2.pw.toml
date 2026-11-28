@@ -1,0 +1,13 @@
+name = "tfc_gourmet-1.5.2"
+filename = "tfc_gourmet-1.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ERme2o65/versions/QXFJ9UPF/tfc_gourmet-1.5.2.jar"
+hash-format = "sha512"
+hash = "7c310634cd2ddaca2c668254430aeaa8ee83c0179ddf3dfc7c9e595d8b362a80665c2a8b5ee49a7c7ed75ebe6f11c1117cf9e738130ee543fd4ebf4120ac238a"
+
+[update]
+[update.modrinth]
+mod-id = "ERme2o65"
+version = "QXFJ9UPF"

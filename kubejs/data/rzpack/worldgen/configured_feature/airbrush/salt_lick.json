@@ -1,0 +1,14 @@
+{
+ "type": "bigglobe:script",
+ "config": {
+  "script": [
+   ";worldfix airbrush: tfc:groundcover/salt_lick",
+   "BlockState here = getBlockState(originX, originY, originZ)",
+   "BlockState under = getBlockState(originX, originY - 1, originZ)",
+   "if (here.isReplaceable() && !here.hasLava() && !under.isReplaceable() && (under.isIn('#tfc:grass') || under.isIn('#tfc:dirt')):",
+   "\treturn(placeBlockState(originX, originY, originZ, 'tfc:groundcover/salt_lick[fluid=empty]'))",
+   ")",
+   "return(false)"
+  ]
+ }
+}

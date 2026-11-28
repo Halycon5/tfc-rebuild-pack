@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tconstruct:iron_platform"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 110
+ },
+ "temperature": 1535,
+ "time": 67
+}

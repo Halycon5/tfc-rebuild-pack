@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:imagawayakiitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.04,
+ "water": 0.5,
+ "protein": 0.33,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/imagawayakiitem"
+}

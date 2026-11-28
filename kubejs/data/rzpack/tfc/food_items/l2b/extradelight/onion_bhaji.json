@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:onion_bhaji"
+ },
+ "hunger": 5,
+ "saturation": 2.5,
+ "decay_modifier": 2.0,
+ "grain": 0.4,
+ "vegetables": 1.54,
+ "__from": "extradelight:cooking/onion_bhaji"
+}

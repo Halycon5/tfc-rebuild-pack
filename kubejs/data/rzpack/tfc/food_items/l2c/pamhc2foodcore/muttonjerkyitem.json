@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:muttonjerkyitem"
+ },
+ "hunger": 3,
+ "saturation": 0.25,
+ "decay_modifier": 2.25,
+ "protein": 1.12,
+ "__from": "rzpack:l2c/knife/pamhc2foodcore/muttonjerkyitem"
+}

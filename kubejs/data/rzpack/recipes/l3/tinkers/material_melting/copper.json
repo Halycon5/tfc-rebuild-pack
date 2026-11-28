@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material_melting",
+ "input": "tconstruct:copper",
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 100
+ },
+ "temperature": 1080
+}

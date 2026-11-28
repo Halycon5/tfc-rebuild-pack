@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "group": "carrot_pie",
+ "ingredients": [
+  {
+   "item": "tfc:food/carrot"
+  },
+  {
+   "item": "tfc:food/carrot"
+  },
+  {
+   "tag": "forge:eggs"
+  },
+  {
+   "item": "tfc:powder/salt"
+  }
+ ],
+ "result": {
+  "item": "wizards_reborn:carrot_pie",
+  "count": 1
+ }
+}

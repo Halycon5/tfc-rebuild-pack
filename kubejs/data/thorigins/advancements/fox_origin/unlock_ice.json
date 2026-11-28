@@ -1,0 +1,125 @@
+{
+  "parent": "thorigins:fox_origin/evolution_root",
+  "display": {
+    "announce_to_chat": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "description": "§7Unlock the Ice Fox Evolution\n\n§8Endure -10°C, then -20°C, and stand in snow below -5°C (TFC climate)",
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:snow_block"
+    },
+    "show_toast": true,
+    "title": "§bSnowy Pilgrimage"
+  },
+  "criteria": {
+    "frost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{Tags:[\"foxie\"]}",
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "thorigins:fox_origin/evolution_root": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_scores",
+            "entity": "this",
+            "scores": {
+              "rz_temp": {
+                "max": -10
+              }
+            }
+          }
+        ]
+      }
+    },
+    "deep_winter": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{Tags:[\"foxie\"]}",
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "thorigins:fox_origin/evolution_root": true
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_scores",
+            "entity": "this",
+            "scores": {
+              "rz_temp": {
+                "max": -20
+              }
+            }
+          }
+        ]
+      }
+    },
+    "snowfield": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{Tags:[\"foxie\"]}",
+              "type_specific": {
+                "type": "player",
+                "advancements": {
+                  "thorigins:fox_origin/evolution_root": true
+                }
+              },
+              "location": {
+                "block": {
+                  "blocks": [
+                    "minecraft:snow",
+                    "minecraft:snow_block",
+                    "minecraft:powder_snow",
+                    "tfc:snow_pile"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "condition": "minecraft:entity_scores",
+            "entity": "this",
+            "scores": {
+              "rz_temp": {
+                "max": -5
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "frost"
+    ],
+    [
+      "deep_winter"
+    ],
+    [
+      "snowfield"
+    ]
+  ]
+}

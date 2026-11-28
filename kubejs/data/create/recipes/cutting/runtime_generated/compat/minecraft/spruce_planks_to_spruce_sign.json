@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/spruce"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:spruce_sign"
+  }
+ ],
+ "processingTime": 50
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:grandmasmacaronicasseroleitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 2.5,
+ "vegetables": 2.8,
+ "protein": 1.4,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/grandmasmacaronicasseroleitem"
+}

@@ -1,0 +1,13 @@
+name = "fancytoasts-1.5.1-forge-1.20.1"
+filename = "fancytoasts-1.5.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eUziWqPC/versions/iLjAFe1r/fancytoasts-1.5.1-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "64470f60ce0a6fca5d944157ac511d5407819e94d3a7e603bf30a0688b83df837ad2686197bbf7056299a1535081a6860b7f307373a8d825a3b9a573f329828c"
+
+[update]
+[update.modrinth]
+mod-id = "eUziWqPC"
+version = "iLjAFe1r"

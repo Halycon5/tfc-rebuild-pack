@@ -1,0 +1,91 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "item": "create:shaft"
+ },
+ "loops": 3,
+ "results": [
+  {
+   "chance": 120,
+   "item": "tfmg:electric_motor"
+  },
+  {
+   "chance": 4,
+   "item": "tfmg:steel_casing"
+  },
+  {
+   "chance": 4,
+   "item": "tfc:metal/sheet/nickel"
+  }
+ ],
+ "sequence": [
+  {
+   "type": "tfmg:winding",
+   "ingredients": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    },
+    {
+     "item": "tfmg:copper_spool"
+    }
+   ],
+   "processingTime": 75,
+   "results": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    },
+    {
+     "item": "tfmg:magnet"
+    }
+   ],
+   "results": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    },
+    {
+     "item": "tfmg:steel_mechanism"
+    }
+   ],
+   "results": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    },
+    {
+     "item": "tfmg:screwdriver"
+    }
+   ],
+   "results": [
+    {
+     "item": "tfmg:unfinished_electric_motor"
+    }
+   ]
+  }
+ ],
+ "transitionalItem": {
+  "item": "tfmg:unfinished_electric_motor"
+ }
+}

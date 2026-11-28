@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "rzpack:unfired_cake_stand"
+ },
+ "result_item": {
+  "item": "bakery:cake_stand"
+ },
+ "temperature": 1399
+}

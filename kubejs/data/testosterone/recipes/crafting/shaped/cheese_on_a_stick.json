@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "#": {
+   "tag": "forge:tools/fishing_rods"
+  },
+  "X": {
+   "item": "testosterone:cheese_block"
+  }
+ },
+ "pattern": [
+  "# ",
+  " X"
+ ],
+ "result": {
+  "item": "testosterone:cheese_on_a_stick"
+ },
+ "show_notification": true
+}

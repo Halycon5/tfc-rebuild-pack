@@ -1,0 +1,26 @@
+{
+  "type": "tfc:kaolin_disc_vein",
+  "config": {
+    "rarity": 40,
+    "min_y": 24,
+    "max_y": 94,
+    "size": 18,
+    "height": 6,
+    "density": 1.0,
+    "random_name": "kaolin",
+    "biomes": "#tfc:kaolin_clay_spawns_in",
+    "indicator": {
+      "depth": 140,
+      "spread": 5,
+      "rarity": 10,
+      "underground_rarity": 1,
+      "underground_count": 0,
+      "blocks": [
+        {
+          "block": "tfc:plant/blood_lily"
+        }
+      ]
+    },
+    "blocks": []
+  }
+}

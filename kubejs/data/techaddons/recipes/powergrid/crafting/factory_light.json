@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "G": {
+   "item": "tfc:lamp_glass"
+  },
+  "I": {
+   "tag": "forge:plates/iron"
+  }
+ },
+ "pattern": [
+  "I",
+  "C",
+  "G"
+ ],
+ "result": {
+  "item": "powergrid:factory_light"
+ },
+ "show_notification": true
+}

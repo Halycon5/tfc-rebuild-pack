@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:glazed_carrot"
+ },
+ "hunger": 5,
+ "saturation": 2.17,
+ "decay_modifier": 2.0,
+ "vegetables": 0.8,
+ "dairy": 0.27,
+ "__from": "extradelight:cooking/glazed_carrot"
+}

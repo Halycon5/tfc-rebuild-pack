@@ -1,0 +1,11 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "extradelight:seaweed_paste"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:agar_sheets"
+    }
+  }
+}

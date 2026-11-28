@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    },
+    {
+      "item": "firmalife:food/white_chocolate"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:white_chocolate_block"
+  }
+}

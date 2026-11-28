@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:radishitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "water": 3,
+ "decay_modifier": 2.5,
+ "vegetables": 1.0
+}

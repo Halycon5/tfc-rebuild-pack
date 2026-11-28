@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:biscuitsandgravyitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 1.2,
+ "protein": 0.18,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/biscuitsandgravyitem"
+}

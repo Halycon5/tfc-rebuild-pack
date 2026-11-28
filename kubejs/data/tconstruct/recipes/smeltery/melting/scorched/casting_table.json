@@ -1,0 +1,18 @@
+{
+ "type": "tconstruct:melting",
+ "byproducts": [
+  {
+   "fluid": "tfc:metal/gold",
+   "amount": 40
+  }
+ ],
+ "ingredient": {
+  "item": "tconstruct:scorched_table"
+ },
+ "result": {
+  "amount": 1750,
+  "fluid": "tconstruct:scorched_stone"
+ },
+ "temperature": 500,
+ "time": 152
+}

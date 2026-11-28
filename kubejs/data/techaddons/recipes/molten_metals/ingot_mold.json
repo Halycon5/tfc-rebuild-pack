@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X X",
+  "SSS"
+ ],
+ "key": {
+  "X": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "S": {
+   "tag": "forge:sheets/wrought_iron"
+  }
+ },
+ "result": {
+  "item": "molten_metals:ingot_mold"
+ }
+}

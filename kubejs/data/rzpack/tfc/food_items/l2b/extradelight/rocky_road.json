@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:rocky_road"
+ },
+ "hunger": 4,
+ "saturation": 1.9,
+ "decay_modifier": 2.0,
+ "grain": 0.17,
+ "protein": 0.2,
+ "__from": "extradelight:chilling/rocky_road_blood"
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:peaandhamsoupitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.0,
+ "water": 20.0,
+ "vegetables": 3.0,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/peaandhamsoupitem"
+}

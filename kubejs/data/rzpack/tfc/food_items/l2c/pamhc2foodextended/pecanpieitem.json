@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pecanpieitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "fruit": 0.2,
+ "protein": 0.63,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/pecanpieitem"
+}

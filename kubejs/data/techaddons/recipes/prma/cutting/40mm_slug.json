@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:ingots/brass"
+  }
+ ],
+ "processingTime": 160,
+ "results": [
+  {
+   "count": 2,
+   "item": "prma:40mm_slug"
+  }
+ ]
+}

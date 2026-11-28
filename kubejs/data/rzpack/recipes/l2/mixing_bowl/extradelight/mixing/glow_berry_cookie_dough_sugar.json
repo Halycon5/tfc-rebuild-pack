@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cookie_dough/sugar"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:glow_berries"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:glow_berry_cookie_dough",
+    "count": 1
+  }
+}

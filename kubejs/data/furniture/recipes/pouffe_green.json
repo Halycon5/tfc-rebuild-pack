@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "Q  "
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/green"
+  }
+ },
+ "result": {
+  "item": "furniture:pouffe_green",
+  "count": 1
+ }
+}

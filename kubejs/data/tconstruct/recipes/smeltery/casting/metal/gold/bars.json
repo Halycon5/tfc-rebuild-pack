@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:casting_table",
+ "cooling_time": 33,
+ "fluid": {
+  "fluid": "tfc:metal/gold",
+  "amount": 30
+ },
+ "result": "tconstruct:gold_bars"
+}

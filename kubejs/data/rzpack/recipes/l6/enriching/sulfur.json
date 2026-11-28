@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/sulfur"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/sulfur",
+  "count": 4
+ }
+}

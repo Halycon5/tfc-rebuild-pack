@@ -1,0 +1,31 @@
+{
+ "type": "wizards_reborn:arcane_iterator",
+ "enchantment": {
+  "enchantment": "minecraft:infinity"
+ },
+ "wissen": 1200,
+ "experience": 10,
+ "ingredients": [
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "item": "minecraft:arrow"
+  },
+  {
+   "item": "minecraft:arrow"
+  },
+  {
+   "tag": "forge:gems/flawless"
+  },
+  {
+   "tag": "forge:gems/flawless"
+  },
+  {
+   "tag": "forge:gems/flawless"
+  }
+ ]
+}

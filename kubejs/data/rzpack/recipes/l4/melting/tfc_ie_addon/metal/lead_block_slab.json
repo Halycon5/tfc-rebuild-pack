@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/lead_slab"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 50
+ },
+ "temperature": 500,
+ "time": 26
+}

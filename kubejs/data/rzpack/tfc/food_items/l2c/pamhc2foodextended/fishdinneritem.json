@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:fishdinneritem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.96,
+ "water": 2.67,
+ "grain": 0.64,
+ "fruit": 0.83,
+ "protein": 1.67,
+ "dairy": 0.32,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/fishdinneritem"
+}

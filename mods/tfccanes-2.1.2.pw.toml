@@ -1,0 +1,13 @@
+name = "tfccanes-2.1.2"
+filename = "tfccanes-2.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZELi9Nbx/versions/VTGPKRxl/tfccanes-2.1.2.jar"
+hash-format = "sha512"
+hash = "d4d8649b64452389e6ebdce4534f4f4c88d3bec038c38739817af28e525587d51b2916731b3bb5bc794787320ebdaaa2736aef52f87f2a755b12b2592fb82536"
+
+[update]
+[update.modrinth]
+mod-id = "ZELi9Nbx"
+version = "VTGPKRxl"

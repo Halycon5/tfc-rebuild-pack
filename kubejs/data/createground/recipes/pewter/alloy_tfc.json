@@ -1,0 +1,16 @@
+{
+  "type": "tfc:alloy",
+  "result": "tfc_metallum_modern:pewter",
+  "contents": [
+    {
+      "metal": "tfc:tin",
+      "min": 0.85,
+      "max": 0.95
+    },
+    {
+      "metal": "tfc:copper",
+      "min": 0.05,
+      "max": 0.15
+    }
+  ]
+}

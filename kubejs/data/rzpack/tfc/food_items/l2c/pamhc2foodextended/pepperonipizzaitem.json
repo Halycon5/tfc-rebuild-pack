@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pepperonipizzaitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 2.75,
+ "vegetables": 1.52,
+ "protein": 0.9,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/pepperonipizzaitem"
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:cooked_venison_chops"
+ },
+ "hunger": 2,
+ "saturation": 1.0,
+ "decay_modifier": 1.2,
+ "protein": 0.75,
+ "__from": "delightful:campfire/cooked_venison_chops"
+}

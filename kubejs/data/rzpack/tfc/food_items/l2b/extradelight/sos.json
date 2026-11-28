@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:sos"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "grain": 0.8,
+ "protein": 0.6,
+ "dairy": 0.6,
+ "__from": "extradelight:cooking/sos"
+}

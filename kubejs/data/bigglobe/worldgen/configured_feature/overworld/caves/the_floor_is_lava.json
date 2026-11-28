@@ -1,0 +1,41 @@
+{
+	"type": "bigglobe:script",
+	"config": {
+		"script": [
+			"boolean flatBlackstoneAt(int x, int z:",
+				"return(",
+					"getBlockState(x, originY, z).isAir() &&",
+					"getBlockState(x, originY - 1, z) ==. 'tfc:rock/raw/basalt'",
+				")",
+			")",
+
+			"void placeMagma(int x, int z:",
+				"setBlockState(x, originY - 1, z, 'tfc:rock/magma/basalt')",
+			")",
+
+			"if (",
+				"random.nextBoolean() &&",
+				"flatBlackstoneAt(originX - 1, originZ) &&",
+				"flatBlackstoneAt(originX + 1, originZ) &&",
+				"flatBlackstoneAt(originX, originZ - 1) &&",
+				"flatBlackstoneAt(originX, originZ + 1) &&",
+				"getBlockState(originX, originY - 2, originZ).hasFullCubeOutline()",
+			":",
+				"placeMagma(originX - 1, originZ)",
+				"placeMagma(originX + 1, originZ)",
+				"placeMagma(originX, originZ - 1)",
+				"placeMagma(originX, originZ + 1)",
+				"setBlockState(originX, originY - 2, originZ, 'tfc:rock/magma/basalt')",
+				"setBlockState(originX, originY - 1, originZ, 'minecraft:lava[level=0]')",
+				"return(true)",
+			")",
+			"else if (flatBlackstoneAt(originX, originZ):",
+				"placeMagma(originX, originZ)",
+				"return(true)",
+			")",
+			"else (",
+				"return(false)",
+			")"
+		]
+	}
+}

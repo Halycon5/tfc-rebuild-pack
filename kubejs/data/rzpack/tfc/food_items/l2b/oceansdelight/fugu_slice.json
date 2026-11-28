@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:fugu_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.08,
+ "decay_modifier": 1.5,
+ "protein": 0.12,
+ "__from": "oceansdelight:cutting/pufferfish"
+}

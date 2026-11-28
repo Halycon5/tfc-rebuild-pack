@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:potatoskinsitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 1.0,
+ "vegetables": 1.9,
+ "protein": 0.45,
+ "dairy": 1.55,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/potatoskinsitem"
+}

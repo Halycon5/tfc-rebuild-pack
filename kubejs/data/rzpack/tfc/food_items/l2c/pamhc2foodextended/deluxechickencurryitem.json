@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:deluxechickencurryitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.94,
+ "water": 20.0,
+ "grain": 0.16,
+ "fruit": 0.96,
+ "vegetables": 1.28,
+ "protein": 0.9,
+ "dairy": 0.96,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/deluxechickencurryitem"
+}

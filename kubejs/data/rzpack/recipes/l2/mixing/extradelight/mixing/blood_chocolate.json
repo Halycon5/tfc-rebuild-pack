@@ -1,0 +1,48 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cocoa/solids"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "extradelight:cocoa_butter_fluid",
+        "amount": 100
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": {
+          "tag": "forge:blood"
+        },
+        "amount": 50
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:blood_chocolate_syrup_bottle",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

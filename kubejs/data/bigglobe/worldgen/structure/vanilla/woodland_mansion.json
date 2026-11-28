@@ -1,0 +1,5 @@
+{
+ "type": "bigglobe:delegating",
+ "delegate": "minecraft:mansion",
+ "biomes": []
+}

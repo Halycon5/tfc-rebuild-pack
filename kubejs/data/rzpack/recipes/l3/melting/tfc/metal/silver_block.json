@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/silver"
+ },
+ "result": {
+  "fluid": "tfc:metal/silver",
+  "amount": 100
+ },
+ "temperature": 961,
+ "time": 50
+}

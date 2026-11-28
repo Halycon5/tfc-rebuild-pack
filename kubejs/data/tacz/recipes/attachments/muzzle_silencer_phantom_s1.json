@@ -1,0 +1,27 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/wrought_iron"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "tfc:wool_cloth"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:muzzle_silencer_phantom_s1"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

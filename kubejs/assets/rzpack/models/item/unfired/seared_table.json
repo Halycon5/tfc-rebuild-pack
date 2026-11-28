@@ -1,0 +1,8 @@
+{
+ "parent": "tconstruct:block/template/table",
+ "textures": {
+  "side": "rzpack:block/unfired_seared/table_side",
+  "top": "rzpack:block/unfired_seared/table_top",
+  "bottom": "rzpack:block/unfired_seared/table_bottom"
+ }
+}

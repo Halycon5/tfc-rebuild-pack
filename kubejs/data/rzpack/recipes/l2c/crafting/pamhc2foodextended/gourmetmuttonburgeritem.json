@@ -1,0 +1,56 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:gourmetmuttonpattyitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:briochebunitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/spiceleaf"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:cheese"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/spinach"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2crops:roastedmushroomitem"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "pamhc2foodextended:gourmetmuttonburgeritem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

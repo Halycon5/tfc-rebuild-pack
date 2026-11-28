@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:orangesmoothieitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "decay_modifier": 2.2,
+ "water": 10.0,
+ "fruit": 0.5,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/orangesmoothieitem"
+}

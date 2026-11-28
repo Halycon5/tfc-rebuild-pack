@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:southernstylebreakfastitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.12,
+ "water": 0.46,
+ "grain": 2.4,
+ "fruit": 0.47,
+ "vegetables": 0.12,
+ "protein": 1.02,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/southernstylebreakfastitem"
+}

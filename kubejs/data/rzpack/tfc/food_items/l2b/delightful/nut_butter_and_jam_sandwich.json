@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:nut_butter_and_jam_sandwich"
+ },
+ "hunger": 5,
+ "saturation": 3.85,
+ "decay_modifier": 1.5,
+ "fruit": 0.75,
+ "dairy": 0.75
+}

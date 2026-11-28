@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:ore/poor_galena"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 15
+ },
+ "temperature": 500,
+ "time": 14
+}

@@ -1,0 +1,16 @@
+{
+ "type": "nuclearcraft:manufactory",
+ "input": [
+  {
+   "tag": "forge:gems/lapis"
+  }
+ ],
+ "output": [
+  {
+   "tag": "forge:dusts/lapis"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

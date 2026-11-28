@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:white_chocolate_syrup_bottle"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 0.3,
+ "water": 0.4,
+ "dairy": 0.16,
+ "__from": "rzpack:l2/mixing/extradelight/mixing/white_chocolate"
+}

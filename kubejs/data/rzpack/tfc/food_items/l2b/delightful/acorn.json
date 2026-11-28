@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:acorn"
+ },
+ "hunger": 2,
+ "saturation": 0.06,
+ "decay_modifier": 1.5,
+ "grain": 0.08,
+ "__from": "delightful:storage/unpack_acorn_storage_block"
+}

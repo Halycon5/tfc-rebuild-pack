@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/thermoconducting"
+ },
+ "result_item": {
+  "item": "nuclearcraft:thermoconducting_ingot"
+ },
+ "temperature": 1200
+}

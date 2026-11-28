@@ -1,0 +1,15 @@
+{
+ "type": "embers:boring",
+ "dimensions": [
+  "minecraft:overworld"
+ ],
+ "max_height": 0,
+ "output": {
+  "item": "embers:ember_shard"
+ },
+ "required_block": {
+  "amount": 3,
+  "block_tag": "rzpack:ember_seam"
+ },
+ "weight": 60
+}

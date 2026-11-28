@@ -1,0 +1,13 @@
+{
+ "type": "create:pressing",
+ "ingredients": [
+  {
+   "item": "tfc:metal/ingot/zinc"
+  }
+ ],
+ "results": [
+  {
+   "item": "createdeco:zinc_sheet"
+  }
+ ]
+}

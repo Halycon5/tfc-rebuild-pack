@@ -1,0 +1,7 @@
+{
+	"biomes": [],
+	"type": "minecraft:sheep",
+	"weight": 12,
+	"minCount": 4,
+	"maxCount": 4
+}

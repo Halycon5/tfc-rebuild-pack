@@ -1,0 +1,14 @@
+{
+ "type": "immersiveengineering:arc_furnace",
+ "input": {
+  "item": "mekanism:dust_tin"
+ },
+ "results": [
+  {
+   "item": "tfc:metal/ingot/tin"
+  }
+ ],
+ "additives": [],
+ "time": 100,
+ "energy": 51200
+}

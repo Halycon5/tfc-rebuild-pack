@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfmg:fireproof_bricks"
+  },
+  "I": {
+   "tag": "forge:ingots/steel"
+  },
+  "O": {
+   "item": "tfc:metal/sheet/steel"
+  }
+ },
+ "pattern": [
+  "IOB",
+  "IOB",
+  "IOB"
+ ],
+ "result": {
+  "count": 4,
+  "item": "tfmg:blast_furnace_reinforcement"
+ },
+ "show_notification": true
+}

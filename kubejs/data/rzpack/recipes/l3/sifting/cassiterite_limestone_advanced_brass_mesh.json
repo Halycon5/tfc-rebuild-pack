@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/cassiterite/limestone"
+  },
+  {
+   "item": "createsifter:advanced_brass_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_cassiterite",
+   "chance": 1.0
+  },
+  {
+   "item": "tfc:rock/loose/limestone",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/limestone",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/lapis_lazuli",
+   "chance": 0.107
+  }
+ ],
+ "processingTime": 300
+}

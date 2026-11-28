@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#_ ",
+  "O# "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:purple_mud_bricks"
+  },
+  "_": {
+   "item": "fetzisasiandeco:purple_mud_brick_slab"
+  },
+  "O": {
+   "item": "tfc:wood/planks/spruce"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:purple_roof_small_long_spruce",
+  "count": 6
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "count": 2,
+   "tag": "forge:ingots/sic_sic_cmc"
+  }
+ ],
+ "output": [
+  {
+   "item": "nuclearcraft:sic_sic_cmc_plate"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

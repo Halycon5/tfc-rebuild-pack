@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:long_brass_high_gunpowder_cartridge"
+   },
+   "count": 18
+  },
+  {
+   "item": {
+    "item": "prma:338_head"
+   },
+   "count": 18
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "lc_specialized",
+  "id": "tacz:338",
+  "count": 18
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:maplecandiedbaconitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/maplecandiedbaconitem"
+}

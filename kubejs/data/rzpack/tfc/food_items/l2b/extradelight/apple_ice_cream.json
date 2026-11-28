@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:apple_ice_cream"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.24,
+ "fruit": 1.84,
+ "__from": "extradelight:chilling/apple_ice_cream"
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "b": {
+   "item": "tfc:wood/planks/aspen_slab"
+  },
+  "p": {
+   "item": "tfc:wood/planks/aspen"
+  }
+ },
+ "pattern": [
+  "bbb",
+  "ppp"
+ ],
+ "result": {
+  "count": 4,
+  "item": "cluttered:flowering_poplar_wainscoting"
+ },
+ "show_notification": false
+}

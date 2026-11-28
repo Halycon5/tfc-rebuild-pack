@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:teriyakichickenitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.23,
+ "water": 1.12,
+ "vegetables": 1.32,
+ "protein": 0.84,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/teriyakichickenitem"
+}

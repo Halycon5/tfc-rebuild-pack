@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "superheated",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/steel"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/steel",
+   "amount": 200
+  }
+ ]
+}

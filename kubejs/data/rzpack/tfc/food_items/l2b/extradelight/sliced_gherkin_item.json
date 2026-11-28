@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:sliced_gherkin_item"
+ },
+ "hunger": 4,
+ "saturation": 0.9,
+ "decay_modifier": 1.5
+}

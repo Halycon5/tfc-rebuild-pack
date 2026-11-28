@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:mushrooms"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2crops:roastedmushroomitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

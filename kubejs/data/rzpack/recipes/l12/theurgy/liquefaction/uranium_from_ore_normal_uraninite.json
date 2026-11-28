@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "item": "tfc_ie_addon:ore/normal_uraninite"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_uranium",
+  "count": 2,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/uranium"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 20
+}

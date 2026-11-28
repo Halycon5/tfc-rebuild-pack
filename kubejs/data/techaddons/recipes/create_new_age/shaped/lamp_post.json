@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "S": {
+   "tag": "forge:plates/iron"
+  }
+ },
+ "pattern": [
+  "S",
+  "A",
+  "A"
+ ],
+ "result": {
+  "count": 8,
+  "item": "create_new_age:lamp_post"
+ },
+ "show_notification": true
+}

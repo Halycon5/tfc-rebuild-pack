@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/poor_bismuthinite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/bismuthinite",
+  "count": 6
+ }
+}

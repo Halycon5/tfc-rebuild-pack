@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "nuclearcraft_machines",
+ "key": {
+  "C": {
+   "item": "nuclearcraft:chassis"
+  },
+  "H": {
+   "item": "minecraft:hopper"
+  },
+  "L": {
+   "tag": "forge:gems/lapis"
+  },
+  "M": {
+   "item": "nuclearcraft:motor"
+  },
+  "P": {
+   "item": "nuclearcraft:plate_advanced"
+  }
+ },
+ "pattern": [
+  "PHP",
+  "LCL",
+  "PMP"
+ ],
+ "result": {
+  "item": "nuclearcraft:fluid_enricher"
+ },
+ "show_notification": true
+}

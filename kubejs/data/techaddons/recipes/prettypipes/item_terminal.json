@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SLS",
+  "RCE",
+  "SPS"
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "L": {
+   "item": "tfc:lens"
+  },
+  "R": {
+   "item": "prettypipes:high_retrieval_module"
+  },
+  "E": {
+   "item": "prettypipes:high_extraction_module"
+  },
+  "C": {
+   "tag": "forge:chests/wooden"
+  },
+  "P": {
+   "item": "create:precision_mechanism"
+  }
+ },
+ "result": {
+  "item": "prettypipes:item_terminal"
+ }
+}

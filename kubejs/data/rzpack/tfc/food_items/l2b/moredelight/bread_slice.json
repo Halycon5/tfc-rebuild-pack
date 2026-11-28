@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "moredelight:bread_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.25,
+ "decay_modifier": 1.0,
+ "grain": 0.25,
+ "__from": "moredelight:cutting/bread_slice"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_native_copper"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/native_copper",
+  "count": 10
+ }
+}

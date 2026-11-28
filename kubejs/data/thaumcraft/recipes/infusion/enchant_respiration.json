@@ -1,0 +1,19 @@
+{
+ "type": "thaumcraft:infusion_enchantment",
+ "enchantment": "minecraft:respiration",
+ "instability": 2,
+ "aspects": {
+  "praecantatio": 4,
+  "aer": 8,
+  "aqua": 8
+ },
+ "components": [
+  {
+   "item": "tfc:food/sugarcane"
+  },
+  {
+   "item": "thaumcraft:salis_mundus"
+  }
+ ],
+ "research": "INFUSIONENCHANTMENT"
+}

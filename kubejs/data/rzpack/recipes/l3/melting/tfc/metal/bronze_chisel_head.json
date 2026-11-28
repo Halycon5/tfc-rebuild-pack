@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/chisel_head/bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/bronze",
+  "amount": 100
+ },
+ "temperature": 950,
+ "time": 50
+}

@@ -1,0 +1,13 @@
+name = "steampowered-1.20.1-3.1.0"
+filename = "steampowered-1.20.1-3.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J7eSzkL7/versions/JjQ6e6M5/steampowered-1.20.1-3.1.0.jar"
+hash-format = "sha512"
+hash = "95be9567ba738442c6c9bcc519bfcdd7b568cf9b2746cd99615bb9206e80a1c45c53b8ee8c8b8897860d3a9f3519c0b1ba6542e9fd632d4698d97d8dbec32e82"
+
+[update]
+[update.modrinth]
+mod-id = "J7eSzkL7"
+version = "JjQ6e6M5"

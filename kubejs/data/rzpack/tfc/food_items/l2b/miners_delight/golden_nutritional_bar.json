@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:golden_nutritional_bar"
+ },
+ "hunger": 4,
+ "saturation": 1.6,
+ "decay_modifier": 2.6,
+ "grain": 0.4,
+ "protein": 0.63,
+ "__from": "miners_delight:golden_nutritional_bar"
+}

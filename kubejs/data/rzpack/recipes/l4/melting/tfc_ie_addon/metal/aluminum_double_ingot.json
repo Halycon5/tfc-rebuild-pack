@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/double_ingot/aluminum"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/aluminum",
+  "amount": 200
+ },
+ "temperature": 650,
+ "time": 59
+}

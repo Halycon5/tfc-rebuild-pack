@@ -1,0 +1,32 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "item": "extradelight:grilled_cheese"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "item": "pamhc2foodextended:vegemiteitem"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodextended:grilledcheesevegemitetoastitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

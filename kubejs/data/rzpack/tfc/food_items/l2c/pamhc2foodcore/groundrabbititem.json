@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:groundrabbititem"
+ },
+ "hunger": 3,
+ "saturation": 0.25,
+ "decay_modifier": 2.25,
+ "protein": 0.62,
+ "__from": "rzpack:l2c/cutting/pamhc2foodcore/groundrabbititem"
+}

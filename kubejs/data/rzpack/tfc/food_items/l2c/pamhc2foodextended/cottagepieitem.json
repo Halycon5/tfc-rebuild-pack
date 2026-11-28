@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cottagepieitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 0.5,
+ "vegetables": 2.35,
+ "protein": 0.83,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/cottagepieitem"
+}

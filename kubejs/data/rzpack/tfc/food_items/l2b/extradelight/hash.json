@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:hash"
+ },
+ "hunger": 3,
+ "saturation": 1.2,
+ "decay_modifier": 1.5
+}

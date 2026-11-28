@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/iron"
+  }
+ ],
+ "processingTime": 160,
+ "results": [
+  {
+   "item": "prma:40mm_casing"
+  }
+ ]
+}

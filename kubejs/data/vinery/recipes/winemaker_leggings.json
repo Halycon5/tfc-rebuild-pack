@@ -1,0 +1,29 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "winemaker_set",
+ "pattern": [
+  "XUX",
+  "I N",
+  "NQI"
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:leather"
+  },
+  "U": {
+   "item": "tfc:metal/ingot/gold"
+  },
+  "I": {
+   "item": "tfc:wool_cloth"
+  },
+  "N": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/blue"
+  }
+ },
+ "result": {
+  "item": "vinery:winemaker_leggings"
+ }
+}

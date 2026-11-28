@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "delightful:stuffed_cantaloupe"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5,
+ "fruit": 1.5
+}

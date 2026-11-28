@@ -1,0 +1,15 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:grout",
+ "pattern": [
+  "XXXXX",
+  "     ",
+  "XXXXX",
+  "     ",
+  "XXXXX"
+ ],
+ "result": {
+  "item": "rzpack:unfired_seared_brick",
+  "count": 3
+ }
+}

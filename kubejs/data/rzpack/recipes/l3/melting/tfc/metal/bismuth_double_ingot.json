@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/double_ingot/bismuth"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 200
+ },
+ "temperature": 270,
+ "time": 38
+}

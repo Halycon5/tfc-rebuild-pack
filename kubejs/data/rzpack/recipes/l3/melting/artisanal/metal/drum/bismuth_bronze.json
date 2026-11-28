@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/drum/bismuth_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 1400
+ },
+ "temperature": 985,
+ "time": 191
+}

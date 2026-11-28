@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "survivorsdelight:skillet_head/copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 400
+ },
+ "temperature": 1080,
+ "time": 107
+}

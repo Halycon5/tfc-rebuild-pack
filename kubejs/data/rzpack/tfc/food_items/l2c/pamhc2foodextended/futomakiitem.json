@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:futomakiitem"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.88,
+ "water": 6.5,
+ "vegetables": 3.5,
+ "protein": 1.06,
+ "dairy": 0.18,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/futomakiitem"
+}

@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "C": {
+   "tag": "forge:plates/copper"
+  },
+  "I": {
+   "tag": "forge:plates/iron"
+  },
+  "P": {
+   "tag": "forge:plates/dawnstone"
+  }
+ },
+ "pattern": [
+  "PIP",
+  "CBC",
+  "PCP"
+ ],
+ "result": {
+  "item": "aetherworks:forge_vent"
+ },
+ "show_notification": true
+}

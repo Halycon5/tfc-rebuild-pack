@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO",
+  "/ /"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/stripped_log/kapok"
+  },
+  "O": {
+   "item": "tfc:wood/planks/kapok"
+  },
+  "/": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:jungle_handrail",
+  "count": 6
+ }
+}

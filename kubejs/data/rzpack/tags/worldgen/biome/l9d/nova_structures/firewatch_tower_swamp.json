@@ -1,0 +1,21 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:swamp",
+   "required": false
+  },
+  {
+   "id": "bigglobe:swamp_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:swamp_plains",
+   "required": false
+  },
+  {
+   "id": "bigglobe:swamp_wasteland",
+   "required": false
+  }
+ ]
+}

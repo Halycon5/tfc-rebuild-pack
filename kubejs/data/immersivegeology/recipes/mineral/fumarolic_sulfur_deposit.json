@@ -1,0 +1,61 @@
+{
+ "type": "immersiveengineering:mineral_mix",
+ "dimensions": [
+  "minecraft:the_nether"
+ ],
+ "fail_chance": 0.2,
+ "ores": [
+  {
+   "chance": 0.55,
+   "output": {
+    "tag": "forge:dusts/sulfur"
+   }
+  },
+  {
+   "chance": 0.25,
+   "output": {
+    "item": "tfc:ore/gypsum"
+   }
+  },
+  {
+   "chance": 0.15,
+   "output": {
+    "item": "tfc:ore/pyrite"
+   }
+  },
+  {
+   "chance": 0.05,
+   "output": {
+    "item": "tfc:ore/pyrite"
+   }
+  },
+  {
+   "chance": 0.05,
+   "output": {
+    "item": "tfc:ore/gypsum"
+   }
+  }
+ ],
+ "sample_background": "minecraft:magma_block",
+ "spoils": [
+  {
+   "chance": 0.5,
+   "output": {
+    "item": "minecraft:netherrack"
+   }
+  },
+  {
+   "chance": 0.3,
+   "output": {
+    "item": "minecraft:basalt"
+   }
+  },
+  {
+   "chance": 0.2,
+   "output": {
+    "item": "tfc:rock/gravel/granite"
+   }
+  }
+ ],
+ "weight": 25
+}

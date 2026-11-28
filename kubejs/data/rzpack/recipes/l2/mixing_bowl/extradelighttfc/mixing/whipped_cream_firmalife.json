@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:bowl"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:whipped_cream",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": {
+      "tag": "extradelighttfc:mixing_cream"
+    },
+    "amount": 250
+  }
+}

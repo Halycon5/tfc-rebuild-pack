@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "tag": "tconstruct:melting/gold/tools_costing_7"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 700,
+  "unit_size": 10
+ },
+ "temperature": 1060,
+ "time": 140
+}

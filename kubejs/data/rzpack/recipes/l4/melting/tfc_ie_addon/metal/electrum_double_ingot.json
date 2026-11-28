@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/double_ingot/electrum"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/electrum",
+  "amount": 200
+ },
+ "temperature": 900,
+ "time": 69
+}

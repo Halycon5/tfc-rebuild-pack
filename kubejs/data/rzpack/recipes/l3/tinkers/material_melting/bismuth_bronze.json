@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material_melting",
+ "input": "rzpack:bismuth_bronze",
+ "result": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 100
+ },
+ "temperature": 985
+}

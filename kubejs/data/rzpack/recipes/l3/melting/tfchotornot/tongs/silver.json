@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfchotornot:tongs/silver"
+ },
+ "result": {
+  "fluid": "tfc:metal/silver",
+  "amount": 200
+ },
+ "temperature": 961,
+ "time": 71
+}

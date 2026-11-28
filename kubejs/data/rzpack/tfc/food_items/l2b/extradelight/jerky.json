@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:jerky"
+ },
+ "hunger": 4,
+ "saturation": 0.9,
+ "decay_modifier": 2.27,
+ "protein": 1.85,
+ "__from": "rzpack:l2/drying/extradelight/drying/jerky"
+}

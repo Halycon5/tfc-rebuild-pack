@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "firmalife:stainless_steel_jar_lid"
+ },
+ "result": {
+  "fluid": "firmalife:metal/stainless_steel",
+  "amount": 6
+ },
+ "temperature": 1540,
+ "time": 16
+}

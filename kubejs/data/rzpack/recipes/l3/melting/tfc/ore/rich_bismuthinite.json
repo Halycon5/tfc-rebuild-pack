@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/rich_bismuthinite"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 35
+ },
+ "temperature": 270,
+ "time": 16,
+ "rate": "metal"
+}

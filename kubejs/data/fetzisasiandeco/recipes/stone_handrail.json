@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "CCC",
+  "_ _"
+ ],
+ "key": {
+  "#": {
+   "tag": "tfc:rock/smooth"
+  },
+  "C": {
+   "tag": "tfc:rock/raw"
+  },
+  "_": {
+   "item": "minecraft:stone_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:stone_handrail",
+  "count": 6
+ }
+}

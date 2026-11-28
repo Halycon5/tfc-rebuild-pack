@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:porkrindsitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "vegetables": 0.6,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/porkrindsitem"
+}

@@ -1,0 +1,33 @@
+{
+ "family": "jungle",
+ "tapering": 0.25,
+ "signal_energy": 10.0,
+ "up_probability": 3,
+ "lowest_branch_height": 3,
+ "growth_rate": 0.8,
+ "leaves_properties": "jungle",
+ "generate_seed": true,
+ "generate_sapling": true,
+ "environment_factors": {},
+ "seasonal_fruiting_offset": 3,
+ "inherit_fruiting_offset_to_fruits": true,
+ "perfect_biomes": {
+  "tags": [
+   "#is_jungle",
+   "#is_overworld"
+  ]
+ },
+ "primitive_saplings": [],
+ "fruits": [
+  "dtphc2:guava"
+ ],
+ "features": [
+  {
+   "name": "fruit",
+   "properties": {
+    "fruit": "dtphc2:guava",
+    "fruiting_radius": 6
+   }
+  }
+ ]
+}

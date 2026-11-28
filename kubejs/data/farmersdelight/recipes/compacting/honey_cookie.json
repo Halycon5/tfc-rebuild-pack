@@ -1,0 +1,21 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "item": "tfc:food/wheat_flour"
+  },
+  {
+   "item": "tfc:food/wheat_flour"
+  },
+  {
+   "amount": 250,
+   "fluidTag": "forge:honey"
+  }
+ ],
+ "results": [
+  {
+   "count": 8,
+   "item": "farmersdelight:honey_cookie"
+  }
+ ]
+}

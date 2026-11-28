@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "pneumaticcraft:plastic_bricks"
+ },
+ "result_item": {
+  "item": "pneumaticcraft:plastic"
+ },
+ "temperature": 250
+}

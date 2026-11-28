@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:imitationcrabsticksitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.85,
+ "water": 0.33,
+ "grain": 0.1,
+ "fruit": 0.47,
+ "vegetables": 0.14,
+ "protein": 0.86,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/imitationcrabsticksitem"
+}

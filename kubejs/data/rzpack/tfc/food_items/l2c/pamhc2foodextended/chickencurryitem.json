@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:chickencurryitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.33,
+ "water": 20.0,
+ "fruit": 0.4,
+ "vegetables": 1.2,
+ "protein": 0.9,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/chickencurryitem"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/magnifying_glass/rose_gold"
+ },
+ "result": {
+  "fluid": "tfc:metal/rose_gold",
+  "amount": 50
+ },
+ "temperature": 960,
+ "time": 36
+}

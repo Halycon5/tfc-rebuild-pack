@@ -1,0 +1,17 @@
+{
+ "type": "farmersdelight:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:rawpork"
+  }
+ ],
+ "tool": {
+  "tag": "forge:tools/knives"
+ },
+ "result": [
+  {
+   "item": "pamhc2foodcore:groundporkitem",
+   "count": 1
+  }
+ ]
+}

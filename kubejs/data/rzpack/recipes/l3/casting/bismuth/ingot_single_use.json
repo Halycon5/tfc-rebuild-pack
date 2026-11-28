@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/ingot"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 100
+ },
+ "result": "tfc:metal/ingot/bismuth",
+ "cooling_time": 51,
+ "cast_consumed": true
+}

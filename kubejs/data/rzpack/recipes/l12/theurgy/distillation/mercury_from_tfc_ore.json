@@ -1,0 +1,12 @@
+{
+ "type": "theurgy:distillation",
+ "distillation_time": 100,
+ "ingredient": {
+  "tag": "rzpack:magic/ore_pieces"
+ },
+ "ingredient_count": 1,
+ "result": {
+  "item": "theurgy:mercury_shard",
+  "count": 5
+ }
+}

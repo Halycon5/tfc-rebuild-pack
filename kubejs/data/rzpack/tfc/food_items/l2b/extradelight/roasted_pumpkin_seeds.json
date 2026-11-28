@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:roasted_pumpkin_seeds"
+ },
+ "hunger": 2,
+ "saturation": 1.0,
+ "decay_modifier": 1.5,
+ "vegetables": 0.75,
+ "__from": "extradelight:campfire/pumpkin_seeds_fire"
+}

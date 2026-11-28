@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "#  "
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/blackwood_trapdoor"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:dark_oak_panel",
+  "count": 2
+ }
+}

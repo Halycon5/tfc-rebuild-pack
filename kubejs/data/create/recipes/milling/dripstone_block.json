@@ -1,0 +1,14 @@
+{
+ "type": "create:milling",
+ "ingredients": [
+  {
+   "item": "tfc:rock/raw/limestone"
+  }
+ ],
+ "processingTime": 250,
+ "results": [
+  {
+   "item": "minecraft:clay_ball"
+  }
+ ]
+}

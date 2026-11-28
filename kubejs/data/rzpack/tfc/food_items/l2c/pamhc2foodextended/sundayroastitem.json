@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sundayroastitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "water": 0.69,
+ "vegetables": 2.33,
+ "protein": 0.68,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/sundayroastitem"
+}

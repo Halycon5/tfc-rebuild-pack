@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/silicon_carbide"
+ },
+ "result_item": {
+  "item": "nuclearcraft:silicon_carbide_ingot"
+ },
+ "temperature": 1200
+}

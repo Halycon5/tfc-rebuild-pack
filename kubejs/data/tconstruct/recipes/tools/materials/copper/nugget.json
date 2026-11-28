@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "tag": "forge:nuggets/copper"
+ },
+ "material": "tconstruct:copper",
+ "needed": 10,
+ "value": 1
+}

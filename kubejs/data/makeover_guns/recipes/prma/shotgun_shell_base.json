@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/brass"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:shotgun_shell_base",
+   "count": 8
+  }
+ ]
+}

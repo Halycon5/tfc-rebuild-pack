@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cherryjellysandwichitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 0.3,
+ "water": 1.25,
+ "grain": 0.97,
+ "fruit": 0.68,
+ "protein": 0.49,
+ "dairy": 0.4,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/cherryjellysandwichitem"
+}

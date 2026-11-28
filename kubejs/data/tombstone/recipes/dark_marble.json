@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "tombstone:grave_dust"
+  },
+  {
+   "tag": "tfc:rock/raw"
+  }
+ ],
+ "result": {
+  "item": "tombstone:dark_marble"
+ }
+}

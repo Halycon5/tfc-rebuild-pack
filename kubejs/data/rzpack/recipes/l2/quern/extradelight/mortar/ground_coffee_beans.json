@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "c:crops/coffee/cooked"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:ground_coffee",
+      "count": 1
+    }
+  }
+}

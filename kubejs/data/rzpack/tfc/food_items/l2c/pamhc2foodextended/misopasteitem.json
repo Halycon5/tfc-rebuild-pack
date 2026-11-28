@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:misopasteitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.96,
+ "water": 0.17,
+ "vegetables": 1.13,
+ "protein": 0.87,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/misopasteitem"
+}

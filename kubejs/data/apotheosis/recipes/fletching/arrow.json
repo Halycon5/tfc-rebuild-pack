@@ -1,0 +1,24 @@
+{
+ "type": "apotheosis:fletching",
+ "conditions": [
+  {
+   "type": "apotheosis:module",
+   "module": "village"
+  }
+ ],
+ "ingredients": [
+  {
+   "item": "minecraft:flint"
+  },
+  {
+   "tag": "forge:rods/wooden"
+  },
+  {
+   "item": "minecraft:feather"
+  }
+ ],
+ "result": {
+  "item": "minecraft:arrow",
+  "count": 6
+ }
+}

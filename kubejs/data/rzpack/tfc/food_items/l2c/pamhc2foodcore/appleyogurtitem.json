@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:appleyogurtitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.08,
+ "fruit": 0.8,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/knife/pamhc2foodcore/appleyogurtitem"
+}

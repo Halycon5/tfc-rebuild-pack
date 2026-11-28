@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:haggisitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 4.0,
+ "water": 0.5,
+ "vegetables": 1.8,
+ "protein": 1.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/haggisitem"
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:penne_all_arrabbiata"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.0,
+ "water": 0.5,
+ "grain": 0.8,
+ "vegetables": 3.44,
+ "__from": "extradelight:cooking/penne_all_arrabbiata"
+}

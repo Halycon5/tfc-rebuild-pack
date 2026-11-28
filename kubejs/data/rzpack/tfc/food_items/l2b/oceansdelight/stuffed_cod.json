@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:stuffed_cod"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 3.19,
+ "water": 10.0,
+ "vegetables": 3.5,
+ "protein": 0.62,
+ "__from": "oceansdelight:stuffed_cod"
+}

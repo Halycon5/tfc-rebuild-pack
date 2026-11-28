@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/yttrium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:yttrium_ingot"
+ },
+ "temperature": 1200
+}

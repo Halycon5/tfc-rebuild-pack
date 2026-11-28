@@ -1,0 +1,13 @@
+name = "BlazeMap-1.20.1-0.7.5-beta"
+filename = "BlazeMap-1.20.1-0.7.5-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wvrSctdB/versions/DgisUYf4/BlazeMap-1.20.1-0.7.5-beta.jar"
+hash-format = "sha512"
+hash = "0386bd902048df611fdc9d6e91967f2164aceb77023d7fa6c5774569d60a5932d9e237920a7190e0c3f0a359dec1efe33e5db4531f081ea70a8ff207e3a9be3c"
+
+[update]
+[update.modrinth]
+mod-id = "wvrSctdB"
+version = "DgisUYf4"

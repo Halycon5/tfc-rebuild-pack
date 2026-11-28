@@ -1,0 +1,8 @@
+{
+ "parent": "rzpack:block/magic/ore_overlay",
+ "textures": {
+  "stone": "tfc:block/rock/raw/marble",
+  "particle": "tfc:block/rock/raw/marble",
+  "ore": "rzpack:block/magic/arcanum_ore_overlay"
+ }
+}

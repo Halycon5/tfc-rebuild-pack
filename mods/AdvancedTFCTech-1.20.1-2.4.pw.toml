@@ -1,0 +1,13 @@
+name = "AdvancedTFCTech-1.20.1-2.4"
+filename = "AdvancedTFCTech-1.20.1-2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wEKs9gH0/versions/qfVdaKFL/AdvancedTFCTech-1.20.1-2.4.jar"
+hash-format = "sha512"
+hash = "c551fe098a33eb6967b946794599bee701dbb830cce4d1a75fd81cea4c9fc1cbca71cf10e2ba8b59373b4284bdf234e97722e51de059386a1e32c92de973a8ba"
+
+[update]
+[update.modrinth]
+mod-id = "wEKs9gH0"
+version = "qfVdaKFL"

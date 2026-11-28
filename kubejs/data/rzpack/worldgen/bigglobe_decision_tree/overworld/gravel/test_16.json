@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"type": "script",
+		"script": "`rzpack:overworld/geo_rock_0` == 16"
+	},
+	"if_true": "rzpack:overworld/gravel/rhyolite",
+	"if_false": "rzpack:overworld/gravel/test_17"
+}

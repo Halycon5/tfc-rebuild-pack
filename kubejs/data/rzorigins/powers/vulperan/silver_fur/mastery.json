@@ -1,0 +1,17 @@
+{
+  "type": "origins:modify_break_speed",
+  "condition": {
+    "type": "origins:equipped_item",
+    "equipment_slot": "mainhand",
+    "item_condition": {
+      "type": "origins:empty",
+      "inverted": true
+    }
+  },
+  "modifier": {
+    "operation": "multiply_base",
+    "value": 0.2
+  },
+  "name": "Patient Hands",
+  "description": "Tools work 20% faster in your hands."
+}

@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "wizards_reborn:raw_arcane_gold"
+ },
+ "result_item": {
+  "item": "wizards_reborn:arcane_gold_ingot"
+ },
+ "temperature": 1000
+}

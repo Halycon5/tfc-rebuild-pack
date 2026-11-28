@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "H",
+    "H"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:ingots/red_steel"
+    },
+    "H": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "result": {
+    "item": "projectatmosphere:balai_netherite"
+  }
+}

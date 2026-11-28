@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:peanut_butter_jelly"
+ },
+ "hunger": 5,
+ "saturation": 2.4,
+ "decay_modifier": 1.5,
+ "fruit": 0.5,
+ "vegetables": 0.5,
+ "dairy": 0.5
+}

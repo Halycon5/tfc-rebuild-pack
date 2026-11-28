@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:chicken_parm"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

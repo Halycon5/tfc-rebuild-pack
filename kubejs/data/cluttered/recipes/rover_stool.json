@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "item": "tfc:wool_cloth"
+  },
+  "r": {
+   "item": "tfc:wool_cloth"
+  },
+  "s": {
+   "tag": "forge:rods/wooden"
+  },
+  "Q": {
+   "tag": "forge:dyes/blue"
+  },
+  "Z": {
+   "tag": "forge:dyes/red"
+  }
+ },
+ "pattern": [
+  "rbr",
+  "s s",
+  "QZ "
+ ],
+ "result": {
+  "item": "cluttered:rover_stool"
+ },
+ "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Cheap Body 0",
+      "attribute": "minecraft:generic.max_health",
+      "operation": "addition",
+      "value": -4.0
+    }
+  ],
+  "name": "Cheap Body",
+  "description": "Engineered small and expendable: 8 hearts."
+}

@@ -1,0 +1,26 @@
+{
+ "type": "tfmg:vat_machine_recipe",
+ "allowedVatTypes": [
+  "tfmg:steel_vat",
+  "tfmg:cast_iron_vat",
+  "tfmg:firebrick_lined_vat"
+ ],
+ "ingredients": [
+  {
+   "amount": 1000,
+   "fluid": "tfmg:air",
+   "nbt": {}
+  }
+ ],
+ "machines": [
+  "tfmg:centrifuge"
+ ],
+ "minSize": 1,
+ "processingTime": 10,
+ "results": [
+  {
+   "amount": 1,
+   "fluid": "nuclearcraft:neon"
+  }
+ ]
+}

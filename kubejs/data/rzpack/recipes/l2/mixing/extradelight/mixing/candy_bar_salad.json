@@ -1,0 +1,58 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:chocolate/bar"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:apple/sliced"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:foods/custard"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:marshmallow"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:bowl"
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "extradelight:whipped_cream_fluid",
+        "amount": 250
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "extradelight:caramel_sauce_fluid",
+        "amount": 250
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:candy_bar_salad",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

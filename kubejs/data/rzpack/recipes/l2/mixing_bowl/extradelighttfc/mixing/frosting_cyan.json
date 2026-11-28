@@ -1,0 +1,31 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/butter"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:dyes/cyan"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:frosting_cyan",
+    "count": 4
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:whipped_cream_fluid",
+    "amount": 250
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "tag": "forge:ingots/steel"
+  },
+  "N": {
+   "tag": "forge:nuggets/steel"
+  },
+  "P": {
+   "tag": "forge:plates/aluminum"
+  },
+  "R": {
+   "item": "minecraft:red_dye"
+  },
+  "T": {
+   "item": "nuclearcraft:carbon_dioxide_bucket"
+  }
+ },
+ "pattern": [
+  "NIR",
+  "PTP",
+  "PPP"
+ ],
+ "result": {
+  "item": "tfmg:fire_extinguisher"
+ },
+ "show_notification": true
+}

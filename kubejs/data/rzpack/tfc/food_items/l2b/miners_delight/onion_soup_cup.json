@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "miners_delight:onion_soup_cup"
+ },
+ "hunger": 4,
+ "saturation": 1.2,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "vegetables": 1.5
+}

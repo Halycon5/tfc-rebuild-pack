@@ -1,0 +1,20 @@
+{
+ "family": "dttfc:kapok",
+ "can_bone_meal_tree": false,
+ "tapering": 0.2,
+ "signal_energy": 33.6,
+ "up_probability": 3,
+ "lowest_branch_height": 2,
+ "growth_rate": 1.6,
+ "growth_logic_kit": "jungle",
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/kapok",
+   "sapling_item": "tfc:wood/sapling/kapok",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ]
+}

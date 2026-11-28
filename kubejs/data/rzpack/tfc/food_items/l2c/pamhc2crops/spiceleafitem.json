@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:spiceleafitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "water": 1,
+ "decay_modifier": 3.0,
+ "vegetables": 0.5
+}

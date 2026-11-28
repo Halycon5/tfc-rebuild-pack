@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:candied_ginger"
+ },
+ "hunger": 4,
+ "saturation": 1.7,
+ "decay_modifier": 2.0,
+ "vegetables": 0.1,
+ "__from": "extradelight:cooking/candied_ginger"
+}

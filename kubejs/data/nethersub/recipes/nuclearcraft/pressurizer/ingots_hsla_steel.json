@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "count": 2,
+   "tag": "forge:ingots/hsla_steel"
+  }
+ ],
+ "output": [
+  {
+   "item": "nuclearcraft:hsla_steel_plate"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:springfieldcashewchickenitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.0,
+ "grain": 0.16,
+ "fruit": 0.2,
+ "vegetables": 0.8,
+ "protein": 3.0,
+ "dairy": 0.8,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/springfieldcashewchickenitem"
+}

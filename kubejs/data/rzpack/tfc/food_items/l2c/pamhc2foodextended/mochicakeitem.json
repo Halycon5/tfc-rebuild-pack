@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:mochicakeitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 2.33,
+ "fruit": 0.47,
+ "vegetables": 0.13,
+ "protein": 0.27,
+ "dairy": 0.4,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/mochicakeitem"
+}

@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:french_toast"
+ },
+ "hunger": 2,
+ "saturation": 0.6,
+ "decay_modifier": 1.5,
+ "grain": 1.5
+}

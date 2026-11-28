@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:hazelnut_spread_bottle"
+ },
+ "hunger": 4,
+ "saturation": 1.4,
+ "decay_modifier": 2.0,
+ "__from": "rzpack:l2/mixing/extradelight/mixing/hazelnut_spread"
+}

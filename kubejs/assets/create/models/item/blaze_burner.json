@@ -1,0 +1,6 @@
+{
+  "parent": "create:block/blaze_burner/block_with_blaze",
+  "textures": {
+    "1": "tfc:block/devices/firepit/hot_coals"
+  }
+}

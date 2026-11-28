@@ -1,0 +1,57 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:double_sheets/blue_steel"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/blue_steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "forge:rods/blue_steel"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "item": "tfmg:steel_mechanism"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:component_steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 3
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:fn_evolys"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

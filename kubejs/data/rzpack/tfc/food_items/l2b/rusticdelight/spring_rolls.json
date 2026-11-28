@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:spring_rolls"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "grain": 0.37,
+ "vegetables": 1.17,
+ "protein": 0.2,
+ "__from": "rusticdelight:cooking/spring_rolls"
+}

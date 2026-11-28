@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " W ",
+  "RTR",
+  " P "
+ ],
+ "key": {
+  "W": {
+   "tag": "tfc:workbenches"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "T": {
+   "item": "prettypipes:item_terminal"
+  },
+  "P": {
+   "item": "create:precision_mechanism"
+  }
+ },
+ "result": {
+  "item": "prettypipes:crafting_terminal"
+ }
+}

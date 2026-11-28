@@ -1,0 +1,13 @@
+name = "ThDilos.Fox.Origin_V5.1.0_1.19.4-1.20.x"
+filename = "ThDilos.Fox.Origin_V5.1.0_1.19.4-1.20.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9qGn08Dr/versions/i7J7Oe3R/ThDilos.Fox.Origin_V5.1.0_1.19.4-1.20.x.jar"
+hash-format = "sha512"
+hash = "6f57767c33d3edeff1e5ab2e03de2c01707fb013b5de7272b1c2f42c14edd320d26986afd65d4c76efaeed927860cda81bb6eeff3b20d98ab8271c4c931ace4f"
+
+[update]
+[update.modrinth]
+mod-id = "9qGn08Dr"
+version = "i7J7Oe3R"

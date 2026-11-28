@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc_gourmet:ratatouille"
+  ],
+  "remove": [
+    "farmersdelight:ratatouille"
+  ]
+}

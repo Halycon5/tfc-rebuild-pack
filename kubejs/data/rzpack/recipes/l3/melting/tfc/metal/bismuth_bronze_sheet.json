@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/sheet/bismuth_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 200
+ },
+ "temperature": 985,
+ "time": 72
+}

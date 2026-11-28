@@ -1,0 +1,120 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "firmalife:food/bacon",
+      "required": false
+    },
+    {
+      "id": "firmalife:food/cooked_bacon",
+      "required": false
+    },
+    {
+      "id": "tfc:food/bear",
+      "required": false
+    },
+    {
+      "id": "tfc:food/beef",
+      "required": false
+    },
+    {
+      "id": "tfc:food/camelidae",
+      "required": false
+    },
+    {
+      "id": "tfc:food/chevon",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_bear",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_beef",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_camelidae",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_chevon",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_fox",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_gran_feline",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_horse_meat",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_hyena",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_mutton",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_pork",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_turtle",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_venison",
+      "required": false
+    },
+    {
+      "id": "tfc:food/cooked_wolf",
+      "required": false
+    },
+    {
+      "id": "tfc:food/fox",
+      "required": false
+    },
+    {
+      "id": "tfc:food/gran_feline",
+      "required": false
+    },
+    {
+      "id": "tfc:food/horse_meat",
+      "required": false
+    },
+    {
+      "id": "tfc:food/hyena",
+      "required": false
+    },
+    {
+      "id": "tfc:food/mutton",
+      "required": false
+    },
+    {
+      "id": "tfc:food/pork",
+      "required": false
+    },
+    {
+      "id": "tfc:food/turtle",
+      "required": false
+    },
+    {
+      "id": "tfc:food/venison",
+      "required": false
+    },
+    {
+      "id": "tfc:food/wolf",
+      "required": false
+    },
+    "#tfc:foods/breads",
+    "#tfc:foods/grains",
+    "#tfc:foods/vegetables"
+  ]
+}

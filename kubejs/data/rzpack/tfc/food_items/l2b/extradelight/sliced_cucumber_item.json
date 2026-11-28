@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:sliced_cucumber_item"
+ },
+ "hunger": 2,
+ "saturation": 0.17,
+ "decay_modifier": 2.7,
+ "vegetables": 0.27,
+ "__from": "extradelight:cutting/sliced_cucumber_knife"
+}

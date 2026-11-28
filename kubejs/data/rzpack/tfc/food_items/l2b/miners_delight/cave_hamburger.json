@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "miners_delight:cave_hamburger"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.22,
+ "grain": 0.97,
+ "vegetables": 1.1,
+ "protein": 1.61,
+ "__from": "miners_delight:cave_hamburger"
+}

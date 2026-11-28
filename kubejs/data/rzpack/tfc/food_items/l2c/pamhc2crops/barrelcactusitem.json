@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:barrelcactusitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "water": 8,
+ "decay_modifier": 1.5,
+ "fruit": 0.75
+}

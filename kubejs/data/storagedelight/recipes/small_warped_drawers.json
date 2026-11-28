@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "ABA",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "afc:wood/planks/ironwood_slab"
+  },
+  "B": {
+   "item": "afc:wood/planks/ironwood_trapdoor"
+  }
+ },
+ "result": {
+  "item": "storagedelight:small_warped_drawers"
+ },
+ "show_notification": true
+}

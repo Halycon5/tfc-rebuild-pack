@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:casting_table",
+ "cooling_time": 36,
+ "fluid": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 30
+ },
+ "result": "minecraft:iron_bars"
+}

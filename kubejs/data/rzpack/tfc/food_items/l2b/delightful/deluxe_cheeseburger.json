@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "delightful:deluxe_cheeseburger"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.07,
+ "water": 2.5,
+ "grain": 0.62,
+ "vegetables": 1.67,
+ "protein": 1.92,
+ "dairy": 0.79,
+ "__from": "delightful:food/deluxe_cheeseburger_from_milk"
+}

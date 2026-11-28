@@ -1,0 +1,9 @@
+{
+  "type": "origins:prevent_game_event",
+  "event": "minecraft:step",
+  "condition": {
+    "type": "origins:sneaking"
+  },
+  "name": "Silent Hunter",
+  "description": "Sneaking, your steps make no sound."
+}

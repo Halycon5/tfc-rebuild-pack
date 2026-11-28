@@ -1,0 +1,39 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:ice_cream"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:chocolate/chips"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:mint"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:glass_bottle"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:mint_chip_milkshake",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": {
+      "tag": "tfc:milks"
+    },
+    "amount": 250
+  }
+}

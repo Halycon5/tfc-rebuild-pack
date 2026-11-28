@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:grapefruit_sorbet"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 1.0,
+ "__from": "extradelight:chilling/grapefruit_sorbet_chilling"
+}

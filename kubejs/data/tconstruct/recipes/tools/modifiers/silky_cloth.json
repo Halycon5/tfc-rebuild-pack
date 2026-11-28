@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "minecraft:cobweb"
+ },
+ "cast_consumed": true,
+ "cooling_time": 59,
+ "fluid": {
+  "fluid": "tfc:metal/rose_gold",
+  "amount": 100
+ },
+ "result": "tconstruct:silky_cloth"
+}

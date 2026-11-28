@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:mint_candy_blue"
+ },
+ "hunger": 2,
+ "saturation": 0.65,
+ "decay_modifier": 0.3,
+ "__from": "extradelight:crafting/mint_candy_blue_from_block"
+}

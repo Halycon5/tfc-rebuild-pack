@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#P#",
+  "#P#"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/birch"
+  },
+  "P": {
+   "item": "fetzisasiandeco:japanese_3x3_item"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:japanese3_wall_birch",
+  "count": 4
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:cooked_calamari_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.5,
+ "decay_modifier": 2.4,
+ "protein": 0.25,
+ "__from": "rusticdelight:cooked_calamari_slice_from_campfire_cooking"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/copper_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 50
+ },
+ "temperature": 1080,
+ "time": 38
+}

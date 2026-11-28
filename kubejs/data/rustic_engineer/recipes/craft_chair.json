@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "Qab",
+  "aab",
+  "bbb"
+ ],
+ "key": {
+  "a": {
+   "item": "tfc:wool_cloth"
+  },
+  "b": {
+   "tag": "minecraft:logs"
+  },
+  "Q": {
+   "tag": "forge:dyes/yellow"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:chair",
+  "count": 1
+ }
+}

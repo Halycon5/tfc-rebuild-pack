@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "tfc:wool_cloth"
+  },
+  {
+   "item": "create:andesite_alloy"
+  },
+  {
+   "tag": "forge:dyes/light_blue"
+  }
+ ],
+ "result": {
+  "count": 2,
+  "item": "create:light_blue_table_cloth"
+ }
+}

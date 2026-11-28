@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:french_fries"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "vegetables": 1.68,
+ "__from": "extradelight:cooking/fries"
+}

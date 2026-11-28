@@ -1,0 +1,16 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "tag": "forge:ingots/cobalt"
+  }
+ ],
+ "output": [
+  {
+   "item": "immersivegeology:plate_cobalt"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

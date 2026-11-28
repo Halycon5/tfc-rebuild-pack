@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "tfc:food/red_apple"
+ },
+ "cast_consumed": true,
+ "cooling_time": 55,
+ "fluid": {
+  "amount": 250,
+  "tag": "forge:beetroot_soup"
+ },
+ "result": "tinkersjewelry:rubellite"
+}

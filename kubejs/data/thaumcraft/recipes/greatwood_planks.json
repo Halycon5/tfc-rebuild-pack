@@ -1,0 +1,18 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+   {
+    "item": "thaumcraft:greatwood_log"
+   },
+   {
+    "tag": "tfc:saws"
+   }
+  ],
+  "result": {
+   "item": "thaumcraft:greatwood_planks",
+   "count": 2
+  }
+ }
+}

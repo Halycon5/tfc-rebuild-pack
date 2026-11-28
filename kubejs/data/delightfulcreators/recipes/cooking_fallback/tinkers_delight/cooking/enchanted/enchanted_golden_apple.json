@@ -1,0 +1,97 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "item": "minecraft:golden_apple"
+ },
+ "loops": 1,
+ "results": [
+  {
+   "item": "minecraft:enchanted_golden_apple"
+  }
+ ],
+ "transitionalItem": {
+  "item": "minecraft:enchanted_golden_apple"
+ },
+ "sequence": [
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+     "item": "tinkers_delight:awakened_ancient_yeast"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+     "item": "tfc:metal/block/gold"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+     "item": "tfc:metal/block/gold"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+     "item": "tfc:metal/block/gold"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    },
+    {
+     "item": "tfc:metal/block/gold"
+    }
+   ],
+   "results": [
+    {
+     "item": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  }
+ ]
+}

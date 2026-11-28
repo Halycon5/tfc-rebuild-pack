@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:veggiestripsitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "water": 2.39,
+ "fruit": 0.07,
+ "vegetables": 2.43,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/veggiestripsitem"
+}

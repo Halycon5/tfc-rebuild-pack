@@ -1,0 +1,13 @@
+name = "testosterone-2.0.2"
+filename = "testosterone-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pIwmV2xi/versions/epOIMwd9/testosterone-2.0.2.jar"
+hash-format = "sha512"
+hash = "e6bad92986826c569687015e309f630f6be70be94ef4a8b869e181572741e60726d8cec1d08f99fc74365f2cb1ecf2ce92d0774750e4f90c10a9f08b3e37f776"
+
+[update]
+[update.modrinth]
+mod-id = "pIwmV2xi"
+version = "epOIMwd9"

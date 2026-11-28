@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "create:brass_nugget"
+ },
+ "heat_capacity": 0.2857,
+ "forging_temperature": 558,
+ "welding_temperature": 744
+}

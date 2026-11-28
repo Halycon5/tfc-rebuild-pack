@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:chicken_stew"
+ },
+ "hunger": 5,
+ "saturation": 2.45,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "vegetables": 0.75,
+ "protein": 0.75
+}

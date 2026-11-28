@@ -1,0 +1,30 @@
+{
+ "type": "tconstruct:modifier",
+ "inputs": [
+  {
+   "item": "minecraft:string"
+  },
+  {
+   "item": "minecraft:string"
+  },
+  {
+   "item": "minecraft:string"
+  },
+  {
+   "item": "firmalife:food/raw_egg_noodles"
+  },
+  {
+   "item": "firmalife:food/raw_egg_noodles"
+  }
+ ],
+ "tools": {
+  "item": "tinkers_delight:moms_spaghetti"
+ },
+ "slots": {
+  "abilities": 1
+ },
+ "allow_crystal": true,
+ "result": "tconstruct:stringy",
+ "level": 1,
+ "max_level": 1
+}

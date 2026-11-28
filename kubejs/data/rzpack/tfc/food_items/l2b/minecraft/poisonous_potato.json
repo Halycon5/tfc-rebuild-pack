@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "minecraft:poisonous_potato"
+ },
+ "hunger": 2,
+ "saturation": 0.3,
+ "decay_modifier": 1.5,
+ "vegetables": 1.5
+}

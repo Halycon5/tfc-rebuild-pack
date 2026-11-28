@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:chicken_fried_steak"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.17,
+ "water": 10.0,
+ "grain": 1.2,
+ "protein": 1.6,
+ "__from": "extradelight:cooking/chicken_fried_steak"
+}

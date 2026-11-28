@@ -1,0 +1,20 @@
+{
+ "family": "dttfc:sequoia",
+ "can_bone_meal_tree": false,
+ "tapering": 0.25,
+ "signal_energy": 33.6,
+ "up_probability": 3,
+ "lowest_branch_height": 4,
+ "growth_rate": 1.92,
+ "growth_logic_kit": "conifer",
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/sequoia",
+   "sapling_item": "tfc:wood/sapling/sequoia",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ]
+}

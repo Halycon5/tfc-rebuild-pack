@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:dark_oak_chest_boat"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:dark_oak_boat"
+    },
+    {
+      "item": "minecraft:chest"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:hoes"
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/plate"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/brass",
+  "amount": 200
+ },
+ "result": "tfc:metal/sheet/brass",
+ "cooling_time": 83
+}

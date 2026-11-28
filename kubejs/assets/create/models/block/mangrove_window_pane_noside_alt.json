@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/connected_glass_pane/noside_alt",
+ "textures": {
+  "edge": "tfc:block/wood/planks/mangrove",
+  "pane": "create:block/palettes/mangrove_window"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/carrot"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/carrot"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodcore:carrotjuiceitem",
+  "count": 1
+ }
+}

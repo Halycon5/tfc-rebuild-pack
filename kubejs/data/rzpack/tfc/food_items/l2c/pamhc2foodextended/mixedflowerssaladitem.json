@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:mixedflowerssaladitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.22,
+ "water": 1.14,
+ "vegetables": 0.77,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/mixedflowerssaladitem"
+}

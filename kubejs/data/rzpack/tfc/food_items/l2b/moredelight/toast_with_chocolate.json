@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "moredelight:toast_with_chocolate"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 0.3,
+ "grain": 0.8,
+ "vegetables": 0.8,
+ "__from": "moredelight:toast_with_chocolate"
+}

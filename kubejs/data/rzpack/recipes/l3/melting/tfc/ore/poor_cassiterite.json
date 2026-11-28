@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/poor_cassiterite"
+ },
+ "result": {
+  "fluid": "tfc:metal/tin",
+  "amount": 15
+ },
+ "temperature": 230,
+ "time": 10,
+ "rate": "metal"
+}

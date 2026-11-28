@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "tfc:ore/cinnabar"
+ },
+ "result_item": {
+  "item": "thaumcraft:quicksilver"
+ },
+ "temperature": 600
+}

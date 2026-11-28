@@ -1,0 +1,29 @@
+{
+ "type": "create:mechanical_crafting",
+ "pattern": [
+  "  A  ",
+  " ISI ",
+  "ISRSI",
+  " ICI "
+ ],
+ "key": {
+  "C": {
+   "item": "createaddition:capacitor"
+  },
+  "I": {
+   "tag": "forge:plates/iron"
+  },
+  "R": {
+   "tag": "forge:rods/iron"
+  },
+  "S": {
+   "item": "createaddition:copper_spool"
+  },
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  }
+ },
+ "result": {
+  "item": "createaddition:alternator"
+ }
+}

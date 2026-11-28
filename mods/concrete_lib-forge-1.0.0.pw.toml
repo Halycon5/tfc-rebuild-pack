@@ -1,0 +1,13 @@
+name = "concrete_lib-forge-1.0.0"
+filename = "concrete_lib-forge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UMo9gmnI/versions/zt0wUj6I/concrete_lib-forge-1.0.0.jar"
+hash-format = "sha512"
+hash = "1e2c139b4cad65fa72a3bc618034352ecee6b36518900bc5f5a5b3501e23e774e09f3e93d4553fc26e4056ef6adaad778af1e6575cf7a9abb2f5eaac14c5c2a2"
+
+[update]
+[update.modrinth]
+mod-id = "UMo9gmnI"
+version = "zt0wUj6I"

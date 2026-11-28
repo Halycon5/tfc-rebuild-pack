@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "b": {
+   "item": "tfc:wood/planks/willow_slab"
+  },
+  "p": {
+   "item": "tfc:wood/planks/willow"
+  }
+ },
+ "pattern": [
+  "bbb",
+  "ppp"
+ ],
+ "result": {
+  "count": 4,
+  "item": "cluttered:willow_wainscoting"
+ },
+ "show_notification": false
+}

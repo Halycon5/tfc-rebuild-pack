@@ -1,0 +1,9 @@
+{
+  "type": "origins:modify_exhaustion",
+  "modifier": {
+    "operation": "multiply_base",
+    "value": 0.19999999999999996
+  },
+  "name": "Big Appetite",
+  "description": "A big body burns through food: 20% more exhaustion."
+}

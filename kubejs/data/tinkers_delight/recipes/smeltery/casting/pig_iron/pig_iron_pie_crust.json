@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "farmersdelight:pie_crust"
+ },
+ "cast_consumed": true,
+ "fluid": {
+  "fluid": "tfc:metal/pig_iron",
+  "amount": 450
+ },
+ "result": "tinkers_delight:pig_iron_pie_crust",
+ "cooling_time": 141
+}

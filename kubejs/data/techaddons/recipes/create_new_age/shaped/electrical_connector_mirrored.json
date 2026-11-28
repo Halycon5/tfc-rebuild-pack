@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "C": {
+   "tag": "forge:nuggets/copper"
+  }
+ },
+ "pattern": [
+  "CA",
+  "AC",
+  "CA"
+ ],
+ "result": {
+  "count": 2,
+  "item": "create_new_age:electrical_connector"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# ",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/acacia"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:roof_stairs_acacia",
+  "count": 6
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "type": "create:item_application",
+ "ingredients": [
+  {
+   "item": "tfmg:steel_casing"
+  },
+  {
+   "item": "immersiveengineering:component_steel"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfmg:heavy_machinery_casing"
+  }
+ ]
+}

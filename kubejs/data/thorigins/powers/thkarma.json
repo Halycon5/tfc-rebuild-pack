@@ -1,0 +1,1143 @@
+{
+  "type": "origins:multiple",
+  "hidden": false,
+  "init": {
+    "type": "origins:action_on_callback",
+    "entity_action_added": {
+      "type": "origins:if_else",
+      "condition": {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:advancement",
+            "advancement": "thorigins:fox_origin/unlock_kitsune"
+          },
+          {
+            "type": "origins:advancement",
+            "advancement": "thorigins:fox_origin/unlock_ninetails"
+          }
+        ]
+      },
+      "if_action": {
+        "type": "origins:change_resource",
+        "resource": "*:*_unlockable",
+        "change": -1
+      }
+    }
+  },
+  "ticks_20": {
+    "type": "origins:action_over_time",
+    "interval": 20,
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:resource",
+                "resource": "*:*_unlockable",
+                "compare_to": 1,
+                "comparison": "=="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_p",
+                "compare_to": 1000,
+                "comparison": "<="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_n",
+                "compare_to": 1000,
+                "comparison": "<="
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:if_else",
+            "condition": {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:time_of_day",
+                  "compare_to": 14000,
+                  "comparison": ">="
+                },
+                {
+                  "type": "origins:time_of_day",
+                  "compare_to": 22000,
+                  "comparison": "<"
+                },
+                {
+                  "type": "origins:exposed_to_sky"
+                },
+                {
+                  "type": "origins:moving",
+                  "inverted": true
+                }
+              ]
+            },
+            "if_action": {
+              "type": "origins:change_resource",
+              "resource": "*:*_live_check",
+              "change": 100
+            },
+            "else_action": {
+              "type": "origins:change_resource",
+              "resource": "*:*_live_check",
+              "change": 20
+            }
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:or",
+                "conditions": [
+                  {
+                    "type": "origins:advancement",
+                    "advancement": "thorigins:fox_origin/unlock_kitsune"
+                  },
+                  {
+                    "type": "origins:resource",
+                    "resource": "thorigins:thtransform_lock_kitsune",
+                    "compare_to": 0,
+                    "comparison": "=="
+                  }
+                ]
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_p",
+                "compare_to": -1,
+                "comparison": ">"
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_p",
+                "change": -1,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_n",
+                "change": 0,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_check_state",
+                "change": 0,
+                "operation": "set"
+              }
+            ]
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:or",
+                "conditions": [
+                  {
+                    "type": "origins:advancement",
+                    "advancement": "thorigins:fox_origin/unlock_ninetails"
+                  },
+                  {
+                    "type": "origins:resource",
+                    "resource": "thorigins:thtransform_lock_ninetails",
+                    "compare_to": 0,
+                    "comparison": "=="
+                  }
+                ]
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_n",
+                "compare_to": -1,
+                "comparison": ">"
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_n",
+                "change": -1,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_p",
+                "change": 0,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_check_state",
+                "change": 1,
+                "operation": "set"
+              }
+            ]
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_p",
+                "compare_to": -1,
+                "comparison": "=="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_check_state",
+                "compare_to": 1,
+                "comparison": "=="
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_check_state",
+                "change": 0,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_n",
+                "change": 0,
+                "operation": "set"
+              }
+            ]
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:resource",
+                "resource": "*:*_karma_n",
+                "compare_to": -1,
+                "comparison": "=="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:*_check_state",
+                "compare_to": 0,
+                "comparison": "=="
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_check_state",
+                "change": 1,
+                "operation": "set"
+              },
+              {
+                "type": "origins:change_resource",
+                "resource": "*:*_karma_p",
+                "change": 0,
+                "operation": "set"
+              }
+            ]
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:and",
+            "conditions": [
+              {
+                "type": "origins:resource",
+                "resource": "*:*_unlockable",
+                "compare_to": 1,
+                "comparison": "=="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:thtransform_lock_kitsune",
+                "compare_to": 0,
+                "comparison": "=="
+              },
+              {
+                "type": "origins:resource",
+                "resource": "*:thtransform_lock_ninetails",
+                "compare_to": 0,
+                "comparison": "=="
+              }
+            ]
+          },
+          "if_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_unlockable",
+            "change": -1
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:advancement",
+            "advancement": "thorigins:utils/cured_zombie_villager_trigger"
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:execute_command",
+                "command": "/advancement revoke @s only thorigins:utils/cured_zombie_villager_trigger"
+              },
+              {
+                "type": "origins:if_else",
+                "condition": {
+                  "type": "origins:and",
+                  "conditions": [
+                    {
+                      "type": "origins:resource",
+                      "resource": "*:*_unlockable",
+                      "compare_to": 0,
+                      "comparison": "=="
+                    },
+                    {
+                      "type": "origins:or",
+                      "inverted": true,
+                      "conditions": [
+                        {
+                          "type": "origins:advancement",
+                          "advancement": "thorigins:fox_origin/unlock_kitsune"
+                        },
+                        {
+                          "type": "origins:resource",
+                          "resource": "thorigins:thtransform_lock_kitsune",
+                          "compare_to": 0,
+                          "comparison": "=="
+                        }
+                      ]
+                    },
+                    {
+                      "type": "origins:or",
+                      "conditions": [
+                        {
+                          "type": "origins:advancement",
+                          "advancement": "thorigins:fox_origin/unlock_ninetails"
+                        },
+                        {
+                          "type": "origins:resource",
+                          "resource": "thorigins:thtransform_lock_ninetails",
+                          "compare_to": 0,
+                          "comparison": "=="
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "if_action": {
+                  "type": "origins:and",
+                  "actions": [
+                    {
+                      "type": "origins:execute_command",
+                      "command": "/execute at @e[type=villager,limit=1,sort=nearest] run summon item ~ ~ ~ {PickupDelay:60,Item:{id:\"minecraft:emerald\",Count:1,tag:{is_special_item:1,curer_uuid:0,display:{Name:'[{\"translate\":\"thorigins.special_item.villager_emerald.name\"}]',Lore:['[{\"translate\":\"thorigins.special_item.villager_emerald.lore0\",\"italic\":false}]','[{\"translate\":\"thorigins.special_item.villager_emerald.lore1\",\"italic\":false}]','[{\"text\":\"\"}]','[{\"translate\":\"thorigins.special_item.foot_note\",\"italic\":false}]']}}},Tags:[\"to_be_modified\"]}"
+                    },
+                    {
+                      "type": "origins:execute_command",
+                      "command": "/data modify entity @e[tag=to_be_modified,limit=1,sort=nearest,type=item] Item.tag.curer_uuid set from entity @s UUID"
+                    },
+                    {
+                      "type": "origins:execute_command",
+                      "command": "/tag @e[type=item,tag=to_be_modified,limit=1,sort=nearest] remove to_be_modified"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "karma_p": {
+    "type": "origins:resource",
+    "min": -1,
+    "max": 2000,
+    "start_value": 0,
+    "max_action": {
+      "type": "origins:if_else",
+      "condition": {
+        "type": "origins:resource",
+        "resource": "*:*_unlockable",
+        "compare_to": 1,
+        "comparison": "=="
+      },
+      "if_action": {
+        "type": "origins:and",
+        "actions": [
+          {
+            "type": "origins:change_resource",
+            "resource": "*:*_unlockable",
+            "change": 0,
+            "operation": "set"
+          },
+          {
+            "type": "origins:change_resource",
+            "resource": "*:thtransform_lock_kitsune",
+            "change": 0,
+            "operation": "set"
+          }
+        ]
+      }
+    },
+    "hud_render": {
+      "should_render": true,
+      "bar_index": 0,
+      "sprite_location": "thorigins2:textures/thdilos_resource_bar2.png",
+      "condition": {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:resource",
+            "resource": "*:*_unlockable",
+            "compare_to": 1,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_show_karma",
+            "compare_to": 0,
+            "comparison": ">"
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:thtransform_lock_kitsune",
+            "compare_to": 1,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_check_state",
+            "compare_to": 1,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_unlockable",
+            "compare_to": 1,
+            "comparison": "=="
+          }
+        ]
+      }
+    }
+  },
+  "karma_n": {
+    "type": "origins:resource",
+    "min": -1,
+    "max": 2000,
+    "start_value": -1,
+    "max_action": {
+      "type": "origins:if_else",
+      "condition": {
+        "type": "origins:resource",
+        "resource": "*:*_unlockable",
+        "compare_to": 1,
+        "comparison": "=="
+      },
+      "if_action": {
+        "type": "origins:and",
+        "actions": [
+          {
+            "type": "origins:change_resource",
+            "resource": "*:*_unlockable",
+            "change": 0,
+            "operation": "set"
+          },
+          {
+            "type": "origins:change_resource",
+            "resource": "*:thtransform_lock_ninetails",
+            "change": 0,
+            "operation": "set"
+          }
+        ]
+      }
+    },
+    "hud_render": {
+      "should_render": true,
+      "bar_index": 1,
+      "sprite_location": "thorigins2:textures/thdilos_resource_bar2.png",
+      "condition": {
+        "type": "origins:and",
+        "conditions": [
+          {
+            "type": "origins:resource",
+            "resource": "*:*_unlockable",
+            "compare_to": 1,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_show_karma",
+            "compare_to": 0,
+            "comparison": ">"
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:thtransform_lock_ninetails",
+            "compare_to": 1,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_check_state",
+            "compare_to": 0,
+            "comparison": "=="
+          },
+          {
+            "type": "origins:resource",
+            "resource": "*:*_unlockable",
+            "compare_to": 1,
+            "comparison": "=="
+          }
+        ]
+      }
+    }
+  },
+  "check_state": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 1
+  },
+  "show_karma": {
+    "type": "origins:cooldown",
+    "cooldown": 60,
+    "start_value": 0
+  },
+  "unlockable": {
+    "type": "origins:resource",
+    "min": 0,
+    "max": 1,
+    "start_value": 1
+  },
+  "live_check": {
+    "type": "origins:resource",
+    "min": -1,
+    "max": 24000,
+    "min_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:trigger_cooldown",
+          "power": "*:*_show_karma"
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:resource",
+            "resource": "*:*_karma_p",
+            "compare_to": -1,
+            "comparison": ">"
+          },
+          "if_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_karma_p",
+            "change": 0,
+            "operation": "set"
+          },
+          "else_action": {
+            "type": "origins:change_resource",
+            "resource": "*:*_karma_n",
+            "change": 0,
+            "operation": "set"
+          }
+        }
+      ]
+    },
+    "max_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:change_resource",
+          "resource": "*:*_live_check",
+          "change": 0,
+          "operation": "set"
+        },
+        {
+          "type": "origins:if_else_list",
+          "actions": [
+            {
+              "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_unlockable",
+                "compare_to": 0,
+                "comparison": "=="
+              },
+              "action": {
+                "type": "origins:nothing"
+              }
+            },
+            {
+              "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_karma_p",
+                "compare_to": 0,
+                "comparison": ">="
+              },
+              "action": {
+                "type": "origins:and",
+                "actions": [
+                  {
+                    "type": "origins:change_resource",
+                    "resource": "*:*_karma_p",
+                    "change": 200,
+                    "operation": "add"
+                  },
+                  {
+                    "type": "origins:trigger_cooldown",
+                    "power": "*:*_show_karma"
+                  }
+                ]
+              }
+            },
+            {
+              "condition": {
+                "type": "origins:resource",
+                "resource": "*:*_karma_n",
+                "compare_to": 0,
+                "comparison": ">="
+              },
+              "action": {
+                "type": "origins:and",
+                "actions": [
+                  {
+                    "type": "origins:change_resource",
+                    "resource": "*:*_karma_n",
+                    "change": 200,
+                    "operation": "add"
+                  },
+                  {
+                    "type": "origins:trigger_cooldown",
+                    "power": "*:*_show_karma"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "death_clear_karma": {
+    "type": "origins:self_action_when_hit",
+    "entity_action": {
+      "type": "origins:delay",
+      "ticks": 1,
+      "action": {
+        "type": "origins:if_else",
+        "condition": {
+          "type": "origins:health",
+          "compare_to": 0,
+          "comparison": "<="
+        },
+        "if_action": {
+          "type": "origins:change_resource",
+          "resource": "*:*_live_check",
+          "change": -1,
+          "operation": "set"
+        }
+      }
+    },
+    "cooldown": 10,
+    "condition": {
+      "type": "origins:resource",
+      "resource": "*:*_unlockable",
+      "compare_to": 1,
+      "comparison": "=="
+    }
+  },
+  "killing_detection": {
+    "type": "origins:action_on_hit",
+    "cooldown": 0,
+    "bientity_action": {
+      "type": "origins:delay",
+      "ticks": 1,
+      "action": {
+        "type": "origins:if_else",
+        "condition": {
+          "type": "origins:target_condition",
+          "condition": {
+            "type": "origins:health",
+            "compare_to": 0,
+            "comparison": "<="
+          }
+        },
+        "if_action": {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:actor_condition",
+            "condition": {
+              "type": "origins:resource",
+              "resource": "*:*_unlockable",
+              "compare_to": 1,
+              "comparison": "=="
+            }
+          },
+          "if_action": {
+            "type": "origins:if_else_list",
+            "actions": [
+              {
+                "condition": {
+                  "type": "origins:target_condition",
+                  "condition": {
+                    "type": "origins:or",
+                    "conditions": [
+                      {
+                        "type": "origins:entity_type",
+                        "entity_type": "ender_dragon"
+                      },
+                      {
+                        "type": "origins:entity_type",
+                        "entity_type": "wither"
+                      },
+                      {
+                        "type": "origins:entity_type",
+                        "entity_type": "warden"
+                      }
+                    ]
+                  }
+                },
+                "action": {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:and",
+                    "actions": [
+                      {
+                        "type": "origins:trigger_cooldown",
+                        "power": "*:*_show_karma"
+                      },
+                      {
+                        "type": "origins:if_else",
+                        "condition": {
+                          "type": "origins:resource",
+                          "resource": "*:*_check_state",
+                          "compare_to": 1,
+                          "comparison": "=="
+                        },
+                        "if_action": {
+                          "type": "origins:change_resource",
+                          "resource": "*:*_karma_p",
+                          "change": 200
+                        },
+                        "else_action": {
+                          "type": "origins:change_resource",
+                          "resource": "*:*_karma_n",
+                          "change": 200
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "condition": {
+                  "type": "origins:target_condition",
+                  "condition": {
+                    "type": "origins:tamed"
+                  }
+                },
+                "action": {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:and",
+                    "actions": [
+                      {
+                        "type": "origins:trigger_cooldown",
+                        "power": "*:*_show_karma"
+                      },
+                      {
+                        "type": "origins:if_else",
+                        "condition": {
+                          "type": "origins:resource",
+                          "resource": "*:*_check_state",
+                          "compare_to": 1,
+                          "comparison": "=="
+                        },
+                        "if_action": {
+                          "type": "origins:change_resource",
+                          "resource": "*:*_karma_p",
+                          "change": -100
+                        },
+                        "else_action": {
+                          "type": "origins:change_resource",
+                          "resource": "*:*_karma_n",
+                          "change": 100
+                        }
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "condition": {
+                  "type": "origins:target_condition",
+                  "condition": {
+                    "type": "origins:or",
+                    "conditions": [
+                      {
+                        "type": "origins:in_tag",
+                        "tag": "rzpack:karma_righteous"
+                      },
+                      {
+                        "type": "origins:nbt",
+                        "nbt": "{Tags:[\"rz_bloom_node\"]}"
+                      }
+                    ]
+                  }
+                },
+                "action": {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:if_else",
+                    "condition": {
+                      "type": "origins:resource",
+                      "resource": "*:*_check_state",
+                      "compare_to": 1,
+                      "comparison": "=="
+                    },
+                    "if_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_p",
+                      "change": 5
+                    },
+                    "else_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_n",
+                      "change": 5
+                    }
+                  }
+                }
+              },
+              {
+                "condition": {
+                  "type": "origins:target_condition",
+                  "condition": {
+                    "type": "origins:in_tag",
+                    "tag": "rzpack:karma_neutral"
+                  }
+                },
+                "action": {
+                  "type": "origins:nothing"
+                }
+              },
+              {
+                "condition": {
+                  "type": "origins:target_condition",
+                  "condition": {
+                    "type": "origins:entity_group",
+                    "group": "undead"
+                  }
+                },
+                "action": {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:if_else",
+                    "condition": {
+                      "type": "origins:resource",
+                      "resource": "*:*_check_state",
+                      "compare_to": 1,
+                      "comparison": "=="
+                    },
+                    "if_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_p",
+                      "change": 5
+                    },
+                    "else_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_n",
+                      "change": 5
+                    }
+                  }
+                }
+              },
+              {
+                "condition": {
+                  "type": "origins:constant",
+                  "value": true
+                },
+                "action": {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:if_else",
+                    "condition": {
+                      "type": "origins:resource",
+                      "resource": "*:*_check_state",
+                      "compare_to": 1,
+                      "comparison": "=="
+                    },
+                    "if_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_p",
+                      "change": -5
+                    },
+                    "else_action": {
+                      "type": "origins:change_resource",
+                      "resource": "*:*_karma_n",
+                      "change": 5
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "else_action": {
+            "type": "origins:if_else",
+            "condition": {
+              "type": "origins:and",
+              "conditions": [
+                {
+                  "type": "origins:actor_condition",
+                  "condition": {
+                    "type": "origins:or",
+                    "conditions": [
+                      {
+                        "type": "origins:advancement",
+                        "advancement": "thorigins:fox_origin/unlock_kitsune"
+                      },
+                      {
+                        "type": "origins:resource",
+                        "resource": "thorigins:thtransform_lock_kitsune",
+                        "compare_to": 0,
+                        "comparison": "=="
+                      }
+                    ]
+                  }
+                },
+                {
+                  "type": "origins:owner"
+                }
+              ]
+            },
+            "if_action": {
+              "type": "origins:and",
+              "actions": [
+                {
+                  "type": "origins:target_action",
+                  "action": {
+                    "type": "origins:execute_command",
+                    "command": "/summon item ~ ~ ~ {PickupDelay:60,Item:{id:\"minecraft:bone\",Count:1,tag:{is_special_item:1,killer_uuid:0,display:{Name:'[{\"translate\":\"thorigins.special_item.pet_bone.name\"}]',Lore:['[{\"translate\":\"thorigins.special_item.pet_bone.lore0\",\"italic\":false}]','[{\"translate\":\"thorigins.special_item.pet_bone.lore1\",\"italic\":false}]','[{\"text\":\"\"}]','[{\"translate\":\"thorigins.special_item.foot_note\",\"italic\":false}]']}}},Tags:[\"to_be_modified\"]}"
+                  }
+                },
+                {
+                  "type": "origins:actor_action",
+                  "action": {
+                    "type": "origins:and",
+                    "actions": [
+                      {
+                        "type": "origins:execute_command",
+                        "command": "/data modify entity @e[tag=to_be_modified,limit=1,sort=nearest,type=item] Item.tag.killer_uuid set from entity @s UUID"
+                      },
+                      {
+                        "type": "origins:execute_command",
+                        "command": "/tag @e[type=item,tag=to_be_modified,limit=1,sort=nearest] remove to_be_modified"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "eat_golden_food": {
+    "type": "origins:action_on_item_use",
+    "entity_action": {
+      "type": "origins:if_else",
+      "condition": {
+        "type": "origins:resource",
+        "resource": "*:*_check_state",
+        "compare_to": 1,
+        "comparison": "=="
+      },
+      "if_action": {
+        "type": "origins:change_resource",
+        "resource": "*:*_karma_p",
+        "change": 20
+      },
+      "else_action": {
+        "type": "origins:change_resource",
+        "resource": "*:*_karma_n",
+        "change": -20
+      }
+    },
+    "item_condition": {
+      "type": "origins:and",
+      "conditions": [
+        {
+          "type": "origins:food"
+        },
+        {
+          "type": "origins:ingredient",
+          "ingredient": [
+            {
+              "item": "golden_carrot"
+            },
+            {
+              "item": "golden_apple"
+            },
+            {
+              "item": "enchanted_golden_apple"
+            }
+          ]
+        }
+      ]
+    },
+    "condition": {
+      "type": "origins:resource",
+      "resource": "*:*_unlockable",
+      "compare_to": 1,
+      "comparison": "=="
+    }
+  },
+  "tame_or_feed_creature": {
+    "type": "origins:action_over_time",
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:advancement",
+            "advancement": "thorigins:utils/tame_entity_trigger"
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:if_else",
+                "condition": {
+                  "type": "origins:resource",
+                  "resource": "*:*_unlockable",
+                  "compare_to": 1,
+                  "comparison": "=="
+                },
+                "if_action": {
+                  "type": "origins:and",
+                  "actions": [
+                    {
+                      "type": "origins:trigger_cooldown",
+                      "power": "*:*_show_karma"
+                    },
+                    {
+                      "type": "origins:if_else",
+                      "condition": {
+                        "type": "origins:resource",
+                        "resource": "*:*_check_state",
+                        "compare_to": 1,
+                        "comparison": "=="
+                      },
+                      "if_action": {
+                        "type": "origins:change_resource",
+                        "resource": "*:*_karma_p",
+                        "change": 100
+                      },
+                      "else_action": {
+                        "type": "origins:change_resource",
+                        "resource": "*:*_karma_n",
+                        "change": -100
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "origins:execute_command",
+                "command": "/advancement revoke @s only thorigins:utils/tame_entity_trigger"
+              }
+            ]
+          }
+        },
+        {
+          "type": "origins:if_else",
+          "condition": {
+            "type": "origins:advancement",
+            "advancement": "thorigins:utils/breed_entity_trigger"
+          },
+          "if_action": {
+            "type": "origins:and",
+            "actions": [
+              {
+                "type": "origins:if_else",
+                "condition": {
+                  "type": "origins:resource",
+                  "resource": "*:*_unlockable",
+                  "compare_to": 1,
+                  "comparison": "=="
+                },
+                "if_action": {
+                  "type": "origins:and",
+                  "actions": [
+                    {
+                      "type": "origins:trigger_cooldown",
+                      "power": "*:*_show_karma"
+                    },
+                    {
+                      "type": "origins:if_else",
+                      "condition": {
+                        "type": "origins:resource",
+                        "resource": "*:*_check_state",
+                        "compare_to": 1,
+                        "comparison": "=="
+                      },
+                      "if_action": {
+                        "type": "origins:change_resource",
+                        "resource": "*:*_karma_p",
+                        "change": 20
+                      },
+                      "else_action": {
+                        "type": "origins:change_resource",
+                        "resource": "*:*_karma_n",
+                        "change": -20
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "origins:execute_command",
+                "command": "/advancement revoke @s only thorigins:utils/breed_entity_trigger"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "loading_priority": 100
+}

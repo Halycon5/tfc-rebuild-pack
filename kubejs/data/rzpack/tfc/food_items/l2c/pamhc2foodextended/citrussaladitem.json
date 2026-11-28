@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:citrussaladitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.84,
+ "water": 7.81,
+ "fruit": 1.09,
+ "vegetables": 0.77,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/citrussaladitem"
+}

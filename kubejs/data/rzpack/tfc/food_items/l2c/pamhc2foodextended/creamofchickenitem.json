@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:creamofchickenitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.27,
+ "water": 0.5,
+ "protein": 1.2,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/creamofchickenitem"
+}

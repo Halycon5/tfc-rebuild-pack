@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "moredelight:diced_potatoes_with_chicken_cuts"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "vegetables": 1.5,
+ "protein": 0.88,
+ "__from": "moredelight:cooking/diced_potatoes_with_chicken_cuts"
+}

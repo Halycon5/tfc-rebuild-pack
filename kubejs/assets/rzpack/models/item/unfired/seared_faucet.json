@@ -1,0 +1,6 @@
+{
+ "parent": "tconstruct:block/template/faucet",
+ "textures": {
+  "tex": "rzpack:block/unfired_seared/stone"
+ }
+}

@@ -1,0 +1,13 @@
+name = "NuclearCraft-1.20.1-1.2.36"
+filename = "NuclearCraft-1.20.1-1.2.36.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Qvd8pl5G/versions/kefJECnt/NuclearCraft-1.20.1-1.2.36.jar"
+hash-format = "sha512"
+hash = "0f1297562dedd70d531a6054466ac7b43d51a64bedc4730b2050187aff0e5437d3a8771abfbb1cc6d1a2e0d6fa749cdcd828a05443d4bf4ec13f5f2c7ccca241"
+
+[update]
+[update.modrinth]
+mod-id = "Qvd8pl5G"
+version = "kefJECnt"

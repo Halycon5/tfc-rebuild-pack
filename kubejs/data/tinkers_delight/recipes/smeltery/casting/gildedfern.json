@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "tfc:plant/lady_fern"
+ },
+ "cast_consumed": true,
+ "fluid": {
+  "fluid": "tfc:metal/gold",
+  "amount": 200
+ },
+ "result": "tinkers_delight:gildedfern",
+ "cooling_time": 86
+}

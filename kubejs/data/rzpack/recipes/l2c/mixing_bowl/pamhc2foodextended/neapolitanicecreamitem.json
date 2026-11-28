@@ -1,0 +1,27 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:chocolatebar"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/strawberry"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:icecreams/vanillaicecream"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:neapolitanicecreamitem",
+  "count": 1
+ }
+}

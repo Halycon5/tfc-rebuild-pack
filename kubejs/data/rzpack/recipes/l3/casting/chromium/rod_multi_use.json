@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/rod"
+ },
+ "fluid": {
+  "fluid": "firmalife:metal/chromium",
+  "amount": 50
+ },
+ "result": "firmalife:metal/rod/chromium",
+ "cooling_time": 50
+}

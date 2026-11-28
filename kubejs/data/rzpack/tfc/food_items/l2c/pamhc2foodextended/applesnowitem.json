@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:applesnowitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.47,
+ "fruit": 0.8,
+ "protein": 0.2,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/applesnowitem"
+}

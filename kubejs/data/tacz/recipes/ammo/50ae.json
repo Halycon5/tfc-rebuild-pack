@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:small_brass_high_gunpowder_cartridge"
+   },
+   "count": 36
+  },
+  {
+   "item": {
+    "item": "prma:50ae_head"
+   },
+   "count": 36
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "lc_specialized",
+  "id": "tacz:50ae",
+  "count": 36
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

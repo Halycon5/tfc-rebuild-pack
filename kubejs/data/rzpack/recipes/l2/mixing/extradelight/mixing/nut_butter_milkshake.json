@@ -1,0 +1,42 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:ice_cream"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:glass_bottle"
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": "extradelight:nut_butter_fluid",
+        "amount": 250
+      }
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": {
+          "tag": "tfc:milks"
+        },
+        "amount": 250
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:nut_butter_milkshake",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

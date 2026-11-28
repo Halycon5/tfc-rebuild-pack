@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:cold_dense_forest",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "grape_bag",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "tfc:food/beet"
+    }
+  },
+  "result": {
+    "item": "farm_and_charm:beetroot_bag"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "tfc:heating",
+  "ingredient": [
+    {
+      "item": "miners_delight:squid"
+    },
+    {
+      "item": "miners_delight:glow_squid"
+    }
+  ],
+  "result_item": {
+    "stack": {
+      "item": "miners_delight:baked_squid",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

@@ -1,0 +1,16 @@
+{
+ "type": "tfmg:casting",
+ "ingredients": [
+  {
+   "amount": 144,
+   "fluid": "tfmg:liquid_silicon",
+   "nbt": {}
+  }
+ ],
+ "processingTime": 200,
+ "results": [
+  {
+   "item": "immersivegeology:ingot_silicon"
+  }
+ ]
+}

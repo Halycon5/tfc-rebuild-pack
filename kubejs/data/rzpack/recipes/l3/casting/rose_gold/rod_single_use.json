@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/rod"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/rose_gold",
+  "amount": 50
+ },
+ "result": "tfc:metal/rod/rose_gold",
+ "cooling_time": 42,
+ "cast_consumed": true
+}

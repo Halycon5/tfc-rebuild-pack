@@ -1,0 +1,13 @@
+{
+ "biomes": [
+  "bigglobe:dripping_cave",
+  "bigglobe:generic_cave",
+  "bigglobe:lush_cave",
+  "bigglobe:molten_cave",
+  "bigglobe:sandy_cave"
+ ],
+ "type": "minecraft:skeleton",
+ "weight": 100,
+ "minCount": 2,
+ "maxCount": 4
+}

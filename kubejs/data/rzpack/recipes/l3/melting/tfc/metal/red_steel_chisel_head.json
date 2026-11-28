@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/chisel_head/red_steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/red_steel",
+  "amount": 100
+ },
+ "temperature": 1540,
+ "time": 64
+}

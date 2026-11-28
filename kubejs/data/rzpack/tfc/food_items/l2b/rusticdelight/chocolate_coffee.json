@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:chocolate_coffee"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 0.3,
+ "water": 10.0,
+ "fruit": 0.4,
+ "vegetables": 0.87,
+ "dairy": 0.6,
+ "__from": "rusticdelight:chocolate_coffee"
+}

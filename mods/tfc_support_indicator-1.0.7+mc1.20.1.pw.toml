@@ -1,0 +1,13 @@
+name = "tfc_support_indicator-1.0.7+mc1.20.1"
+filename = "tfc_support_indicator-1.0.7+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RL8eBaUL/versions/WcAjzHtK/tfc_support_indicator-1.0.7%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "5de9479168e9e14c7c4852db0af2a935c1c5c90378137f750676ec722f12f18754d67aa16c63e47e397782ed58dc2b89f911c7ffb99d23fc5b65f7cc4dfb39ca"
+
+[update]
+[update.modrinth]
+mod-id = "RL8eBaUL"
+version = "WcAjzHtK"

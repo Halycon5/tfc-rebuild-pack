@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "thaumcraft:cluster_gold"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 50
+ },
+ "temperature": 1060,
+ "time": 37,
+ "rate": "metal"
+}

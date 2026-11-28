@@ -1,0 +1,32 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:yogurt"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/glowberry"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodcore:glowberryyogurtitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

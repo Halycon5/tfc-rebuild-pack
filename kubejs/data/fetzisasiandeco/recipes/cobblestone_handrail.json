@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "CCC",
+  "_ _"
+ ],
+ "key": {
+  "#": {
+   "tag": "tfc:rock/raw"
+  },
+  "C": {
+   "tag": "forge:cobblestone"
+  },
+  "_": {
+   "item": "minecraft:cobblestone_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:cobblestone_handrail",
+  "count": 6
+ }
+}

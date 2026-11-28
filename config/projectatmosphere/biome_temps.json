@@ -1,0 +1,233 @@
+{
+  "biomes": {
+    "bigglobe:beach": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cherry_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cherry_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cold_dense_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cold_light_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cold_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:cold_wasteland": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:deep_dark": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:deep_ocean": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:dripping_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:frozen_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:generic_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:glacier": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:hot_dense_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:hot_light_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:hot_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:hot_wasteland": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:lush_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:molten_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:mushroom_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:ocean": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:overgrown_beach": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:river": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:sandy_cave": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:shallow_ocean": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:swamp_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:swamp_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:swamp_wasteland": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:temperate_dense_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:temperate_light_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:temperate_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:temperate_wasteland": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:the_core": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:volcano": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:warm_dense_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:warm_light_forest": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:warm_plains": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    },
+    "bigglobe:warm_wasteland": {
+      "all": {
+        "min": -60.0,
+        "max": 60.0
+      }
+    }
+  },
+  "_note": "TFC Rebuild atmosphere layer: temperatures come from TFC/rzclimate through Project Atmosphere for TFC. Every Big Globe overworld biome gets a wide range so PA's built-in vanilla clamps (matched by name, e.g. 'plains') never cut TFC's climate. Original: parked/l12-atmosphere/biome_temps.orig.json"
+}

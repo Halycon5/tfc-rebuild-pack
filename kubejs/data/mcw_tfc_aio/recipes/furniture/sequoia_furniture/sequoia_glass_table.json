@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "glass_table",
+ "pattern": [
+  "A",
+  "B"
+ ],
+ "key": {
+  "A": {
+   "item": "mcw_tfc_aio:furniture/sequoia_furniture/sequoia_end_table"
+  },
+  "B": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "mcw_tfc_aio:furniture/sequoia_furniture/sequoia_glass_table",
+  "count": 1
+ }
+}

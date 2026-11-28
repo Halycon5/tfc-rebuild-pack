@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "tag": "minecraft:buttons"
+  },
+  "s": {
+   "tag": "minecraft:sand"
+  },
+  "w": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/red"
+  }
+ },
+ "pattern": [
+  "bwb",
+  "wsw",
+  "Q  "
+ ],
+ "result": {
+  "item": "cluttered:sand_seal_plush_red"
+ },
+ "show_notification": false
+}

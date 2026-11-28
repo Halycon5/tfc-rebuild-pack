@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "conditions": [
+  {
+   "type": "apotheosis:module",
+   "module": "enchantment"
+  }
+ ],
+ "group": "lemons",
+ "pattern": [
+  " T ",
+  "SBS",
+  "SCS"
+ ],
+ "key": {
+  "T": {
+   "item": "wizards_reborn:fractured_void_crystal"
+  },
+  "B": {
+   "item": "apotheosis:echoing_deepshelf"
+  },
+  "S": {
+   "item": "thaumcraft:shard_entropy"
+  },
+  "C": {
+   "item": "wizards_reborn:void_crystal"
+  }
+ },
+ "result": {
+  "item": "apotheosis:echoing_sculkshelf",
+  "count": 1
+ }
+}

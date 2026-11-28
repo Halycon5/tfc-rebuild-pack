@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "Q# ",
+  "#W#"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:string"
+  },
+  "W": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/pink"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:pink_cushion",
+  "count": 2
+ }
+}

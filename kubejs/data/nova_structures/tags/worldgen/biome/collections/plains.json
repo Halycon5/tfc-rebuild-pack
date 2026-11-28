@@ -1,0 +1,17 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:temperate_plains",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_plains",
+   "required": false
+  },
+  {
+   "id": "bigglobe:cold_plains",
+   "required": false
+  }
+ ]
+}

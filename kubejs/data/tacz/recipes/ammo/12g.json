@@ -1,0 +1,35 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:shotgun_shell_base"
+   },
+   "count": 18
+  },
+  {
+   "item": {
+    "item": "prma:shotgun_shell"
+   },
+   "count": 18
+  },
+  {
+   "item": {
+    "item": "prma:medium_ammunition_gunpowder"
+   },
+   "count": 18
+  },
+  {
+   "item": {
+    "item": "prma:shotgun_bearing"
+   },
+   "count": 36
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "shotgun_shells",
+  "id": "tacz:12g",
+  "count": 18
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

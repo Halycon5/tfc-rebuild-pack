@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/rich_malachite"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 35
+ },
+ "temperature": 1080,
+ "time": 32,
+ "rate": "metal"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/rose_gold_stairs"
+ },
+ "result": {
+  "fluid": "tfc:metal/rose_gold",
+  "amount": 75
+ },
+ "temperature": 960,
+ "time": 44
+}

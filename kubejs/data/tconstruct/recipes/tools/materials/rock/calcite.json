@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "item": "tfc:rock/raw/marble"
+ },
+ "material": "tconstruct:rock#calcite",
+ "needed": 1,
+ "value": 1
+}

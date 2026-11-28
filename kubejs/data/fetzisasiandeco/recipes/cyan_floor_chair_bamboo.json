@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/ipe_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:cyan_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:cyan_floor_chair_bamboo",
+  "count": 1
+ }
+}

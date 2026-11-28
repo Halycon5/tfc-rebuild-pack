@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/cooked_cod",
+    "tfc:food/cooked_salmon"
+  ],
+  "remove": [
+    "farm_and_charm:cooked_cod",
+    "farm_and_charm:cooked_salmon"
+  ]
+}

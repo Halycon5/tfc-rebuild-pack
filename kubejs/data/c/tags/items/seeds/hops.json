@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "rzpack:seeds/hops"
+  ],
+  "remove": [
+    "brewery:hops_seeds"
+  ]
+}

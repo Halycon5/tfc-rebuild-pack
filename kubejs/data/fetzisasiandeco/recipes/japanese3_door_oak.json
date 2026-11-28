@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#P",
+  "#P",
+  "#P"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/oak"
+  },
+  "P": {
+   "item": "fetzisasiandeco:japanese_3x3_item"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:japanese3_door_oak",
+  "count": 2
+ }
+}

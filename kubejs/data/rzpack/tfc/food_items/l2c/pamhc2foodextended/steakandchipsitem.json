@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:steakandchipsitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.17,
+ "water": 10.0,
+ "vegetables": 1.46,
+ "protein": 1.04,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/steakandchipsitem"
+}

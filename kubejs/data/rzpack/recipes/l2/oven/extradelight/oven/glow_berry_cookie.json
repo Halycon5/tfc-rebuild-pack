@@ -1,0 +1,20 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "c:cookie_dough/glow_berry"
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:glow_berry_cookie",
+      "count": 8
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

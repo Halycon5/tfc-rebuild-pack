@@ -1,0 +1,33 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:salt"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:butter"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "tfc:food/baked_potato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/garlic"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:garlicmashedpotatoesitem",
+  "count": 1
+ }
+}

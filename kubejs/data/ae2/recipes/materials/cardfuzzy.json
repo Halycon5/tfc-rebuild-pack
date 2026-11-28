@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "ae2:advanced_card"
+  },
+  {
+   "item": "tfc:wool_cloth"
+  }
+ ],
+ "result": {
+  "item": "ae2:fuzzy_card"
+ }
+}

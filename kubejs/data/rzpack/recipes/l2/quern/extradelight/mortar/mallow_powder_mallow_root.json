@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "c:crops/mallow_root"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:mallow_powder",
+      "count": 1
+    }
+  }
+}

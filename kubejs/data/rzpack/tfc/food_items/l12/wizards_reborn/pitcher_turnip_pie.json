@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "wizards_reborn:pitcher_turnip_pie"
+ },
+ "hunger": 5,
+ "saturation": 2.4,
+ "decay_modifier": 1.5,
+ "grain": 0.75
+}

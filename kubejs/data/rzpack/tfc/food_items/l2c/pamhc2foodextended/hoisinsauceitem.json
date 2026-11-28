@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hoisinsauceitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.0,
+ "water": 0.5,
+ "grain": 0.2,
+ "vegetables": 3.4,
+ "protein": 1.0,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/hoisinsauceitem"
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:colasodaitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.17,
+ "water": 10.0,
+ "vegetables": 0.4,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/colasodaitem"
+}

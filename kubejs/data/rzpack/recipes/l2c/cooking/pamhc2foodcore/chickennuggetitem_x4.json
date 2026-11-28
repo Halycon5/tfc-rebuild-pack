@@ -1,0 +1,23 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodcore:groundchickenitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:flour"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodcore:chickennuggetitem",
+  "count": 4
+ },
+ "cookingtime": 200,
+ "experience": 1.0
+}

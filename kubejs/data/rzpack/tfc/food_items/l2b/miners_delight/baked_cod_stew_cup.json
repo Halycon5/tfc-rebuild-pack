@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:baked_cod_stew_cup"
+ },
+ "hunger": 5,
+ "saturation": 1.31,
+ "decay_modifier": 1.5,
+ "water": 5.0,
+ "vegetables": 0.75,
+ "protein": 0.75
+}

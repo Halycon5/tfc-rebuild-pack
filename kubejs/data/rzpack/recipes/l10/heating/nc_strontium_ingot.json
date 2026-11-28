@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/strontium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:strontium_ingot"
+ },
+ "temperature": 1200
+}

@@ -1,0 +1,28 @@
+{
+ "type": "wizards_reborn:arcane_iterator",
+ "enchantment": {
+  "enchantment": "minecraft:luck_of_the_sea"
+ },
+ "wissen": 1200,
+ "experience": 5,
+ "ingredients": [
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "tag": "forge:string"
+  },
+  {
+   "tag": "forge:string"
+  },
+  {
+   "tag": "forge:gems/emerald"
+  },
+  {
+   "tag": "forge:gems/emerald"
+  }
+ ]
+}

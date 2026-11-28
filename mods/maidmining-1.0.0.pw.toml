@@ -1,0 +1,13 @@
+name = "maidmining-1.0.0"
+filename = "maidmining-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8YJtHJDr/versions/CSSJ83fl/maidmining-1.0.0.jar"
+hash-format = "sha512"
+hash = "5db59b97aa07f7d3e1160c92fa0fd24dc74ac6410d75924b803dc41bce5ab0370e8be8eaa6f9dba0856fe1f72441286482163b334c758c8405a15cd8bb58d684"
+
+[update]
+[update.modrinth]
+mod-id = "8YJtHJDr"
+version = "CSSJ83fl"

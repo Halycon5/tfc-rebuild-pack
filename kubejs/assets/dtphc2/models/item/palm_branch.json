@@ -1,0 +1,7 @@
+{
+ "parent": "dynamictrees:item/branch",
+ "textures": {
+  "bark": "tfc:block/wood/log/palm",
+  "rings": "tfc:block/wood/log_top/palm"
+ }
+}

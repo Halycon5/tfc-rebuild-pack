@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "e": {
+   "item": "immersiveengineering:light_bulb"
+  },
+  "i": {
+   "tag": "forge:plates/iron"
+  },
+  "p": {
+   "item": "tfc:lamp_glass"
+  },
+  "w": {
+   "tag": "forge:wires/copper"
+  }
+ },
+ "pattern": [
+  " i ",
+  "pep",
+  " w "
+ ],
+ "result": {
+  "item": "immersiveengineering:electric_lantern"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/brass_stairs"
+ },
+ "result": {
+  "fluid": "tfc:metal/brass",
+  "amount": 75
+ },
+ "temperature": 930,
+ "time": 43
+}

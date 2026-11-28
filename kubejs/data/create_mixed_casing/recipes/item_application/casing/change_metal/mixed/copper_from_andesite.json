@@ -1,0 +1,19 @@
+{
+ "type": "create:item_application",
+ "ingredients": [
+  {
+   "item": "create_mixed_casing:andesite_mixed_casing"
+  },
+  {
+   "item": "tfc:metal/ingot/copper"
+  }
+ ],
+ "results": [
+  {
+   "item": "create_mixed_casing:copper_mixed_casing"
+  },
+  {
+   "item": "create:andesite_alloy"
+  }
+ ]
+}

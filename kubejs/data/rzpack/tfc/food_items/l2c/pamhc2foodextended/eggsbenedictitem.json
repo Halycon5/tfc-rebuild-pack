@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:eggsbenedictitem"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.54,
+ "water": 2.83,
+ "fruit": 1.07,
+ "protein": 1.28,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/eggsbenedictitem"
+}

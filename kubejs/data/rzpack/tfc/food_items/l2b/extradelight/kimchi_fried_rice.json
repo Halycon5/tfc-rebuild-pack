@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:kimchi_fried_rice"
+ },
+ "hunger": 5,
+ "saturation": 2.7,
+ "decay_modifier": 2.93,
+ "water": 1.75,
+ "grain": 0.4,
+ "vegetables": 1.94,
+ "protein": 0.6,
+ "dairy": 0.1,
+ "__from": "extradelight:cooking/kimchi_fried_rice"
+}

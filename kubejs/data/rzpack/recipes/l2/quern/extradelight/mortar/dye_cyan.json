@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "minecraft:pitcher_plant"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:cyan_dye",
+      "count": 3
+    }
+  }
+}

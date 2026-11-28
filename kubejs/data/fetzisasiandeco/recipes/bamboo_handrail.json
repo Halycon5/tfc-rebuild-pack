@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO",
+  "/ /"
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:stripped_bamboo_block"
+  },
+  "O": {
+   "item": "afc:wood/planks/ipe"
+  },
+  "/": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:bamboo_handrail",
+  "count": 6
+ }
+}

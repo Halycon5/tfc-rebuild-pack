@@ -1,0 +1,30 @@
+{
+ "type": "thaumcraft:infusion",
+ "central": {
+  "item": "thaumcraft:golem_core_harvest"
+ },
+ "components": [
+  {
+   "item": "tfc:metal/fishing_rod/wrought_iron"
+  },
+  {
+   "item": "tfc:food/cod"
+  },
+  {
+   "item": "minecraft:pufferfish"
+  },
+  {
+   "item": "tfc:food/salmon"
+  }
+ ],
+ "aspects": {
+  "aqua": 16,
+  "meto": 16,
+  "bestia": 16
+ },
+ "instability": 3,
+ "result": {
+  "item": "thaumcraft:golem_core_fishing"
+ },
+ "research": "COREFISHING"
+}

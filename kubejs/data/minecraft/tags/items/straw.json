@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/wheat",
+    "tfc:straw"
+  ],
+  "remove": [
+    "farmersdelight:straw",
+    "minecraft:wheat"
+  ]
+}

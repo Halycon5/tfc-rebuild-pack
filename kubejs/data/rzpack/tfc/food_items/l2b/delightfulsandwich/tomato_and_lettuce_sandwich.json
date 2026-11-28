@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "delightfulsandwich:tomato_and_lettuce_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.52,
+ "water": 2.5,
+ "grain": 0.97,
+ "vegetables": 1.8,
+ "protein": 0.31,
+ "__from": "delightfulsandwich:tomato_and_lettuce_sandiwch"
+}

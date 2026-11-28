@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:pumpkinyogurtitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.0,
+ "vegetables": 0.6,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/knife/pamhc2foodcore/pumpkinyogurtitem"
+}

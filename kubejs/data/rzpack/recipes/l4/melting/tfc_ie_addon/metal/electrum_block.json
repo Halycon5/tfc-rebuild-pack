@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/electrum"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/electrum",
+  "amount": 100
+ },
+ "temperature": 900,
+ "time": 49
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:huckleberryitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "water": 5,
+ "decay_modifier": 4.0,
+ "fruit": 1.0
+}

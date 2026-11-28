@@ -1,0 +1,51 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_drum"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "forge:rods/steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "tfc:lumber"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:taurus500"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

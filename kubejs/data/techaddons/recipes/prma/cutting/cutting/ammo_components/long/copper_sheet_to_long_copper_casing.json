@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/copper"
+  }
+ ],
+ "results": [
+  {
+   "count": 3,
+   "item": "prma:long_copper_casing"
+  }
+ ]
+}

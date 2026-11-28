@@ -1,0 +1,13 @@
+{
+ "type": "tfc:welding",
+ "first_input": {
+  "item": "nuclearcraft:beryllium_ingot"
+ },
+ "second_input": {
+  "item": "nuclearcraft:beryllium_ingot"
+ },
+ "tier": 3,
+ "result": {
+  "item": "nuclearcraft:beryllium_plate"
+ }
+}

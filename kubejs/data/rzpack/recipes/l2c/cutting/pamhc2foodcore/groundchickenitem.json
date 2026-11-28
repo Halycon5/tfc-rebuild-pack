@@ -1,0 +1,17 @@
+{
+ "type": "farmersdelight:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:rawchicken"
+  }
+ ],
+ "tool": {
+  "tag": "forge:tools/knives"
+ },
+ "result": [
+  {
+   "item": "pamhc2foodcore:groundchickenitem",
+   "count": 1
+  }
+ ]
+}

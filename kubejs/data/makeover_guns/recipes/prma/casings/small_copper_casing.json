@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/copper"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:small_copper_casing",
+   "count": 24
+  }
+ ]
+}

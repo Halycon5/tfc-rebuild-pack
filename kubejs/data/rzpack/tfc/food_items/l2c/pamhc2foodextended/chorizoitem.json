@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:chorizoitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.23,
+ "water": 0.5,
+ "vegetables": 2.0,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/chorizoitem"
+}

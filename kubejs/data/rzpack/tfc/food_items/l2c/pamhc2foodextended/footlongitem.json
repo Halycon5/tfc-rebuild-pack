@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:footlongitem"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 3.17,
+ "water": 3.81,
+ "grain": 0.94,
+ "fruit": 0.23,
+ "vegetables": 1.92,
+ "protein": 1.8,
+ "dairy": 0.11,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/footlongitem"
+}

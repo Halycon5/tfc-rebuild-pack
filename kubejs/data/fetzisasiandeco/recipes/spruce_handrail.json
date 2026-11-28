@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO",
+  "/ /"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/stripped_log/spruce"
+  },
+  "O": {
+   "item": "tfc:wood/planks/spruce"
+  },
+  "/": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:spruce_handrail",
+  "count": 6
+ }
+}

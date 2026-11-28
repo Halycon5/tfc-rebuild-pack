@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:blackpepperitem"
+ },
+ "hunger": 1,
+ "saturation": 0.0,
+ "decay_modifier": 0.3,
+ "__from": "rzpack:l2c/quern/pamhc2foodextended/blackpepperitem"
+}

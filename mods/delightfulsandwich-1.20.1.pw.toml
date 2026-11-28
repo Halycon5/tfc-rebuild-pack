@@ -1,0 +1,13 @@
+name = "delightfulsandwich-1.20.1"
+filename = "delightfulsandwich-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wmyqU46J/versions/HlzAnItm/delightfulsandwich-1.20.1.jar"
+hash-format = "sha512"
+hash = "1c3d86ca332e7d2e3111e273bf213920e48340439bf83d34d56f0cef804d9f0ebea19ee62a776c57d00387527b7a0de748e60edcf2d06d13ff8c3b70dbaf3a12"
+
+[update]
+[update.modrinth]
+mod-id = "wmyqU46J"
+version = "HlzAnItm"

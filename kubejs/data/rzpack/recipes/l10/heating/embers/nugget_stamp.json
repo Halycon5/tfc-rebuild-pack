@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "embers:raw_nugget_stamp"
+ },
+ "result_item": {
+  "item": "embers:nugget_stamp"
+ },
+ "temperature": 1200
+}

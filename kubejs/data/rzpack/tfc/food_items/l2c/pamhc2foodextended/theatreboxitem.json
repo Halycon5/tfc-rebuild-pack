@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:theatreboxitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.0,
+ "water": 5.0,
+ "grain": 1.2,
+ "fruit": 0.32,
+ "vegetables": 0.21,
+ "dairy": 0.4,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/theatreboxitem"
+}

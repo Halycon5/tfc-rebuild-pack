@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:potato_slices"
+ },
+ "hunger": 3,
+ "saturation": 0.25,
+ "decay_modifier": 0.67,
+ "vegetables": 0.5,
+ "__from": "rusticdelight:cutting/potato_slices"
+}

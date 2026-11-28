@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "delightful:baklava_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.85,
+ "decay_modifier": 2.27,
+ "grain": 0.63,
+ "vegetables": 0.15,
+ "__from": "delightful:cutting/baklava"
+}

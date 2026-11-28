@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/rich_garnierite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/garnierite",
+  "count": 14
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2trees:breadfruititem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "water": 1,
+ "decay_modifier": 2.5,
+ "grain": 0.5,
+ "fruit": 0.5
+}

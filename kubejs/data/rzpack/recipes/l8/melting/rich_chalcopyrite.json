@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "immersivegeology:rich_ore_chalcopyrite"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 35
+ },
+ "temperature": 1080,
+ "time": 32,
+ "rate": "metal"
+}

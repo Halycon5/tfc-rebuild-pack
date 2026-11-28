@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:crops/corn"
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:grilled_corn_on_cob",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

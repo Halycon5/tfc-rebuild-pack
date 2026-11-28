@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:casting_basin",
+ "fluid": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 100
+ },
+ "result": "tfc:metal/block/bismuth_bronze",
+ "cooling_time": 60
+}

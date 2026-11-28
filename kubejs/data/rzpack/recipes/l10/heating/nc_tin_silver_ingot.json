@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/tin_silver"
+ },
+ "result_item": {
+  "item": "nuclearcraft:tin_silver_ingot"
+ },
+ "temperature": 1200
+}

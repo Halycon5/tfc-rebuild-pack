@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "thaumcraft:void_metal_ingot"
+ },
+ "result": {
+  "fluid": "rzpack:molten_void_metal",
+  "amount": 100
+ },
+ "temperature": 1600,
+ "time": 65
+}

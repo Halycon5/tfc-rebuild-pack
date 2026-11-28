@@ -1,0 +1,13 @@
+name = "extradelight-1.1.6-all"
+filename = "extradelight-1.1.6-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lYXiU4qR/versions/SOWXb18B/extradelight-1.1.6-all.jar"
+hash-format = "sha512"
+hash = "456b3a1a8659493f1389aace31c6cb064c3a0b8f3fe36d344a7ab73608ebdfdebc1f137a14665e1a777ffa8fa060a1e760da0cf5cc2428d29277565877f50ae3"
+
+[update]
+[update.modrinth]
+mod-id = "lYXiU4qR"
+version = "SOWXb18B"

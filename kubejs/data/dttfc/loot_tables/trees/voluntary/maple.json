@@ -1,0 +1,20 @@
+{
+ "type": "dynamictrees:voluntary",
+ "pools": [
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "tfc:wood/sapling/maple",
+     "conditions": [
+      {
+       "condition": "dynamictrees:voluntary_seed_drop_chance",
+       "rarity": 1.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

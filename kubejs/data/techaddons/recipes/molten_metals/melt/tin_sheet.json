@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/tin"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/tin",
+   "amount": 200
+  }
+ ]
+}

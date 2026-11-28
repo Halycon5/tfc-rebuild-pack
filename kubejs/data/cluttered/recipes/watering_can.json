@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "item": "minecraft:bowl"
+  },
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  }
+ },
+ "pattern": [
+  "  i",
+  "ibi",
+  "iii"
+ ],
+ "result": {
+  "item": "cluttered:watering_can"
+ },
+ "show_notification": false
+}

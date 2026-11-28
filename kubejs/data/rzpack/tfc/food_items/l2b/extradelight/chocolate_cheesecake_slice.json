@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:chocolate_cheesecake_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 1.5,
+ "grain": 0.09,
+ "dairy": 0.09,
+ "__from": "extradelight:cutting/chocolate_cheesecake_knife"
+}

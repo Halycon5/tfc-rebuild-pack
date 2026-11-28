@@ -1,0 +1,13 @@
+name = "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7445-release"
+filename = "MCT-ImmersiveTechnology-1.20.1-2.1.0-b7445-release.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DvaEUke2/versions/2CVtjdpS/MCT-ImmersiveTechnology-1.20.1-2.1.0-b7445-release.jar"
+hash-format = "sha512"
+hash = "fe167ad10e0dcd6dba759ef8fddf2dfb7229ac5c468bfed27499f086c60d71cfe53edee1f91a9705a03984d1ea693f390da879e4f7644f2db199f4cd67103624"
+
+[update]
+[update.modrinth]
+mod-id = "DvaEUke2"
+version = "2CVtjdpS"

@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "extradelight:corn_on_cob"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "tfc:food/maize_grain"
+      }
+    },
+    {
+      "item": {
+        "count": 1,
+        "id": "extradelight:corn_cob"
+      }
+    },
+    {
+      "chance": 0.75,
+      "item": {
+        "count": 1,
+        "id": "tfc:food/maize_grain"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

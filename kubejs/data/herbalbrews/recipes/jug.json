@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "X": {
+   "item": "tfc:silica_glass_bottle"
+  }
+ },
+ "pattern": [
+  "XX ",
+  "XXX",
+  "XX "
+ ],
+ "result": {
+  "item": "herbalbrews:jug"
+ }
+}

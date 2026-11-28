@@ -1,0 +1,31 @@
+{
+  "enabled": true,
+  "excludedBindings": [],
+  "logConflictsOnStartup": true,
+  "debug": false,
+  "defaultMode": "WHEEL",
+  "keyModes": {},
+  "holdBindings": [
+    "key.attack",
+    "key.back",
+    "key.forward",
+    "key.jump",
+    "key.left",
+    "key.right",
+    "key.sneak",
+    "key.sprint",
+    "key.use"
+  ],
+  "wheel": {
+    "activation": "HOLD_RELEASE",
+    "holdThresholdMs": 180,
+    "showCategory": true,
+    "rememberLastChoice": true,
+    "tapRepeatsLast": true,
+    "scale": 1.0
+  },
+  "packDefaults": {
+    "enabled": true,
+    "applyUpdates": true
+  }
+}

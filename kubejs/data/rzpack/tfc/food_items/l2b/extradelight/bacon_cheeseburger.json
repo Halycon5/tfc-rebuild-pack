@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:bacon_cheeseburger"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.0,
+ "water": 1.56,
+ "grain": 0.42,
+ "vegetables": 1.77,
+ "protein": 1.14,
+ "dairy": 1.67,
+ "__from": "extradelight:crafting/bacon_cheeseburger"
+}

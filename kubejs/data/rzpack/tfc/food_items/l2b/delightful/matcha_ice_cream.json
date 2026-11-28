@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:matcha_ice_cream"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.0,
+ "dairy": 0.6,
+ "__from": "delightful:food/matcha_ice_cream_no_neapolitan"
+}

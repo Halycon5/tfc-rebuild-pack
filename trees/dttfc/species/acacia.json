@@ -1,0 +1,19 @@
+{
+ "family": "dttfc:acacia",
+ "can_bone_meal_tree": false,
+ "tapering": 0.15,
+ "signal_energy": 16.8,
+ "up_probability": 0,
+ "lowest_branch_height": 3,
+ "growth_rate": 1.12,
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/acacia",
+   "sapling_item": "tfc:wood/sapling/acacia",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ]
+}

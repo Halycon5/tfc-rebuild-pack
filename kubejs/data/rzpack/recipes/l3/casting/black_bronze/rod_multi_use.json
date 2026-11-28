@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/rod"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 50
+ },
+ "result": "tfc:metal/rod/black_bronze",
+ "cooling_time": 43
+}

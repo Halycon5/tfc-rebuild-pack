@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:milletitem"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 0.5,
+ "grain": 0.5
+}

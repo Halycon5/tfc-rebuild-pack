@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:bat_cookie"
+ },
+ "hunger": 4,
+ "saturation": 1.15,
+ "decay_modifier": 1.2,
+ "grain": 0.2,
+ "protein": 0.08,
+ "__from": "miners_delight:bat_cookie"
+}

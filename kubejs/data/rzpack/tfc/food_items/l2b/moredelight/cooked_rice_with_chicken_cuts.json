@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "moredelight:cooked_rice_with_chicken_cuts"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.82,
+ "grain": 0.8,
+ "protein": 0.88,
+ "dairy": 0.6,
+ "__from": "moredelight:cooking/cooked_rice_with_chicken_cuts"
+}

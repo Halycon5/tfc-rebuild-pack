@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"type": "script",
+		"script": "`rzpack:overworld/tfc_rainfall` < 400.0I"
+	},
+	"if_true": "rzpack:overworld/soil/grass_silty_loam",
+	"if_false": "rzpack:overworld/soil/grass_silt"
+}

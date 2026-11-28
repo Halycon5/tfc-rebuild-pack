@@ -1,0 +1,13 @@
+{
+  "type": "tconstruct:casting_table",
+  "cast": {
+    "tag": "tconstruct:casts/single_use/ingot"
+  },
+  "fluid": {
+    "fluid": "tfc_metallum_modern:metal/pewter",
+    "amount": 100
+  },
+  "result": "tfc_metallum_modern:metal/ingot/pewter",
+  "cooling_time": 60,
+  "cast_consumed": true
+}

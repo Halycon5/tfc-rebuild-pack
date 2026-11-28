@@ -1,0 +1,53 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:rawpork"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/bellpepper"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/onion"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:egg"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:butter"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:toast"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodextended:toastedwesternitem",
+  "count": 1
+ },
+ "cookingtime": 200,
+ "experience": 1.0,
+ "fluid": {
+  "amount": 100,
+  "ingredient": {
+   "tag": "rzpack:cooking_oil"
+  }
+ }
+}

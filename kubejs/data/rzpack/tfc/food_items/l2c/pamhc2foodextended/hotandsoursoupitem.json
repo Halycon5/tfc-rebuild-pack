@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hotandsoursoupitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.18,
+ "water": 20.0,
+ "fruit": 0.47,
+ "vegetables": 0.73,
+ "protein": 0.97,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/hotandsoursoupitem"
+}

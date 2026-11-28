@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "item": "wizards_reborn:polished_wisestone"
+ },
+ "material": "tinkersjewelry:purpur",
+ "needed": 1,
+ "value": 1
+}

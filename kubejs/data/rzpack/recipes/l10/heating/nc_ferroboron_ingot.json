@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/ferroboron"
+ },
+ "result_item": {
+  "item": "nuclearcraft:ferroboron_ingot"
+ },
+ "temperature": 1200
+}

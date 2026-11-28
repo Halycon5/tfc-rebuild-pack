@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  _",
+  "## ",
+  "OO "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:yellow_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/acacia"
+  },
+  "_": {
+   "item": "fetzisasiandeco:yellow_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:yellow_roof_top_block_long_acacia",
+  "count": 4
+ }
+}

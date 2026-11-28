@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:unripe_salami_item"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.0,
+ "protein": 0.25,
+ "__from": "butchercraft:stuff_salami"
+}

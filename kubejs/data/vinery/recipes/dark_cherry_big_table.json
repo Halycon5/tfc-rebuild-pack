@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "big_table",
+ "pattern": [
+  "iii",
+  "SSS"
+ ],
+ "key": {
+  "i": {
+   "item": "tfc:metal/ingot/wrought_iron"
+  },
+  "S": {
+   "item": "tfc:wood/planks/rosewood"
+  }
+ },
+ "result": {
+  "item": "vinery:dark_cherry_big_table"
+ }
+}

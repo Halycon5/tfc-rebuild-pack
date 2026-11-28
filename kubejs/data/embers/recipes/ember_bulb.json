@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "curios"
+  }
+ ],
+ "key": {
+  "C": {
+   "tag": "forge:plates/dawnstone"
+  },
+  "G": {
+   "item": "tfc:lamp_glass"
+  },
+  "I": {
+   "tag": "forge:ingots/lead"
+  },
+  "S": {
+   "item": "embers:ember_crystal_cluster"
+  }
+ },
+ "pattern": [
+  " CI",
+  "GSG",
+  " G "
+ ],
+ "result": {
+  "item": "embers:ember_bulb"
+ },
+ "show_notification": true
+}

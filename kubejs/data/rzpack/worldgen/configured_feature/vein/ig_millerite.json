@@ -1,0 +1,70 @@
+{
+ "type": "tfc:cluster_vein",
+ "config": {
+  "rarity": 120,
+  "density": 0.3,
+  "min_y": -635,
+  "max_y": -215,
+  "size": 20,
+  "random_name": "ig_millerite",
+  "blocks": [
+   {
+    "replace": [
+     "tfc:rock/raw/diorite"
+    ],
+    "with": [
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_poor_ore_block_millerite_diorite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_millerite_diorite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_millerite_diorite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gabbro"
+    ],
+    "with": [
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_poor_ore_block_millerite_gabbro"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_millerite_gabbro"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_millerite_gabbro"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/granite"
+    ],
+    "with": [
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_poor_ore_block_millerite_granite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_millerite_granite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_millerite_granite"
+     }
+    ]
+   }
+  ]
+ }
+}

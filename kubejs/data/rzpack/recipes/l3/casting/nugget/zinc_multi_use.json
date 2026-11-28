@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/nugget"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 10
+ },
+ "result": "create:zinc_nugget",
+ "cooling_time": 17
+}

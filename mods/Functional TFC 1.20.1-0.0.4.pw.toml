@@ -1,0 +1,13 @@
+name = "Functional TFC 1.20.1-0.0.4"
+filename = "Functional TFC 1.20.1-0.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VKlnpTri/versions/zPusf9K3/Functional%20TFC%201.20.1-0.0.4.jar"
+hash-format = "sha512"
+hash = "e77f3a842c22561ed78d9508103a31673ed27c2df4c580234b3633975722b73b17c7fa277ce951b4349414bf7583f830e654811bf925ceb18cafedfe919037cd"
+
+[update]
+[update.modrinth]
+mod-id = "VKlnpTri"
+version = "zPusf9K3"

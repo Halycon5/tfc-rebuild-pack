@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:mallow_cup"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.5
+}

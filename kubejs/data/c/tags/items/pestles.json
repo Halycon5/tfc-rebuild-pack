@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "extradelight:pestle_amethyst",
+    "extradelight:pestle_andesite",
+    "extradelight:pestle_basalt",
+    "extradelight:pestle_blackstone",
+    "extradelight:pestle_deepslate",
+    "extradelight:pestle_diorite",
+    "extradelight:pestle_endstone",
+    "extradelight:pestle_gilded_blackstone",
+    "extradelight:pestle_granite",
+    "extradelight:pestle_stone",
+    "extradelighttfc:pestle/bismuth_bronze",
+    "extradelighttfc:pestle/black_bronze",
+    "extradelighttfc:pestle/black_steel",
+    "extradelighttfc:pestle/blue_steel",
+    "extradelighttfc:pestle/bronze",
+    "extradelighttfc:pestle/copper",
+    "extradelighttfc:pestle/red_steel",
+    "extradelighttfc:pestle/steel",
+    "extradelighttfc:pestle/stone",
+    "extradelighttfc:pestle/wrought_iron"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:grilled_corn_on_cob"
+ },
+ "hunger": 3,
+ "saturation": 0.75,
+ "decay_modifier": 1.75,
+ "grain": 0.88,
+ "__from": "extradelight:campfire/corn_cob_fire"
+}

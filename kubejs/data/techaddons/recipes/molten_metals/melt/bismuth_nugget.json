@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "tag": "forge:nuggets/bismuth"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/bismuth",
+   "amount": 10
+  }
+ ]
+}

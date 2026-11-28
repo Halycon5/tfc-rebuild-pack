@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "rzpack:unfired_seared_basin"
+ },
+ "result_item": {
+  "item": "tconstruct:seared_basin"
+ },
+ "temperature": 1399
+}

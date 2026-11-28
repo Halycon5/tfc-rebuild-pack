@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": {
+   "item": "tfc:metal/pickaxe/black_steel"
+  },
+  "A": {
+   "tag": "forge:alloys/elite"
+  },
+  "H": {
+   "tag": "forge:pellets/polonium"
+  },
+  "P": {
+   "item": "mekanism:module_base"
+  },
+  "s": {
+   "item": "tfc:metal/shovel/black_steel"
+  },
+  "x": {
+   "item": "tfc:metal/axe/black_steel"
+  }
+ },
+ "pattern": [
+  "A#A",
+  "xPs",
+  "HHH"
+ ],
+ "result": {
+  "item": "mekanism:module_vein_mining_unit"
+ }
+}

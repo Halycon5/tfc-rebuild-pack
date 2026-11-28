@@ -1,0 +1,13 @@
+name = "yuushya-1.20.1-forge-2.3.0"
+filename = "yuushya-1.20.1-forge-2.3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lfVtagkm/versions/4fDihvYF/yuushya-1.20.1-forge-2.3.0.jar"
+hash-format = "sha512"
+hash = "1f19e57df426f725f0491ef2591b86abbf09b36b97f18d18318eeb7c3cd1a398b5a84fc1b195ebbf0a089d5814dc4d15c090f57effb9d2a97b2b5a317031a44f"
+
+[update]
+[update.modrinth]
+mod-id = "lfVtagkm"
+version = "4fDihvYF"

@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    },
+    {
+      "item": "firmalife:food/milk_chocolate"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:milk_chocolate_block"
+  }
+}

@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "superheated",
+ "ingredients": [
+  {
+   "tag": "forge:nuggets/cast_iron"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/cast_iron",
+   "amount": 10
+  }
+ ]
+}

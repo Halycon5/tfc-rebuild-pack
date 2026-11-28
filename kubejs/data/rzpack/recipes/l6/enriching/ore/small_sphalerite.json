@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/small_sphalerite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/sphalerite",
+  "count": 4
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GeG",
+  "GsG",
+  "GsG"
+ ],
+ "key": {
+  "s": {
+   "item": "tfc:ore/small_sphalerite"
+  },
+  "e": {
+   "item": "immersiveengineering:graphite_electrode"
+  },
+  "G": {
+   "item": "tfc:lamp_glass"
+  }
+ },
+ "result": {
+  "item": "immersiveengineering:fluorescent_tube"
+ }
+}

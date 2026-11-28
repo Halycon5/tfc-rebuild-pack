@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:spinachitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "water": 3,
+ "decay_modifier": 3.5,
+ "vegetables": 1.0
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "grape_bag",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "tfc:food/red_apple"
+    }
+  },
+  "result": {
+    "item": "vinery:apple_bag"
+  }
+}

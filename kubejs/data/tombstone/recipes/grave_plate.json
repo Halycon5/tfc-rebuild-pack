@@ -1,0 +1,19 @@
+{
+ "type": "crafting_shaped",
+ "pattern": [
+  " 0 ",
+  " 1 ",
+  " 0 "
+ ],
+ "key": {
+  "0": {
+   "tag": "tfc:rock/raw"
+  },
+  "1": {
+   "item": "tombstone:grave_dust"
+  }
+ },
+ "result": {
+  "item": "tombstone:grave_plate"
+ }
+}

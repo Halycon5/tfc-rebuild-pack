@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "minecraft:iron_nugget"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 10
+ },
+ "temperature": 1535,
+ "time": 20
+}

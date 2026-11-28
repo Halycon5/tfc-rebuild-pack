@@ -1,0 +1,18 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "fluid": "tfc:metal/gold",
+   "amount": 50
+  },
+  {
+   "fluid": "tfc:metal/silver",
+   "amount": 50
+  }
+ ],
+ "result": {
+  "fluid": "tfc_ie_addon:metal/electrum",
+  "amount": 100
+ },
+ "temperature": 1060
+}

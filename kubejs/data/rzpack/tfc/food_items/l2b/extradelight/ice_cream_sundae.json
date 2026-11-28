@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:ice_cream_sundae"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "water": 0.53,
+ "grain": 0.07,
+ "fruit": 0.9,
+ "protein": 0.8,
+ "dairy": 0.27,
+ "__from": "extradelight:crafting/ice_cream_sundae"
+}

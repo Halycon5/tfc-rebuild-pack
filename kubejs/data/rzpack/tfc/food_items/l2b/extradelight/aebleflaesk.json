@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:aebleflaesk"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "fruit": 0.24,
+ "vegetables": 0.52,
+ "protein": 0.4,
+ "__from": "extradelight:cooking/aebleflaesk"
+}

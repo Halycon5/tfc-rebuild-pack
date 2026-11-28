@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:beetburgeritem"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.18,
+ "water": 0.5,
+ "grain": 0.71,
+ "fruit": 0.54,
+ "vegetables": 0.71,
+ "protein": 2.86,
+ "dairy": 0.18,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/beetburgeritem"
+}

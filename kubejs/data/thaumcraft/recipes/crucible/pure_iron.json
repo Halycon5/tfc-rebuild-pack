@@ -1,0 +1,31 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": [
+  {
+   "item": "tfc:ore/normal_hematite"
+  },
+  {
+   "item": "tfc:ore/rich_hematite"
+  },
+  {
+   "item": "tfc:ore/normal_limonite"
+  },
+  {
+   "item": "tfc:ore/rich_limonite"
+  },
+  {
+   "item": "tfc:ore/normal_magnetite"
+  },
+  {
+   "item": "tfc:ore/rich_magnetite"
+  }
+ ],
+ "aspects": {
+  "metallum": 1,
+  "ordo": 1
+ },
+ "result": {
+  "item": "thaumcraft:cluster_iron"
+ },
+ "research": "PUREIRON"
+}

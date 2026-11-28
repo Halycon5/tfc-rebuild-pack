@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:generaltsochickenitem"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.27,
+ "water": 1.0,
+ "vegetables": 1.4,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/generaltsochickenitem"
+}

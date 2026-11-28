@@ -1,0 +1,10 @@
+{
+ "parent": "create:block/encased_shaft/item",
+ "textures": {
+  "1_0": "afc:block/wood/stripped_log/ironwood",
+  "1_1": "afc:block/wood/stripped_log_top/ironwood",
+  "casing": "create:block/brass_casing",
+  "opening": "create:block/brass_gearbox",
+  "particle": "create:block/brass_casing"
+ }
+}

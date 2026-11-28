@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:yuccaitem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "water": 1.0,
+ "decay_modifier": 1.5,
+ "vegetables": 1.0
+}

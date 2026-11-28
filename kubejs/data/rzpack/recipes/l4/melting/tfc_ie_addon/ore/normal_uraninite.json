@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:ore/normal_uraninite"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/uranium",
+  "amount": 25
+ },
+ "temperature": 1250,
+ "time": 29
+}

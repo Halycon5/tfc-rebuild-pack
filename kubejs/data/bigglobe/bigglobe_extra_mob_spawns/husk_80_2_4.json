@@ -1,0 +1,9 @@
+{
+ "biomes": [
+  "bigglobe:sandy_cave"
+ ],
+ "type": "minecraft:husk",
+ "weight": 80,
+ "minCount": 2,
+ "maxCount": 4
+}

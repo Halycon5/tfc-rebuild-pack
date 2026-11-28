@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/peanut"
+ },
+ "result": {
+  "item": "pamhc2foodextended:peanutbutteritem",
+  "count": 1
+ }
+}

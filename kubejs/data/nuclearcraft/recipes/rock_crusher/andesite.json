@@ -1,0 +1,21 @@
+{
+ "type": "nuclearcraft:rock_crusher",
+ "input": [
+  {
+   "item": "tfc:rock/cobble/andesite",
+   "count": 4
+  }
+ ],
+ "output": [
+  {
+   "count": 2,
+   "tag": "forge:dusts/beryllium"
+  },
+  {
+   "tag": "forge:dusts/arsenic"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

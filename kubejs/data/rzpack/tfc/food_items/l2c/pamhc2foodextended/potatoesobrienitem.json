@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:potatoesobrienitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "vegetables": 2.15,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/potatoesobrienitem"
+}

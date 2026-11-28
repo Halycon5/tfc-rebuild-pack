@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "p": {
+   "tag": "forge:plates/iron"
+  }
+ },
+ "pattern": [
+  "ppp",
+  "B B",
+  "B B"
+ ],
+ "result": {
+  "count": 8,
+  "item": "createdeco:iron_catwalk_railing"
+ },
+ "show_notification": true
+}

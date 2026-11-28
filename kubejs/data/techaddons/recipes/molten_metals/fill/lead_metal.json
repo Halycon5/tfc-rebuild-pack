@@ -1,0 +1,17 @@
+{
+ "type": "create:filling",
+ "ingredients": [
+  {
+   "item": "molten_metals:ingot_mold"
+  },
+  {
+   "fluid": "tfc_ie_addon:metal/lead",
+   "amount": 100
+  }
+ ],
+ "results": [
+  {
+   "item": "molten_metals:molten_lead_ingot_mold"
+  }
+ ]
+}

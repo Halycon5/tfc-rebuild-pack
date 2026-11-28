@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:nuttoppedicecreamitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.19,
+ "water": 0.81,
+ "grain": 0.11,
+ "fruit": 0.16,
+ "protein": 0.4,
+ "dairy": 0.34,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/nuttoppedicecreamitem"
+}

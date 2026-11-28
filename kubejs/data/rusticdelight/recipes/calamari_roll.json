@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "squids_drop_calamari"
+    }
+  ],
+  "ingredients": [
+    {
+      "tag": "rusticdelight:calamari_roll_ingredients"
+    },
+    {
+      "tag": "rusticdelight:calamari_roll_ingredients"
+    },
+    {
+      "item": "tfc:food/cooked_rice"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "rusticdelight:calamari_roll"
+  }
+}

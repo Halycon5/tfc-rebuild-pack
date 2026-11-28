@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:squid_rings"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 3.57,
+ "grain": 0.74,
+ "protein": 0.16,
+ "__from": "oceansdelight:cooking/squid_rings"
+}

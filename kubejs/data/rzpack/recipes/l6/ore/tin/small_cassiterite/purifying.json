@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:purifying",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:oxygen"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/small_cassiterite"
+  }
+ },
+ "output": {
+  "count": 6,
+  "item": "mekanism:clump_tin"
+ }
+}

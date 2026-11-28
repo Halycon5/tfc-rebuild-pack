@@ -1,0 +1,44 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/avocado"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:tortilla"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:cheese"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:rawchicken"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodextended:avocadoburritoitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

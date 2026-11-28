@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:gingersodaitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "vegetables": 1.6,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/gingersodaitem"
+}

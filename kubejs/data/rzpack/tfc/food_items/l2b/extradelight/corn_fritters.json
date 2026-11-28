@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:corn_fritters"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.0,
+ "grain": 0.56,
+ "vegetables": 0.68,
+ "protein": 0.84,
+ "dairy": 2.92,
+ "__from": "extradelight:cooking/corn_fritters"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_tetrahedrite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/tetrahedrite",
+  "count": 10
+ }
+}

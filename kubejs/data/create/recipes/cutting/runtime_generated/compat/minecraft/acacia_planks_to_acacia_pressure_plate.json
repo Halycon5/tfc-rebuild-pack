@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/acacia"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:acacia_pressure_plate"
+  }
+ ],
+ "processingTime": 50
+}

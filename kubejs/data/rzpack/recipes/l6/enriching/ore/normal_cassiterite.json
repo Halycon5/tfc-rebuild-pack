@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_cassiterite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/cassiterite",
+  "count": 10
+ }
+}

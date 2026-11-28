@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "delightful:field_salad"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.38,
+ "water": 7.5,
+ "grain": 0.6,
+ "fruit": 0.6,
+ "vegetables": 2.3,
+ "__from": "delightful:food/field_salad"
+}

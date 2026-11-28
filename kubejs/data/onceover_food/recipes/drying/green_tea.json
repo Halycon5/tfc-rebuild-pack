@@ -1,0 +1,12 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "herbalbrews:green_tea_leaf"
+    }
+  },
+  "result": {
+    "item": "herbalbrews:dried_green_tea"
+  }
+}

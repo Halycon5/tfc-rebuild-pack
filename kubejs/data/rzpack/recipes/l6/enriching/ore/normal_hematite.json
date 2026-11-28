@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_hematite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/hematite",
+  "count": 10
+ }
+}

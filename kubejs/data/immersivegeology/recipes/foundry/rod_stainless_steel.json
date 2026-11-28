@@ -1,0 +1,14 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 1152,
+ "input": {
+  "amount": 150,
+  "tag": "forge:stainless_steel"
+ },
+ "mold": "immersivegeology:mold_rod_graphite",
+ "result": {
+  "count": 3,
+  "item": "firmalife:metal/rod/stainless_steel"
+ },
+ "time": 3
+}

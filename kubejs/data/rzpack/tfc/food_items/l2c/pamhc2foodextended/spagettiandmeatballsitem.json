@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:spagettiandmeatballsitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 3.09,
+ "water": 3.12,
+ "vegetables": 1.72,
+ "protein": 1.04,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/spagettiandmeatballsitem"
+}

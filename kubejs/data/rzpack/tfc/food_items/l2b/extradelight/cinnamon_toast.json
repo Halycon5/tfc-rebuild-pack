@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:cinnamon_toast"
+ },
+ "hunger": 5,
+ "saturation": 1.6,
+ "decay_modifier": 2.0,
+ "grain": 0.8,
+ "dairy": 0.2,
+ "__from": "extradelight:crafting/cinnamon_toast"
+}

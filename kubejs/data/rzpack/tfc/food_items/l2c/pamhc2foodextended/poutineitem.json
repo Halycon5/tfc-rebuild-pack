@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:poutineitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.12,
+ "vegetables": 1.34,
+ "protein": 0.15,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/poutineitem"
+}

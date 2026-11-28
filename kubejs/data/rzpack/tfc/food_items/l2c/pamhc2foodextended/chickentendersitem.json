@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:chickentendersitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "grain": 0.64,
+ "protein": 1.18,
+ "dairy": 0.24,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/chickentendersitem"
+}

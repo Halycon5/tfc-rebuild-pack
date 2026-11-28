@@ -1,0 +1,24 @@
+{
+ "type": "nuclearcraft:rock_crusher",
+ "input": [
+  {
+   "item": "tfc:rock/cobble/diorite",
+   "count": 4
+  }
+ ],
+ "output": [
+  {
+   "count": 2,
+   "tag": "forge:dusts/zirconium"
+  },
+  {
+   "tag": "forge:dusts/fluorite"
+  },
+  {
+   "tag": "forge:dusts/carobbiite"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

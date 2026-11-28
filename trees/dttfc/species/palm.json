@@ -1,0 +1,24 @@
+{
+ "type": "palm",
+ "family": "dttfc:palm",
+ "can_bone_meal_tree": false,
+ "tapering": 0.2,
+ "signal_energy": 14.0,
+ "growth_rate": 1.28,
+ "growth_logic_kit": "dttfc:diagonal_palm",
+ "soil_longevity": 2,
+ "acceptable_soils": [
+  "dirt_like",
+  "sand_like"
+ ],
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/palm",
+   "sapling_item": "tfc:wood/sapling/palm",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ]
+}

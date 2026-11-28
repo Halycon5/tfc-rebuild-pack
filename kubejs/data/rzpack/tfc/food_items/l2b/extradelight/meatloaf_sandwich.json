@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:meatloaf_sandwich"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

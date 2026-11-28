@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "b": {
+   "item": "tfc:wood/planks/maple_slab"
+  },
+  "p": {
+   "item": "tfc:wood/planks/maple"
+  }
+ },
+ "pattern": [
+  "bbb",
+  "ppp"
+ ],
+ "result": {
+  "count": 4,
+  "item": "cluttered:fluorescent_maple_wainscoting"
+ },
+ "show_notification": false
+}

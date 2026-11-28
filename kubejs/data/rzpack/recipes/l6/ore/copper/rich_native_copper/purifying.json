@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:purifying",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:oxygen"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/rich_native_copper"
+  }
+ },
+ "output": {
+  "count": 21,
+  "item": "mekanism:clump_copper"
+ }
+}

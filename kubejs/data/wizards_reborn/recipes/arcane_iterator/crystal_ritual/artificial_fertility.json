@@ -1,0 +1,43 @@
+{
+ "type": "wizards_reborn:arcane_iterator",
+ "output": {
+  "item": "wizards_reborn:runic_wisestone_plate",
+  "count": 1
+ },
+ "crystal_ritual": {
+  "crystal_ritual": "wizards_reborn:artificial_fertility"
+ },
+ "wissen": 2500,
+ "ingredients": [
+  {
+   "item": "wizards_reborn:wisestone_plate"
+  },
+  {
+   "item": "wizards_reborn:flower_fertilizer"
+  },
+  {
+   "item": "wizards_reborn:flower_fertilizer"
+  },
+  {
+   "item": "wizards_reborn:flower_fertilizer"
+  },
+  {
+   "item": "wizards_reborn:natural_calx"
+  },
+  {
+   "item": "wizards_reborn:natural_calx"
+  },
+  {
+   "item": "wizards_reborn:natural_calx"
+  },
+  {
+   "item": "wizards_reborn:natural_calx"
+  },
+  {
+   "item": "tfc:thatch"
+  },
+  {
+   "item": "minecraft:water_bucket"
+  }
+ ]
+}

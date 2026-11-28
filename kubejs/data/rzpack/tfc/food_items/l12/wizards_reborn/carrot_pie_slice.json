@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "wizards_reborn:carrot_pie_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.3,
+ "decay_modifier": 1.5,
+ "grain": 0.75
+}

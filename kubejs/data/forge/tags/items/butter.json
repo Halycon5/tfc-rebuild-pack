@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/butter"
+  ],
+  "remove": [
+    "extradelight:butter",
+    "farm_and_charm:butter"
+  ]
+}

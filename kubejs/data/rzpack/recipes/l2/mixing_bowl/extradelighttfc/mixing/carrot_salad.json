@@ -1,0 +1,37 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:grated_carrot"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:grated_carrot"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/apple"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:bowl"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:carrot_salad",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:mayo_fluid",
+    "amount": 250
+  }
+}

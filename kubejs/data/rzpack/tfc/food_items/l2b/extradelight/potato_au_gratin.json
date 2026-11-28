@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:potato_au_gratin"
+ },
+ "hunger": 4,
+ "saturation": 1.2,
+ "decay_modifier": 1.5,
+ "vegetables": 1.5
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:epicbaconitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "fruit": 0.6,
+ "protein": 2.0,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/epicbaconitem"
+}

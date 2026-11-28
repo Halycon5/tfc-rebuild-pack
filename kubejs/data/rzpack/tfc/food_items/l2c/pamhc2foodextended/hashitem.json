@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hashitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.0,
+ "water": 2.5,
+ "vegetables": 3.47,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/hashitem"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:bowl"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:stiff_peaks",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:egg_white_fluid",
+    "amount": 250
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# "
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:white_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/acacia"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:white_roof_small_acacia",
+  "count": 6
+ }
+}

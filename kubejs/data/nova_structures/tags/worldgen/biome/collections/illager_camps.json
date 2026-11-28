@@ -1,0 +1,49 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:temperate_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:temperate_light_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_light_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:cold_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:cold_light_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:hot_plains",
+   "required": false
+  },
+  {
+   "id": "bigglobe:hot_wasteland",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_wasteland",
+   "required": false
+  },
+  {
+   "id": "bigglobe:hot_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:hot_light_forest",
+   "required": false
+  }
+ ]
+}

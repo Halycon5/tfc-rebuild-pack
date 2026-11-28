@@ -1,0 +1,13 @@
+name = "tfc_cuisine-0.2.0"
+filename = "tfc_cuisine-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bpnycTXB/versions/vj96hXar/tfc_cuisine-0.2.0.jar"
+hash-format = "sha512"
+hash = "6418f114f0b48bf2fe0b6419a561255994aef6d23bd1a7401f1ab4f117646d84507cefeffd84441f1d50078d60e5c8859a73c191b30cee0de20f3ab032ab5500"
+
+[update]
+[update.modrinth]
+mod-id = "bpnycTXB"
+version = "vj96hXar"

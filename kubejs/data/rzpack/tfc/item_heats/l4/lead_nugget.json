@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "immersiveengineering:nugget_lead"
+ },
+ "heat_capacity": 0.2857,
+ "forging_temperature": 300,
+ "welding_temperature": 400
+}

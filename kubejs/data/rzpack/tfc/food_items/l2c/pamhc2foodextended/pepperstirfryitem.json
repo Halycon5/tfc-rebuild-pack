@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pepperstirfryitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.11,
+ "vegetables": 3.4,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/pepperstirfryitem"
+}

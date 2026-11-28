@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/mahogany_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:green_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:green_floor_chair_crimson",
+  "count": 1
+ }
+}

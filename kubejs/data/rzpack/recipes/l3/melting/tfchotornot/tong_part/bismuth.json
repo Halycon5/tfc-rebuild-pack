@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfchotornot:tong_part/bismuth"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 100
+ },
+ "temperature": 270,
+ "time": 27
+}

@@ -1,0 +1,189 @@
+{
+ "type": "tfc:cluster_vein",
+ "config": {
+  "rarity": 90,
+  "density": 0.25,
+  "min_y": -420,
+  "max_y": 20,
+  "size": 7,
+  "random_name": "l7_water_trace",
+  "blocks": [
+   {
+    "replace": [
+     "tfc:rock/raw/andesite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/andesite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/basalt"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/basalt"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/chert"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/chert"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/conglomerate"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/conglomerate"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/dacite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/dacite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/diorite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/diorite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gabbro"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/gabbro"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gneiss"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/gneiss"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/granite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/granite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/marble"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/marble"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/phyllite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/phyllite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/quartzite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/quartzite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/rhyolite"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/rhyolite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/schist"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/schist"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/shale"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/shale"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/slate"
+    ],
+    "with": [
+     {
+      "weight": 1,
+      "block": "rzpack:infused/water/slate"
+     }
+    ]
+   }
+  ]
+ }
+}

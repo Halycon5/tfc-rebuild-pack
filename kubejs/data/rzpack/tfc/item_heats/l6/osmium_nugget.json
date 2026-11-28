@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "mekanism:nugget_osmium"
+ },
+ "heat_capacity": 0.2857,
+ "forging_temperature": 921,
+ "welding_temperature": 1228
+}

@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "ingredient": {
+  "item": "tfc:wood/planks/spruce"
+ },
+ "result": "fetzisasiandeco:spruce_fence_extension",
+ "count": 1
+}

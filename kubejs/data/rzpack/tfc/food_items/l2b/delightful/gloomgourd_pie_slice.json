@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "delightful:gloomgourd_pie_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.45,
+ "decay_modifier": 1.5,
+ "grain": 1.5
+}

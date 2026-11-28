@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:gooseberryjellytoastitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 0.3,
+ "water": 1.25,
+ "grain": 0.8,
+ "fruit": 0.48,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/gooseberryjellytoastitem"
+}

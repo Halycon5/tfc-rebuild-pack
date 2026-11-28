@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "tfc:ore/halite"
+  },
+  "result": {
+    "stack": {
+      "item": "tfc:powder/salt",
+      "count": 4
+    }
+  }
+}

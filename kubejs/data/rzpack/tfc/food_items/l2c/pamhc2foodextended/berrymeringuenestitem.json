@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:berrymeringuenestitem"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 4.0,
+ "water": 7.41,
+ "fruit": 1.91,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/berrymeringuenestitem"
+}

@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:crops/almond"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2trees:roastedalmonditem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

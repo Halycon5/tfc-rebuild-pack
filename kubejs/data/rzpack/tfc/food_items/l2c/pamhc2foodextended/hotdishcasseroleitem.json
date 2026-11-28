@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hotdishcasseroleitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 1.36,
+ "vegetables": 2.13,
+ "protein": 1.1,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/hotdishcasseroleitem"
+}

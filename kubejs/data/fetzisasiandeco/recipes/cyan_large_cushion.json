@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#W#",
+  "Q  "
+ ],
+ "key": {
+  "#": {
+   "item": "minecraft:string"
+  },
+  "W": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/cyan"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:cyan_large_cushion",
+  "count": 2
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "LLL",
+  "IBI",
+  "I I"
+ ],
+ "key": {
+  "L": {
+   "tag": "minecraft:logs"
+  },
+  "I": {
+   "tag": "forge:ingots/steel"
+  },
+  "B": {
+   "item": "tfc:metal/anvil/steel"
+  }
+ },
+ "result": {
+  "item": "tacz:gun_smith_table"
+ }
+}

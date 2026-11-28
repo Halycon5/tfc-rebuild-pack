@@ -1,0 +1,16 @@
+{
+  "type": "lychee:block_interacting",
+  "item_in": {
+    "tag": "tfc:saws"
+  },
+  "block_in": "afc:wood/wood/ancient_blackwood",
+  "post": [
+    {
+      "type": "damage_item"
+    },
+    {
+      "type": "place",
+      "block": "tfc:wood/stripped_wood/blackwood"
+    }
+  ]
+}

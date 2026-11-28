@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cantonesenoodlesitem"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.51,
+ "water": 5.29,
+ "grain": 0.18,
+ "vegetables": 2.08,
+ "protein": 2.57,
+ "dairy": 0.18,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/cantonesenoodlesitem"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "immersiveengineering:ingot_lead"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/lead",
+  "amount": 100
+ },
+ "temperature": 500,
+ "time": 36
+}

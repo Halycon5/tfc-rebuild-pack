@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/aluminum_slab"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/aluminum",
+  "amount": 50
+ },
+ "temperature": 650,
+ "time": 29
+}

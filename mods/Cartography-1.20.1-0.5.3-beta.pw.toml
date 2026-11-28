@@ -1,0 +1,13 @@
+name = "Cartography-1.20.1-0.5.3-beta"
+filename = "Cartography-1.20.1-0.5.3-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pZTaJC6r/versions/TAfrBDM6/Cartography-1.20.1-0.5.3-beta.jar"
+hash-format = "sha512"
+hash = "f0df0c560bcb5bed7bc8d0bb6a78c3ae155d2934900e80ea8bc0a4bd0fac9226787aa2306ed514bc6272e85e9281dc8569bdc043efe878a05eeb7470e226b924"
+
+[update]
+[update.modrinth]
+mod-id = "pZTaJC6r"
+version = "TAfrBDM6"

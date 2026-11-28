@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/ingot/high_carbon_steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/pig_iron",
+  "amount": 100
+ },
+ "temperature": 1540,
+ "time": 64
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "aaa",
+  "aba",
+  " b "
+ ],
+ "key": {
+  "a": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "b": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:rustic_hammer",
+  "count": 1
+ }
+}

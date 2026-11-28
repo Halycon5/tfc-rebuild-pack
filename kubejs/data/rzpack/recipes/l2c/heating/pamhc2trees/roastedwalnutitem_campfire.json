@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:crops/walnut"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2trees:roastedwalnutitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

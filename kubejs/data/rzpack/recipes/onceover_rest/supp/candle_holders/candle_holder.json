@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " C ",
+    " N "
+  ],
+  "key": {
+    "C": {
+      "item": "tfc:candle"
+    },
+    "N": {
+      "tag": "forge:ingots/wrought_iron"
+    }
+  },
+  "result": {
+    "item": "supplementaries:candle_holder",
+    "count": 1
+  }
+}

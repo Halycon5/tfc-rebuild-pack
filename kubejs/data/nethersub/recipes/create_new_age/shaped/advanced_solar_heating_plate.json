@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "G": {
+   "tag": "forge:glass"
+  },
+  "I": {
+   "tag": "forge:ingots/steel"
+  },
+  "P": {
+   "item": "create_new_age:heat_pipe"
+  }
+ },
+ "pattern": [
+  "GGG",
+  "IPI",
+  "IPI"
+ ],
+ "result": {
+  "item": "create_new_age:advanced_solar_heating_plate"
+ },
+ "show_notification": true
+}

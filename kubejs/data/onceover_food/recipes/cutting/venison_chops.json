@@ -1,0 +1,25 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:food/venison"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "tfc:knives"
+  },
+  "result": [
+    {
+      "stack": {
+        "item": "delightful:venison_chops",
+        "count": 2
+      },
+      "modifiers": [
+        "tfc:copy_food"
+      ]
+    }
+  ]
+}

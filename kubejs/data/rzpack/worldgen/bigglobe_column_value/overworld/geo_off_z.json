@@ -1,0 +1,23 @@
+{
+	"type": "bigglobe:noise",
+	"params": {
+		"type": "double",
+		"is_3d": false
+	},
+	"seed": "rzpack_geo_off_z",
+	"grid": {
+		"type": "sum",
+		"layers": [
+			{
+				"type": "smooth",
+				"scale": 48,
+				"amplitude": 0.6
+			},
+			{
+				"type": "smooth",
+				"scale": 16,
+				"amplitude": 0.4
+			}
+		]
+	}
+}

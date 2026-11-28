@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "S": {
+   "tag": "forge:ingots/steel"
+  }
+ },
+ "pattern": [
+  "RRR",
+  "S#S",
+  "RRR"
+ ],
+ "result": {
+  "count": 2,
+  "item": "mekanism:diversion_transporter"
+ }
+}

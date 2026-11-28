@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:carrotpieitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "vegetables": 0.8,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/carrotpieitem"
+}

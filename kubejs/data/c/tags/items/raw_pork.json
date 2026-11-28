@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/bacon",
+    "tfc:food/pork"
+  ],
+  "remove": [
+    "farm_and_charm:bacon",
+    "minecraft:porkchop"
+  ]
+}

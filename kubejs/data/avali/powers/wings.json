@@ -1,0 +1,7 @@
+{
+    "hidden": true,
+    "name": "Master Bird",
+    "description": "You have the power of the elytras.",
+    "type": "origins:elytra_flight",
+    "render_elytra": true
+}

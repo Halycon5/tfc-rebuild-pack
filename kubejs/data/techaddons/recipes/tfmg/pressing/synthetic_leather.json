@@ -1,0 +1,14 @@
+{
+ "type": "create:pressing",
+ "ingredients": [
+  {
+   "item": "afc:rubber_bar"
+  }
+ ],
+ "processingTime": 200,
+ "results": [
+  {
+   "item": "tfmg:synthetic_leather"
+  }
+ ]
+}

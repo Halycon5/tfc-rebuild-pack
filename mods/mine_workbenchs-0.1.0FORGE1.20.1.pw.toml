@@ -1,0 +1,13 @@
+name = "mine_workbenchs-0.1.0FORGE1.20.1"
+filename = "mine_workbenchs-0.1.0FORGE1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UavAB1ey/versions/yOnjPru0/mine_workbenchs-0.1.0FORGE1.20.1.jar"
+hash-format = "sha512"
+hash = "81e205c436955dc774eee08846abb3fcc338561e688a059411548a50dec1c894ba38981117269982dbf0043bcbab3c17d93a756778ff51b2ecd2e31a6a5e19fc"
+
+[update]
+[update.modrinth]
+mod-id = "UavAB1ey"
+version = "yOnjPru0"

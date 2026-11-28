@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_metallum_modern:metal/bars/osmium"
+ },
+ "result": {
+  "fluid": "tfc_metallum_modern:metal/osmium",
+  "amount": 25
+ },
+ "temperature": 1535,
+ "time": 32
+}

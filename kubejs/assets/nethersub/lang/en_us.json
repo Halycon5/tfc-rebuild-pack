@@ -1,0 +1,22 @@
+{
+ "item.create_new_age.overcharged_iron_wire": "Steel Wire",
+ "item.create_new_age.overcharged_golden_wire": "Rose Gold Wire",
+ "item.create_new_age.overcharged_diamond_wire": "Sterling Silver Wire",
+ "block.create_new_age.overcharged_iron_wire_block": "Steel Wire Block",
+ "block.create_new_age.overcharged_golden_wire_block": "Rose Gold Wire Block",
+ "block.create_new_age.overcharged_diamond_wire_block": "Sterling Silver Wire Block",
+ "item.adpother.diamond_vacuum_bag": "Gem Vacuum Bag",
+ "block.adpother.diamond_filter_frame": "Gem Filter Frame",
+ "item.adpother.diamond_respirator": "Gem Respirator",
+ "item.adpother.diamond_vacuum_tube": "Gem Vacuum Tube",
+ "item.aquaculture.diamond_hook": "Gem Hook",
+ "item.aquaculture.diamond_fillet_knife": "Gem Fillet Knife",
+ "item.aquaculture.diamond_fishing_rod": "Gem Fishing Rod",
+ "item.extradelight.offset_spatula_diamond": "Gem Offset Spatula",
+ "item.functionalstorage.diamond_upgrade": "Gem Upgrade",
+ "item.industrialrenewal.drill_diamond": "Gem Drill",
+ "item.tconstruct.diamond_item_frame": "Gem Item Frame",
+ "item.theurgy.divination_rod_t3": "Gem Divination Rod",
+ "tombstone.item.impregnated_diamond": "Impregnated Gem",
+ "tag.item.forge.gems.flawless": "Flawless Gems"
+}

@@ -1,0 +1,13 @@
+{
+ "raw_placement": [
+  "int dryCrater = 0 ;dry crater: nothing to fill (Big Globe needs a statement here)"
+ ],
+ "placement": [
+  ";the meteorite sits in the middle of the bowl floor (placed once, by the chunk that holds the centre)",
+  "if (midX >= chunkMinX && midX <= chunkMaxX && midZ >= chunkMinZ && midZ <= chunkMaxZ:",
+  "\tint floorY = ceilInt(world_traits.`bigglobe:automatic_exact_surface_y`(midX, piece.minY, midZ))",
+  "\tplaceFeature(midX, floorY, midZ, 'rzpack:meteor/core')",
+  "\tplaceFeature(midX, floorY - 2, midZ, 'rzpack:meteor/cube') ;vanilla simple_block: the cube at the sphere's heart",
+  ")"
+ ]
+}

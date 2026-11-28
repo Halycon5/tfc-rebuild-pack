@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "embers:raw_caminite_plate"
+ },
+ "result_item": {
+  "item": "embers:caminite_plate"
+ },
+ "temperature": 1200
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "moredelight:toast_with_sweet_berries"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 3.9,
+ "water": 2.5,
+ "grain": 0.8,
+ "fruit": 0.6,
+ "__from": "moredelight:toast_with_sweet_berries"
+}

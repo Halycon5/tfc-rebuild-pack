@@ -1,0 +1,13 @@
+name = "SereneShrubbery-Forge-1.20.1-v2.4.0"
+filename = "SereneShrubbery-Forge-1.20.1-v2.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8nNCA6Vy/versions/uSoQRXDa/SereneShrubbery-Forge-1.20.1-v2.4.0.jar"
+hash-format = "sha512"
+hash = "a06049079ec3b803d430a3034299a042c474f6bc52bb939f168d8c46591833e0b5582339b4187ca1d2398ec2ab07a654698449860ce235f151efa1bebc27e4da"
+
+[update]
+[update.modrinth]
+mod-id = "8nNCA6Vy"
+version = "uSoQRXDa"

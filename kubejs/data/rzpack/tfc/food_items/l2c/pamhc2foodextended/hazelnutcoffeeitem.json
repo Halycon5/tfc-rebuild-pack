@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hazelnutcoffeeitem"
+ },
+ "hunger": 2,
+ "saturation": 1.0,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "fruit": 0.25,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/hazelnutcoffeeitem"
+}

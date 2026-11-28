@@ -1,0 +1,20 @@
+{
+ "type": "tfc:advanced_shapeless_crafting",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:bbqchickenpizzaitem"
+   }
+  }
+ ],
+ "result": {
+  "stack": {
+   "item": "pamhc2foodextended:pizzasliceitem",
+   "count": 5
+  },
+  "modifiers": [
+   "tfc:copy_oldest_food"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "C C",
+  "BBB"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:polished_deepslate_slab"
+  },
+  "B": {
+   "item": "afc:wood/planks/ironwood_slab"
+  },
+  "C": {
+   "item": "afc:wood/planks/ironwood_trapdoor"
+  }
+ },
+ "result": {
+  "item": "storagedelight:warped_cabinet_with_polished_deepslate_countertop"
+ },
+ "show_notification": true
+}

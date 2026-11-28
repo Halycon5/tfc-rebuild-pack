@@ -1,0 +1,20 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "item": "minecraft:sweet_berries"
+  },
+  {
+   "item": "tfc:food/wheat_flour"
+  },
+  {
+   "item": "tfc:food/wheat_flour"
+  }
+ ],
+ "results": [
+  {
+   "count": 8,
+   "item": "farmersdelight:sweet_berry_cookie"
+  }
+ ]
+}

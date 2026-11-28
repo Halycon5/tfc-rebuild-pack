@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tconstruct:rose_gold_nugget"
+ },
+ "result": {
+  "fluid": "tfc:metal/rose_gold",
+  "amount": 10
+ },
+ "temperature": 960,
+ "time": 16
+}

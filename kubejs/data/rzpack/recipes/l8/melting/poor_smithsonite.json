@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "immersivegeology:poor_ore_smithsonite"
+ },
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 15
+ },
+ "temperature": 420,
+ "time": 13,
+ "rate": "metal"
+}

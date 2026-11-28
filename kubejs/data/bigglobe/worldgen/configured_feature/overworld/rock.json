@@ -1,0 +1,15 @@
+{
+  "type": "bigglobe:script",
+  "config": {
+    "script": [
+      "block (",
+      "\tunless (isYLevelValid(originY): return(false))",
+      "\telse if (getBlockState(originX, originY - 1, originZ).isReplaceable(): --originY,, continue())",
+      ")",
+      "BlockState state = getBlockState(originX, originY, originZ)",
+      "if (state.getBlock() ==. 'minecraft:snow' || state.hasLava() || state.hasWater(): return(false))",
+      "unless (getBlockState(originX, originY - 1, originZ).hasFullCubeCollision(): return(false))",
+      "return(placeBlockState(originX, originY, originZ, `rzpack:overworld/top_loose`))"
+    ]
+  }
+}

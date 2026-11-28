@@ -1,0 +1,13 @@
+name = "1.20.1-maid_useful_task-1.4.2"
+filename = "1.20.1-maid_useful_task-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J8yr3TFW/versions/ighfvzAE/1.20.1-maid_useful_task-1.4.2.jar"
+hash-format = "sha512"
+hash = "bac4c20876fcab18c679b811f98d1722a88f94a67ff6036b1d6cc9b47cd19a81ccdd46c70f827886719457762fc1a7ec29f1949a7d8fd32e7177a81ba459ef80"
+
+[update]
+[update.modrinth]
+mod-id = "J8yr3TFW"
+version = "ighfvzAE"

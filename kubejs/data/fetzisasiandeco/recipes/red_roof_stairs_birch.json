@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "O# ",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:red_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/birch"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:red_roof_stairs_birch",
+  "count": 6
+ }
+}

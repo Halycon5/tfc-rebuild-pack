@@ -1,0 +1,113 @@
+{
+ "type": "create:sequenced_assembly",
+ "ingredient": {
+  "item": "tconstruct:copper_can"
+ },
+ "loops": 1,
+ "results": [
+  {
+   "item": "tinkers_delight:queens_slime_braised_rice"
+  }
+ ],
+ "transitionalItem": {
+  "item": "tinkers_delight:queens_slime_braised_rice"
+ },
+ "sequence": [
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "item": "tinkers_delight:queens_slime_ball"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "item": "tinkers_delight:queens_slime_ball"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "item": "tinkers_delight:queens_slime_drop"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "item": "tinkers_delight:gildedfern"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "item": "tfc:food/rice"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  },
+  {
+   "type": "create:deploying",
+   "ingredients": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    },
+    {
+     "tag": "forge:raw_beef"
+    }
+   ],
+   "results": [
+    {
+     "item": "tinkers_delight:queens_slime_braised_rice"
+    }
+   ]
+  }
+ ]
+}

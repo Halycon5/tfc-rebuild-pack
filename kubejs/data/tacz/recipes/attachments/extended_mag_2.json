@@ -1,0 +1,27 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/black_steel"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:extended_mag_2"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,14 @@
+{
+ "type": "create:compacting",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "item": "tfc:metal/block/wrought_iron"
+  }
+ ],
+ "results": [
+  {
+   "item": "create:industrial_iron_block"
+  }
+ ]
+}

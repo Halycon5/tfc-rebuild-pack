@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "immersivegeology:rich_ore_millerite"
+ },
+ "result": {
+  "fluid": "tfc:metal/nickel",
+  "amount": 35
+ },
+ "temperature": 1453,
+ "time": 37,
+ "rate": "metal"
+}

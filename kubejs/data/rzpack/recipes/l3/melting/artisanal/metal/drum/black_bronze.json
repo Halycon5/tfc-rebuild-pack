@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/drum/black_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 1400
+ },
+ "temperature": 1070,
+ "time": 199
+}

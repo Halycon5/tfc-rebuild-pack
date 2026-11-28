@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:tentacles_on_a_stick"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.73,
+ "fruit": 0.6,
+ "protein": 0.8,
+ "__from": "miners_delight:tentacles_on_a_stick"
+}

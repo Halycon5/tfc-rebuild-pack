@@ -1,0 +1,42 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "SSS",
+  "TGT",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "block_type": "wood_type",
+   "from": "minecraft:oak",
+   "to": "afc:hevea",
+   "ingredient": {
+    "item": "minecraft:oak_slab"
+   },
+   "type": "moonlight:block_type_swap"
+  },
+  "T": {
+   "block_type": "wood_type",
+   "from": "minecraft:oak",
+   "to": "afc:hevea",
+   "ingredient": {
+    "item": "minecraft:oak_trapdoor"
+   },
+   "type": "moonlight:block_type_swap"
+  },
+  "G": {
+   "block_type": "wood_type",
+   "from": "minecraft:oak",
+   "to": "afc:hevea",
+   "ingredient": {
+    "item": "tfc:poured_glass"
+   },
+   "type": "moonlight:block_type_swap"
+  }
+ },
+ "result": {
+  "item": "everycomp:sdl/afc/glass_hevea_cabinet"
+ },
+ "show_notification": true
+}

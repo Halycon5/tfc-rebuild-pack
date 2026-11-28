@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "miners_delight:plate_of_fake_meatloaf"
+ },
+ "hunger": 5,
+ "saturation": 2.6,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

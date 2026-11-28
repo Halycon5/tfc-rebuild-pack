@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "P",
+  "F"
+ ],
+ "key": {
+  "P": {
+   "item": "engineersdecor:thick_steel_pole"
+  },
+  "F": {
+   "item": "tfc:firepit"
+  }
+ },
+ "result": {
+  "item": "engineersdecor:dark_shingle_roof_chimney",
+  "count": 1
+ }
+}

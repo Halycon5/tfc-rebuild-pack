@@ -1,0 +1,24 @@
+{
+ "type": "tfmg:distillation",
+ "ingredients": [
+  {
+   "amount": 200,
+   "fluid": "immersivepetroleum:crudeoil",
+   "nbt": {}
+  }
+ ],
+ "results": [
+  {
+   "amount": 150,
+   "fluid": "tfmg:heavy_oil"
+  },
+  {
+   "amount": 45,
+   "fluid": "immersivepetroleum:diesel"
+  },
+  {
+   "amount": 5,
+   "fluid": "immersivepetroleum:gasoline"
+  }
+ ]
+}

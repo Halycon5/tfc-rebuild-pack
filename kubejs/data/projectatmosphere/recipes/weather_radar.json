@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CLC",
+  "SES",
+  " S "
+ ],
+ "key": {
+  "C": {
+   "tag": "forge:sheets/copper"
+  },
+  "L": {
+   "item": "tfc:lens"
+  },
+  "E": {
+   "item": "immersiveengineering:component_electronic"
+  },
+  "S": {
+   "tag": "forge:sheets/steel"
+  }
+ },
+ "result": {
+  "item": "projectatmosphere:weather_radar"
+ }
+}

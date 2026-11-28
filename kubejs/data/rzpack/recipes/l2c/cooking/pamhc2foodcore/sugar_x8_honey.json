@@ -1,0 +1,17 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:honey"
+   }
+  }
+ ],
+ "result": {
+  "item": "minecraft:sugar",
+  "count": 8
+ },
+ "cookingtime": 200,
+ "experience": 1.0
+}

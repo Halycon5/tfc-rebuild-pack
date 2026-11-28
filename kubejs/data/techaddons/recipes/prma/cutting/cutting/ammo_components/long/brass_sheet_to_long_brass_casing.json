@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:ingots/brass"
+  }
+ ],
+ "results": [
+  {
+   "count": 3,
+   "item": "prma:long_brass_casing"
+  }
+ ]
+}

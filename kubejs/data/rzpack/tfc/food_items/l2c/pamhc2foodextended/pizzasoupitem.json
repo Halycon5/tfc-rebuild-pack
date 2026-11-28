@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pizzasoupitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.04,
+ "water": 20.0,
+ "vegetables": 3.5,
+ "protein": 0.16,
+ "dairy": 1.17,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/pizzasoupitem"
+}

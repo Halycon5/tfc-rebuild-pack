@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:honey_cookie"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "delightful:roasted_marshmallows"
+    },
+    {
+      "item": "farmersdelight:honey_cookie"
+    }
+  ],
+  "result": {
+    "item": "extradelight:smore"
+  }
+}

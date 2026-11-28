@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "tfc:makes_brown_dye"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:brown_dye",
+      "count": 2
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "type": "wizards_reborn:arcane_iterator",
+ "enchantment": {
+  "enchantment": "create:potato_recovery"
+ },
+ "wissen": 1200,
+ "experience": 5,
+ "ingredients": [
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "tag": "forge:gems/lapis"
+  },
+  {
+   "item": "create:cogwheel"
+  },
+  {
+   "item": "tfc:food/potato"
+  },
+  {
+   "item": "tfc:food/potato"
+  },
+  {
+   "item": "tfc:food/potato"
+  },
+  {
+   "item": "tfc:food/potato"
+  },
+  {
+   "item": "tfc:food/potato"
+  }
+ ]
+}

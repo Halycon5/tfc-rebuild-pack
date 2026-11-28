@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "tfc:block/wood/planks/blackwood",
+  "side": "create:block/palettes/dark_oak_window"
+ }
+}

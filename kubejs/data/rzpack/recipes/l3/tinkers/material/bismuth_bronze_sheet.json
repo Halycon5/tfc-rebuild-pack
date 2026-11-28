@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "tag": "forge:sheets/bismuth_bronze"
+ },
+ "material": "rzpack:bismuth_bronze",
+ "value": 2,
+ "needed": 1
+}

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#  ",
+  "#  "
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/fig_trapdoor"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:cherry_panel",
+  "count": 2
+ }
+}

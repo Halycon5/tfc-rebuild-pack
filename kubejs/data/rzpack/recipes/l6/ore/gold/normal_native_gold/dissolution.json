@@ -1,0 +1,17 @@
+{
+ "type": "mekanism:dissolution",
+ "gasInput": {
+  "amount": 1,
+  "gas": "mekanism:sulfuric_acid"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/normal_native_gold"
+  }
+ },
+ "output": {
+  "amount": 5000,
+  "chemicalType": "slurry",
+  "slurry": "mekanism:dirty_gold"
+ }
+}

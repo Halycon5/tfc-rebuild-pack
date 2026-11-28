@@ -1,0 +1,23 @@
+{
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "tfc:seeds/jute"
+ },
+ "render": {
+  "type": "hemp",
+  "block": "immersiveengineering:hemp"
+ },
+ "results": [
+  {
+   "item": "tfc:jute_fiber"
+  },
+  {
+   "count": 2,
+   "item": "tfc:seeds/jute"
+  }
+ ],
+ "soil": {
+  "tag": "tfc:dirt"
+ },
+ "time": 800
+}

@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/banana"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/banana"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:bananajuiceitem",
+  "count": 1
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:wrought_iron_grill"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 400
+ },
+ "temperature": 1535,
+ "time": 127
+}

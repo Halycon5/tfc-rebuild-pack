@@ -1,0 +1,7 @@
+# 
+#Nutrient addition ratio for fertilizing fertile farmland
+#对肥沃耕地施肥的养分加成倍率
+#2.5
+#Range: 1.0 ~ 10.0
+fertilizerOnFertilizedFarmland = 2.5
+

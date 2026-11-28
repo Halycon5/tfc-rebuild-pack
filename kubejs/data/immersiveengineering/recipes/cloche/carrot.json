@@ -1,0 +1,20 @@
+{
+ "type": "immersiveengineering:cloche",
+ "input": {
+  "item": "minecraft:carrot"
+ },
+ "render": {
+  "type": "crop",
+  "block": "minecraft:carrots"
+ },
+ "results": [
+  {
+   "count": 2,
+   "item": "minecraft:carrot"
+  }
+ ],
+ "soil": {
+  "tag": "tfc:dirt"
+ },
+ "time": 800
+}

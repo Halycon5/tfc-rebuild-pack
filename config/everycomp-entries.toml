@@ -1,0 +1,494 @@
+
+#Disables certain types. Note that all these configs, like in any other mod, only hide stuff from tabs and disable their recipes
+[types]
+
+	[types.crystal_type]
+
+		[types.crystal_type.biomesoplenty]
+			rose_quartz = true
+
+		[types.crystal_type.tfc_ie_addon]
+			quartz = true
+
+		[types.crystal_type.ae2]
+			quartz = true
+
+	[types.dust_type]
+
+		[types.dust_type.ae2]
+			fluix = true
+
+	[types.metal_type]
+
+		[types.metal_type.tinkers_delight]
+			hot_pot_iron = true
+			mushroom_gold = true
+
+		[types.metal_type.embers]
+			lead = true
+			silver = true
+			dawnstone = true
+			mithril = true
+
+		[types.metal_type.tconstruct]
+			cheese = false
+			cobalt = false
+			steel = false
+			slimesteel = false
+			amethyst_bronze = false
+			rose_gold = false
+			pig_iron = false
+			cinderslime = false
+			queens_slime = false
+			manyullyn = false
+			hepatizon = false
+			knightmetal = false
+			knightslime = false
+			soulsteel = false
+
+		[types.metal_type.createaddition]
+			electrum = true
+
+		[types.metal_type.wizards_reborn]
+			arcane_gold = true
+			sarcon = true
+			vilenium = true
+
+		[types.metal_type.aquaculture]
+			neptunium = true
+
+		[types.metal_type.tfc]
+			bismuth = true
+			bismuth_bronze = true
+			black_bronze = true
+			bronze = true
+			brass = true
+			copper = true
+			gold = true
+			nickel = true
+			rose_gold = true
+			silver = true
+			tin = true
+			zinc = true
+			sterling_silver = true
+			wrought_iron = true
+			cast_iron = true
+			steel = true
+			black_steel = true
+			blue_steel = true
+			red_steel = true
+
+		[types.metal_type.nuclearcraft]
+			steel = true
+			cobalt = true
+			aluminum = true
+			graphite = true
+			lithium = true
+			platinum = true
+			thorium = true
+			tin = true
+			beryllium = true
+			zirconium = true
+			zinc = true
+			electrum = true
+			magnesium = true
+			lead = true
+			bronze = true
+			silver = true
+			uranium = true
+			boron = true
+
+		[types.metal_type.creategenderless]
+			lumar_iron = true
+
+		[types.metal_type.pantographsandwires]
+			graphite = true
+
+		[types.metal_type.create]
+			zinc = true
+			brass = true
+
+		[types.metal_type.tfmg]
+			steel = true
+			cast_iron = true
+			aluminum = true
+			lead = true
+			constantan = true
+			nickel = true
+			lithium = true
+
+		[types.metal_type.thaumcraft]
+			thaumium = true
+
+		[types.metal_type.bigglobe]
+			voidmetal = true
+
+	[types.stone_type]
+
+		[types.stone_type.tfc]
+			alabaster = true
+			white_alabaster = true
+			orange_alabaster = true
+			magenta_alabaster = true
+			light_blue_alabaster = true
+			yellow_alabaster = true
+			lime_alabaster = true
+			pink_alabaster = true
+			gray_alabaster = true
+			light_gray_alabaster = true
+			cyan_alabaster = true
+			purple_alabaster = true
+			blue_alabaster = true
+			brown_alabaster = true
+			green_alabaster = true
+			red_alabaster = true
+			black_alabaster = true
+			granite = true
+			diorite = true
+			gabbro = true
+			shale = true
+			claystone = true
+			limestone = true
+			conglomerate = true
+			dolomite = true
+			chert = true
+			chalk = true
+			rhyolite = true
+			basalt = true
+			andesite = true
+			dacite = true
+			quartzite = true
+			slate = true
+			phyllite = true
+			schist = true
+			gneiss = true
+			marble = true
+
+		[types.stone_type.create]
+			limestone = true
+			asurine = true
+			crimsite = true
+			ochrum = true
+			veridium = true
+			scoria = true
+			scorchia = true
+
+		[types.stone_type.biomesoplenty]
+			black_sandstone = false
+			orange_sandstone = false
+			white_sandstone = false
+			brimstone = false
+
+		[types.stone_type.aetherworks]
+			suevite = true
+
+		[types.stone_type.tconstruct]
+			scorched_stone = false
+
+		[types.stone_type.wizards_reborn]
+			wisestone = true
+
+		[types.stone_type.textiles_and_trinkets]
+			sol_stone = true
+
+		[types.stone_type.immersiveengineering]
+			hempcrete = true
+			concrete = true
+
+		[types.stone_type.ae2]
+			quartz = true
+
+		[types.stone_type.creategenderless]
+			genderslime = true
+
+		[types.stone_type.tfmg]
+			slag = true
+
+		[types.stone_type.thaumcraft]
+			arcane_stone = true
+
+	[types.mud_type]
+
+		[types.mud_type.tfc]
+			silt = true
+			loam = true
+			sandy_loam = true
+			silty_loam = true
+
+	[types.wood_type]
+
+		[types.wood_type.tconstruct]
+			greenheart = false
+			skyroot = false
+			bloodshroom = false
+			enderbark = false
+
+		[types.wood_type.wizards_reborn]
+			arcane_wood = false
+			innocent_wood = false
+
+		[types.wood_type.biomesoplenty]
+			fir = false
+			pine = false
+			maple = false
+			redwood = false
+			mahogany = false
+			jacaranda = false
+			palm = false
+			willow = false
+			dead = false
+			magic = false
+			umbran = false
+			hellbark = false
+			empyreal = false
+
+		[types.wood_type.tfc]
+			acacia = true
+			ash = true
+			aspen = true
+			birch = true
+			blackwood = true
+			chestnut = true
+			douglas_fir = true
+			hickory = true
+			kapok = true
+			mangrove = true
+			maple = true
+			oak = true
+			palm = true
+			pine = true
+			rosewood = true
+			sequoia = true
+			spruce = true
+			sycamore = true
+			white_cedar = true
+			willow = true
+
+		[types.wood_type.afc]
+			baobab = true
+			eucalyptus = true
+			mahogany = true
+			hevea = true
+			tualang = true
+			teak = true
+			cypress = true
+			fig = true
+			ironwood = true
+			ipe = true
+
+		[types.wood_type.cluttered]
+			willow = false
+			flowering_willow = false
+			poplar = false
+			flowering_poplar = false
+			crabapple = false
+			flowering_crabapple = false
+			sycamore = false
+			fluorescent_maple = false
+			blue_mushroom = false
+			red_mushroom = false
+
+		[types.wood_type.vinery]
+			dark_cherry = false
+
+		[types.wood_type.extradelight]
+			cinnamon = true
+			fruit = true
+
+		[types.wood_type.thaumcraft]
+			greatwood = true
+			silverwood = true
+
+		[types.wood_type.bigglobe]
+			charred = true
+
+	[types.leaves_type]
+
+		[types.leaves_type.tconstruct]
+			earth_slime = false
+			sky_slime = false
+			ender_slime = false
+
+		[types.leaves_type.wizards_reborn]
+			arcane_wood = false
+			innocent_wood = false
+
+		[types.leaves_type.biomesoplenty]
+			null = false
+			origin = false
+			flowering_oak = false
+			cypress = false
+			snowblossom = false
+			rainbow_birch = false
+			fir = false
+			pine = false
+			red_maple = false
+			orange_maple = false
+			yellow_maple = false
+			redwood = false
+			mahogany = false
+			jacaranda = false
+			palm = false
+			willow = false
+			dead = false
+			magic = false
+			umbran = false
+			hellbark = false
+			empyreal = false
+
+		[types.leaves_type.cluttered]
+			willow = false
+			flowering_willow = false
+			poplar = false
+			flowering_poplar = false
+			crabapple = false
+			flowering_crabapple = false
+			sycamore = false
+			fluorescent_maple = false
+			flowering_fluorescent_maple = false
+
+		[types.leaves_type.vinery]
+			grapevine = false
+			dark_cherry = false
+			apple = false
+
+		[types.leaves_type.extradelight]
+			cinnamon = true
+
+		[types.leaves_type.thaumcraft]
+			greatwood = true
+			silverwood = true
+
+		[types.leaves_type.bigglobe]
+			charred = true
+
+	[types.gem_type]
+
+		[types.gem_type.thaumcraft]
+			amber = true
+
+		[types.gem_type.bigglobe]
+			sulfur = true
+
+#Disables specific entries
+[entries]
+
+	[entries.metal_type]
+
+		[entries.metal_type.minecraft]
+			nugget = false
+
+		[entries.metal_type.create]
+			table_cloth = true
+			tile_slab = true
+			door = true
+			ornate_window = true
+			ladder = true
+			sheet = true
+			ornate_window_pane = true
+			scaffolding = true
+			shingle_slab = true
+			shingle_stairs = true
+			tiles = true
+			shingles = true
+			tile_stairs = true
+			casing = true
+
+	[entries.stone_type]
+
+		[entries.stone_type.create]
+			small_brick_wall = true
+			cut_wall = true
+			small_bricks = true
+			cut_brick_slab = true
+			polished_cut_slab = true
+			small_brick_stairs = true
+			cut_bricks = true
+			cut = true
+			polished_cut = true
+			small_brick_slab = true
+			layered = true
+			polished_cut_stairs = true
+			cut_brick_wall = true
+			pillar = true
+			cut_stairs = true
+			cut_brick_stairs = true
+			polished_cut_wall = true
+			cut_slab = true
+
+	[entries.wood_type]
+
+		[entries.wood_type.buildersdelight]
+			stairs_4 = true
+			stairs_5 = true
+			stairs_6 = true
+			stairs_7 = true
+			stairs_1 = true
+			stairs_2 = true
+			frame_7 = true
+			stairs_3 = true
+			frame_8 = true
+			frame_5 = true
+			frame_6 = true
+			frame_3 = true
+			frame_4 = true
+			frame_1 = true
+			frame_2 = true
+			chair_2 = true
+			chair_1 = true
+			table_1 = true
+			table_2 = true
+			glass_8 = true
+			glass_2 = true
+			glass_3 = true
+			glass_1 = true
+			glass_6 = true
+			glass_7 = true
+			glass_4 = true
+			glass_5 = true
+			slab_5 = true
+			slab_4 = true
+			slab_7 = true
+			slab_6 = true
+			slab_1 = true
+			slab_3 = true
+			glass_pane_7 = true
+			slab_2 = true
+			glass_pane_8 = true
+			furniture_kit = true
+			planks_3 = true
+			glass_pane_5 = true
+			planks_4 = true
+			glass_pane_6 = true
+			planks_1 = true
+			glass_pane_3 = true
+			planks_2 = true
+			glass_pane_4 = true
+			planks_7 = true
+			glass_pane_1 = true
+			glass_pane_2 = true
+			planks_5 = true
+			planks_6 = true
+
+		[entries.wood_type.functionalstorage]
+			1 = false
+			4 = false
+			2 = false
+
+		[entries.wood_type.storagedelight]
+			small_drawers = true
+			single_door_cabinet = true
+			cabinet_with_glass_doors = true
+			drawer = true
+			bookshelf_with_door = true
+			glass_cabinet = true
+			drawer_with_door = true
+			drawer_with_books = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = false
+

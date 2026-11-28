@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "delightfulsandwich:cooked_cod_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.46,
+ "grain": 0.97,
+ "protein": 2.71,
+ "__from": "delightfulsandwich:cooked_cod_sandwich_recipe"
+}

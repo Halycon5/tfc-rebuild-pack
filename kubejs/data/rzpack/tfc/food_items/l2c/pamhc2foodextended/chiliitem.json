@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:chiliitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 3.59,
+ "water": 20.0,
+ "vegetables": 3.5,
+ "protein": 0.91,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/chiliitem"
+}

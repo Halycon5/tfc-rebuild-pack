@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:braised_sea_pickle"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.38,
+ "vegetables": 2.2,
+ "__from": "oceansdelight:cooking/braised_sea_pickle"
+}

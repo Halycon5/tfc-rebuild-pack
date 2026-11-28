@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/tomato"
+  ],
+  "remove": [
+    "farm_and_charm:tomato",
+    "farmersdelight:tomato"
+  ]
+}

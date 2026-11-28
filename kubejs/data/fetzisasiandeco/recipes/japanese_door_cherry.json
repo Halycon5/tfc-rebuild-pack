@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#P",
+  "#P",
+  "#P"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/fig"
+  },
+  "P": {
+   "item": "fetzisasiandeco:japanese_2x3_item"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:japanese_door_cherry",
+  "count": 2
+ }
+}

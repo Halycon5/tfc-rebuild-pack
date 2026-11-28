@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/birch_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:purple_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:purple_floor_chair_birch",
+  "count": 1
+ }
+}

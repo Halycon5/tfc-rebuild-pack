@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:rainbowcurryitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.27,
+ "water": 20.0,
+ "fruit": 0.6,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/rainbowcurryitem"
+}

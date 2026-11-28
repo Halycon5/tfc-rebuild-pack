@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "item": "tfmg:unfinished_insulator"
+  },
+  "N": {
+   "tag": "forge:ingots/copper"
+  },
+  "O": {
+   "tag": "forge:nuggets/steel"
+  }
+ },
+ "pattern": [
+  "OOO",
+  " C ",
+  " N "
+ ],
+ "result": {
+  "item": "tfmg:cable_connector"
+ },
+ "show_notification": true
+}

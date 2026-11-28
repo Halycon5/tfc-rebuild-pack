@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "item": "minecraft:cyan_wool"
+  },
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "m": {
+   "item": "minecraft:magenta_wool"
+  },
+  "n": {
+   "tag": "forge:nuggets/iron"
+  },
+  "y": {
+   "item": "minecraft:yellow_wool"
+  }
+ },
+ "pattern": [
+  "nin",
+  "myc",
+  "myc"
+ ],
+ "result": {
+  "item": "cluttered:animated_flag_pansexual"
+ },
+ "show_notification": false
+}

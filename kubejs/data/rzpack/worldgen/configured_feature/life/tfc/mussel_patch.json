@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:random_patch",
+ "config": {
+  "tries": 1,
+  "xz_spread": 0,
+  "y_spread": 0,
+  "feature": {
+   "feature": "tfc:mussel_patch",
+   "placement": [
+    {
+     "type": "tfc:near_fluid",
+     "fluids": [
+      "tfc:salt_water"
+     ],
+     "radius": 4
+    }
+   ]
+  }
+ }
+}

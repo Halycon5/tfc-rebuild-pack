@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:toastedwesternitem"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.27,
+ "water": 0.46,
+ "grain": 0.8,
+ "fruit": 0.47,
+ "vegetables": 1.65,
+ "protein": 1.11,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/toastedwesternitem"
+}

@@ -1,0 +1,14 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "tag": "tfc:dirt"
+  }
+ ],
+ "results": [
+  {
+   "chance": 0.05,
+   "item": "tfc:powder/saltpeter"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:gravyitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/gravyitem"
+}

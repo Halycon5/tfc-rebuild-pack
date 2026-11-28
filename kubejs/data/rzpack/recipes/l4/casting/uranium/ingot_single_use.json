@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/ingot"
+ },
+ "fluid": {
+  "fluid": "tfc_ie_addon:metal/uranium",
+  "amount": 100
+ },
+ "result": "immersiveengineering:ingot_uranium",
+ "cooling_time": 63,
+ "cast_consumed": true
+}

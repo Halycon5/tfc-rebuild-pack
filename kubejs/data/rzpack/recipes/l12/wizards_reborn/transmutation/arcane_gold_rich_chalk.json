@@ -1,0 +1,9 @@
+{
+ "type": "wizards_reborn:arcanum_dust_transmutation",
+ "from": {
+  "item": "tfc:ore/rich_native_gold/chalk"
+ },
+ "to": {
+  "item": "rzpack:magic/arcane_gold_ore/chalk"
+ }
+}

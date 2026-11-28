@@ -1,0 +1,8 @@
+{
+ "type": "script",
+ "dispatcher": [
+  ";Layer 6: TFC Metallum osmium veins (rescaled like the TFC veins)",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/met_normal_native_osmium')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/met_surface_native_osmium')"
+ ]
+}

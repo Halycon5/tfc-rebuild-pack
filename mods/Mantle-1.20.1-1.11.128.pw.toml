@@ -1,0 +1,13 @@
+name = "Mantle-1.20.1-1.11.128"
+filename = "Mantle-1.20.1-1.11.128.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
+hash-format = "sha512"
+hash = "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d"
+
+[update]
+[update.modrinth]
+mod-id = "Cg6Uc79H"
+version = "WWRIIbP8"

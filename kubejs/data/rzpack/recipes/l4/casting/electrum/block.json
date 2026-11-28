@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:casting_basin",
+ "fluid": {
+  "fluid": "tfc_ie_addon:metal/electrum",
+  "amount": 100
+ },
+ "result": "tfc_ie_addon:metal/block/electrum",
+ "cooling_time": 59
+}

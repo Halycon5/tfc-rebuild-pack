@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "miners_delight:baked_spider_leg"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "miners_delight:baked_spider_leg"
+    },
+    {
+      "item": "miners_delight:baked_spider_leg"
+    },
+    {
+      "item": "tfc:food/cooked_rice"
+    },
+    {
+      "item": "miners_delight:baked_spider_leg"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:glow_berries"
+    }
+  ],
+  "result": {
+    "item": "miners_delight:glazed_arachnid_limbs"
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "farm_and_charm:chicken_feed"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.51,
+ "water": 3.8,
+ "grain": 0.93,
+ "fruit": 1.2,
+ "vegetables": 1.71,
+ "protein": 0.14,
+ "__from": "farm_and_charm:chicken_feed"
+}

@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:rootbeerfloatitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.64,
+ "water": 10.0,
+ "grain": 0.12,
+ "fruit": 0.68,
+ "dairy": 0.3,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/rootbeerfloatitem"
+}

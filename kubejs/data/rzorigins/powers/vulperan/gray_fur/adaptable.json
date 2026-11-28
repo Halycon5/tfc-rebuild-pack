@@ -1,0 +1,59 @@
+{
+  "type": "origins:multiple",
+  "name": "Adaptable",
+  "description": "Comfortable almost anywhere: only below -15°C or above 30°C (TFC climate) does weather wear on you.",
+  "cold": {
+    "type": "origins:action_over_time",
+    "interval": 40,
+    "condition": {
+      "type": "origins:scoreboard",
+      "objective": "rz_temp",
+      "comparison": "<",
+      "compare_to": -15
+    },
+    "entity_action": {
+      "type": "origins:and",
+      "actions": [
+        {
+          "type": "origins:apply_effect",
+          "effects": [
+            {
+              "effect": "minecraft:slowness",
+              "amplifier": 0,
+              "duration": 60,
+              "show_particles": false,
+              "show_icon": true,
+              "is_ambient": true
+            },
+            {
+              "effect": "minecraft:mining_fatigue",
+              "amplifier": 0,
+              "duration": 60,
+              "show_particles": false,
+              "show_icon": true,
+              "is_ambient": true
+            }
+          ]
+        },
+        {
+          "type": "origins:exhaust",
+          "amount": 0.4
+        }
+      ]
+    }
+  },
+  "hot": {
+    "type": "origins:action_over_time",
+    "interval": 200,
+    "condition": {
+      "type": "origins:scoreboard",
+      "objective": "rz_temp",
+      "comparison": ">",
+      "compare_to": 30
+    },
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "rzorigin thirst -1"
+    }
+  }
+}

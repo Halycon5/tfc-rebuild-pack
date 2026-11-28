@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "tfc:food/carrot"
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:roasted_carrot",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

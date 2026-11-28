@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "B": {
+   "tag": "minecraft:terracotta"
+  }
+ },
+ "pattern": [
+  "ABA"
+ ],
+ "result": {
+  "count": 2,
+  "item": "pantographsandwires:insulator_brown"
+ }
+}

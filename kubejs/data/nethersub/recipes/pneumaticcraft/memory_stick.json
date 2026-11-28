@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "D": {
+   "tag": "forge:gems/flawless"
+  },
+  "E": {
+   "tag": "forge:gems/emerald"
+  },
+  "G": {
+   "tag": "forge:ingots/gold"
+  },
+  "P": {
+   "tag": "pneumaticcraft:plastic_sheets"
+  },
+  "S": {
+   "item": "minecraft:soul_sand"
+  }
+ },
+ "pattern": [
+  "DED",
+  "PSP",
+  "G G"
+ ],
+ "result": {
+  "item": "pneumaticcraft:memory_stick"
+ },
+ "show_notification": true
+}

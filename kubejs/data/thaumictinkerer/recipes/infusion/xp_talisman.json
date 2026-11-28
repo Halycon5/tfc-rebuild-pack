@@ -1,0 +1,31 @@
+{
+ "type": "thaumcraft:infusion",
+ "central": {
+  "tag": "forge:ingots/gold"
+ },
+ "components": [
+  {
+   "item": "minecraft:quartz"
+  },
+  {
+   "item": "minecraft:quartz"
+  },
+  {
+   "item": "thaumcraft:zombie_brain"
+  },
+  {
+   "tag": "forge:gems/diamond"
+  }
+ ],
+ "aspects": {
+  "lucrum": 20,
+  "permutatio": 10,
+  "bestia": 10,
+  "machina": 5
+ },
+ "instability": 6,
+ "result": {
+  "item": "thaumictinkerer:xp_talisman"
+ },
+ "research": "XP_TALISMAN"
+}

@@ -1,0 +1,13 @@
+name = "ThDilos.Fox.Expanded_V4.1.0_1.19.4-1.20.x"
+filename = "ThDilos.Fox.Expanded_V4.1.0_1.19.4-1.20.x.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CbsRGXBx/versions/sy0XI5yM/ThDilos.Fox.Expanded_V4.1.0_1.19.4-1.20.x.jar"
+hash-format = "sha512"
+hash = "278dff2c545ee569bf0f3a7a4c3fa5dec44fe395ea2d6aaa4844fddbca49f71123a37d4ac5a38be10ab8f85f805b4e09874fe4fd16b3d03de82095bc8bfe9ec4"
+
+[update]
+[update.modrinth]
+mod-id = "CbsRGXBx"
+version = "sy0XI5yM"

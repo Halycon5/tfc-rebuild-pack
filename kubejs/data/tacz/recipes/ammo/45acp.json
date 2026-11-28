@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:small_brass_medium_gunpowder_cartridge"
+   },
+   "count": 30
+  },
+  {
+   "item": {
+    "item": "prma:45acp_head"
+   },
+   "count": 30
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "pd_cartridges",
+  "id": "tacz:45acp",
+  "count": 30
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

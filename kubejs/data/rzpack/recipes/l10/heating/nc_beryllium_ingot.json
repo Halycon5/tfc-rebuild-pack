@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/beryllium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:beryllium_ingot"
+ },
+ "temperature": 1200
+}

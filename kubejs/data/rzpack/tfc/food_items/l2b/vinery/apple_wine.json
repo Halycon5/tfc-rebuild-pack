@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "vinery:apple_wine"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 1.5,
+ "water": 10.0,
+ "fruit": 0.75,
+ "__from": "vinery:wine_fermentation/apple_wine"
+}

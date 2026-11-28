@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "farmersdelight:wild_beetroots",
+    "farmersdelight:wild_cabbages",
+    "farmersdelight:wild_carrots",
+    "farmersdelight:wild_onions",
+    "farmersdelight:wild_potatoes",
+    "farmersdelight:wild_rice",
+    "farmersdelight:wild_tomatoes",
+    "rusticdelight:wild_bell_peppers",
+    "rusticdelight:wild_coffee",
+    "rusticdelight:wild_cotton",
+    "rusticdelight:wild_dark_bell_peppers",
+    "rusticdelight:wild_pale_bell_peppers"
+  ]
+}

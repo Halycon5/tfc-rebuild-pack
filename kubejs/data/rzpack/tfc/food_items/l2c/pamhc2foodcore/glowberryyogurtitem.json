@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:glowberryyogurtitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 4.0,
+ "water": 2.5,
+ "fruit": 0.4,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/knife/pamhc2foodcore/glowberryyogurtitem"
+}

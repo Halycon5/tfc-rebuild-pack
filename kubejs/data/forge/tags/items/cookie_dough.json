@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/chocolate_chip_cookie_dough"
+  ],
+  "remove": [
+    "extradelight:chocolate_chip_cookie_dough"
+  ]
+}

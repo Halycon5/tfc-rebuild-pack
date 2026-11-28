@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/barley",
+    "tfc:food/maize",
+    "tfc:food/oat",
+    "tfc:food/wheat"
+  ],
+  "remove": [
+    "farm_and_charm:barley",
+    "farm_and_charm:corn",
+    "farm_and_charm:oat",
+    "minecraft:wheat"
+  ]
+}

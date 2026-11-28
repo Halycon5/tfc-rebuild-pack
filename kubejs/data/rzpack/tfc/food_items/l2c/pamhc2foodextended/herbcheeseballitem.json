@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:herbcheeseballitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.54,
+ "water": 0.5,
+ "vegetables": 0.4,
+ "protein": 0.15,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/herbcheeseballitem"
+}

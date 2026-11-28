@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/hafnium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:hafnium_ingot"
+ },
+ "temperature": 1200
+}

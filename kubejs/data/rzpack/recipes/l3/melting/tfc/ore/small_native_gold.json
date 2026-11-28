@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/small_native_gold"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 10
+ },
+ "temperature": 1060,
+ "time": 17,
+ "rate": "metal"
+}

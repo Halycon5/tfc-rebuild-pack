@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:pamonha"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "grain": 1.1,
+ "dairy": 0.3,
+ "__from": "extradelight:cooking/pamonha"
+}

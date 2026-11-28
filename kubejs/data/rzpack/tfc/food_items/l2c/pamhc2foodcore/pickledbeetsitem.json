@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:pickledbeetsitem"
+ },
+ "hunger": 4,
+ "saturation": 2.5,
+ "decay_modifier": 0.7,
+ "vegetables": 1.0,
+ "__from": "rzpack:l2c/cooking/pamhc2foodcore/pickledbeetsitem"
+}

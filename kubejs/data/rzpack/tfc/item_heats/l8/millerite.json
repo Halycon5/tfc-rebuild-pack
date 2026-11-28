@@ -1,0 +1,16 @@
+{
+ "ingredient": [
+  {
+   "item": "immersivegeology:poor_ore_millerite"
+  },
+  {
+   "item": "immersivegeology:normal_ore_millerite"
+  },
+  {
+   "item": "immersivegeology:rich_ore_millerite"
+  }
+ ],
+ "heat_capacity": 1.143,
+ "forging_temperature": 872,
+ "welding_temperature": 1162
+}

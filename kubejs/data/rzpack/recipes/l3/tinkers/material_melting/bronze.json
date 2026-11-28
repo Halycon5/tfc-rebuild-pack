@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material_melting",
+ "input": "tconstruct:bronze",
+ "result": {
+  "fluid": "tfc:metal/bronze",
+  "amount": 100
+ },
+ "temperature": 950
+}

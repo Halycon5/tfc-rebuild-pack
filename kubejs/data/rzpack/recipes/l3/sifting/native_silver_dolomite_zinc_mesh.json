@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/native_silver/dolomite"
+  },
+  {
+   "item": "createsifter:zinc_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_native_silver",
+   "chance": 0.625
+  },
+  {
+   "item": "tfc:rock/loose/dolomite",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/dolomite",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/amethyst",
+   "chance": 0.067
+  }
+ ],
+ "processingTime": 300
+}

@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:crops/chestnut"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2trees:roastedchestnutitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

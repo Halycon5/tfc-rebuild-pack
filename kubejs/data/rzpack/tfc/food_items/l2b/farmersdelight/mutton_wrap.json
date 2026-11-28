@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:mutton_wrap"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "water": 3.0,
+ "grain": 1.1,
+ "vegetables": 1.98,
+ "protein": 1.74,
+ "dairy": 0.18,
+ "__from": "farmersdelight:mutton_wrap"
+}

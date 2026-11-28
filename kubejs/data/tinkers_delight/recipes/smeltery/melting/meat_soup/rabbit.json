@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:food/rabbit"
+ },
+ "result": {
+  "fluid": "tconstruct:meat_soup",
+  "amount": 25
+ },
+ "temperature": 100,
+ "time": 40
+}

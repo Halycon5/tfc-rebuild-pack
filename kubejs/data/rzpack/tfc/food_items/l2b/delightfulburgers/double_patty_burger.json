@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightfulburgers:double_patty_burger"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.0,
+ "protein": 1.64,
+ "__from": "delightfulburgers:double_patty_burger_recipe"
+}

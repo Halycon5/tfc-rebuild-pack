@@ -1,0 +1,9 @@
+{
+  "type": "origins:modify_exhaustion",
+  "modifier": {
+    "operation": "multiply_base",
+    "value": -0.25
+  },
+  "name": "Frugal",
+  "description": "A small body needs little: 25% less exhaustion."
+}

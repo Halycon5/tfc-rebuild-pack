@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "tfc:makes_purple_dye"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:purple_dye",
+      "count": 2
+    }
+  }
+}

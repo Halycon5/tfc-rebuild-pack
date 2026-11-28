@@ -1,0 +1,31 @@
+{
+  "replace": false,
+  "values": [
+    "brewery:fried_chicken",
+    "extradelight:cactus_soup",
+    "farm_and_charm:potato_soup",
+    "firmalife:food/cooked_pasta",
+    "firmalife:food/dark_chocolate",
+    "firmalife:food/milk_chocolate",
+    "firmalife:food/white_chocolate",
+    "tfc:food/boiled_egg",
+    "tfc_gourmet:borscht",
+    "tfc_gourmet:curry",
+    "tfc_gourmet:fish_soup",
+    "tfc_gourmet:quiche"
+  ],
+  "remove": [
+    "delightful:cactus_soup",
+    "extradelight:boiled_egg",
+    "extradelight:borscht",
+    "extradelight:cooked_pasta",
+    "extradelight:curry",
+    "extradelight:dark_chocolate_bar",
+    "extradelight:fish_soup",
+    "extradelight:fried_chicken",
+    "extradelight:milk_chocolate_bar",
+    "extradelight:potato_soup",
+    "extradelight:quiche_slice",
+    "extradelight:white_chocolate_bar"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:dark_chocolate_filled_bar"
+ },
+ "hunger": 2,
+ "saturation": 1.28,
+ "decay_modifier": 1.19,
+ "water": 0.92,
+ "fruit": 0.25,
+ "vegetables": 0.06,
+ "protein": 0.1,
+ "__from": "extradelight:chilling/dark_chocolate_filled_bar"
+}

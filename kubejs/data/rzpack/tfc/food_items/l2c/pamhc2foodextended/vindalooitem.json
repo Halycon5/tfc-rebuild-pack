@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:vindalooitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.0,
+ "water": 0.1,
+ "vegetables": 1.6,
+ "protein": 1.14,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/vindalooitem"
+}

@@ -1,0 +1,31 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/cooked_fish"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/cooked_fish"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:bowl"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:fish_salad",
+    "count": 2
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:mayo_fluid",
+    "amount": 250
+  }
+}

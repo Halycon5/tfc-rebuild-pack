@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:taiyakiitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.41,
+ "water": 0.08,
+ "vegetables": 0.91,
+ "protein": 0.72,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/taiyakiitem"
+}

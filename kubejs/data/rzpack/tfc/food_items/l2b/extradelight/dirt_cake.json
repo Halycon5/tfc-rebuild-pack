@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:dirt_cake"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 1.2,
+ "grain": 0.68,
+ "protein": 0.56,
+ "dairy": 0.5,
+ "__from": "extradelight:crafting/dirt_cake"
+}

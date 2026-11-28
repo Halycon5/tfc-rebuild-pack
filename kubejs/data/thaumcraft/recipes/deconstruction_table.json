@@ -1,0 +1,28 @@
+{
+ "type": "thaumcraft:arcane_shaped",
+ "pattern": [
+  " S ",
+  "ATP"
+ ],
+ "key": {
+  "T": {
+   "item": "thaumcraft:table"
+  },
+  "S": {
+   "item": "thaumcraft:thaumometer"
+  },
+  "P": {
+   "item": "tfc:metal/pickaxe/bismuth_bronze"
+  },
+  "A": {
+   "item": "tfc:metal/axe/bismuth_bronze"
+  }
+ },
+ "result": {
+  "item": "thaumcraft:deconstruction_table"
+ },
+ "aspects": {
+  "perditio": 20
+ },
+ "research": "DECONSTRUCTOR"
+}

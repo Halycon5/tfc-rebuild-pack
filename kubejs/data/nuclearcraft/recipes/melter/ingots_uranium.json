@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:melter",
+ "input": [
+  {
+   "tag": "forge:ingots/uranium"
+  }
+ ],
+ "outputFluids": [
+  {
+   "amount": 100,
+   "tag": "forge:molten_uranium"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

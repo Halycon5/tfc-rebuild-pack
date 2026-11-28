@@ -1,0 +1,16 @@
+{
+ "ingredient": [
+  {
+   "item": "immersivegeology:poor_ore_acanthite"
+  },
+  {
+   "item": "immersivegeology:normal_ore_acanthite"
+  },
+  {
+   "item": "immersivegeology:rich_ore_acanthite"
+  }
+ ],
+ "heat_capacity": 1.143,
+ "forging_temperature": 577,
+ "welding_temperature": 769
+}

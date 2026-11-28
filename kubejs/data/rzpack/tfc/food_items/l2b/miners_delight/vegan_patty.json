@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "miners_delight:vegan_patty"
+ },
+ "hunger": 3,
+ "saturation": 1.25,
+ "decay_modifier": 0.7,
+ "vegetables": 0.5,
+ "__from": "miners_delight:cutting/vegan_patty"
+}

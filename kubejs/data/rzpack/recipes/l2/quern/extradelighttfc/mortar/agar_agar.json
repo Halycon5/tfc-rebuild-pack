@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "item": "extradelight:agar_sheets"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:agar_agar",
+      "count": 1
+    }
+  }
+}

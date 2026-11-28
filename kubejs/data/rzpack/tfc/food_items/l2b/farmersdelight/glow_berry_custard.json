@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:glow_berry_custard"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 3.01,
+ "water": 2.5,
+ "fruit": 0.4,
+ "protein": 0.7,
+ "dairy": 0.6,
+ "__from": "farmersdelight:cooking/glow_berry_custard"
+}

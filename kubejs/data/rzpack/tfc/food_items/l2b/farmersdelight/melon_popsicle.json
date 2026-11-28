@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:melon_popsicle"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 3.25,
+ "water": 10.0,
+ "fruit": 2.4,
+ "__from": "farmersdelight:melon_popsicle"
+}

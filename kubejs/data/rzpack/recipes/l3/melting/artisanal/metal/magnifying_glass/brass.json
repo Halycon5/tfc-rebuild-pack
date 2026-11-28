@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/magnifying_glass/brass"
+ },
+ "result": {
+  "fluid": "tfc:metal/brass",
+  "amount": 50
+ },
+ "temperature": 930,
+ "time": 35
+}

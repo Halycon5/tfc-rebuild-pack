@@ -1,0 +1,29 @@
+{
+ "type": "tfmg:vat_machine_recipe",
+ "allowedVatTypes": [
+  "tfmg:steel_vat",
+  "tfmg:firebrick_lined_vat"
+ ],
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "amount": 500,
+   "fluid": "immersivepetroleum:naphtha",
+   "nbt": {}
+  }
+ ],
+ "machines": [
+  "tfmg:mixing"
+ ],
+ "minSize": 1,
+ "results": [
+  {
+   "amount": 250,
+   "fluid": "tfmg:ethylene"
+  },
+  {
+   "amount": 250,
+   "fluid": "tfmg:propylene"
+  }
+ ]
+}

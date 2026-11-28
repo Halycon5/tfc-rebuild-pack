@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "tag": "tconstruct:melting/iron/tools_costing_2"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 200,
+  "unit_size": 10
+ },
+ "temperature": 1535,
+ "time": 90
+}

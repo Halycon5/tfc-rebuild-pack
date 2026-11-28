@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:cheese_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "grain": 0.4,
+ "protein": 0.43,
+ "dairy": 2.72,
+ "__from": "extradelight:crafting/cheese_sandwich"
+}

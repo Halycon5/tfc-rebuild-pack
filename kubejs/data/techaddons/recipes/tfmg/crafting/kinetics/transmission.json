@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "tag": "forge:plates/aluminum"
+  },
+  "C": {
+   "item": "tfmg:aluminum_cogwheel"
+  },
+  "M": {
+   "item": "tfmg:steel_mechanism"
+  },
+  "P": {
+   "item": "pneumaticcraft:plastic"
+  }
+ },
+ "pattern": [
+  "AAA",
+  "CPC",
+  "MMM"
+ ],
+ "result": {
+  "item": "tfmg:transmission"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,18 @@
+{
+ "type": "theurgy:liquefaction",
+ "ingredient": {
+  "tag": "forge:ingots/uranium"
+ },
+ "liquefaction_time": 100,
+ "result": {
+  "item": "theurgy:alchemical_sulfur_uranium",
+  "count": 4,
+  "nbt": {
+   "theurgy:sulfur.source.id": "#forge:ores/uranium"
+  }
+ },
+ "solvent": {
+  "fluid": "theurgy:sal_ammoniac"
+ },
+ "solvent_amount": 40
+}

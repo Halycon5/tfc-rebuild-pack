@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:lemon_delicious"
+ },
+ "hunger": 5,
+ "saturation": 3.3,
+ "decay_modifier": 1.5,
+ "fruit": 1.5
+}

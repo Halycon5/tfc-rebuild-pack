@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:lemon_cucumber_cake_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.07,
+ "decay_modifier": 1.5,
+ "__from": "extradelight:cutting/lemon_cucumber_cake_knife"
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sweetteaitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "fruit": 0.6,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/sweetteaitem"
+}

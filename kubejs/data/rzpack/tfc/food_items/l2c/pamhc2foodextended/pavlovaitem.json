@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pavlovaitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 7.83,
+ "fruit": 1.47,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/pavlovaitem"
+}

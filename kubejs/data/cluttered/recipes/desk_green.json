@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "f": {
+   "item": "tfc:wood/planks/sycamore_fence"
+  },
+  "p": {
+   "item": "tfc:wood/planks/sycamore"
+  },
+  "s": {
+   "item": "tfc:wood/planks/sycamore_slab"
+  }
+ },
+ "pattern": [
+  "sss",
+  "ppp",
+  "f f"
+ ],
+ "result": {
+  "item": "cluttered:desk_green"
+ },
+ "show_notification": false
+}

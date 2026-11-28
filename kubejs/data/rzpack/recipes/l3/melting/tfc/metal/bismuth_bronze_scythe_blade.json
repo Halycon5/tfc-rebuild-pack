@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/scythe_blade/bismuth_bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 100
+ },
+ "temperature": 985,
+ "time": 51
+}

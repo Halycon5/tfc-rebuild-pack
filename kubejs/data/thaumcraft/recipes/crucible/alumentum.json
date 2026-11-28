@@ -1,0 +1,23 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": [
+  {
+   "item": "tfc:ore/bituminous_coal"
+  },
+  {
+   "item": "tfc:ore/lignite"
+  },
+  {
+   "item": "minecraft:charcoal"
+  }
+ ],
+ "aspects": {
+  "potentia": 3,
+  "ignis": 3,
+  "perditio": 3
+ },
+ "result": {
+  "item": "thaumcraft:alumentum"
+ },
+ "research": "ALUMENTUM"
+}

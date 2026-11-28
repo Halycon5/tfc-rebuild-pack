@@ -1,0 +1,381 @@
+
+[origins]
+
+	[origins."origins:enderian"]
+		enabled = true
+		"origins:throw_ender_pearl" = true
+		"origins:water_vulnerability" = true
+		"origins:pumpkin_hate" = true
+		"origins:extra_reach" = true
+		"origins:ender_particles" = true
+		"origins:damage_from_potions" = true
+
+	[origins."thorigins:ice_fox"]
+		enabled = true
+		"thorigins:ice_fox/thicicyle" = true
+		"thorigins:ice_fox/thblizzard" = true
+		"thorigins:ice_fox/thshield" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:ice_fox/thaurora" = true
+		"thorigins:thswift2" = true
+		"thorigins:ice_fox/thcold_body" = true
+		"thorigins:thfoxiality_interface" = true
+		"thorigins:ice_fox/thfluffy6" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:fox/thshy" = true
+		"thorigins:thweak2" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:ice_fox/loadin_ice" = true
+
+	[origins."origins:feline"]
+		enabled = true
+		"origins:fall_immunity" = true
+		"origins:sprint_jump" = true
+		"origins:velvet_paws" = true
+		"origins:nine_lives" = true
+		"origins:weak_arms" = true
+		"origins:scare_creepers" = true
+		"origins:cat_vision" = true
+
+	[origins."origins:elytrian"]
+		enabled = true
+		"origins:elytra" = true
+		"origins:launch_into_air" = true
+		"origins:aerial_combatant" = true
+		"origins:light_armor" = true
+		"origins:claustrophobia" = true
+		"origins:more_kinetic_damage" = true
+
+	[origins."rzorigins:vulperan_sand_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/sand_fur/tiny" = true
+		"rzorigins:vulperan/sand_fur/frail" = true
+		"rzorigins:vulperan/sand_fur/desert_born" = true
+		"rzorigins:vulperan/sand_fur/cold" = true
+		"rzorigins:vulperan/sand_fur/frugal" = true
+		"rzorigins:vulperan/sand_fur/ears" = true
+
+	[origins."foxsize:m"]
+		enabled = true
+		"foxsize:m" = true
+
+	[origins."rzorigins:vulperan_maned_giant"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/maned_giant/giant" = true
+		"rzorigins:vulperan/maned_giant/power" = true
+		"rzorigins:vulperan/maned_giant/frozen_south" = true
+		"rzorigins:vulperan/maned_giant/heat" = true
+		"rzorigins:vulperan/maned_giant/appetite" = true
+
+	[origins."origins:phantom"]
+		enabled = true
+		"origins:phantomize" = true
+		"origins:translucent" = true
+		"origins:phasing" = true
+		"origins:invisibility" = true
+		"origins:burn_in_daylight" = true
+		"origins:hunger_over_time" = true
+		"origins:fragile" = true
+		"origins:phantomize_overlay" = true
+
+	[origins."origins:blazeborn"]
+		enabled = true
+		"origins:fire_immunity" = true
+		"origins:nether_spawn" = true
+		"origins:burning_wrath" = true
+		"origins:hotblooded" = true
+		"origins:water_vulnerability" = true
+		"origins:flame_particles" = true
+		"origins:damage_from_snowballs" = true
+		"origins:damage_from_potions" = true
+
+	[origins."protogen:protogen"]
+		enabled = true
+		"protogen:visor_display" = true
+		"protogen:mechanical_armor" = true
+		"protogen:cyber_speed" = true
+		"protogen:reinforced_legs" = true
+		"protogen:scanner_vision" = true
+		"protogen:waterproof_chassis" = true
+		"protogen:aqua_affinity" = true
+		"protogen:electric_weakness" = true
+		"protogen:no_natural_regen" = true
+		"protogen:no_natural_food" = true
+		"protogen:needs_power" = true
+		"protogen:energy_intake" = true
+
+	[origins."rzorigins:vulperan_gray_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/gray_fur/build" = true
+		"rzorigins:vulperan/gray_fur/adaptable" = true
+		"rzorigins:vulperan/gray_fur/cornered" = true
+		"rzorigins:vulperan/gray_fur/unremarkable" = true
+
+	[origins."origins:avian"]
+		enabled = true
+		"origins:slow_falling" = true
+		"origins:fresh_air" = true
+		"origins:like_air" = true
+		"origins:tailwind" = true
+		"origins:lay_eggs" = true
+		"origins:vegetarian" = true
+
+	[origins."rzorigins:vulperan_silver_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/silver_fur/dense" = true
+		"rzorigins:vulperan/silver_fur/tall" = true
+		"rzorigins:vulperan/silver_fur/mastery" = true
+		"rzorigins:vulperan/silver_fur/deep_focus" = true
+		"rzorigins:vulperan/silver_fur/coat" = true
+
+	[origins."thorigins:default_fox"]
+		enabled = true
+		"thorigins:thtransform_interface" = true
+		"thorigins:thkarma_interface" = true
+		"thorigins:loadin_default" = true
+
+	[origins."thorigins:ninetails"]
+		enabled = true
+		"thorigins:ninetails/thchoice" = true
+		"thorigins:ninetails/thdash3" = true
+		"thorigins:ninetails/thphasing" = true
+		"thorigins:thstorage2_interface" = true
+		"thorigins:ninetails/thsoul_power" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:ninetails/thhunt3" = true
+		"thorigins:thswift2" = true
+		"thorigins:ninetails/thfoxiality3" = true
+		"thorigins:ninetails/thfluffy5" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:thshy2" = true
+		"thorigins:thweak2" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:fox/thdash_catch_mice" = true
+		"thorigins:ninetails/loadin_ninetails" = true
+
+	[origins."thorigins:fox"]
+		enabled = true
+		"thorigins:fox/thdash" = true
+		"thorigins:fox/thhunt" = true
+		"thorigins:fox/thstorage" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:fox/thswift" = true
+		"thorigins:fox/thfoxiality" = true
+		"thorigins:fox/thfluffy" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:fox/thshy" = true
+		"thorigins:fox/thweak" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:fox/loadin" = true
+		"thorigins:fox/thdash_catch_mice" = true
+
+	[origins."avali:avali"]
+		enabled = true
+		"avali:flap" = true
+		"origins:more_exhaustion" = true
+		"avali:born_in_snow" = true
+		"avali:fragile_frame" = true
+		"avali:no_shield" = true
+		"avali:goggles" = true
+		"avali:good_ears" = true
+		"avali:master_archer" = true
+		"avali:small" = true
+		"avali:jump" = true
+		"avali:longfall" = true
+		"avali:speed" = true
+		"avali:velocity" = true
+		"avali:energy" = true
+		"avali:extra_reach" = true
+		"avali:slow_fall" = true
+		"avali:wings" = true
+		"avali:avalon_cold" = true
+
+	[origins."origins:human"]
+		enabled = true
+
+	[origins."thorigins:lightning_fox"]
+		enabled = true
+		"thorigins:lightning_fox/thdischarge" = true
+		"thorigins:lightning_fox/thbecome_lightning" = true
+		"thorigins:lightning_fox/thelectric_beam" = true
+		"thorigins:lightning_fox/thrailgun" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:lightning_fox/thlightning_combat" = true
+		"thorigins:thswift2" = true
+		"thorigins:lightning_fox/thlightning_traits" = true
+		"thorigins:thfoxiality_interface" = true
+		"thorigins:lightning_fox/thfluffy3" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:fox/thshy" = true
+		"thorigins:thweak2" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:lightning_fox/thlightning_ambient" = true
+		"thorigins:lightning_fox/loadin_lightning" = true
+
+	[origins."thorigins:element_fox"]
+		enabled = true
+		"thorigins:thtransform_interface" = true
+		"thorigins:thkarma_interface" = true
+
+	[origins."rzorigins:vulperan_white_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/white_fur/small" = true
+		"rzorigins:vulperan/white_fur/slight" = true
+		"rzorigins:vulperan/white_fur/dense_coat" = true
+		"rzorigins:vulperan/white_fur/snow_ghost" = true
+		"rzorigins:vulperan/white_fur/heat" = true
+		"rzorigins:vulperan/white_fur/poise" = true
+
+	[origins."origins:shulk"]
+		enabled = true
+		"origins:shulker_inventory" = true
+		"origins:natural_armor" = true
+		"origins:strong_arms" = true
+		"origins:strong_arms_break_speed" = true
+		"origins:no_shield" = true
+		"origins:more_exhaustion" = true
+
+	[origins."rzorigins:gunsaw"]
+		enabled = true
+		"rzorigins:gunsaw/small" = true
+		"rzorigins:gunsaw/body" = true
+		"rzorigins:gunsaw/darkvision" = true
+		"rzorigins:gunsaw/keen_smell" = true
+		"rzorigins:gunsaw/hazard_bred" = true
+		"rzorigins:gunsaw/claws" = true
+		"rzorigins:gunsaw/amplified_affect" = true
+		"rzorigins:gunsaw/ill_fitting" = true
+		"rzorigins:gunsaw/digitigrade" = true
+
+	[origins."origins:merling"]
+		enabled = true
+		"origins:water_breathing" = true
+		"origins:water_vision" = true
+		"origins:aqua_affinity" = true
+		"origins:swim_speed" = true
+		"origins:like_water" = true
+		"origins:aquatic" = true
+		"origins:conduit_power_on_land" = true
+		"origins:air_from_potions" = true
+
+	[origins."thorigins:kitsune"]
+		enabled = true
+		"thorigins:kitsune/thchoice" = true
+		"thorigins:kitsune/thdash2" = true
+		"thorigins:kitsune/thphasing" = true
+		"thorigins:thstorage2_interface" = true
+		"thorigins:kitsune/thheal" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:kitsune/thhunt2" = true
+		"thorigins:thswift2" = true
+		"thorigins:kitsune/thfoxiality2" = true
+		"thorigins:kitsune/thfluffy4" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:thshy2" = true
+		"thorigins:thweak2" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:fox/thdash_catch_mice" = true
+		"thorigins:kitsune/loadin_kitsune" = true
+
+	[origins."origins:arachnid"]
+		enabled = true
+		"origins:climbing" = true
+		"origins:master_of_webs" = true
+		"origins:carnivore" = true
+		"origins:fragile" = true
+		"origins:arthropod" = true
+
+	[origins."rzorigins:lagos"]
+		enabled = true
+		"rzorigins:lagos/small" = true
+		"rzorigins:lagos/legs" = true
+		"rzorigins:lagos/body" = true
+		"rzorigins:lagos/tenacity" = true
+		"rzorigins:lagos/spite" = true
+		"rzorigins:lagos/gospel" = true
+		"rzorigins:lagos/earth_mover" = true
+		"rzorigins:lagos/herbivore" = true
+		"rzorigins:lagos/machine_faith" = true
+
+	[origins."rzorigins:salamancii"]
+		enabled = true
+		"rzorigins:salamancii/nightborn" = true
+		"rzorigins:salamancii/amphibious" = true
+		"rzorigins:salamancii/thermal" = true
+		"rzorigins:salamancii/venom" = true
+		"rzorigins:salamancii/caustic_spray" = true
+		"rzorigins:salamancii/frenzy" = true
+		"rzorigins:salamancii/silent" = true
+		"rzorigins:salamancii/frail" = true
+		"rzorigins:salamancii/ageless" = true
+
+	[origins."foxsize:s"]
+		enabled = true
+		"foxsize:s" = true
+
+	[origins."thorigins:fire_fox"]
+		enabled = true
+		"thorigins:fire_fox/thcannon" = true
+		"thorigins:fire_fox/ththrust" = true
+		"thorigins:fox/thfoxify" = true
+		"thorigins:fire_fox/thfire_aspect" = true
+		"thorigins:fire_fox/thfire_ambient" = true
+		"thorigins:thswift2" = true
+		"thorigins:fire_fox/thtemperature" = true
+		"thorigins:thfoxiality_interface" = true
+		"thorigins:fire_fox/thfluffy2" = true
+		"thorigins:fox/thsmol" = true
+		"thorigins:fox/thfood" = true
+		"thorigins:fox/thhunger" = true
+		"thorigins:fox/thshy" = true
+		"thorigins:thweak2" = true
+		"thorigins:fox/thsound" = true
+		"thorigins:fire_fox/loadin_fire" = true
+
+	[origins."rzorigins:vulperan_half_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/half_fur/between" = true
+		"rzorigins:vulperan/half_fur/adaptable" = true
+
+	[origins."rzorigins:vulperan_red_fur"]
+		enabled = true
+		"rzorigins:vulperan/digitigrade" = true
+		"rzorigins:vulperan/fox_senses" = true
+		"rzorigins:vulperan/blooming" = true
+		"rzorigins:vulperan/red_fur/build" = true
+		"rzorigins:vulperan/red_fur/tall" = true
+		"rzorigins:vulperan/red_fur/appetite" = true
+		"rzorigins:vulperan/red_fur/coat" = true
+
+	[origins."foxsize:xs"]
+		enabled = true
+		"foxsize:xs" = true
+

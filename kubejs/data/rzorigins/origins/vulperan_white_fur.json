@@ -1,0 +1,20 @@
+{
+  "name": "White-fur Vulperan",
+  "description": "The small, cold-adapted \"royal\" subspecies: 3 to 5 feet, dense white coats, marked ears and tails, and the weight of everyone's expectations. (Milk's Vulpera)",
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "impact": 2,
+  "order": 32,
+  "powers": [
+    "rzorigins:vulperan/digitigrade",
+    "rzorigins:vulperan/fox_senses",
+    "rzorigins:vulperan/blooming",
+    "rzorigins:vulperan/white_fur/small",
+    "rzorigins:vulperan/white_fur/slight",
+    "rzorigins:vulperan/white_fur/dense_coat",
+    "rzorigins:vulperan/white_fur/snow_ghost",
+    "rzorigins:vulperan/white_fur/heat",
+    "rzorigins:vulperan/white_fur/poise"
+  ]
+}

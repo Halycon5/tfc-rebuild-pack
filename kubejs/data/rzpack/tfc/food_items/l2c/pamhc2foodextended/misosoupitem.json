@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:misosoupitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.33,
+ "water": 20.0,
+ "vegetables": 1.33,
+ "protein": 1.78,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/misosoupitem"
+}

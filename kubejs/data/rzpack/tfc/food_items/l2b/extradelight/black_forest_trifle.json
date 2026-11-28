@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:black_forest_trifle"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "decay_modifier": 1.5
+}

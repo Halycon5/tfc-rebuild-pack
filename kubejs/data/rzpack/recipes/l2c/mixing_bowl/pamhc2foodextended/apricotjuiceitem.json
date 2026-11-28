@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/apricot"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/apricot"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:apricotjuiceitem",
+  "count": 1
+ }
+}

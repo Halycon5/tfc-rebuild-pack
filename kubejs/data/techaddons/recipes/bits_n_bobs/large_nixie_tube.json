@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "key": {
+  "Q": {
+   "item": "create:polished_rose_quartz"
+  },
+  "P": {
+   "tag": "forge:plates/iron"
+  }
+ },
+ "pattern": [
+  "QQ ",
+  "QQ ",
+  "PP "
+ ],
+ "result": {
+  "count": 4,
+  "item": "bits_n_bobs:large_nixie_tube"
+ }
+}

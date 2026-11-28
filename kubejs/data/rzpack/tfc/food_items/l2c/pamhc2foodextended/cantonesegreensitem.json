@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cantonesegreensitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.31,
+ "vegetables": 0.7,
+ "protein": 0.6,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/cantonesegreensitem"
+}

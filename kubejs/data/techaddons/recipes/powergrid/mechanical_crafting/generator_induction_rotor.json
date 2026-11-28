@@ -1,0 +1,23 @@
+{
+ "type": "create:mechanical_crafting",
+ "acceptMirrored": true,
+ "key": {
+  "A": {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  "M": {
+   "tag": "forge:copper_coils"
+  },
+  "S": {
+   "item": "create:shaft"
+  }
+ },
+ "pattern": [
+  "AMA",
+  "MSM",
+  "AMA"
+ ],
+ "result": {
+  "item": "powergrid:generator_induction_rotor"
+ }
+}

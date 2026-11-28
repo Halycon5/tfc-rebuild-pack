@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " I ",
+  "LIL",
+  "SDS"
+ ],
+ "key": {
+  "L": {
+   "tag": "minecraft:logs"
+  },
+  "D": {
+   "item": "minecraft:dispenser"
+  },
+  "S": {
+   "tag": "tfc:rock/smooth"
+  },
+  "I": {
+   "item": "tfc:metal/block/wrought_iron"
+  }
+ },
+ "result": {
+  "item": "create:schematicannon"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:caminite",
+ "pattern": [
+  " XXX ",
+  "XXXXX",
+  "XXXXX",
+  "XXXXX",
+  " XXX "
+ ],
+ "result": {
+  "item": "embers:raw_caminite_block"
+ }
+}

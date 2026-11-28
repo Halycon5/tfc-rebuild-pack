@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "tag": "forge:plates/obsidian"
+    },
+    {
+      "tag": "forge:ingots/red_steel"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_fantasizing:sturdy_heavy_core"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "minecraft:wet_sponge"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:sponge"
+    }
+  }
+}

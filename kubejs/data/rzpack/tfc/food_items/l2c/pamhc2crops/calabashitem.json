@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:calabashitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "water": 4,
+ "decay_modifier": 2.0,
+ "vegetables": 1.0
+}

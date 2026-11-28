@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/oak"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:oak_pressure_plate"
+  }
+ ],
+ "processingTime": 50
+}

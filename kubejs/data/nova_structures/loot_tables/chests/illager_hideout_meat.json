@@ -1,0 +1,160 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 4,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3.0,
+        "max": 6.0
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/pork"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3.0,
+        "max": 6.0
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/mutton"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3.0,
+        "max": 6.0
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/beef"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3.0,
+        "max": 6.0
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/chicken"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 3.0,
+        "max": 6.0
+       },
+       "add": false
+      }
+     ],
+     "name": "minecraft:rabbit"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.5
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/cooked_pork"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.5
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/cooked_mutton"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.5
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/cooked_beef"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.5
+       },
+       "add": false
+      }
+     ],
+     "name": "tfc:food/cooked_chicken"
+    },
+    {
+     "type": "minecraft:item",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.5
+       },
+       "add": false
+      }
+     ],
+     "name": "minecraft:cooked_rabbit"
+    }
+   ]
+  }
+ ]
+}

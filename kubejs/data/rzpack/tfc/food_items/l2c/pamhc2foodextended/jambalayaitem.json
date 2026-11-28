@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:jambalayaitem"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 2.48,
+ "water": 3.0,
+ "vegetables": 2.78,
+ "protein": 2.22,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/jambalayaitem"
+}

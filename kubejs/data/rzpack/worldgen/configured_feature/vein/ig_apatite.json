@@ -1,0 +1,184 @@
+{
+ "type": "tfc:cluster_vein",
+ "config": {
+  "rarity": 80,
+  "density": 0.35,
+  "min_y": -515,
+  "max_y": -15,
+  "size": 24,
+  "random_name": "ig_apatite",
+  "blocks": [
+   {
+    "replace": [
+     "tfc:rock/raw/diorite"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_diorite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_diorite"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_diorite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gabbro"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_gabbro"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_gabbro"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_gabbro"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gneiss"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_gneiss"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_gneiss"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_gneiss"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/granite"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_granite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_granite"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_granite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/marble"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_marble"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_marble"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_marble"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/phyllite"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_phyllite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_phyllite"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_phyllite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/quartzite"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_quartzite"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_quartzite"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_quartzite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/schist"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_schist"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_schist"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_schist"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/slate"
+    ],
+    "with": [
+     {
+      "weight": 35,
+      "block": "immersivegeology:tfc_poor_ore_block_apatite_slate"
+     },
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_normal_ore_block_apatite_slate"
+     },
+     {
+      "weight": 20,
+      "block": "immersivegeology:tfc_rich_ore_block_apatite_slate"
+     }
+    ]
+   }
+  ]
+ }
+}

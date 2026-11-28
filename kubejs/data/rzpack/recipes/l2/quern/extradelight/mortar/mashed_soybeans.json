@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "c:soybeans/soaked"
+  },
+  "result": {
+    "stack": {
+      "item": "extradelight:mashed_soybeans_item",
+      "count": 1
+    }
+  }
+}

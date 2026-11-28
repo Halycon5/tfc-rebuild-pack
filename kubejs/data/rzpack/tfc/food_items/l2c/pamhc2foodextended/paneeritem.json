@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:paneeritem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "water": 3.5,
+ "fruit": 0.6,
+ "dairy": 0.4,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/paneeritem"
+}

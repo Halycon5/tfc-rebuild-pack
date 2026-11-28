@@ -1,0 +1,30 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:nuts/cooked"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:nuts/cooked"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:nuts/cooked"
+      }
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:peanut_butter_bottle",
+    "count": 1
+  }
+}

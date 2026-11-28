@@ -1,0 +1,29 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:salami_mix"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:salami_mix"
+      }
+    },
+    {
+      "tag": "forge:string"
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:unripe_salami_item",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

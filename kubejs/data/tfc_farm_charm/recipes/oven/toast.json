@@ -1,0 +1,19 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "item": "tfc_farm_charm:unfinished_toast"
+  },
+  "temperature": 200.0,
+  "duration": 1000,
+  "result_item": {
+    "stack": {
+      "item": "firmalife:food/toast",
+      "count": 1
+    },
+    "modifiers": [
+      {
+        "type": "tfc:copy_food"
+      }
+    ]
+  }
+}

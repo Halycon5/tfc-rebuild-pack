@@ -1,0 +1,13 @@
+name = "walljump-1.20.1-1.3.8-forge"
+filename = "walljump-1.20.1-1.3.8-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oUoetxfR/versions/o8mmZj04/walljump-1.20.1-1.3.8-forge.jar"
+hash-format = "sha512"
+hash = "c27b3560535a88b122ed4fcdb2cc489be512be18c5274bbb82aab4a3e6fd6412bbba2cbaea830a52ef83ee572cb29332f57717407279f29c1f8a20b9cc35c8ca"
+
+[update]
+[update.modrinth]
+mod-id = "oUoetxfR"
+version = "o8mmZj04"

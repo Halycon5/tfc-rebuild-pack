@@ -1,0 +1,26 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "bakery:cake_dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:jar/strawberry_unsealed"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "bakery:strawberry_cupcake",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

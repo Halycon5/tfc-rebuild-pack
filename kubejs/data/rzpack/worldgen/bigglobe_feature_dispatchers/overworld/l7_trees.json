@@ -1,0 +1,24 @@
+{
+ "type": "script",
+ "dispatcher": [
+  ";Layer 7: greatwood (temperate forests) and silverwood (rare, cool wet forests; grows its own pure node + shimmerleaf)",
+  "if (random.nextInt(28) == 0:",
+  "\tint x = minModifiableX | random.nextInt(16)",
+  "\tint z = minModifiableZ | random.nextInt(16)",
+  "\tfloat t = `rzpack:overworld/tfc_temperature`(x, z)",
+  "\tfloat r = `rzpack:overworld/tfc_rainfall`(x, z)",
+  "\tif ((t >= -8.0I) && (t <= 12.0I) && (r >= 200.0I) && (r <= 400.0I):",
+  "\t\tplaceFeature(x, world_traits.`bigglobe:y_level_on_surface`(x, z), z, 'rzpack:dt/rztrees/greatwood')",
+  "\t)",
+  ")",
+  "if (random.nextInt(140) == 0:",
+  "\tint x = minModifiableX | random.nextInt(16)",
+  "\tint z = minModifiableZ | random.nextInt(16)",
+  "\tfloat t = `rzpack:overworld/tfc_temperature`(x, z)",
+  "\tfloat r = `rzpack:overworld/tfc_rainfall`(x, z)",
+  "\tif ((t >= -8.0I) && (t <= 8.0I) && (r >= 260.0I) && (r <= 500.0I):",
+  "\t\tplaceFeature(x, world_traits.`bigglobe:y_level_on_surface`(x, z), z, 'thaumcraft:silverwood_tree')",
+  "\t)",
+  ")"
+ ]
+}

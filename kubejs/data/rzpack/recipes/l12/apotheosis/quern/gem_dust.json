@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "item": "apotheosis:gem"
+ },
+ "result": {
+  "item": "apotheosis:gem_dust",
+  "count": 2
+ }
+}

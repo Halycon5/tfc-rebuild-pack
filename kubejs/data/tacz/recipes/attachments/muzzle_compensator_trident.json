@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:rods/steel"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:muzzle_compensator_trident"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

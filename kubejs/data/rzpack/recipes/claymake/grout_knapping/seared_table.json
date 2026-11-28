@@ -1,0 +1,14 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:grout",
+ "pattern": [
+  "XXXXX",
+  "XXXXX",
+  "X   X",
+  "X   X",
+  "X   X"
+ ],
+ "result": {
+  "item": "rzpack:unfired_seared_table"
+ }
+}

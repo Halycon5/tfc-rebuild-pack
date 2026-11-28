@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [],
+  "remove": [
+    "bakery:small_cooking_pot",
+    "farm_and_charm:cooking_pot",
+    "farm_and_charm:roaster"
+  ]
+}

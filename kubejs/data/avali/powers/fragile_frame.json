@@ -1,0 +1,13 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Weak Body 0",
+      "attribute": "minecraft:generic.max_health",
+      "operation": "addition",
+      "value": -4.0
+    }
+  ],
+  "name": "Weak Body",
+  "description": "Your hollow-boned frame has 8 hearts."
+}

@@ -1,0 +1,31 @@
+// priority: -100
+// createground (generated): firebox fuels, the alloy out of the generic tags, pewter base parts back in
+ServerEvents.tags('item', e => {
+  // coke burns hot enough to superheat; everything TFC burns in a forge or firepit keeps it heated
+  e.remove('create:blaze_burner_fuel/special', 'create:blaze_cake')
+  e.add('create:blaze_burner_fuel/special', ['immersiveengineering:coal_coke', 'immersiveengineering:coke'])
+  e.add('create:blaze_burner_fuel/regular', ['#tfc:forge_fuel', '#tfc:firepit_fuel'])
+  ;['forge:ingots', 'c:ingots', 'create:create_ingots', 'minecraft:beacon_payment_items', 'createdeco:internal/ingots/andesite_ingots'].forEach(t => e.remove(t, 'create:andesite_alloy'))
+  e.remove('createdeco:internal/plates/andesite_plates', 'createdeco:andesite_sheet')
+  e.remove('createdeco:internal/blocks/andesite_blocks', 'create:andesite_alloy_block')
+  // pewter: ingot, double ingot, sheet, double sheet, rod, plated block
+  e.add('forge:ingots', ["tfc_metallum_modern:metal/ingot/pewter"])
+  e.add('forge:ingots/pewter', ["tfc_metallum_modern:metal/ingot/pewter"])
+  e.add('c:ingots', ["tfc_metallum_modern:metal/ingot/pewter"])
+  e.add('tfc:pileable_ingots', ["tfc_metallum_modern:metal/ingot/pewter"])
+  e.add('forge:double_ingots', ["tfc_metallum_modern:metal/double_ingot/pewter"])
+  e.add('forge:double_ingots/pewter', ["tfc_metallum_modern:metal/double_ingot/pewter"])
+  e.add('tfc:pileable_double_ingots', ["tfc_metallum_modern:metal/double_ingot/pewter"])
+  e.add('forge:sheets', ["tfc_metallum_modern:metal/sheet/pewter"])
+  e.add('forge:sheets/pewter', ["tfc_metallum_modern:metal/sheet/pewter"])
+  e.add('tfc:pileable_sheets', ["tfc_metallum_modern:metal/sheet/pewter"])
+  e.add('forge:double_sheets', ["tfc_metallum_modern:metal/double_sheet/pewter"])
+  e.add('forge:double_sheets/pewter', ["tfc_metallum_modern:metal/double_sheet/pewter"])
+  e.add('forge:rods', ["tfc_metallum_modern:metal/rod/pewter"])
+  e.add('forge:rods/pewter', ["tfc_metallum_modern:metal/rod/pewter"])
+  e.add('tfc:metal_plated_blocks', ["tfc_metallum_modern:metal/block/pewter"])
+  e.add('tfc_metallum_modern:metal_item/pewter', ["tfc_metallum_modern:metal/ingot/pewter", "tfc_metallum_modern:metal/double_ingot/pewter", "tfc_metallum_modern:metal/sheet/pewter", "tfc_metallum_modern:metal/double_sheet/pewter", "tfc_metallum_modern:metal/rod/pewter", "tfc_metallum_modern:metal/block/pewter"])
+  e.add('createdeco:internal/plates/andesite_plates', ["tfc_metallum_modern:metal/sheet/pewter"])
+  e.add('createdeco:internal/ingots/andesite_ingots', ["tfc_metallum_modern:metal/ingot/pewter"])
+  e.add('createdeco:internal/blocks/andesite_blocks', ["tfc_metallum_modern:metal/block/pewter"])
+})

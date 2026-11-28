@@ -1,0 +1,23 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/mustardseeds"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodextended:bbqsauceitem",
+  "count": 1
+ },
+ "cookingtime": 200,
+ "experience": 1.0
+}

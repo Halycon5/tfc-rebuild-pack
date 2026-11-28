@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "tfc:block/wood/planks/acacia",
+  "side": "create:block/palettes/acacia_window"
+ }
+}

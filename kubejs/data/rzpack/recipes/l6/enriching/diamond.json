@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/diamond"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/diamond",
+  "count": 4
+ }
+}

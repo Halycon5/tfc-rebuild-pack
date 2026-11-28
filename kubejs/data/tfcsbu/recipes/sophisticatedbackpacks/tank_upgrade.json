@@ -1,0 +1,28 @@
+{
+ "type": "sophisticatedcore:upgrade_next_tier",
+ "conditions": [
+  {
+   "type": "sophisticatedcore:item_enabled",
+   "itemRegistryName": "sophisticatedbackpacks:tank_upgrade"
+  }
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/wrought_iron"
+  },
+  "J": {
+   "item": "tfc:empty_jar"
+  },
+  "B": {
+   "item": "sophisticatedbackpacks:upgrade_base"
+  }
+ },
+ "pattern": [
+  "SJS",
+  "JBJ",
+  "SJS"
+ ],
+ "result": {
+  "item": "sophisticatedbackpacks:tank_upgrade"
+ }
+}

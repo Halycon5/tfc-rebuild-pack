@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/almond"
+ },
+ "result": {
+  "item": "pamhc2foodextended:almondbutteritem",
+  "count": 1
+ }
+}

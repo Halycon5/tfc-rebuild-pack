@@ -1,0 +1,16 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfc:rock/raw/basalt"
+  }
+ ],
+ "processingTime": 200,
+ "results": [
+  {
+   "chance": 0.6,
+   "count": 3,
+   "item": "tfc:powder/sulfur"
+  }
+ ]
+}

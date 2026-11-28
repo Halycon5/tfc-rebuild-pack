@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:slawdogitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 3.59,
+ "water": 2.64,
+ "grain": 0.78,
+ "vegetables": 2.41,
+ "protein": 1.08,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/slawdogitem"
+}

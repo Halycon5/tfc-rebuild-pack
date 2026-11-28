@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:cookie_dough/sugar"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "minecraft:honey_bottle"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:honey_cookie_dough",
+    "count": 1
+  }
+}

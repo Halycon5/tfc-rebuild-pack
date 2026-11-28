@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "nuclearcraft:bioplastic"
+  },
+  "I": {
+   "tag": "forge:plates/steel"
+  },
+  "L": {
+   "item": "minecraft:leather_helmet"
+  },
+  "W": {
+   "item": "tfc:wool_cloth"
+  },
+  "Y": {
+   "item": "nuclearcraft:light"
+  }
+ },
+ "pattern": [
+  "BIB",
+  "BLB",
+  "YWY"
+ ],
+ "result": {
+  "item": "nuclearcraft:hazmat_mask"
+ },
+ "show_notification": true
+}

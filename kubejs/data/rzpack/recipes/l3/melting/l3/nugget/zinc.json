@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "create:zinc_nugget"
+ },
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 10
+ },
+ "temperature": 420,
+ "time": 11
+}

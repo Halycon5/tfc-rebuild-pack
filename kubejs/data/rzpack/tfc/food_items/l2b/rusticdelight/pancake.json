@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:pancake"
+ },
+ "hunger": 2,
+ "saturation": 0.08,
+ "decay_modifier": 1.5,
+ "grain": 0.12,
+ "__from": "rusticdelight:cutting/pancakes"
+}

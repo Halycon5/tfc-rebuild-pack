@@ -1,0 +1,7 @@
+{
+ "loader": "dynamictrees:branch",
+ "textures": {
+  "bark": "tfc:block/wood/stripped_log/kapok",
+  "rings": "tfc:block/wood/stripped_log_top/kapok"
+ }
+}

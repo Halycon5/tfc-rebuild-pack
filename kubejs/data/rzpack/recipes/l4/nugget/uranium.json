@@ -1,0 +1,18 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+   {
+    "item": "immersiveengineering:ingot_uranium"
+   },
+   {
+    "tag": "tfc:chisels"
+   }
+  ],
+  "result": {
+   "item": "immersiveengineering:nugget_uranium",
+   "count": 10
+  }
+ }
+}

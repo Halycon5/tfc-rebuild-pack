@@ -1,0 +1,19 @@
+{
+  "type": "origins:multiple",
+  "name": "Desert-Born",
+  "description": "Heat never bothers you and above 20°C (TFC climate) your body saves water.",
+  "sip": {
+    "type": "origins:action_over_time",
+    "interval": 400,
+    "condition": {
+      "type": "origins:scoreboard",
+      "objective": "rz_temp",
+      "comparison": ">",
+      "compare_to": 20
+    },
+    "entity_action": {
+      "type": "origins:execute_command",
+      "command": "rzorigin thirst 2"
+    }
+  }
+}

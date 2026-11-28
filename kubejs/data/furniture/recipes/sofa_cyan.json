@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# #",
+  "###",
+  "XQX"
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:stick"
+  },
+  "#": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/cyan"
+  }
+ },
+ "result": {
+  "item": "furniture:sofa_cyan",
+  "count": 3
+ }
+}

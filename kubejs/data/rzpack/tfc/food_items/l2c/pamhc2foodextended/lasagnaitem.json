@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:lasagnaitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 2.5,
+ "vegetables": 3.5,
+ "protein": 0.15,
+ "dairy": 1.32,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/lasagnaitem"
+}

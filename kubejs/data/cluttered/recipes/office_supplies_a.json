@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:redstone"
+  },
+  {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  {
+   "item": "minecraft:slime_ball"
+  },
+  {
+   "item": "minecraft:string"
+  }
+ ],
+ "result": {
+  "item": "cluttered:office_supplies_a"
+ }
+}

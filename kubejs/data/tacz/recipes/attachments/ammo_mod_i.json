@@ -1,0 +1,27 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "tfc:powder/sulfur"
+   },
+   "count": 8
+  },
+  {
+   "item": {
+    "item": "tfc:powder/saltpeter"
+   },
+   "count": 4
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/brass"
+   },
+   "count": 2
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:ammo_mod_i"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

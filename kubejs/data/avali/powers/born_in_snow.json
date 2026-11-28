@@ -1,0 +1,40 @@
+{
+  "type": "origins:multiple",
+  "name": "Born in snow",
+  "description": "Your body is not suited for the heat. You take increased fire damage, however you cannot freeze to death.",
+  "no_freezing": {
+    "type": "origins:invulnerability",
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "freeze"
+    }
+  },
+  "no_freezing_player": {
+    "type": "origins:invulnerability",
+    "damage_condition": {
+      "type": "origins:name",
+      "name": "freeze.player"
+    }
+  },
+  "more_fire_damage": {
+    "type": "origins:modify_damage_taken",
+    "damage_condition": {
+      "type": "origins:fire"
+    },
+    "modifier": {
+      "name": "overworld fire damage",
+      "operation": "multiply_base",
+      "value": 1
+    }
+  },
+  "squeak": {
+    "type": "origins:self_action_when_hit",
+    "cooldown": 20,
+    "entity_action": {
+      "type": "origins:play_sound",
+      "sound": "minecraft:entity.parrot.hurt",
+      "volume": 1,
+      "pitch": 1.4
+    }
+  }
+}

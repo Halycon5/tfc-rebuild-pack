@@ -1,0 +1,28 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "tag": "forge:ingots/nickel"
+  },
+  {
+   "tag": "forge:ingots/nickel"
+  },
+  {
+   "item": "immersivegeology:ingot_silicon"
+  },
+  {
+   "tag": "forge:ingots/steel"
+  },
+  {
+   "tag": "forge:ingots/steel"
+  }
+ ],
+ "processingTime": 300,
+ "results": [
+  {
+   "count": 2,
+   "item": "tfmg:magnetic_alloy_ingot"
+  }
+ ]
+}

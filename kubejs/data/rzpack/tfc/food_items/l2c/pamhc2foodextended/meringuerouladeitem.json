@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:meringuerouladeitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 3.71,
+ "water": 7.5,
+ "fruit": 1.8,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/meringuerouladeitem"
+}

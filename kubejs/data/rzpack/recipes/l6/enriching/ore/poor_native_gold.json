@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/poor_native_gold"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/native_gold",
+  "count": 6
+ }
+}

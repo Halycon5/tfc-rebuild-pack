@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "F": {
+   "item": "tfc:firepit"
+  },
+  "I": {
+   "tag": "pneumaticcraft:reinforced_stone_bricks"
+  },
+  "T": {
+   "item": "pneumaticcraft:pressure_tube"
+  }
+ },
+ "pattern": [
+  "III",
+  "I T",
+  "IFI"
+ ],
+ "result": {
+  "item": "pneumaticcraft:air_compressor"
+ },
+ "show_notification": true
+}

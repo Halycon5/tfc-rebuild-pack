@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:sunflower_seeds"
+ },
+ "hunger": 2,
+ "saturation": 0.05,
+ "decay_modifier": 1.5
+}

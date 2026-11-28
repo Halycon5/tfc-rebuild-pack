@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:chicken_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "grain": 1.22,
+ "vegetables": 1.86,
+ "protein": 1.66,
+ "dairy": 0.26,
+ "__from": "farmersdelight:chicken_sandwich"
+}

@@ -1,0 +1,27 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:sugar_cookie_dough"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/apple"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:cinnamon/ground"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:apple_cookie_dough",
+    "count": 1
+  }
+}

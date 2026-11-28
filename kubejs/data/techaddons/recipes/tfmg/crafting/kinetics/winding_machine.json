@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "item": "tfmg:heavy_machinery_casing"
+  },
+  "I": {
+   "tag": "forge:ingots/steel"
+  },
+  "M": {
+   "item": "tfmg:steel_mechanism"
+  },
+  "P": {
+   "item": "tfc:metal/sheet/steel"
+  },
+  "T": {
+   "item": "create:shaft"
+  }
+ },
+ "pattern": [
+  "   ",
+  "ITP",
+  "ICM"
+ ],
+ "result": {
+  "item": "tfmg:winding_machine"
+ },
+ "show_notification": true
+}

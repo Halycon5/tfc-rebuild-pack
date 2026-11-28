@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:swamp_forest",
+   "required": false
+  }
+ ]
+}

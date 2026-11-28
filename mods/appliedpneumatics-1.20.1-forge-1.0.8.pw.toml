@@ -1,0 +1,13 @@
+name = "appliedpneumatics-1.20.1-forge-1.0.8"
+filename = "appliedpneumatics-1.20.1-forge-1.0.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tca1XWFk/versions/QH8D7GGN/appliedpneumatics-1.20.1-forge-1.0.8.jar"
+hash-format = "sha512"
+hash = "73f97ef8d68481dc0aa6ef4b45c77b4a761db46ec09134755dd44f1657b72fdd26f8cef6a492fb00ef066f8ca9447e1aaa015c0c6b8c2bff76f347865d36207f"
+
+[update]
+[update.modrinth]
+mod-id = "tca1XWFk"
+version = "QH8D7GGN"

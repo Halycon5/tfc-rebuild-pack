@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/gold"
+   },
+   "count": 3
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:deagle_golden_long_barrel"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

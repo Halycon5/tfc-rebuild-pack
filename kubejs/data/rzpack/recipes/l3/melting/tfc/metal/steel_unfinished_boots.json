@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/unfinished_boots/steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/steel",
+  "amount": 200
+ },
+ "temperature": 1540,
+ "time": 90
+}

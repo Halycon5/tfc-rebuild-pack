@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:ice_cubes"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.5
+}

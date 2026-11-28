@@ -1,0 +1,18 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Extra Reach 0",
+      "attribute": "forge:block_reach",
+      "operation": "addition",
+      "value": 1.0
+    },
+    {
+      "name": "Extra Reach 1",
+      "attribute": "forge:entity_reach",
+      "operation": "addition",
+      "value": 1.0
+    }
+  ],
+  "hidden": true
+}

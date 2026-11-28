@@ -1,0 +1,13 @@
+name = "storagedelight-26.07.01-1.20-forge"
+filename = "storagedelight-26.07.01-1.20-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LTTvOp5L/versions/Fx6EfJ42/storagedelight-26.07.01-1.20-forge.jar"
+hash-format = "sha512"
+hash = "307194c1d1532acf3d5ce68dee3e380faa6ce2cd98c7cdfc2b1b7980de22b7e88b5b4e5d189804654d1f7639be6a88928d4c8cabf395f7e396c5e45780164433"
+
+[update]
+[update.modrinth]
+mod-id = "LTTvOp5L"
+version = "Fx6EfJ42"

@@ -1,0 +1,16 @@
+{
+ "type": "testosterone:decantation",
+ "ingredients": [
+  {
+   "amount": 1,
+   "fluid": "estrogen:liquid_estrogen",
+   "nbt": {}
+  }
+ ],
+ "results": [
+  {
+   "amount": 5,
+   "fluid": "testosterone:estrone_fluid"
+  }
+ ]
+}

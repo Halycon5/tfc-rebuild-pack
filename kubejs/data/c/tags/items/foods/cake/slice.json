@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "bakery:chocolate_cake_slice"
+  ],
+  "remove": [
+    "extradelight:chocolate_cake"
+  ]
+}

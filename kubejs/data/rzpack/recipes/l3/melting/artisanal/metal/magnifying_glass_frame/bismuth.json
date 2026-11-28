@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/magnifying_glass_frame/bismuth"
+ },
+ "result": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 50
+ },
+ "temperature": 270,
+ "time": 19
+}

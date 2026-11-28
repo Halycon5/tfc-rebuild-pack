@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:grilled_cheese"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.6,
+ "grain": 0.4,
+ "protein": 0.43,
+ "dairy": 2.72,
+ "__from": "extradelight:campfire/grilled_cheese_fire"
+}

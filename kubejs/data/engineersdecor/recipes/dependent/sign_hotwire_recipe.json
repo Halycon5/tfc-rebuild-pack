@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "NSN",
+  "SPS",
+  "NSN"
+ ],
+ "key": {
+  "S": {
+   "item": "minecraft:stick"
+  },
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "N": {
+   "tag": "forge:nuggets/iron"
+  }
+ },
+ "result": {
+  "item": "engineersdecor:sign_hotwire",
+  "count": 1
+ }
+}

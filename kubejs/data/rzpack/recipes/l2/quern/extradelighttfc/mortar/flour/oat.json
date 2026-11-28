@@ -1,0 +1,15 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "tfc:food/oat_grain"
+    }
+  },
+  "result": {
+    "stack": {
+      "item": "tfc:food/oat_flour",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_metallum_modern:ore/rich_native_osmium"
+ },
+ "result": {
+  "fluid": "tfc_metallum_modern:metal/osmium",
+  "amount": 35
+ },
+ "temperature": 1535,
+ "time": 38
+}

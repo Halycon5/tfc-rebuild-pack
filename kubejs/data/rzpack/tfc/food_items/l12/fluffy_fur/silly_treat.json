@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "fluffy_fur:silly_treat"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 0.3,
+ "grain": 0.5
+}

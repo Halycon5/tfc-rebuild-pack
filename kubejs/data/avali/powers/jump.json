@@ -1,0 +1,13 @@
+{
+    "name": "Great Jumps",
+    "description": "Your talons allow you to jump higher.",
+    "type": "origins:action_on_callback",
+    "entity_action_chosen": {
+        "type": "origins:execute_command",
+        "command": "/scale add pehkui:jump_height 0.9 @s"
+    },
+    "entity_action_respawned": {
+        "type": "origins:execute_command",
+        "command": "/scale add pehkui:jump_height 0.9 @s"
+    }
+}

@@ -1,0 +1,26 @@
+{
+ "type": "immersivecooking:food_fermenter",
+ "conditions": [
+  {
+   "type": "forge:mod_loaded",
+   "modid": "vinery"
+  }
+ ],
+ "container": {
+  "item": "vinery:wine_bottle"
+ },
+ "energy": 9600,
+ "fluid": {
+  "amount": 250,
+  "tag": "forge:red_jungle_grapejuice"
+ },
+ "inputs": [
+  {
+   "tag": "forge:ingots/wrought_iron"
+  }
+ ],
+ "result": {
+  "item": "vinery:magnetic_wine"
+ },
+ "time": 4800
+}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "S",
+  "H",
+  "H"
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:rods/wooden"
+  },
+  "H": {
+   "item": "tfc:straw"
+  }
+ },
+ "result": {
+  "item": "projectatmosphere:balai_bois"
+ }
+}

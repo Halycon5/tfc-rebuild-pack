@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:guisoitem"
+ },
+ "hunger": 5,
+ "saturation": 3.8,
+ "decay_modifier": 2.72,
+ "water": 4.0,
+ "vegetables": 3.5,
+ "protein": 1.09,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/guisoitem"
+}

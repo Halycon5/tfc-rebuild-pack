@@ -1,0 +1,38 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:seeds/red_grape",
+    "firmalife:seeds/white_grape",
+    "rzpack:seeds/chili",
+    "rzpack:seeds/cucumber",
+    "rzpack:seeds/hops",
+    "rzpack:seeds/lettuce",
+    "tfc:food/maize_grain",
+    "tfc:food/onion",
+    "tfc:food/soybean",
+    "tfc:seeds/barley",
+    "tfc:seeds/oat",
+    "tfc:seeds/tomato"
+  ],
+  "remove": [
+    "brewery:hops_seeds",
+    "extradelight:chili_seeds",
+    "extradelight:corn_seeds",
+    "extradelight:cucumber_seed",
+    "extradelight:soybeans",
+    "farm_and_charm:barley_seeds",
+    "farm_and_charm:kernels",
+    "farm_and_charm:lettuce_seeds",
+    "farm_and_charm:oat_seeds",
+    "farm_and_charm:onion",
+    "farm_and_charm:tomato_seeds",
+    "vinery:jungle_grape_seeds_red",
+    "vinery:jungle_grape_seeds_white",
+    "vinery:red_grape_seeds",
+    "vinery:savanna_grape_seeds_red",
+    "vinery:savanna_grape_seeds_white",
+    "vinery:taiga_grape_seeds_red",
+    "vinery:taiga_grape_seeds_white",
+    "vinery:white_grape_seeds"
+  ]
+}

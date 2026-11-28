@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "## ",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:pink_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/fig"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:pink_roof_block_cherry",
+  "count": 6
+ }
+}

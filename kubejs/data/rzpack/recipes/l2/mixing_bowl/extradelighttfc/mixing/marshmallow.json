@@ -1,0 +1,37 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:mallowroot/powder"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/sweetener"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelighttfc:mixing/eggs"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:marshmallow",
+    "count": 4
+  },
+  "fluid_ingredient": {
+    "ingredient": "minecraft:water",
+    "amount": 250
+  }
+}

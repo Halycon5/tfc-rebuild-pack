@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:baconwrappeddatesitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 1.2,
+ "water": 1.0,
+ "fruit": 0.8,
+ "protein": 0.9,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/baconwrappeddatesitem"
+}

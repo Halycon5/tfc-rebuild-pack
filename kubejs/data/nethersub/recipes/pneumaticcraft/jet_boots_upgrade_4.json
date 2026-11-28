@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "M": {
+   "item": "minecraft:phantom_membrane"
+  },
+  "N": {
+   "tag": "forge:gems/flawless"
+  },
+  "P": {
+   "type": "forge:nbt",
+   "count": 1,
+   "item": "minecraft:potion",
+   "nbt": "{Potion:\"minecraft:long_slow_falling\"}"
+  },
+  "U": {
+   "item": "pneumaticcraft:jet_boots_upgrade_3"
+  },
+  "V": {
+   "item": "pneumaticcraft:vortex_cannon"
+  }
+ },
+ "pattern": [
+  "MNM",
+  "VUV",
+  "P P"
+ ],
+ "result": {
+  "item": "pneumaticcraft:jet_boots_upgrade_4"
+ },
+ "show_notification": true
+}

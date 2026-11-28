@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "delightful:jam_jar"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 3.78,
+ "water": 6.0,
+ "fruit": 2.4,
+ "__from": "delightful:food/cooking/jam_jar"
+}

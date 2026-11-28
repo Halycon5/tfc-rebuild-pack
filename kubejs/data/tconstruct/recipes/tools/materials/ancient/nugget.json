@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material",
+ "ingredient": {
+  "tag": "forge:nuggets/netherite_scrap"
+ },
+ "material": "tconstruct:ancient",
+ "needed": 10,
+ "value": 1
+}

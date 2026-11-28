@@ -1,0 +1,38 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:crops/spiceleaf"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:crops/mustardseeds"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:spices/groundcinnamon"
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "forge:crops/chili"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:curry_powder",
+      "count": 2
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

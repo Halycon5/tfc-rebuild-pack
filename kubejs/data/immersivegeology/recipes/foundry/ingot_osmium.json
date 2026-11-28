@@ -1,0 +1,13 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 1152,
+ "input": {
+  "amount": 100,
+  "tag": "forge:osmium"
+ },
+ "mold": "immersivegeology:mold_ingot_graphite",
+ "result": {
+  "item": "tfc_metallum_modern:metal/ingot/osmium"
+ },
+ "time": 3
+}

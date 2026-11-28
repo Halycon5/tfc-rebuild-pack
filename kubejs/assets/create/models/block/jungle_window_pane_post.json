@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/connected_glass_pane/post",
+ "textures": {
+  "edge": "tfc:block/wood/planks/kapok",
+  "pane": "create:block/palettes/jungle_window"
+ }
+}

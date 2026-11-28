@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/cube_column",
+ "textures": {
+  "end": "tfc:block/wood/planks/spruce",
+  "side": "create:block/palettes/spruce_window"
+ }
+}

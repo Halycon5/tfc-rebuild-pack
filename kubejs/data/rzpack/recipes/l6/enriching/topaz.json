@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/topaz"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/topaz",
+  "count": 4
+ }
+}

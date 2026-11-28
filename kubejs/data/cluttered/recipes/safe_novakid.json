@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "item": "tfc:metal/block/wrought_iron"
+  },
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  }
+ },
+ "pattern": [
+  "iii",
+  "ici",
+  "ibi"
+ ],
+ "result": {
+  "item": "cluttered:safe_novakid"
+ },
+ "show_notification": false
+}

@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "miners_delight:glow_squid"
+    }
+  ],
+  "result": [
+    {
+      "count": 3,
+      "item": "tfc:food/calamari"
+    },
+    {
+      "chance": 0.5,
+      "item": "tfc:food/calamari"
+    },
+    {
+      "item": "minecraft:glow_ink_sac"
+    },
+    {
+      "chance": 0.5,
+      "count": 2,
+      "item": "minecraft:glow_ink_sac"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  }
+}

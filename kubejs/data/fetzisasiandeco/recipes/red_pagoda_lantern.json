@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "_I_",
+  "TCT",
+  "___"
+ ],
+ "key": {
+  "_": {
+   "item": "minecraft:andesite_slab"
+  },
+  "I": {
+   "tag": "forge:nuggets/iron"
+  },
+  "T": {
+   "item": "minecraft:tuff"
+  },
+  "C": {
+   "item": "minecraft:red_candle"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:red_pagoda_lantern"
+ }
+}

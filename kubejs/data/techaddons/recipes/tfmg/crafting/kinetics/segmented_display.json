@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "A": {
+   "item": "tfmg:industrial_aluminum_casing"
+  },
+  "C": {
+   "item": "tfmg:circuit_board"
+  },
+  "G": {
+   "item": "tfc:black_poured_glass"
+  },
+  "K": {
+   "item": "immersivegeology:ingot_silicon"
+  },
+  "W": {
+   "tag": "forge:wires/copper"
+  }
+ },
+ "pattern": [
+  "WGW",
+  "KAK",
+  "WCW"
+ ],
+ "result": {
+  "count": 4,
+  "item": "tfmg:segmented_display"
+ },
+ "show_notification": true
+}

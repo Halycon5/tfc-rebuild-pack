@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "G": {
+   "item": "minecraft:green_dye"
+  },
+  "P": {
+   "item": "pneumaticcraft:plastic"
+  }
+ },
+ "pattern": [
+  "   ",
+  " G ",
+  "PPP"
+ ],
+ "result": {
+  "item": "tfmg:empty_circuit_board"
+ },
+ "show_notification": true
+}

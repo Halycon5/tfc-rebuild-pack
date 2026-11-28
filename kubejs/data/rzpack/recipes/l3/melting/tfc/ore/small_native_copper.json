@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/small_native_copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 10
+ },
+ "temperature": 1080,
+ "time": 17,
+ "rate": "metal"
+}

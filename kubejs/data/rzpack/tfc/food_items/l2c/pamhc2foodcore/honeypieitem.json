@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:honeypieitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/honeypieitem"
+}

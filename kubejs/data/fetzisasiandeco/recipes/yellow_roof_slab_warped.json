@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:yellow_mud_bricks"
+  },
+  "O": {
+   "item": "afc:wood/planks/ironwood"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:yellow_roof_slab_warped",
+  "count": 6
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "family": "dttfc:ash",
+ "can_bone_meal_tree": false,
+ "primitive_saplings": [
+  {
+   "sapling_block": "tfc:wood/sapling/ash",
+   "sapling_item": "tfc:wood/sapling/ash",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ],
+ "signal_energy": 22.4,
+ "growth_rate": 1.6
+}

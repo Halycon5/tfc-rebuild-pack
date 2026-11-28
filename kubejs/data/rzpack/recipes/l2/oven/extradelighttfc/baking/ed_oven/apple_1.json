@@ -1,0 +1,20 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "extradelight:apple_cookie_dough"
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:apple_cookie",
+      "count": 4
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

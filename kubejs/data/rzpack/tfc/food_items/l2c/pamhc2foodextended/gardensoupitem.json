@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:gardensoupitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.33,
+ "water": 20.0,
+ "vegetables": 1.35,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/gardensoupitem"
+}

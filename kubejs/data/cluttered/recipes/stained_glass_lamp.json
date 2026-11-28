@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "l": {
+   "item": "minecraft:redstone_lamp"
+  },
+  "n": {
+   "tag": "forge:nuggets/iron"
+  },
+  "y": {
+   "item": "tfc:lamp_glass"
+  }
+ },
+ "pattern": [
+  "nyn",
+  "yly",
+  " i "
+ ],
+ "result": {
+  "item": "cluttered:stained_glass_lamp"
+ },
+ "show_notification": false
+}

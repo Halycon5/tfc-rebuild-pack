@@ -1,0 +1,18 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "fluid": "tfc:metal/copper",
+   "amount": 100
+  },
+  {
+   "amount": 100,
+   "tag": "tconstruct:molten_amethyst"
+  }
+ ],
+ "result": {
+  "amount": 90,
+  "tag": "forge:molten_amethyst_bronze"
+ },
+ "temperature": 1080
+}

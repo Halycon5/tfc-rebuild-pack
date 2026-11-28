@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "101",
+    "101"
+  ],
+  "key": {
+    "1": {
+      "tag": "forge:nuggets/gold"
+    },
+    "0": {
+      "tag": "forge:ingots/gold"
+    }
+  },
+  "result": {
+    "item": "supplementaries:gold_gate",
+    "count": 2
+  }
+}

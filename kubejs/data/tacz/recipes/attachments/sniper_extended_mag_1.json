@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:sniper_extended_mag_1"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

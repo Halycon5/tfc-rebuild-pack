@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/shibuichi"
+ },
+ "result_item": {
+  "item": "nuclearcraft:shibuichi_ingot"
+ },
+ "temperature": 1200
+}

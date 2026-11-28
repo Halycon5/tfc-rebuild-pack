@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:kongjang"
+ },
+ "hunger": 5,
+ "saturation": 2.7,
+ "decay_modifier": 2.05,
+ "water": 4.0,
+ "vegetables": 1.84,
+ "protein": 0.64,
+ "__from": "extradelight:cooking/kongjang"
+}

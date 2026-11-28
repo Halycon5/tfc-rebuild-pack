@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:injecting",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:hydrogen_chloride"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/rich_magnetite"
+  }
+ },
+ "output": {
+  "count": 28,
+  "item": "mekanism:shard_iron"
+ }
+}

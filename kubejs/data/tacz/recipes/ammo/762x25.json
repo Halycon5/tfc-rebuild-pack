@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:medium_iron_low_gunpowder_cartridge"
+   },
+   "count": 45
+  },
+  {
+   "item": {
+    "item": "prma:762x25_head"
+   },
+   "count": 45
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "pd_cartridges",
+  "id": "tacz:762x25",
+  "count": 45
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

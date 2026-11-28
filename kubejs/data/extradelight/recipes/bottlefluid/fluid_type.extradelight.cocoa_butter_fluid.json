@@ -1,0 +1,10 @@
+{
+  "type": "extradelight:bottle_fluid",
+  "bottle": {
+    "item": "firmalife:food/cocoa_butter"
+  },
+  "fluid": {
+    "amount": 250,
+    "fluid": "extradelight:cocoa_butter_fluid"
+  }
+}

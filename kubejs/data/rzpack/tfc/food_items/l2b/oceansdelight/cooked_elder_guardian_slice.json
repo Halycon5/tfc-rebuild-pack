@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:cooked_elder_guardian_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.45,
+ "decay_modifier": 1.5
+}

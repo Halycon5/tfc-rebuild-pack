@@ -1,0 +1,13 @@
+name = "DynamicTreesTFC-1.20.1-2.0.2"
+filename = "DynamicTreesTFC-1.20.1-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8u5EZQJb/versions/w4NtkPUN/DynamicTreesTFC-1.20.1-2.0.2.jar"
+hash-format = "sha512"
+hash = "8c36138e84c751d9f3b5ba34cff6476c87b8341c81b91b7da9f38416302ef1d70e1a3c37953e4a21d7c8a91374c2cefbf9bd7d85830606ed9bbfcfab5727cc88"
+
+[update]
+[update.modrinth]
+mod-id = "8u5EZQJb"
+version = "w4NtkPUN"

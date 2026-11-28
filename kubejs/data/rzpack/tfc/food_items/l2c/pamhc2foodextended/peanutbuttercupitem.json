@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:peanutbuttercupitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.0,
+ "grain": 0.4,
+ "fruit": 0.07,
+ "protein": 0.22,
+ "dairy": 0.7,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/peanutbuttercupitem"
+}

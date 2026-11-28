@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:deepslate"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:cobbled_deepslate"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}

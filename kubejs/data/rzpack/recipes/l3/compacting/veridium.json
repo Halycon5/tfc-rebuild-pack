@@ -1,0 +1,26 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "tag": "forge:cobblestone"
+  },
+  {
+   "tag": "forge:cobblestone"
+  },
+  {
+   "tag": "forge:cobblestone"
+  },
+  {
+   "tag": "forge:cobblestone"
+  },
+  {
+   "item": "tfc:powder/malachite"
+  }
+ ],
+ "results": [
+  {
+   "item": "create:veridium",
+   "count": 4
+  }
+ ]
+}

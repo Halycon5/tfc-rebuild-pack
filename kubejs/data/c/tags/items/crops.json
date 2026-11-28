@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/garlic",
+    "tfc:food/soybean"
+  ],
+  "remove": [
+    "extradelight:garlic",
+    "extradelight:soybeans"
+  ]
+}

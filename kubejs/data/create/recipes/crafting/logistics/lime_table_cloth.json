@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "tfc:wool_cloth"
+  },
+  {
+   "item": "create:andesite_alloy"
+  },
+  {
+   "tag": "forge:dyes/lime"
+  }
+ ],
+ "result": {
+  "count": 2,
+  "item": "create:lime_table_cloth"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:orange_chicken"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.0,
+ "grain": 0.6,
+ "vegetables": 1.4,
+ "protein": 0.6,
+ "__from": "extradelight:cooking/orange_chicken"
+}

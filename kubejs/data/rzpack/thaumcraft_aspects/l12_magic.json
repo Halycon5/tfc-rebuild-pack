@@ -1,0 +1,883 @@
+{
+ "entries": [
+  {
+   "item": "wizards_reborn:arcanum",
+   "aspects": {
+    "praecantatio": 4,
+    "vitreus": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:arcanum_dust",
+   "aspects": {
+    "praecantatio": 2,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:raw_arcane_gold",
+   "aspects": {
+    "metallum": 2,
+    "praecantatio": 2,
+    "lucrum": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:arcane_gold_ingot",
+   "aspects": {
+    "metallum": 3,
+    "praecantatio": 2,
+    "lucrum": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:arcane_gold_nugget",
+   "aspects": {
+    "metallum": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:arcane_wood_log",
+   "aspects": {
+    "arbor": 4,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:innocent_wood_log",
+   "aspects": {
+    "arbor": 4,
+    "sano": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:arcacite",
+   "aspects": {
+    "vitreus": 3,
+    "praecantatio": 3,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:mor",
+   "aspects": {
+    "herba": 2,
+    "venenum": 1,
+    "tenebrae": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:elder_mor",
+   "aspects": {
+    "herba": 2,
+    "venenum": 2,
+    "tenebrae": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:earth_crystal",
+   "aspects": {
+    "terra": 4,
+    "vitreus": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:earth_crystal_seed",
+   "aspects": {
+    "terra": 1,
+    "vitreus": 1,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:water_crystal",
+   "aspects": {
+    "aqua": 4,
+    "vitreus": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:water_crystal_seed",
+   "aspects": {
+    "aqua": 1,
+    "vitreus": 1,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:air_crystal",
+   "aspects": {
+    "aer": 4,
+    "vitreus": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:air_crystal_seed",
+   "aspects": {
+    "aer": 1,
+    "vitreus": 1,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:fire_crystal",
+   "aspects": {
+    "ignis": 4,
+    "vitreus": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:fire_crystal_seed",
+   "aspects": {
+    "ignis": 1,
+    "vitreus": 1,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:void_crystal",
+   "aspects": {
+    "vacuos": 4,
+    "vitreus": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "wizards_reborn:void_crystal_seed",
+   "aspects": {
+    "vacuos": 1,
+    "vitreus": 1,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:natural_calx",
+   "aspects": {
+    "terra": 1,
+    "ignis": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:scorched_calx",
+   "aspects": {
+    "terra": 1,
+    "ignis": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:distant_calx",
+   "aspects": {
+    "terra": 1,
+    "ignis": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:enchanted_calx",
+   "aspects": {
+    "terra": 1,
+    "ignis": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "wizards_reborn:alchemy_calx",
+   "aspects": {
+    "terra": 1,
+    "ignis": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "theurgy:mercury_shard",
+   "aspects": {
+    "permutatio": 2,
+    "praecantatio": 1
+   }
+  },
+  {
+   "item": "theurgy:sal_ammoniac_crystal",
+   "aspects": {
+    "aqua": 2,
+    "vitreus": 1,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_salt_strata",
+   "aspects": {
+    "ordo": 2,
+    "terra": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_salt_mineral",
+   "aspects": {
+    "ordo": 2,
+    "terra": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_salt_plant",
+   "aspects": {
+    "ordo": 2,
+    "terra": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_salt_creature",
+   "aspects": {
+    "ordo": 2,
+    "terra": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_uranium",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_other_minerals_abundant",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_metals_rare",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_metals_abundant",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_metals_common",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_sapphire",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_gems_precious",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_iron",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_gems_abundant",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_osmium",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_gems_common",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_silver",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_emerald",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_other_minerals_rare",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_nickel",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_lignite_coal",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_copper",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_metals_precious",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_cinnabar",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_niter",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_gems_rare",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_aluminum",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_sal_ammoniac",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_other_minerals_common",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_gold",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_coal",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_diamond",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_other_minerals_precious",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_tin",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_sulfur",
+   "aspects": {
+    "potentia": 1,
+    "ignis": 2,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_lead",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_lapis",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_ruby",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_zinc",
+   "aspects": {
+    "metallum": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "theurgy:alchemical_sulfur_amethyst",
+   "aspects": {
+    "vitreus": 2,
+    "ignis": 1,
+    "permutatio": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/granite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/granite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/diorite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/diorite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/gabbro",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/gabbro",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/shale",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/shale",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/claystone",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/claystone",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/limestone",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/limestone",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/conglomerate",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/conglomerate",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/dolomite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/dolomite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/chert",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/chert",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/chalk",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/chalk",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/rhyolite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/rhyolite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/basalt",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/basalt",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/andesite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/andesite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/dacite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/dacite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/quartzite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/quartzite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/slate",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/slate",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/phyllite",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/phyllite",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/schist",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/schist",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/gneiss",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/gneiss",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "rzpack:magic/arcanum_ore/marble",
+   "aspects": {
+    "terra": 2,
+    "praecantatio": 3,
+    "vitreus": 1
+   }
+  },
+  {
+   "item": "rzpack:magic/arcane_gold_ore/marble",
+   "aspects": {
+    "terra": 2,
+    "metallum": 2,
+    "praecantatio": 2
+   }
+  },
+  {
+   "item": "apotheosis:gem_dust",
+   "aspects": {
+    "vitreus": 1,
+    "perditio": 1
+   }
+  },
+  {
+   "item": "apotheosis:common_material",
+   "aspects": {
+    "praecantatio": 1,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "apotheosis:uncommon_material",
+   "aspects": {
+    "praecantatio": 2,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "apotheosis:rare_material",
+   "aspects": {
+    "praecantatio": 3,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "apotheosis:epic_material",
+   "aspects": {
+    "praecantatio": 4,
+    "ordo": 1
+   }
+  },
+  {
+   "item": "apotheosis:mythic_material",
+   "aspects": {
+    "praecantatio": 6,
+    "ordo": 1
+   }
+  }
+ ]
+}

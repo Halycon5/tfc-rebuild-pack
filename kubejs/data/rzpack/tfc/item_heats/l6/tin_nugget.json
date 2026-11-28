@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "mekanism:nugget_tin"
+ },
+ "heat_capacity": 0.7143,
+ "forging_temperature": 138,
+ "welding_temperature": 184
+}

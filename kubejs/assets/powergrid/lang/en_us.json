@@ -1,0 +1,5 @@
+{
+  "advancement.powergrid.conductive_casing.desc": "Apply Zinc Ingot to Pewter Casing, creating a casing for your electrical machines",
+  "block.powergrid.andesite_encased_crt": "Pewter Encased CRT",
+  "powergrid.tooltip.voltage.kindled": "Heated Firebox Equivalent:"
+}

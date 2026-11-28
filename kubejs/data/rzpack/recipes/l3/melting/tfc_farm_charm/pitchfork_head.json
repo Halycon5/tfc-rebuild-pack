@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_farm_charm:pitchfork_head"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 100
+ },
+ "temperature": 1535,
+ "time": 64
+}

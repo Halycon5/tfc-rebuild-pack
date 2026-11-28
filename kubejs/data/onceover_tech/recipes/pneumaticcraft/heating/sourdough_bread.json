@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "pneumaticcraft:sourdough"
+ },
+ "result_item": {
+  "item": "pneumaticcraft:sourdough_bread"
+ },
+ "temperature": 200
+}

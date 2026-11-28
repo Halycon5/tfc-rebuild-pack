@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "abc",
+  "bdb",
+  "cba"
+ ],
+ "key": {
+  "a": {
+   "item": "rustic_engineer:gear"
+  },
+  "b": {
+   "item": "tfc:metal/sheet/wrought_iron"
+  },
+  "c": {
+   "item": "rustic_engineer:iron_pieces"
+  },
+  "d": {
+   "item": "tfc:blast_furnace"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:engine",
+  "count": 1
+ }
+}

@@ -1,0 +1,13 @@
+name = "TFCAgedAlcohol-1.20.1-2.3"
+filename = "TFCAgedAlcohol-1.20.1-2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D74k7uHZ/versions/avsTTmdD/TFCAgedAlcohol-1.20.1-2.3.jar"
+hash-format = "sha512"
+hash = "2cf26c74caa6c1098bbc5b333f8098b6bc517e9d474c2541a306f33943dfd8a2c64afb0d5e1603c771d63371219dab0d29713a0fbdff26d037f2853b30e6faaa"
+
+[update]
+[update.modrinth]
+mod-id = "D74k7uHZ"
+version = "avsTTmdD"

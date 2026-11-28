@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "tfc:makes_light_blue_dye"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:light_blue_dye",
+      "count": 2
+    }
+  }
+}

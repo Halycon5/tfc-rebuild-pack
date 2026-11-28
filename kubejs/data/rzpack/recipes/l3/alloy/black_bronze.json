@@ -1,0 +1,22 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "fluid": "tfc:metal/copper",
+   "amount": 60
+  },
+  {
+   "fluid": "tfc:metal/silver",
+   "amount": 20
+  },
+  {
+   "fluid": "tfc:metal/gold",
+   "amount": 20
+  }
+ ],
+ "result": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 100
+ },
+ "temperature": 1080
+}

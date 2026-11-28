@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/cogwheel",
+ "textures": {
+  "1_2": "createcasing:block/cogwheel/dark_oak",
+  "particle": "tfc:block/wood/stripped_log/blackwood"
+ }
+}

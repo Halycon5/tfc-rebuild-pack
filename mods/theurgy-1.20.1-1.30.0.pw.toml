@@ -1,0 +1,13 @@
+name = "theurgy-1.20.1-1.30.0"
+filename = "theurgy-1.20.1-1.30.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uOVMgoil/versions/SOq49z63/theurgy-1.20.1-1.30.0.jar"
+hash-format = "sha512"
+hash = "4b05a287ce26d53eabf53b75d0ca5e92ad42db6a6e1ab3667e0c30da56850b1af342422dbb6eb4a8a1b2df2e8ee4e8efd67bf711176d2781928b89a26c40c54b"
+
+[update]
+[update.modrinth]
+mod-id = "uOVMgoil"
+version = "SOq49z63"

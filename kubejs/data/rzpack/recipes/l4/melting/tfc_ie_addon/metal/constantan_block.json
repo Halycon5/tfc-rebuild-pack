@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/constantan"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/constantan",
+  "amount": 100
+ },
+ "temperature": 750,
+ "time": 45
+}

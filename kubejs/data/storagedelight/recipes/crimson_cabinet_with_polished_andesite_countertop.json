@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "C C",
+  "BBB"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:polished_andesite_slab"
+  },
+  "B": {
+   "item": "afc:wood/planks/mahogany_slab"
+  },
+  "C": {
+   "item": "afc:wood/planks/mahogany_trapdoor"
+  }
+ },
+ "result": {
+  "item": "storagedelight:crimson_cabinet_with_polished_andesite_countertop"
+ },
+ "show_notification": true
+}

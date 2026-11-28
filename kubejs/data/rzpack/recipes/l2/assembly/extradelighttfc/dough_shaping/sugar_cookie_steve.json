@@ -1,0 +1,20 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:sugar_cookie_dough"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "extradelight:raw_sugar_cookie_steve",
+      "count": 4
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

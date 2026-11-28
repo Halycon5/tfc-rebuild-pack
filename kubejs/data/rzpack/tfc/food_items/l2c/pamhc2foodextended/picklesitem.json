@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:picklesitem"
+ },
+ "hunger": 4,
+ "saturation": 1.0,
+ "decay_modifier": 2.7,
+ "vegetables": 0.8,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/picklesitem"
+}

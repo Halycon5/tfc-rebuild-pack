@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:bricks"
+    }
+  ],
+  "result": [
+    {
+      "count": 4,
+      "item": "minecraft:brick"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:pickaxes"
+  }
+}

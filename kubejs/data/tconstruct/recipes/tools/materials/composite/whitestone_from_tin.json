@@ -1,0 +1,16 @@
+{
+ "type": "tconstruct:material_fluid",
+ "conditions": [
+  {
+   "type": "mantle:tag_filled",
+   "tag": "forge:ingots/tin"
+  }
+ ],
+ "fluid": {
+  "fluid": "tfc:metal/tin",
+  "amount": 100
+ },
+ "input": "tconstruct:rock",
+ "output": "tconstruct:whitestone#composite",
+ "temperature": 230
+}

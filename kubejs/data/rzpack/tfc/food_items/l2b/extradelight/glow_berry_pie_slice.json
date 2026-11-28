@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:glow_berry_pie_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 1.5,
+ "grain": 0.09,
+ "fruit": 0.09,
+ "__from": "extradelight:cutting/glow_berry_pie_knife"
+}

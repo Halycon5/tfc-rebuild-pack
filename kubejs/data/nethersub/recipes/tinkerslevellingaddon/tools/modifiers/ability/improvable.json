@@ -1,0 +1,29 @@
+{
+ "type": "tconstruct:modifier",
+ "allow_crystal": true,
+ "inputs": [
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "tag": "forge:gems/flawless"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  },
+  {
+   "item": "minecraft:experience_bottle"
+  }
+ ],
+ "level": 1,
+ "result": "tinkerslevellingaddon:improvable",
+ "slots": {
+  "abilities": 1
+ },
+ "tools": {
+  "tag": "tconstruct:modifiable"
+ }
+}

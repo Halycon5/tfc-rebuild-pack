@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "tfc:food/dried_kelp"
+    },
+    "R": {
+      "item": "tfc:food/cooked_rice"
+    },
+    "X": {
+      "tag": "forge:vegetables"
+    }
+  },
+  "pattern": [
+    "RXR",
+    "###"
+  ],
+  "result": {
+    "item": "farmersdelight:kelp_roll"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,8 @@
+{
+ "parent": "create:block/shaft",
+ "textures": {
+  "0": "afc:block/wood/stripped_log/ipe",
+  "1": "afc:block/wood/stripped_log_top/ipe",
+  "particle": "afc:block/wood/stripped_log/ipe"
+ }
+}

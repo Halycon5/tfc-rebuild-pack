@@ -1,0 +1,20 @@
+{
+ "type": "nuclearcraft:rock_crusher",
+ "input": [
+  {
+   "item": "tfc:rock/cobble/slate",
+   "count": 7
+  }
+ ],
+ "output": [
+  {
+   "tag": "forge:dusts/iodine"
+  },
+  {
+   "tag": "forge:dusts/obsidian"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

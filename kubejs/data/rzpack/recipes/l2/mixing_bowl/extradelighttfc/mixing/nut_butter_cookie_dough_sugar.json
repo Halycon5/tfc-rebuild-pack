@@ -1,0 +1,19 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "extradelight:sugar_cookie_dough"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "extradelight:nut_butter_cookie_dough",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": "extradelight:nut_butter_fluid",
+    "amount": 250
+  }
+}

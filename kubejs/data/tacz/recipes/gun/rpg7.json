@@ -1,0 +1,33 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "forge:sheets/red_steel"
+   },
+   "count": 4
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "tfc:lumber"
+   },
+   "count": 2
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:rpg7"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

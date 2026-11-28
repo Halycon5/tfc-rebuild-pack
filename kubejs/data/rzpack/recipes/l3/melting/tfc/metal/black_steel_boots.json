@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "item": "tfc:metal/boots/black_steel"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_steel",
+  "amount": 400,
+  "unit_size": 10
+ },
+ "temperature": 1485,
+ "time": 125
+}

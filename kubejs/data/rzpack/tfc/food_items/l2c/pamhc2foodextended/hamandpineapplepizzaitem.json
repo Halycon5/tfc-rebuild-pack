@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hamandpineapplepizzaitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 3.0,
+ "fruit": 0.6,
+ "vegetables": 1.2,
+ "protein": 1.08,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/hamandpineapplepizzaitem"
+}

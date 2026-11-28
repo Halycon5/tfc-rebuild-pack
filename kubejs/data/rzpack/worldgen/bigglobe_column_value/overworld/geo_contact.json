@@ -1,0 +1,35 @@
+{
+	"type": "bigglobe:noise",
+	"params": {
+		"type": "double",
+		"is_3d": true
+	},
+	"seed": "rzpack_geo_contact",
+	"grid": {
+		"type": "sum",
+		"layers": [
+			{
+				"type": "smooth",
+				"scaleX": 48,
+				"scaleY": 12,
+				"scaleZ": 48,
+				"amplitude": 0.6
+			},
+			{
+				"type": "smooth",
+				"scaleX": 16,
+				"scaleY": 6,
+				"scaleZ": 16,
+				"amplitude": 0.3
+			},
+			{
+				"type": "smooth",
+				"scaleX": 6,
+				"scaleY": 3,
+				"scaleZ": 6,
+				"amplitude": 0.1
+			}
+		]
+	},
+	"cache": false
+}

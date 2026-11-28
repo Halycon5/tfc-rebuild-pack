@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "b": {
+   "item": "tfc:metal/block/wrought_iron"
+  },
+  "d": {
+   "item": "minecraft:blue_dye"
+  },
+  "f": {
+   "item": "minecraft:packed_ice"
+  },
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  }
+ },
+ "pattern": [
+  "idi",
+  "ifi",
+  "ibi"
+ ],
+ "result": {
+  "item": "cluttered:retro_fridge_blue"
+ },
+ "show_notification": false
+}

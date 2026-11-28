@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "iii",
+  "B B",
+  "BCB"
+ ],
+ "key": {
+  "i": {
+   "tag": "forge:ingots/iron"
+  },
+  "B": {
+   "item": "tconstruct:scorched_bricks"
+  },
+  "C": {
+   "item": "tfc:firepit"
+  }
+ },
+ "result": {
+  "item": "tinkers_delight:scorched_stove"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "tfc:wool_cloth"
+  },
+  {
+   "tag": "minecraft:wooden_stairs"
+  },
+  {
+   "tag": "forge:dyes/light_gray"
+  }
+ ],
+ "result": {
+  "item": "bits_n_bobs:light_gray_chair"
+ }
+}

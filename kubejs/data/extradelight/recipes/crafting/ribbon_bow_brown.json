@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "w": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/brown"
+  }
+ },
+ "pattern": [
+  " w ",
+  " w ",
+  "wQw"
+ ],
+ "result": {
+  "count": 1,
+  "id": "extradelight:ribbon_bow_brown"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/cassiterite/quartzite"
+  },
+  {
+   "item": "createsifter:zinc_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_cassiterite",
+   "chance": 0.625
+  },
+  {
+   "item": "tfc:rock/loose/quartzite",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/quartzite",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/opal",
+   "chance": 0.067
+  }
+ ],
+ "processingTime": 300
+}

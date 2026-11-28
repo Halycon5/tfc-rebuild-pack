@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/double_sheet/sterling_silver"
+ },
+ "result": {
+  "fluid": "tfc:metal/sterling_silver",
+  "amount": 400
+ },
+ "temperature": 950,
+ "time": 100
+}

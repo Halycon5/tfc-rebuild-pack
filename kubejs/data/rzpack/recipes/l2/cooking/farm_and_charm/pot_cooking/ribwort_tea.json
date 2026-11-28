@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "farm_and_charm:wild_ribwort"
+    },
+    {
+      "item": "farm_and_charm:wild_ribwort"
+    },
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": {
+          "fluid": "minecraft:water"
+        },
+        "amount": 100
+      }
+    }
+  ],
+  "result": {
+    "item": "farm_and_charm:ribwort_tea_cup",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "container": {
+    "item": "minecraft:glass_bottle"
+  }
+}

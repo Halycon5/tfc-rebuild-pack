@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:seeds/red_grape",
+    "firmalife:seeds/white_grape"
+  ],
+  "remove": [
+    "vinery:jungle_grape_seeds_red",
+    "vinery:jungle_grape_seeds_white"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "firmalife:mixing_bowl",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "tfc:powder/salt"
+      }
+    }
+  ],
+  "output_item": {
+    "item": "firmalife:food/butter",
+    "count": 1
+  },
+  "fluid_ingredient": {
+    "ingredient": {
+      "tag": "extradelighttfc:mixing_cream"
+    },
+    "amount": 1000
+  }
+}

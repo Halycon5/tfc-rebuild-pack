@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SSS",
+  "SMS",
+  "SSS"
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "M": {
+   "item": "ae2:silicon"
+  }
+ },
+ "result": {
+  "item": "ae2:silicon_press"
+ }
+}

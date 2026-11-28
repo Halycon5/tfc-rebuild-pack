@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/tropical_fish"
+  ],
+  "remove": [
+    "minecraft:tropical_fish"
+  ]
+}

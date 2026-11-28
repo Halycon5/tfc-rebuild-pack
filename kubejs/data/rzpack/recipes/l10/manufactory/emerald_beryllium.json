@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:manufactory",
+ "input": [
+  {
+   "tag": "forge:gems/emerald"
+  }
+ ],
+ "output": [
+  {
+   "count": 2,
+   "item": "nuclearcraft:beryllium_dust"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 2
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:cake_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.07,
+ "decay_modifier": 1.5,
+ "grain": 0.11,
+ "__from": "farmersdelight:cutting/cake"
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:apple_cheesecake_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 1.5,
+ "grain": 0.06,
+ "fruit": 0.06,
+ "dairy": 0.06,
+ "__from": "extradelight:cutting/apple_cheesecake_knife"
+}

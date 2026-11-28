@@ -1,0 +1,8 @@
+{
+  "type": "bigglobe:script",
+  "config": {
+    "script": [
+      "return(false)"
+    ]
+  }
+}

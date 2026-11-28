@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:hotdogitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.05,
+ "water": 0.28,
+ "grain": 0.97,
+ "vegetables": 0.61,
+ "protein": 1.35,
+ "__from": "rzpack:l2c/knife/pamhc2foodcore/hotdogitem"
+}

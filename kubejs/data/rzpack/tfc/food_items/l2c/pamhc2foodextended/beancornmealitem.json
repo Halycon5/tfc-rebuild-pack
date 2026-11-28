@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:beancornmealitem"
+ },
+ "hunger": 5,
+ "saturation": 3.8,
+ "decay_modifier": 2.18,
+ "water": 2.5,
+ "grain": 0.47,
+ "vegetables": 3.5,
+ "protein": 0.29,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/beancornmealitem"
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_metallum_modern:metal/unfinished_lamp/osmium"
+ },
+ "result": {
+  "fluid": "tfc_metallum_modern:metal/osmium",
+  "amount": 100
+ },
+ "temperature": 1535,
+ "time": 64
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/calamari"
+  ],
+  "remove": [
+    "miners_delight:tentacles",
+    "rusticdelight:calamari"
+  ]
+}

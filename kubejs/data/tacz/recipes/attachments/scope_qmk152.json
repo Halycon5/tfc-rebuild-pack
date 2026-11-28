@@ -1,0 +1,33 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "tfc:lens"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:dusts/redstone"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:scope_qmk152"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

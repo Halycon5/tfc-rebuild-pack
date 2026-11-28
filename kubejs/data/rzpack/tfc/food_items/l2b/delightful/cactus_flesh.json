@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:cactus_flesh"
+ },
+ "hunger": 2,
+ "saturation": 0.25,
+ "decay_modifier": 1.5,
+ "vegetables": 0.38,
+ "__from": "delightful:cutting/cactus"
+}

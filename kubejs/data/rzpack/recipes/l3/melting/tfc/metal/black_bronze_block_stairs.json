@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/black_bronze_stairs"
+ },
+ "result": {
+  "fluid": "tfc:metal/black_bronze",
+  "amount": 75
+ },
+ "temperature": 1070,
+ "time": 46
+}

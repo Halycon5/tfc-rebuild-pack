@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "group": "carpet",
+ "key": {
+  "#": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/gray"
+  }
+ },
+ "pattern": [
+  "##",
+  "Q "
+ ],
+ "result": {
+  "count": 3,
+  "item": "minecraft:gray_carpet"
+ },
+ "show_notification": true
+}

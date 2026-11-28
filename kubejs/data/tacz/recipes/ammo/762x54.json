@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:medium_iron_high_gunpowder_cartridge"
+   },
+   "count": 60
+  },
+  {
+   "item": {
+    "item": "prma:762x54_head"
+   },
+   "count": 60
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "ifp_rifle_cartridges",
+  "id": "tacz:762x54",
+  "count": 60
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

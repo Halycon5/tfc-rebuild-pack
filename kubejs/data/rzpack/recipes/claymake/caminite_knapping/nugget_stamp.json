@@ -1,0 +1,14 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:caminite",
+ "pattern": [
+  "XXXXX",
+  "XXXXX",
+  "XX XX",
+  "XXXXX",
+  "XXXXX"
+ ],
+ "result": {
+  "item": "embers:raw_nugget_stamp"
+ }
+}

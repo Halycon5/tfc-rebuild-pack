@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:splitpeasoupitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.05,
+ "water": 20.0,
+ "vegetables": 0.92,
+ "protein": 0.84,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/splitpeasoupitem"
+}

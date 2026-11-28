@@ -1,0 +1,3 @@
+#If true, the Extra Delight oven requires a sheet in the container slot to process heating and FirmaLife oven recipes.
+ovenRequiresSheet = true
+

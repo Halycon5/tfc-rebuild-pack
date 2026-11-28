@@ -1,0 +1,13 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": {
+  "item": "tfc:rock/bricks/granite"
+ },
+ "aspects": {
+  "perditio": 2
+ },
+ "result": {
+  "item": "tfc:rock/cracked_bricks/granite"
+ },
+ "research": "ENTROPICPROCESSING"
+}

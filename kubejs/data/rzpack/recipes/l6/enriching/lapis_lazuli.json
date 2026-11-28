@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/lapis_lazuli"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/lapis_lazuli",
+  "count": 4
+ }
+}

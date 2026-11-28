@@ -1,0 +1,8 @@
+{
+ "type": "tconstruct:modifier_repair",
+ "modifier": "tinkers_delight:the_rice_general",
+ "ingredient": {
+  "item": "tfc_gourmet:fried_rice"
+ },
+ "repair_amount": 750
+}

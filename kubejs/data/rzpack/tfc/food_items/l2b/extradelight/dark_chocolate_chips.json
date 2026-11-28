@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:dark_chocolate_chips"
+ },
+ "hunger": 2,
+ "saturation": 0.2,
+ "decay_modifier": 0.3,
+ "grain": 0.1,
+ "dairy": 0.1,
+ "__from": "extradelight:cutting/dark_chocolate_chips"
+}

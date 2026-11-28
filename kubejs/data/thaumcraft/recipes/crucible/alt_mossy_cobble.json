@@ -1,0 +1,14 @@
+{
+ "type": "thaumcraft:crucible",
+ "catalyst": {
+  "item": "tfc:rock/cobble/granite"
+ },
+ "aspects": {
+  "herba": 2,
+  "praecantatio": 1
+ },
+ "result": {
+  "item": "tfc:rock/mossy_cobble/granite"
+ },
+ "research": "ALCHEMICALMANUFACTURE"
+}

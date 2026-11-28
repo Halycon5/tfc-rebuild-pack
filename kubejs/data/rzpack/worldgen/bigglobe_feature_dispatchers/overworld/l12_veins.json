@@ -1,0 +1,8 @@
+{
+ "type": "script",
+ "dispatcher": [
+  ";Layer 12: Wizard's Reborn arcanum as TFC veins of per-rock blocks (richer in metamorphic rock)",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l12_arcanum_rich')",
+  "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/l12_arcanum_trace')"
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "type": "thaumcraft:arcane_shaped",
+ "pattern": [
+  " C ",
+  "QG ",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "tfc:wool_cloth"
+  },
+  "G": {
+   "tag": "forge:ingots/gold"
+  },
+  "Q": {
+   "tag": "forge:dyes/black"
+  }
+ },
+ "result": {
+  "item": "thaumcraft:golem_deco_tophat"
+ },
+ "aspects": {
+  "ordo": 8,
+  "ignis": 8
+ },
+ "research": "TINYHAT"
+}

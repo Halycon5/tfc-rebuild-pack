@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:broccoliitem"
+ },
+ "hunger": 4,
+ "saturation": 0.5,
+ "water": 2,
+ "decay_modifier": 3.0,
+ "vegetables": 1.0
+}

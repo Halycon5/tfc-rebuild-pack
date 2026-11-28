@@ -1,0 +1,19 @@
+{
+  "type": "origins:attribute",
+  "modifiers": [
+    {
+      "name": "Not Strong 0",
+      "attribute": "minecraft:generic.max_health",
+      "operation": "addition",
+      "value": -4.0
+    },
+    {
+      "name": "Not Strong 1",
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "multiply_total",
+      "value": -0.1
+    }
+  ],
+  "name": "Not Strong",
+  "description": "8 hearts, -10% attack damage."
+}

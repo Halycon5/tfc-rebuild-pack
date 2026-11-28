@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:homestylelunchitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.73,
+ "water": 10.0,
+ "grain": 0.32,
+ "vegetables": 1.28,
+ "protein": 0.34,
+ "dairy": 2.42,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/homestylelunchitem"
+}

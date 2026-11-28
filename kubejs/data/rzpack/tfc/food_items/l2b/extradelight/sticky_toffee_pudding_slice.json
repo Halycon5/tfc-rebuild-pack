@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:sticky_toffee_pudding_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.9,
+ "decay_modifier": 0.3
+}

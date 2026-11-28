@@ -1,0 +1,13 @@
+name = "pantographsandwires-forge-1.20.1-beta-0.2.3-C6"
+filename = "pantographsandwires-forge-1.20.1-beta-0.2.3-C6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VzdCnMqW/versions/RaB5OqWE/pantographsandwires-forge-1.20.1-beta-0.2.3-C6.jar"
+hash-format = "sha512"
+hash = "dcb364d2d69e0ba280b0515a5177591dd9299ce2838b48e538efadc4bb0eca239c427370d89d7b52a5335b4df1c1fdee32fcf22f886abe34834aa6c68b40eb3e"
+
+[update]
+[update.modrinth]
+mod-id = "VzdCnMqW"
+version = "RaB5OqWE"

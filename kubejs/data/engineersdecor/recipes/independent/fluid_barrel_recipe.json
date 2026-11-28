@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PPP",
+  "PBP",
+  "PPP"
+ ],
+ "key": {
+  "B": {
+   "tag": "tfc:barrels"
+  },
+  "P": {
+   "item": "engineersdecor:metal_bar"
+  }
+ },
+ "result": {
+  "item": "engineersdecor:fluid_barrel",
+  "count": 1
+ }
+}

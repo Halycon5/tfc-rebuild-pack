@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:fiestacornsaladitem"
+ },
+ "hunger": 5,
+ "saturation": 3.8,
+ "decay_modifier": 2.46,
+ "water": 5.0,
+ "grain": 0.16,
+ "fruit": 0.51,
+ "vegetables": 3.5,
+ "protein": 0.64,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/fiestacornsaladitem"
+}

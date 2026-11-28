@@ -1,0 +1,13 @@
+{
+ "type": "tfc:welding",
+ "first_input": {
+  "item": "nuclearcraft:hsla_steel_ingot"
+ },
+ "second_input": {
+  "item": "nuclearcraft:hsla_steel_ingot"
+ },
+ "tier": 4,
+ "result": {
+  "item": "nuclearcraft:hsla_steel_plate"
+ }
+}

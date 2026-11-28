@@ -1,0 +1,50 @@
+{
+ "type": "palm",
+ "family": "dtphc2:dragon_fruit",
+ "tapering": 1,
+ "signal_energy": 1.4,
+ "up_probability": 1,
+ "lowest_branch_height": 4,
+ "growth_rate": 0.32,
+ "leaves_properties": "dtphc2:dragon_fruit",
+ "environment_factors": {
+  "cold": 0.75,
+  "hot": 1.1
+ },
+ "seasonal_fruiting_offset": 0,
+ "inherit_fruiting_offset_to_fruits": true,
+ "acceptable_soils": [
+  "dirt_like",
+  "sand_like"
+ ],
+ "perfect_biomes": {
+  "tags": [
+   "#is_jungle",
+   "#is_overworld"
+  ]
+ },
+ "primitive_saplings": [
+  {
+   "sapling_block": "pamhc2trees:dragonfruit_sapling",
+   "sapling_item": "pamhc2trees:dragonfruit_sapling",
+   "replace_sapling_when_placed": true,
+   "replace_sapling_when_grown": true,
+   "can_craft_sapling_to_seed": false,
+   "can_craft_seed_to_sapling": false
+  }
+ ],
+ "sapling_shape": "dtphc2:dragon_fruit_cactus",
+ "fruits": [
+  "dtphc2:dragon_fruit"
+ ],
+ "features": [
+  {
+   "name": "dtphc2:dragon_fruit_fruit",
+   "properties": {
+    "fruit": "dtphc2:dragon_fruit",
+    "fruiting_radius": 2,
+    "expand_up_fruit_height": 1
+   }
+  }
+ ]
+}

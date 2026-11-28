@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:flour"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:couscousitem",
+  "count": 1
+ },
+ "fluid_ingredient": {
+  "ingredient": {
+   "tag": "tfc:any_fresh_water"
+  },
+  "amount": 100
+ }
+}

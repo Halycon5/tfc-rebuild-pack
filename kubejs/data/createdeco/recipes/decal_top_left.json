@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "count": 1,
+ "ingredient": {
+  "item": "tfc:metal/sheet/wrought_iron"
+ },
+ "result": "createdeco:decal_top_left"
+}

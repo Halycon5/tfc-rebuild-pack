@@ -1,0 +1,13 @@
+name = "additional_attributes-1.20.1-1.3.6-all"
+filename = "additional_attributes-1.20.1-1.3.6-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/z7dzpcw6/versions/6etKhuGO/additional_attributes-1.20.1-1.3.6-all.jar"
+hash-format = "sha512"
+hash = "8d947ced1de931d011a79607753c0d6f308d43d8060be6eae03b40a388d48b800690fe82d98133961488c2cad1b7c229735e5bf5289d52546624ce0e98b25d44"
+
+[update]
+[update.modrinth]
+mod-id = "z7dzpcw6"
+version = "6etKhuGO"

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "A",
+  "A"
+ ],
+ "key": {
+  "A": {
+   "item": "yuushya:marble"
+  }
+ },
+ "result": {
+  "item": "yuushya:chiseled_vertical_marble",
+  "count": 2
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:naem_moo_item"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 1.5,
+ "protein": 0.75,
+ "__from": "rzpack:l2/barrel/extradelight/vat/naem_moo_but_with_dripleaf"
+}

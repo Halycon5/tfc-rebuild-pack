@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:fivespiceitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "water": 0.5,
+ "vegetables": 2.0,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/fivespiceitem"
+}

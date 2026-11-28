@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:candy_red"
+ },
+ "hunger": 4,
+ "saturation": 1.2,
+ "decay_modifier": 0.3,
+ "fruit": 0.36,
+ "__from": "extradelight:create_mixing/candy_red"
+}

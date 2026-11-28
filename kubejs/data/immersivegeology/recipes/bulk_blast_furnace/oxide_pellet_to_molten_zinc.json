@@ -1,0 +1,16 @@
+{
+ "type": "immersivegeology:bulk_blast_furnace",
+ "coke_ratio": 0.5,
+ "flux_ratio": 0.1,
+ "heat": 0,
+ "max_yield": 1,
+ "melt": {
+  "amount": 100,
+  "fluid": "tfc:metal/zinc"
+ },
+ "min_yield": 0.5,
+ "ore": {
+  "tag": "forge:oxide_pellet/zinc"
+ },
+ "time": 67
+}

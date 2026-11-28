@@ -1,0 +1,13 @@
+{
+ "type": "tfc:welding",
+ "first_input": {
+  "item": "nuclearcraft:extreme_ingot"
+ },
+ "second_input": {
+  "item": "nuclearcraft:extreme_ingot"
+ },
+ "tier": 6,
+ "result": {
+  "item": "nuclearcraft:extreme_plate"
+ }
+}

@@ -1,0 +1,13 @@
+name = "dttfc_seeds-1.20.1-forge-1.0.0"
+filename = "dttfc_seeds-1.20.1-forge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jmVjdqM3/versions/5RweHfIA/dttfc_seeds-1.20.1-forge-1.0.0.jar"
+hash-format = "sha512"
+hash = "926a69ef096ecd3cb9dda8f0d9ab54d19ac21c6eb860f50eb155ccf7fb644628412ae22d9ed2ac4ad6205496e914dcc6127d1feb963a0756b8d9ca333e348024"
+
+[update]
+[update.modrinth]
+mod-id = "jmVjdqM3"
+version = "5RweHfIA"

@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:temperate_plains",
+   "required": false
+  }
+ ]
+}

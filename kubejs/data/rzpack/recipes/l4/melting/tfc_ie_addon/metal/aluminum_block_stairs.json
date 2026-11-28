@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc_ie_addon:metal/block/aluminum_stairs"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/aluminum",
+  "amount": 75
+ },
+ "temperature": 650,
+ "time": 36
+}

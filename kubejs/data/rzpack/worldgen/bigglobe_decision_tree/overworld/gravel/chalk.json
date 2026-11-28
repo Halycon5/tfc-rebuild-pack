@@ -1,0 +1,9 @@
+{
+	"result": {
+		"type": "constant",
+		"value": {
+			"surfaceState": "tfc:rock/gravel/chalk",
+			"subsurfaceState": "tfc:rock/gravel/chalk"
+		}
+	}
+}

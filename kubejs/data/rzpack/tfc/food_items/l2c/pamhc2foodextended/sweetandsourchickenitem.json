@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sweetandsourchickenitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.0,
+ "water": 1.88,
+ "fruit": 0.52,
+ "vegetables": 3.5,
+ "protein": 0.73,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/sweetandsourchickenitem"
+}

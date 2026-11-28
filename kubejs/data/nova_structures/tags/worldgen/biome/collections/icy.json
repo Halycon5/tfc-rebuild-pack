@@ -1,0 +1,9 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:glacier",
+   "required": false
+  }
+ ]
+}

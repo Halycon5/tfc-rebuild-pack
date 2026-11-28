@@ -1,0 +1,16 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "item": "minecraft:glass_bottle"
+  }
+ ],
+ "fluid_ingredient": {
+  "ingredient": "afc:maple_syrup",
+  "amount": 250
+ },
+ "output_item": {
+  "item": "pamhc2trees:maplesyrupitem",
+  "count": 1
+ }
+}

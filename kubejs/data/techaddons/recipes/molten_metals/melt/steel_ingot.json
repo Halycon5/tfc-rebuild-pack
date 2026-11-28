@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "superheated",
+ "ingredients": [
+  {
+   "tag": "forge:ingots/steel"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/steel",
+   "amount": 100
+  }
+ ]
+}

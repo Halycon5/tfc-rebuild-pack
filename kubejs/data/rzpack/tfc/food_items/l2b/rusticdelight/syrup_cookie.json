@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:syrup_cookie"
+ },
+ "hunger": 4,
+ "saturation": 1.15,
+ "decay_modifier": 0.3,
+ "grain": 0.2,
+ "__from": "rusticdelight:syrup_cookie"
+}

@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "count": 2,
+   "tag": "forge:ingots/lithium"
+  }
+ ],
+ "output": [
+  {
+   "item": "nuclearcraft:lithium_plate"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

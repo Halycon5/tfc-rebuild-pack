@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "OOO",
+  "/ /"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/stripped_log/ironwood"
+  },
+  "O": {
+   "item": "afc:wood/planks/ironwood"
+  },
+  "/": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:warped_handrail",
+  "count": 6
+ }
+}

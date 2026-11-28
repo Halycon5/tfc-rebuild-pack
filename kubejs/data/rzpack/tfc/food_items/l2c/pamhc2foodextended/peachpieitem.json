@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:peachpieitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "water": 5.0,
+ "fruit": 0.4,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/peachpieitem"
+}

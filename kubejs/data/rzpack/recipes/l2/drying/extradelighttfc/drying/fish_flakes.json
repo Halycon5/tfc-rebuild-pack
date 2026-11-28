@@ -1,0 +1,17 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "extradelighttfc:fish_flakes_inputs"
+    }
+  },
+  "result": {
+    "modifiers": [
+      "tfc:copy_food"
+    ],
+    "stack": {
+      "item": "extradelight:fish_flakes"
+    }
+  }
+}

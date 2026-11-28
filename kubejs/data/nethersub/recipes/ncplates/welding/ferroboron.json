@@ -1,0 +1,13 @@
+{
+ "type": "tfc:welding",
+ "first_input": {
+  "item": "nuclearcraft:ferroboron_ingot"
+ },
+ "second_input": {
+  "item": "nuclearcraft:ferroboron_ingot"
+ },
+ "tier": 4,
+ "result": {
+  "item": "nuclearcraft:ferroboron_plate"
+ }
+}

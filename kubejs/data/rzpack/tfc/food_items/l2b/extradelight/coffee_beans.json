@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:coffee_beans"
+ },
+ "hunger": 2,
+ "saturation": 0.5,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "fruit": 0.25,
+ "__from": "extradelight:campfire/roasted_coffee_beans_fire"
+}

@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "p": {
+   "item": "tfc:wool_cloth"
+  },
+  "w": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/pink"
+  }
+ },
+ "pattern": [
+  "pQp",
+  "pwp",
+  "pwp"
+ ],
+ "result": {
+  "item": "cluttered:cottage_armchair"
+ },
+ "show_notification": false
+}

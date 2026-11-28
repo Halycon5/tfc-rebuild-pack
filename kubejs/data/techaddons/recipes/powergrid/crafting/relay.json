@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:copper_coils"
+  },
+  {
+   "tag": "forge:plates/iron"
+  },
+  {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  }
+ ],
+ "result": {
+  "item": "powergrid:relay"
+ }
+}

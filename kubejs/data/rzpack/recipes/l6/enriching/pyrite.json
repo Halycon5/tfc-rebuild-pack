@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/pyrite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/pyrite",
+  "count": 4
+ }
+}

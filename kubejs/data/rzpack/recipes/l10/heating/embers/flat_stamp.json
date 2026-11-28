@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "embers:raw_flat_stamp"
+ },
+ "result_item": {
+  "item": "embers:flat_stamp"
+ },
+ "temperature": 1200
+}

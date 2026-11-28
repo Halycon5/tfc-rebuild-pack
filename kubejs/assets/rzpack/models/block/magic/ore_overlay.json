@@ -1,0 +1,109 @@
+{
+ "parent": "minecraft:block/block",
+ "render_type": "minecraft:cutout",
+ "textures": {
+  "particle": "#stone"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#stone",
+     "cullface": "down"
+    },
+    "up": {
+     "texture": "#stone",
+     "cullface": "up"
+    },
+    "north": {
+     "texture": "#stone",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#stone",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#stone",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#stone",
+     "cullface": "east"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#ore",
+     "cullface": "down",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    },
+    "up": {
+     "texture": "#ore",
+     "cullface": "up",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    },
+    "north": {
+     "texture": "#ore",
+     "cullface": "north",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    },
+    "south": {
+     "texture": "#ore",
+     "cullface": "south",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    },
+    "west": {
+     "texture": "#ore",
+     "cullface": "west",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    },
+    "east": {
+     "texture": "#ore",
+     "cullface": "east",
+     "forge_data": {
+      "block_light": 8,
+      "sky_light": 8
+     }
+    }
+   }
+  }
+ ]
+}

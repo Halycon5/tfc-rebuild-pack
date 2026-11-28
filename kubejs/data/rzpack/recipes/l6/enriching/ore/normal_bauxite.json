@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc_ie_addon:ore/normal_bauxite"
+  }
+ },
+ "output": {
+  "item": "tfc_ie_addon:powder/bauxite",
+  "count": 10
+ }
+}

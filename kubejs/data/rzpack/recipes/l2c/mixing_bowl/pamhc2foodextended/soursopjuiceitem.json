@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/soursop"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/soursop"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:soursopjuiceitem",
+  "count": 1
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "X": {
+   "item": "brewery:patterned_wool"
+  },
+  "A": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/red"
+  }
+ },
+ "pattern": [
+  "XXX",
+  "AQA"
+ ],
+ "result": {
+  "item": "brewery:brewfest_hat_red"
+ },
+ "show_notification": true
+}

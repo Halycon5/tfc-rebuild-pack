@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/pickled_egg"
+  ],
+  "remove": [
+    "extradelight:pickled_egg_item"
+  ]
+}

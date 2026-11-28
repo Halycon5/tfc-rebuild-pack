@@ -1,0 +1,7 @@
+{
+ "biomes": [],
+ "type": "minecraft:witch",
+ "weight": 25,
+ "minCount": 1,
+ "maxCount": 1
+}

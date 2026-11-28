@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/distillery_spout/bronze"
+ },
+ "result": {
+  "fluid": "tfc:metal/bronze",
+  "amount": 400
+ },
+ "temperature": 950,
+ "time": 100
+}

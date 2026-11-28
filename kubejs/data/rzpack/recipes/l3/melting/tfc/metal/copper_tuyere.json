@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/tuyere/copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 400
+ },
+ "temperature": 1080,
+ "time": 107
+}

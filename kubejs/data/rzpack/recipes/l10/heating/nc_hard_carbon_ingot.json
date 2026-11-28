@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/hard_carbon"
+ },
+ "result_item": {
+  "item": "nuclearcraft:hard_carbon_ingot"
+ },
+ "temperature": 1200
+}

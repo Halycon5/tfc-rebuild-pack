@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "rzpack:unfired_caminite_brick"
+ },
+ "result_item": {
+  "item": "embers:caminite_brick"
+ },
+ "temperature": 1200
+}

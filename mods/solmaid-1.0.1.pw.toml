@@ -1,0 +1,13 @@
+name = "solmaid-1.0.1"
+filename = "solmaid-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iXs7Ep7B/versions/FsS0WvZY/solmaid-1.0.1.jar"
+hash-format = "sha512"
+hash = "dcd43ffca7badcb45f64bfcb66ae83ccfcc7206e366c0d69e0a0262be9705d49c48d00014d9cb5ab62eedc91a0e1283616e01b47d4185e80d0dd6007f05cd045"
+
+[update]
+[update.modrinth]
+mod-id = "iXs7Ep7B"
+version = "FsS0WvZY"

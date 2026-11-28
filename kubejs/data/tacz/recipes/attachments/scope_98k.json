@@ -1,0 +1,27 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "tfc:lens"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/brass"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "item": "tfc:brass_mechanisms"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:scope_98k"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

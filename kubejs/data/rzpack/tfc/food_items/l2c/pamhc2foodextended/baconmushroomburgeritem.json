@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:baconmushroomburgeritem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 2.19,
+ "water": 0.45,
+ "grain": 0.97,
+ "vegetables": 1.29,
+ "protein": 2.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/baconmushroomburgeritem"
+}

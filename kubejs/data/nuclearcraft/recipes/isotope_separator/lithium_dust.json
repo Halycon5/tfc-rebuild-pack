@@ -1,0 +1,21 @@
+{
+ "type": "nuclearcraft:isotope_separator",
+ "input": [
+  {
+   "count": 10,
+   "item": "mekanism:dust_lithium"
+  }
+ ],
+ "output": [
+  {
+   "count": 9,
+   "item": "nuclearcraft:lithium_7"
+  },
+  {
+   "item": "nuclearcraft:lithium_6"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 5
+}

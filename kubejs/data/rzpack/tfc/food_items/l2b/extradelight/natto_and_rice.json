@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:natto_and_rice"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.6,
+ "water": 2.5,
+ "grain": 0.8,
+ "vegetables": 1.2,
+ "protein": 1.2,
+ "dairy": 0.2,
+ "__from": "extradelight:crafting/natto_and_rice"
+}

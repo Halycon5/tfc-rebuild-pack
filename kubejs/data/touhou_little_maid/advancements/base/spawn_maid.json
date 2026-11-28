@@ -1,0 +1,30 @@
+{
+  "parent": "touhou_little_maid:base/craft_gohei",
+  "criteria": {
+    "script": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "touhou_little_maid:textures/advancements/backgrounds/stone.png",
+    "description": {
+      "translate": "advancements.touhou_little_maid.base.spawn_maid.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "rzpack:maid_contract"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.touhou_little_maid.base.spawn_maid.title"
+    }
+  },
+  "requirements": [
+    [
+      "script"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

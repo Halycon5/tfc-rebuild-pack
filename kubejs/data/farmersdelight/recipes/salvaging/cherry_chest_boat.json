@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_chest_boat"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:cherry_boat"
+    },
+    {
+      "item": "minecraft:chest"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:hoes"
+  }
+}

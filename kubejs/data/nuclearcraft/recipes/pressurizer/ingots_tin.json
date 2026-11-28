@@ -1,0 +1,16 @@
+{
+ "type": "nuclearcraft:pressurizer",
+ "input": [
+  {
+   "tag": "forge:ingots/tin"
+  }
+ ],
+ "output": [
+  {
+   "item": "tfc:metal/sheet/tin"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

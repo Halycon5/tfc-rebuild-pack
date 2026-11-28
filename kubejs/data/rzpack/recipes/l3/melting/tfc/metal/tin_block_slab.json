@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/tin_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/tin",
+  "amount": 50
+ },
+ "temperature": 230,
+ "time": 17
+}

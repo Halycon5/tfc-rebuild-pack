@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "i ",
+  "iL"
+ ],
+ "key": {
+  "#": {
+   "tag": "forge:nuggets/iron"
+  },
+  "i": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "L": {
+   "item": "minecraft:heavy_weighted_pressure_plate"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:shachihoko_silver",
+  "count": 1
+ }
+}

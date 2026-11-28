@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "immersiveengineering:nugget_silver"
+ },
+ "heat_capacity": 0.2083,
+ "forging_temperature": 577,
+ "welding_temperature": 769
+}

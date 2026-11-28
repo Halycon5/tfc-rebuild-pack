@@ -1,0 +1,10 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "tag": "extradelight:processed/fruit"
+  },
+  "result": {
+    "item": "extradelight:dried_fruit",
+    "count": 1
+  }
+}

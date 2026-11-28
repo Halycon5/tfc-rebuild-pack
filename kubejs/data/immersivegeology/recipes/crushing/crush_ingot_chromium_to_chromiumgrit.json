@@ -1,0 +1,12 @@
+{
+ "type": "immersiveengineering:crusher",
+ "energy": 3000,
+ "input": {
+  "item": "firmalife:metal/ingot/chromium"
+ },
+ "result": {
+  "item": "immersivegeology:grit_chromium"
+ },
+ "secondaries": [],
+ "time": 200
+}

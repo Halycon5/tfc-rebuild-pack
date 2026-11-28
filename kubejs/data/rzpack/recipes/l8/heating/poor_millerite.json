@@ -1,0 +1,11 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "immersivegeology:poor_ore_millerite"
+ },
+ "result_fluid": {
+  "fluid": "tfc:metal/nickel",
+  "amount": 15
+ },
+ "temperature": 1453
+}

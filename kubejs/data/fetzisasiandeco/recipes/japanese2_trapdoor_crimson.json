@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#P",
+  "#P"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/mahogany"
+  },
+  "P": {
+   "item": "fetzisasiandeco:japanese_4x3_item"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:japanese2_trapdoor_crimson",
+  "count": 2
+ }
+}

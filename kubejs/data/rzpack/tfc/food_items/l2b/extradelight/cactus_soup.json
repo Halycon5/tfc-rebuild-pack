@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:cactus_soup"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.44,
+ "water": 20.0,
+ "grain": 0.8,
+ "vegetables": 2.3,
+ "__from": "delightful:food/cooking/cactus_soup"
+}

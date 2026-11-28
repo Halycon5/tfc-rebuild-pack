@@ -1,0 +1,13 @@
+name = "maidsconstruct-1.0.1-forge+mc1.20.1"
+filename = "maidsconstruct-1.0.1-forge+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar"
+hash-format = "sha512"
+hash = "5f3ac32b3c01ab72f2b1c747d85fa1a46a19665b1409987454e07f7a8eb57a18ea5c1ed66a8562c03936bc88ef567f048d8c4d79b5a36a9dc7e90a400a714e46"
+
+[update]
+[update.modrinth]
+mod-id = "l6DJpH1q"
+version = "jI00jLEo"

@@ -1,0 +1,31 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "tag": "forge:pasta/raw_pasta"
+  },
+  {
+   "item": "tinkers_delight:pig_iron_bacon"
+  },
+  {
+   "tag": "forge:crops/cabbage"
+  },
+  {
+   "item": "firmalife:food/tomato_sauce"
+  },
+  {
+   "tag": "forge:raw_beef"
+  },
+  {
+   "item": "tinkers_delight:awakened_ancient_yeast"
+  }
+ ],
+ "result": {
+  "item": "tinkers_delight:moms_spaghetti"
+ },
+ "container": {
+  "item": "tconstruct:seared_channel"
+ },
+ "experience": 0.35,
+ "cookingtime": 200
+}

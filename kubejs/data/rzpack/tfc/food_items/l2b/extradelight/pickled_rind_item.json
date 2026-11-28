@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:pickled_rind_item"
+ },
+ "hunger": 2,
+ "saturation": 0.0,
+ "decay_modifier": 1.5,
+ "vegetables": 1.5
+}

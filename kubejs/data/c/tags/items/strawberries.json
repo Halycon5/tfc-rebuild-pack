@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/strawberry"
+  ],
+  "remove": [
+    "farm_and_charm:strawberry"
+  ]
+}

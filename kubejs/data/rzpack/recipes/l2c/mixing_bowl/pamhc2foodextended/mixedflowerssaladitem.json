@@ -1,0 +1,33 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:leafyvegetables"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "flowers"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "flowers"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:condiments/saladdressing"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:mixedflowerssaladitem",
+  "count": 1
+ }
+}

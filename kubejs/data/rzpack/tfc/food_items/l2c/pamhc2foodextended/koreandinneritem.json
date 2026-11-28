@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:koreandinneritem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 3.22,
+ "water": 2.14,
+ "grain": 0.54,
+ "vegetables": 2.87,
+ "protein": 1.59,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/koreandinneritem"
+}

@@ -1,0 +1,15 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cornedbeefhashitem"
+ },
+ "hunger": 5,
+ "saturation": 3.8,
+ "decay_modifier": 2.1,
+ "water": 0.33,
+ "grain": 0.3,
+ "fruit": 0.47,
+ "vegetables": 2.15,
+ "protein": 0.65,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/cornedbeefhashitem"
+}

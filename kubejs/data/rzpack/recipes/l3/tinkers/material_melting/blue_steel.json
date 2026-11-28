@@ -1,0 +1,9 @@
+{
+ "type": "tconstruct:material_melting",
+ "input": "rzpack:blue_steel",
+ "result": {
+  "fluid": "tfc:metal/blue_steel",
+  "amount": 100
+ },
+ "temperature": 1540
+}

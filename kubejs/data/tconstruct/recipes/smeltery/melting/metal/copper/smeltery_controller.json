@@ -1,0 +1,18 @@
+{
+ "type": "tconstruct:melting",
+ "byproducts": [
+  {
+   "amount": 1000,
+   "fluid": "tconstruct:seared_stone"
+  }
+ ],
+ "ingredient": {
+  "item": "tconstruct:smeltery_controller"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 400
+ },
+ "temperature": 1080,
+ "time": 107
+}

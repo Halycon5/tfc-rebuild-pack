@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:mixed_salad"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.34,
+ "water": 2.5,
+ "vegetables": 2.6,
+ "__from": "farmersdelight:mixed_salad"
+}

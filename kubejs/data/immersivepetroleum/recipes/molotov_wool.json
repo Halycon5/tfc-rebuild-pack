@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "M": {
+   "item": "immersivepetroleum:gasoline_bottle"
+  },
+  "W": {
+   "item": "tfc:wool_cloth"
+  }
+ },
+ "pattern": [
+  "W",
+  "M"
+ ],
+ "result": {
+  "item": "immersivepetroleum:molotov"
+ },
+ "show_notification": true
+}

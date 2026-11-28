@@ -1,0 +1,27 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:icecream"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/spiceleaf"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:chocolatebar"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:mintchocolatechipicecreamitem",
+  "count": 1
+ }
+}

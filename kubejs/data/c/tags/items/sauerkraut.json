@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc_gourmet:sauerkraut"
+  ],
+  "remove": [
+    "extradelight:sauerkraut_item"
+  ]
+}

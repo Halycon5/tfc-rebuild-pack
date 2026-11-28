@@ -1,0 +1,7 @@
+{
+	"biomes": [],
+	"type": "minecraft:rabbit",
+	"weight": 100,
+	"minCount": 3,
+	"maxCount": 4
+}

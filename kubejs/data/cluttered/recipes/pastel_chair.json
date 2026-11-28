@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "item": "tfc:wool_cloth"
+  },
+  "p": {
+   "item": "cluttered:pastel_stool"
+  },
+  "s": {
+   "item": "minecraft:stick"
+  },
+  "Q": {
+   "tag": "forge:dyes/cyan"
+  }
+ },
+ "pattern": [
+  " c ",
+  "s s",
+  "Qp "
+ ],
+ "result": {
+  "item": "cluttered:pastel_chair"
+ },
+ "show_notification": false
+}

@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:holidaycakeitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 3.83,
+ "fruit": 1.27,
+ "vegetables": 0.4,
+ "protein": 0.3,
+ "dairy": 0.2,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/holidaycakeitem"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "tag": "tfc:makes_pink_dye"
+  },
+  "result": {
+    "stack": {
+      "item": "minecraft:pink_dye",
+      "count": 2
+    }
+  }
+}

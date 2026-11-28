@@ -1,0 +1,15 @@
+{
+ "type": "tfc:heating",
+ "ingredient": [
+  {
+   "item": "minecraft:light_gray_concrete_powder"
+  },
+  {
+   "item": "minecraft:gray_concrete_powder"
+  }
+ ],
+ "result_item": {
+  "item": "yuushya:gray_wall"
+ },
+ "temperature": 900
+}

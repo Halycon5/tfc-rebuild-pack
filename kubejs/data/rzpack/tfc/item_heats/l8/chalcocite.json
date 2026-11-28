@@ -1,0 +1,16 @@
+{
+ "ingredient": [
+  {
+   "item": "immersivegeology:poor_ore_chalcocite"
+  },
+  {
+   "item": "immersivegeology:normal_ore_chalcocite"
+  },
+  {
+   "item": "immersivegeology:rich_ore_chalcocite"
+  }
+ ],
+ "heat_capacity": 1.143,
+ "forging_temperature": 648,
+ "welding_temperature": 864
+}

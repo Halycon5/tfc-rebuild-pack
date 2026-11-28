@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  },
+  {
+   "item": "pneumaticcraft:plastic"
+  }
+ ],
+ "result": {
+  "item": "tfmg:plastic_block"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/iridium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:iridium_ingot"
+ },
+ "temperature": 1200
+}

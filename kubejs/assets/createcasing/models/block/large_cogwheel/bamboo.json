@@ -1,0 +1,7 @@
+{
+ "parent": "create:block/large_cogwheel",
+ "textures": {
+  "4": "createcasing:block/large_cogwheel/bamboo",
+  "particle": "afc:block/wood/stripped_log/ipe"
+ }
+}

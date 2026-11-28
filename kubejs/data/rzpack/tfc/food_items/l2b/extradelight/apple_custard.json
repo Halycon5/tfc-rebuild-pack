@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:apple_custard"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.02,
+ "fruit": 0.61,
+ "protein": 0.7,
+ "dairy": 0.6,
+ "__from": "extradelight:cooking/apple_custard"
+}

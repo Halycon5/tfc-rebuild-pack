@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:purifying",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:oxygen"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/poor_limonite"
+  }
+ },
+ "output": {
+  "count": 9,
+  "item": "mekanism:clump_iron"
+ }
+}

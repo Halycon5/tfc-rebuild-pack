@@ -1,0 +1,24 @@
+{
+ "type": "nuclearcraft:fluid_enricher",
+ "input": [
+  {
+   "count": 3,
+   "item": "tfc:powder/salt"
+  }
+ ],
+ "inputFluids": [
+  {
+   "amount": 500,
+   "tag": "minecraft:water"
+  }
+ ],
+ "outputFluids": [
+  {
+   "amount": 500,
+   "tag": "forge:chlorine"
+  }
+ ],
+ "powerModifier": 2,
+ "radiation": 1,
+ "timeModifier": 2
+}

@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/normal_limonite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/limonite",
+  "count": 10
+ }
+}

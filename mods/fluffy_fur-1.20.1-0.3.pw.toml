@@ -1,0 +1,13 @@
+name = "fluffy_fur-1.20.1-0.3"
+filename = "fluffy_fur-1.20.1-0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/srqzRpcV/versions/hDYzUfT0/fluffy_fur-1.20.1-0.3.jar"
+hash-format = "sha512"
+hash = "b8bde194d4c791c6faa588edcde09a2a063332361c3b8e033a259e841f669c5cdea3c5e427314c28a22968682b0e3654959f7098ea371abb7019dedb722bdc46"
+
+[update]
+[update.modrinth]
+mod-id = "srqzRpcV"
+version = "hDYzUfT0"

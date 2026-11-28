@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "immersiveengineering:nugget_electrum"
+ },
+ "heat_capacity": 0.2857,
+ "forging_temperature": 540,
+ "welding_temperature": 720
+}

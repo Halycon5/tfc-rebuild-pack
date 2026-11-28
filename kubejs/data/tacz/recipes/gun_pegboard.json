@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IBI",
+  "BTB",
+  "IBI"
+ ],
+ "key": {
+  "I": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "B": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "T": {
+   "item": "tfc:metal/trapdoor/wrought_iron"
+  }
+ },
+ "result": {
+  "item": "tacz:gun_pegboard",
+  "count": 9
+ }
+}

@@ -1,0 +1,13 @@
+name = "TinkersLevellingAddon-1.20.1-1.5.0"
+filename = "TinkersLevellingAddon-1.20.1-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OOUmRYso/versions/RMlDwRd0/TinkersLevellingAddon-1.20.1-1.5.0.jar"
+hash-format = "sha512"
+hash = "61b42679299f7bc06d46d0c6b1f1328f1bf5f4f48374bcdfc434594a81e8603c48889da8d2db0e595f50495cfe89657aaa61d40e6f4d563c16b8b9712e4a44ef"
+
+[update]
+[update.modrinth]
+mod-id = "OOUmRYso"
+version = "RMlDwRd0"

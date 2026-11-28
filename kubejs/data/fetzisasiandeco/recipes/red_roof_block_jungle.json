@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "## ",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:red_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/kapok"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:red_roof_block_jungle",
+  "count": 6
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "delightfulsandwich:mutton_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.58,
+ "water": 6.0,
+ "grain": 1.04,
+ "vegetables": 1.03,
+ "protein": 2.65,
+ "dairy": 0.28,
+ "__from": "delightfulsandwich:mutton_sandwich_recipe"
+}

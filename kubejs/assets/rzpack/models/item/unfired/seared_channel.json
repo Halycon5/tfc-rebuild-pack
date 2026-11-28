@@ -1,0 +1,7 @@
+{
+ "parent": "tconstruct:block/template/channel/inventory",
+ "textures": {
+  "particle": "rzpack:block/unfired_seared/stone",
+  "texture": "rzpack:block/unfired_seared/stone"
+ }
+}

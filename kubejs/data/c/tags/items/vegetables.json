@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/maize",
+    "tfc:food/onion",
+    "tfc:food/strawberry",
+    "tfc:food/tomato"
+  ],
+  "remove": [
+    "farm_and_charm:corn",
+    "farm_and_charm:onion",
+    "farm_and_charm:strawberry",
+    "farm_and_charm:tomato"
+  ]
+}

@@ -1,0 +1,13 @@
+name = "createmoreconveyor-forge-1.20.1-1.1.2"
+filename = "createmoreconveyor-forge-1.20.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dq6rdbXb/versions/teGKOsrM/createmoreconveyor-forge-1.20.1-1.1.2.jar"
+hash-format = "sha512"
+hash = "fa2d5b15c31c59c21186860ae55af73e291c11a443d7be367dafbc8427d3e785b5836121ece21a699a445acd5d394ad1aca21c295a16e36919869fff9367337e"
+
+[update]
+[update.modrinth]
+mod-id = "dq6rdbXb"
+version = "teGKOsrM"

@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "extradelight:cheeseburger"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.02,
+ "water": 2.5,
+ "grain": 0.87,
+ "vegetables": 2.34,
+ "protein": 1.22,
+ "dairy": 0.57,
+ "__from": "delightful:food/cheeseburger_from_milk"
+}

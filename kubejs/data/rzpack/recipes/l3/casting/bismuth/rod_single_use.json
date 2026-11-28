@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/rod"
+ },
+ "fluid": {
+  "fluid": "tfc:metal/bismuth",
+  "amount": 50
+ },
+ "result": "tfc:metal/rod/bismuth",
+ "cooling_time": 36,
+ "cast_consumed": true
+}

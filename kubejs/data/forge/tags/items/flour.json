@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/wheat_flour"
+  ],
+  "remove": [
+    "extradelight:flour",
+    "farm_and_charm:flour"
+  ]
+}

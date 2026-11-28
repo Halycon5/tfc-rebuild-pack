@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/opal"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/opal",
+  "count": 4
+ }
+}

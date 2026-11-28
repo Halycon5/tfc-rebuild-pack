@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:hotdish"
+ },
+ "hunger": 5,
+ "saturation": 4.0,
+ "decay_modifier": 1.5
+}

@@ -1,0 +1,13 @@
+name = "afc-1.0.23-1.20.1"
+filename = "afc-1.0.23-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9q4wtMjp/versions/pxyePina/afc-1.0.23-1.20.1.jar"
+hash-format = "sha512"
+hash = "e3a9af4162720951ae2875ca2ef6e1154c2ef94cacbf445eab4bfec1e0054c140a0be85497785acb05e97e10297a598855b4e85350ca663df903eab4676ba631"
+
+[update]
+[update.modrinth]
+mod-id = "9q4wtMjp"
+version = "pxyePina"

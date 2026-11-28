@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:white_chocolate_filled_bar"
+ },
+ "hunger": 3,
+ "saturation": 1.34,
+ "decay_modifier": 1.12,
+ "water": 1.06,
+ "fruit": 0.19,
+ "protein": 0.1,
+ "__from": "extradelight:chilling/white_chocolate_filled_bar"
+}

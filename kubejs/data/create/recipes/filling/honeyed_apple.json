@@ -1,0 +1,17 @@
+{
+ "type": "create:filling",
+ "ingredients": [
+  {
+   "item": "tfc:food/red_apple"
+  },
+  {
+   "amount": 250,
+   "fluidTag": "forge:honey"
+  }
+ ],
+ "results": [
+  {
+   "item": "create:honeyed_apple"
+  }
+ ]
+}

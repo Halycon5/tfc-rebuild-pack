@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "wizards_reborn:arcane_gold_carrot"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 0.3,
+ "vegetables": 1.0
+}

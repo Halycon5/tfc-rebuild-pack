@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "conditions": [
+  {
+   "type": "apotheosis:module",
+   "module": "adventure"
+  }
+ ],
+ "group": "something",
+ "pattern": [
+  "GDG",
+  "SSS",
+  "GAG"
+ ],
+ "key": {
+  "D": {
+   "item": "wizards_reborn:void_crystal"
+  },
+  "G": {
+   "item": "apotheosis:gem_dust"
+  },
+  "S": {
+   "item": "apotheosis:gem_fused_slate"
+  },
+  "A": {
+   "item": "minecraft:amethyst_shard"
+  }
+ },
+ "result": {
+  "item": "apotheosis:sigil_of_socketing",
+  "count": 3
+ }
+}

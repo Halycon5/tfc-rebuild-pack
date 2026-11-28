@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:food/calamari",
+    "tfc:food/cooked_calamari"
+  ],
+  "remove": [
+    "rusticdelight:calamari",
+    "rusticdelight:cooked_calamari"
+  ]
+}

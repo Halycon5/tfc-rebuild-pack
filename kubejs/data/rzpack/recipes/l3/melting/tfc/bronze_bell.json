@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:bronze_bell"
+ },
+ "result": {
+  "fluid": "tfc:metal/bronze",
+  "amount": 100
+ },
+ "temperature": 950,
+ "time": 50
+}

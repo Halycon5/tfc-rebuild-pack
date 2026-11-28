@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "immersiveengineering:nugget_aluminum"
+ },
+ "result": {
+  "fluid": "tfc_ie_addon:metal/aluminum",
+  "amount": 10
+ },
+ "temperature": 650,
+ "time": 13
+}

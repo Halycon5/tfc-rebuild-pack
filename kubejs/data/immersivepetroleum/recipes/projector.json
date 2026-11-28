@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "I": {
+   "tag": "forge:ingots/iron"
+  },
+  "L": {
+   "item": "immersiveengineering:lantern"
+  },
+  "S": {
+   "item": "tfc:lens"
+  },
+  "W": {
+   "tag": "forge:treated_wood"
+  }
+ },
+ "pattern": [
+  "S  ",
+  "IL ",
+  " IW"
+ ],
+ "result": {
+  "item": "immersivepetroleum:projector"
+ },
+ "show_notification": true
+}

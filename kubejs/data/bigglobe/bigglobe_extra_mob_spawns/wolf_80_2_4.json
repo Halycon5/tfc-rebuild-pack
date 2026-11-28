@@ -1,0 +1,7 @@
+{
+	"biomes": [],
+	"type": "minecraft:wolf",
+	"weight": 80,
+	"minCount": 2,
+	"maxCount": 4
+}

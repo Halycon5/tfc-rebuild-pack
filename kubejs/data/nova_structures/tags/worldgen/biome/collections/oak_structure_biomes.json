@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "bigglobe:temperate_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:temperate_light_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_dense_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:warm_light_forest",
+   "required": false
+  },
+  {
+   "id": "bigglobe:temperate_plains",
+   "required": false
+  }
+ ]
+}

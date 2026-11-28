@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:yeast_spread"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "water": 1.0,
+ "__from": "extradelight:cooking/yeast_spread"
+}

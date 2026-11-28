@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "AAA",
+  "C C",
+  "BBB"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:polished_blackstone_slab"
+  },
+  "B": {
+   "item": "afc:wood/planks/fig_slab"
+  },
+  "C": {
+   "item": "afc:wood/planks/fig_trapdoor"
+  }
+ },
+ "result": {
+  "item": "storagedelight:cherry_cabinet_with_polished_blackstone_countertop"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tconstruct:gold_platform"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 110
+ },
+ "temperature": 1060,
+ "time": 56
+}

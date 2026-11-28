@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:buttertartitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 6.33,
+ "fruit": 1.27,
+ "vegetables": 0.13,
+ "protein": 0.3,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/buttertartitem"
+}

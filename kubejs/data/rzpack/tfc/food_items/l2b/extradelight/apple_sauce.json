@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:apple_sauce"
+ },
+ "hunger": 4,
+ "saturation": 1.9,
+ "decay_modifier": 2.0,
+ "fruit": 0.6,
+ "__from": "extradelight:cooking/apple_sauce"
+}

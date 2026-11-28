@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "delightful:mulberry_pie_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.45,
+ "decay_modifier": 1.5,
+ "grain": 0.75,
+ "fruit": 0.75
+}

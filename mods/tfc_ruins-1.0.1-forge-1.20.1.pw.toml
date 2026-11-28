@@ -1,0 +1,13 @@
+name = "tfc_ruins-1.0.1-forge-1.20.1"
+filename = "tfc_ruins-1.0.1-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2JRpLCvK/versions/upy38bFL/tfc_ruins-1.0.1-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "d2d7d1426215e6252281a53daf56127f66a27da20f7c5160d7275a1326197961998f1df05d1917beb6f792ff211108ec845f624b2bc2ad78f2901a3b70426b2b"
+
+[update]
+[update.modrinth]
+mod-id = "2JRpLCvK"
+version = "upy38bFL"

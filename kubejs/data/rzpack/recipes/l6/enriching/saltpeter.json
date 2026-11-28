@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/saltpeter"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/saltpeter",
+  "count": 4
+ }
+}

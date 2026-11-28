@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:bbqjackfruititem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.04,
+ "water": 2.5,
+ "fruit": 0.8,
+ "vegetables": 1.2,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/bbqjackfruititem"
+}

@@ -1,0 +1,58 @@
+#Whether the blocks listed in convertible_farmland are replaced by soil when a plant grows on them
+#(Tilling dirt always gives soil, with any tool able to till)
+replace_farmland = true
+#Blocks converted to soil when a plant grows on them (if replace_farmland is true)
+#Block ids such as "minecraft:farmland", or block tags starting with #, such as "#forge:farmland"
+#Converted blocks lose their own behaviour (e.g. the growth boost of Farmer's Delight rich soil)
+convertible_farmland = ["minecraft:farmland"]
+#Whether sick crops can contaminate neighbouring crops
+spread_contamination = false
+#Probability for a crop to become sick during a random tick
+#Range: 0.0 ~ 1.0
+start_contamination = 1.0E-4
+#Probability for a crop to be contaminated by a neighbouring sick crop during a random tick
+#Range: 0.0 ~ 1.0
+proximity_contamination = 0.1
+#Probability for a sick crop to die during a random tick
+#Range: 0.0 ~ 1.0
+lethality_contamination = 0.02
+#Probability for a steam to die after giving a fruit
+#Range: 0.0 ~ 1.0
+stem_death = 0.5
+#Probability for soil that is not being watered to lose one water level during a random tick
+#Range: 0.0 ~ 1.0
+evaporation = 0.01
+#Probability for a crop on flooded soil (next to a water block) to grow when it would normally grow
+#Range: 0.0 ~ 1.0
+flooded_growth = 0.2
+#Probability for a crop on unfertilized soil to grow when it would normally grow
+#Range: 0.0 ~ 1.0
+unfertilized_growth = 0.2
+#Whether plants on soil need to see the sky to grow (blocks letting sunlight through, such as glass, are fine)
+#If false, artificial light is enough, as in vanilla
+require_sunlight = true
+
+#Configuration for all carts and cart-like vehicles
+#
+#Default pull_animals = [
+#    "minecraft:camel",
+#    "minecraft:donkey",
+#    "minecraft:horse",
+#    "minecraft:mule",
+#    "minecraft:skeleton_horse",
+#    "minecraft:zombie_horse"
+#  ]
+[carts]
+
+	#The Plow, an animal pulled machine for tilling soil
+	[carts.plow]
+		#Animals that are able to pull this cart, such as ["minecraft:horse"]
+		#An empty list defaults to all which may wear a saddle but not steered by an item
+		pull_animals = []
+		#Slow speed modifier toggled by the sprint key
+		#Range: -1.0 ~ 0.0
+		slow_speed = -0.0
+		#Base speed modifier applied to animals (-0.5 = half normal speed)
+		#Range: -1.0 ~ 0.0
+		pull_speed = -0.5
+

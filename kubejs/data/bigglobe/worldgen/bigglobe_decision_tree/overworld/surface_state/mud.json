@@ -1,0 +1,9 @@
+{
+	"result": {
+		"type": "constant",
+		"value": {
+			"surfaceState": "tfc:mud/silty_loam",
+			"subsurfaceState": "tfc:mud/silty_loam"
+		}
+	}
+}

@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 3
+  },
+  {
+   "item": {
+    "tag": "forge:rods/steel"
+   },
+   "count": 2
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:stock_ak12"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

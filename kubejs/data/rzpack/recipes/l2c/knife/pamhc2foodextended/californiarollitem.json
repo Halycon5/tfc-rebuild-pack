@@ -1,0 +1,50 @@
+{
+ "type": "tfc:damage_inputs_shapeless_crafting",
+ "recipe": {
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:rawfish"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/avocado"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/cucumber"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "item": "minecraft:kelp"
+    }
+   },
+   {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+     "tag": "forge:crops/rice"
+    }
+   },
+   {
+    "tag": "tfc:knives"
+   }
+  ],
+  "result": {
+   "stack": {
+    "item": "pamhc2foodextended:californiarollitem",
+    "count": 1
+   },
+   "modifiers": [
+    "tfc:copy_oldest_food"
+   ]
+  }
+ }
+}

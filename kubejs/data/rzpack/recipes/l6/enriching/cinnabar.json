@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/cinnabar"
+  }
+ },
+ "output": {
+  "item": "minecraft:redstone",
+  "count": 8
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:peasandceleryitem"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.7,
+ "water": 5.5,
+ "fruit": 0.6,
+ "vegetables": 1.4,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/peasandceleryitem"
+}

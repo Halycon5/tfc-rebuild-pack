@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "thaumcraft:void_metal_nugget"
+ },
+ "result": {
+  "fluid": "rzpack:molten_void_metal",
+  "amount": 10
+ },
+ "temperature": 1600,
+ "time": 21
+}

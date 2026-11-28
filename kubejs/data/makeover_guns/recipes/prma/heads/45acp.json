@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/lead"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:45acp_head",
+   "count": 12
+  }
+ ]
+}

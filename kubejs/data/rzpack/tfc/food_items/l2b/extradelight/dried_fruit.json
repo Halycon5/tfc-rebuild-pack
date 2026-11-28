@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:dried_fruit"
+ },
+ "hunger": 3,
+ "saturation": 0.37,
+ "decay_modifier": 2.29,
+ "water": 3.0,
+ "fruit": 0.71,
+ "__from": "rzpack:l2/drying/extradelight/drying/dried_fruit"
+}

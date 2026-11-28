@@ -1,0 +1,146 @@
+{
+ "type": "tfc:cluster_vein",
+ "config": {
+  "rarity": 120,
+  "density": 0.3,
+  "min_y": -635,
+  "max_y": -215,
+  "size": 20,
+  "random_name": "ig_wolframite",
+  "blocks": [
+   {
+    "replace": [
+     "tfc:rock/raw/andesite"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_andesite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_andesite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_andesite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/basalt"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_basalt"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_basalt"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_basalt"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/dacite"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_dacite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_dacite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_dacite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/diorite"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_diorite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_diorite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_diorite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gabbro"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_gabbro"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_gabbro"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_gabbro"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/granite"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_granite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_granite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_granite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/rhyolite"
+    ],
+    "with": [
+     {
+      "weight": 45,
+      "block": "immersivegeology:tfc_poor_ore_block_wolframite_rhyolite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_wolframite_rhyolite"
+     },
+     {
+      "weight": 15,
+      "block": "immersivegeology:tfc_rich_ore_block_wolframite_rhyolite"
+     }
+    ]
+   }
+  ]
+ }
+}

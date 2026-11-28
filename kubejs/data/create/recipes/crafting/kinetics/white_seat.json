@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "building",
+ "ingredients": [
+  {
+   "item": "tfc:wool_cloth"
+  },
+  {
+   "tag": "minecraft:wooden_slabs"
+  }
+ ],
+ "result": {
+  "item": "create:white_seat"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/lead_platinum"
+ },
+ "result_item": {
+  "item": "nuclearcraft:lead_platinum_ingot"
+ },
+ "temperature": 1200
+}

@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:cinnamon_rolls"
+ },
+ "hunger": 3,
+ "saturation": 0.9,
+ "decay_modifier": 1.5,
+ "grain": 1.5
+}

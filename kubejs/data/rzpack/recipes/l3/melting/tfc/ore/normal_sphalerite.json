@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/normal_sphalerite"
+ },
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 25
+ },
+ "temperature": 420,
+ "time": 17,
+ "rate": "metal"
+}

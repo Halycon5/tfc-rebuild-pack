@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:fried_mushrooms"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.11,
+ "vegetables": 3.5,
+ "__from": "rusticdelight:cooking/fried_mushrooms"
+}

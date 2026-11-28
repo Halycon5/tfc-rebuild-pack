@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "count": 1,
+ "ingredient": {
+  "item": "immersiveengineering:treated_wood_horizontal"
+ },
+ "result": "tfmg:empty_spool"
+}

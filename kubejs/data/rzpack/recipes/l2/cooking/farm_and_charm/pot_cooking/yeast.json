@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "farm_and_charm:water_bottles"
+    },
+    {
+      "item": "tfc:food/wheat"
+    }
+  ],
+  "result": {
+    "item": "extradelight:yeast",
+    "count": 12
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "container": {
+    "item": "minecraft:bowl"
+  }
+}

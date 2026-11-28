@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "create:brass_nugget"
+ },
+ "result": {
+  "fluid": "tfc:metal/brass",
+  "amount": 10
+ },
+ "temperature": 930,
+ "time": 16
+}

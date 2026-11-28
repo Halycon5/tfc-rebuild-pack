@@ -1,0 +1,26 @@
+{
+ "type": "create:mechanical_crafting",
+ "acceptMirrored": true,
+ "key": {
+  "G": {
+   "tag": "forge:nuggets/gold"
+  },
+  "L": {
+   "tag": "forge:gems/lapis"
+  },
+  "Q": {
+   "item": "create:polished_rose_quartz"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "pattern": [
+  "  L  ",
+  "RRQRR",
+  " GGG "
+ ],
+ "result": {
+  "item": "powergrid:integrated_circuit"
+ }
+}

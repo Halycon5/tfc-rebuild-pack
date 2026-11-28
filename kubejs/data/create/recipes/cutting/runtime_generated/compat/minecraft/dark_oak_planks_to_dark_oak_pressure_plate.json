@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/blackwood"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:dark_oak_pressure_plate"
+  }
+ ],
+ "processingTime": 50
+}

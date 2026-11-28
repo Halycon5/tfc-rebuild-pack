@@ -1,0 +1,13 @@
+name = "rusticdelight-forge-1.20.1-1.7.0"
+filename = "rusticdelight-forge-1.20.1-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/foa4fGIH/versions/z29Gd3ec/rusticdelight-forge-1.20.1-1.7.0.jar"
+hash-format = "sha512"
+hash = "311fd3be2f0983a418ebdf5e548c488c235778e5818b66505a5e75363764a1889bf93ecc328c9249dc3eec3d7d18f80b7295c15411ec6dcdbeae52d1dfda0759"
+
+[update]
+[update.modrinth]
+mod-id = "foa4fGIH"
+version = "z29Gd3ec"

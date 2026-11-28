@@ -1,0 +1,30 @@
+{
+ "type": "createsifter:sifting",
+ "ingredients": [
+  {
+   "item": "tfc:deposit/cassiterite/gabbro"
+  },
+  {
+   "item": "createsifter:advanced_brass_mesh"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:ore/small_cassiterite",
+   "chance": 1.0
+  },
+  {
+   "item": "tfc:rock/loose/gabbro",
+   "chance": 0.5
+  },
+  {
+   "item": "tfc:rock/loose/gabbro",
+   "chance": 0.25
+  },
+  {
+   "item": "tfc:ore/diamond",
+   "chance": 0.107
+  }
+ ],
+ "processingTime": 300
+}

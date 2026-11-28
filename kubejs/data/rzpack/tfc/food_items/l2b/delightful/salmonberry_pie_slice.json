@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "delightful:salmonberry_pie_slice"
+ },
+ "hunger": 2,
+ "saturation": 0.12,
+ "decay_modifier": 1.5,
+ "grain": 0.06,
+ "fruit": 0.06,
+ "protein": 0.06,
+ "__from": "delightful:cutting/salmonberry_pie"
+}

@@ -1,0 +1,8 @@
+{
+	"condition": {
+		"type": "script",
+		"script": "true"
+	},
+	"if_true": "rzpack:overworld/sandgrass/test_0",
+	"if_false": "rzpack:overworld/sandgrass/test_0"
+}

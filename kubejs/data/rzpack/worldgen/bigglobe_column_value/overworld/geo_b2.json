@@ -1,0 +1,10 @@
+{
+	"type": "bigglobe:script",
+	"params": {
+		"type": "int",
+		"is_3d": false
+	},
+	"script": [
+		"return(`rzpack:overworld/geo_b1` + roundInt(80.0L + (`rzpack:overworld/geo_thick_2` * 40.0L)))"
+	]
+}

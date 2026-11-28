@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/magnifying_glass_frame/sterling_silver"
+ },
+ "result": {
+  "fluid": "tfc:metal/sterling_silver",
+  "amount": 50
+ },
+ "temperature": 950,
+ "time": 35
+}

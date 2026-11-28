@@ -1,0 +1,20 @@
+{
+ "type": "pneumaticcraft:thermo_plant",
+ "exothermic": false,
+ "fluid_input": {
+  "type": "pneumaticcraft:fluid",
+  "amount": 1000,
+  "fluid": "minecraft:water"
+ },
+ "item_input": {
+  "tag": "forge:gems/lapis"
+ },
+ "item_output": {
+  "count": 4,
+  "item": "pneumaticcraft:upgrade_matrix"
+ },
+ "pressure": 2,
+ "temperature": {
+  "min_temp": 273
+ }
+}

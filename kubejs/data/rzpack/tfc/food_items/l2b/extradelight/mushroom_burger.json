@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "extradelight:mushroom_burger"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.0,
+ "grain": 0.57,
+ "vegetables": 1.15,
+ "protein": 0.99,
+ "dairy": 2.29,
+ "__from": "extradelight:crafting/mushroom_burger"
+}

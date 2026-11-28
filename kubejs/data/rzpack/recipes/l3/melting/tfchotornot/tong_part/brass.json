@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfchotornot:tong_part/brass"
+ },
+ "result": {
+  "fluid": "tfc:metal/brass",
+  "amount": 100
+ },
+ "temperature": 930,
+ "time": 50
+}

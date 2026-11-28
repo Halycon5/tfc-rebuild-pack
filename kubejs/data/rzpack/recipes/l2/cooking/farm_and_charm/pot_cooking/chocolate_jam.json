@@ -1,0 +1,32 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "type": "tfc:fluid_item",
+      "fluid_ingredient": {
+        "ingredient": {
+          "tag": "tfc:milks"
+        },
+        "amount": 100
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "item": "bakery:chocolate_truffle"
+      }
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "bakery:chocolate_jam",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "container": {
+    "item": "tfc:empty_jar"
+  }
+}

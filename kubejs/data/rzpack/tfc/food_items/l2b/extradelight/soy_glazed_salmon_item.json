@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:soy_glazed_salmon_item"
+ },
+ "hunger": 4,
+ "saturation": 0.8,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

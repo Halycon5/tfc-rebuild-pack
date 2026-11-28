@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:purifying",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:oxygen"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc_ie_addon:ore/rich_uraninite"
+  }
+ },
+ "output": {
+  "count": 21,
+  "item": "mekanism:clump_uranium"
+ }
+}

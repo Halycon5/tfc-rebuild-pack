@@ -1,0 +1,15 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "tfc:clay",
+ "pattern": [
+  "  X  ",
+  " XXX ",
+  "XXXXX",
+  " XXX ",
+  "  X  "
+ ],
+ "result": {
+  "item": "rzpack:unfired_bobber",
+  "count": 3
+ }
+}

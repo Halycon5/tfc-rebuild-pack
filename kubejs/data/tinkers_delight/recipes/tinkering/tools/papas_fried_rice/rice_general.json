@@ -1,0 +1,30 @@
+{
+ "type": "tconstruct:modifier",
+ "inputs": [
+  {
+   "item": "tfc:food/cooked_rice"
+  },
+  {
+   "item": "tfc_gourmet:fried_rice"
+  },
+  {
+   "item": "tfc:food/cooked_rice"
+  },
+  {
+   "item": "farmersdelight:mushroom_rice"
+  },
+  {
+   "item": "tinkers_delight:queens_slime_braised_rice"
+  }
+ ],
+ "tools": {
+  "item": "tinkers_delight:papas_fried_rice"
+ },
+ "slots": {
+  "upgrades": 1
+ },
+ "allow_crystal": true,
+ "result": "tinkers_delight:rice_general",
+ "level": 1,
+ "max_level": 1
+}

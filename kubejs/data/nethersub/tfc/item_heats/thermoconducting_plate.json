@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "nuclearcraft:thermoconducting_plate"
+ },
+ "heat_capacity": 5.714,
+ "forging_temperature": 1100,
+ "welding_temperature": 1460
+}

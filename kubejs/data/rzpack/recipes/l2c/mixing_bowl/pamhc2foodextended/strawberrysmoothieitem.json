@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/strawberries"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:ices"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:strawberrysmoothieitem",
+  "count": 1
+ }
+}

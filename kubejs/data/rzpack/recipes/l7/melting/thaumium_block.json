@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "thaumcraft:thaumium_block"
+ },
+ "result": {
+  "fluid": "rzpack:molten_thaumium",
+  "amount": 100
+ },
+ "temperature": 1500,
+ "time": 63
+}

@@ -1,0 +1,13 @@
+name = "ImmersiveGeology-0.9.1-b5525"
+filename = "ImmersiveGeology-0.9.1-b5525.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vYa8GL4r/versions/ao4oUNRT/ImmersiveGeology-0.9.1-b5525.jar"
+hash-format = "sha512"
+hash = "a82c083bfd1da6428ce8c7c2d3334da122dbf6125365d4974780e75e7f56ea7b80de8d75980ec31a0a00295d3b98ddcd19ceb0541936fe4aeebe1016a03e5b17"
+
+[update]
+[update.modrinth]
+mod-id = "vYa8GL4r"
+version = "ao4oUNRT"

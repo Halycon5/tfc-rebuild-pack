@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    },
+    {
+      "item": "firmalife:food/cocoa_beans"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:cocoa_bean_sack"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:food/red_grapes"
+  ],
+  "remove": [
+    "vinery:jungle_grapes_red",
+    "vinery:red_grape",
+    "vinery:savanna_grapes_red",
+    "vinery:taiga_grapes_red"
+  ]
+}

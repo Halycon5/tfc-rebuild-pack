@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CLC"
+ ],
+ "key": {
+  "C": {
+   "tag": "forge:rods/copper"
+  },
+  "L": {
+   "item": "tfc:lamp_glass"
+  }
+ },
+ "result": {
+  "item": "prettypipes:pipe",
+  "count": 6
+ }
+}

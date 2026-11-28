@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:lemonaideitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 2.17,
+ "water": 10.0,
+ "fruit": 1.2,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/lemonaideitem"
+}

@@ -1,0 +1,16 @@
+{
+ "type": "mekanism:injecting",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:hydrogen_chloride"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "tfc:ore/normal_hematite"
+  }
+ },
+ "output": {
+  "count": 20,
+  "item": "mekanism:shard_iron"
+ }
+}

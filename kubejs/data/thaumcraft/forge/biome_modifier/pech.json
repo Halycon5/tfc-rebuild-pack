@@ -1,0 +1,15 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "bigglobe:temperate_dense_forest",
+    "bigglobe:warm_dense_forest",
+    "bigglobe:hot_dense_forest",
+    "bigglobe:lush_cave"
+  ],
+  "spawners": {
+    "type": "thaumcraft:pech",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/raspberries"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:sugar"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodextended:raspberryjellyitem",
+  "count": 1
+ },
+ "cookingtime": 200,
+ "experience": 1.0
+}

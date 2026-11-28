@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "moredelight:diced_potatoes"
+ },
+ "hunger": 3,
+ "saturation": 0.5,
+ "decay_modifier": 1.08,
+ "vegetables": 0.88,
+ "__from": "moredelight:cutting/diced_potatoes"
+}

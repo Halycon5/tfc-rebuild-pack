@@ -1,0 +1,13 @@
+name = "createlowheated-forge-1.20.1-6.0.8-6"
+filename = "createlowheated-forge-1.20.1-6.0.8-6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hd0gHVlC/versions/fbFWva90/createlowheated-forge-1.20.1-6.0.8-6.jar"
+hash-format = "sha512"
+hash = "a15b4034c2fc43b181433e2003619abd1903e5265ec70e77971823f74b116eb7116184c764fc332fd9c282124372027539ae5846ed55df2137daba481c479799"
+
+[update]
+[update.modrinth]
+mod-id = "hd0gHVlC"
+version = "fbFWva90"

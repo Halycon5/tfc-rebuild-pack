@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "tfmg:light_bulb"
+  },
+  "C": {
+   "item": "tfmg:circuit_board"
+  },
+  "G": {
+   "item": "tfc:green_poured_glass"
+  },
+  "N": {
+   "tag": "forge:wires/copper"
+  },
+  "O": {
+   "item": "tfc:orange_poured_glass"
+  },
+  "P": {
+   "item": "tfmg:heavy_machinery_casing"
+  },
+  "R": {
+   "item": "tfc:red_poured_glass"
+  }
+ },
+ "pattern": [
+  "CBR",
+  "PBO",
+  "NBG"
+ ],
+ "result": {
+  "item": "tfmg:traffic_light"
+ },
+ "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+ "type": "thaumcraft:arcane_shapeless",
+ "ingredients": [
+  {
+   "item": "thaumcraft:quicksilver"
+  },
+  {
+   "item": "tfc:poured_glass"
+  }
+ ],
+ "result": {
+  "item": "thaumcraft:mirrored_glass"
+ },
+ "aspects": {
+  "ignis": 10,
+  "terra": 10
+ },
+ "research": "BASICARTIFACE"
+}

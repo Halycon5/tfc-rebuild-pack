@@ -1,0 +1,16 @@
+{
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "item": "molten_metals:molten_tin_ingot_mold"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:metal/ingot/tin"
+  },
+  {
+   "item": "molten_metals:ingot_mold"
+  }
+ ]
+}

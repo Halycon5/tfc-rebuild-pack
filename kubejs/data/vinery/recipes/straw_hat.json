@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "winemaker_set",
+ "pattern": [
+  " X",
+  " G",
+  "QX"
+ ],
+ "key": {
+  "X": {
+   "tag": "minecraft:straw"
+  },
+  "G": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/red"
+  }
+ },
+ "result": {
+  "item": "vinery:straw_hat"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "key": {
+  "C": {
+   "item": "minecraft:leather_chestplate"
+  },
+  "L": {
+   "tag": "forge:leather"
+  },
+  "M": {
+   "tag": "forge:gems/flawless"
+  },
+  "S": {
+   "tag": "forge:slimeballs"
+  },
+  "W": {
+   "tag": "minecraft:wool"
+  }
+ },
+ "pattern": [
+  "WLM",
+  "LCL",
+  "MLS"
+ ],
+ "result": {
+  "item": "adpother:diamond_vacuum_bag"
+ },
+ "show_notification": true
+}

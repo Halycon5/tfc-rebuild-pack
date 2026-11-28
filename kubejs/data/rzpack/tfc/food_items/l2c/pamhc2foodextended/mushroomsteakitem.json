@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:mushroomsteakitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.05,
+ "water": 10.0,
+ "vegetables": 0.73,
+ "protein": 1.37,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/mushroomsteakitem"
+}

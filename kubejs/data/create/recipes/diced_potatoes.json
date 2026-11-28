@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:food/potato"
+  }
+ ],
+ "processingTime": 40,
+ "results": [
+  {
+   "count": 2,
+   "item": "moredelight:diced_potatoes"
+  }
+ ]
+}

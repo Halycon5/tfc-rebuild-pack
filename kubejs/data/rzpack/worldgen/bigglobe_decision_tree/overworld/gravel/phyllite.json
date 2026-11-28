@@ -1,0 +1,9 @@
+{
+	"result": {
+		"type": "constant",
+		"value": {
+			"surfaceState": "tfc:rock/gravel/phyllite",
+			"subsurfaceState": "tfc:rock/gravel/phyllite"
+		}
+	}
+}

@@ -1,0 +1,11 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "thaumcraft:void_metal_ingot"
+ },
+ "result_fluid": {
+  "fluid": "rzpack:molten_void_metal",
+  "amount": 100
+ },
+ "temperature": 1600
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "tfc:fire_clay"
+  },
+  {
+   "tag": "minecraft:sand"
+  },
+  {
+   "tag": "forge:gravel"
+  }
+ ],
+ "result": {
+  "item": "tconstruct:grout",
+  "count": 2
+ }
+}

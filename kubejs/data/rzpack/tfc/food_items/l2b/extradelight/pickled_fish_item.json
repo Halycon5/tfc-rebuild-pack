@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:pickled_fish_item"
+ },
+ "hunger": 4,
+ "saturation": 0.3,
+ "decay_modifier": 1.5,
+ "vegetables": 0.75,
+ "protein": 0.75
+}

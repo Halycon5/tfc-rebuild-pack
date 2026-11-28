@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:damagable_melting",
+ "ingredient": {
+  "item": "tfc:metal/saw/copper"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 100,
+  "unit_size": 10
+ },
+ "temperature": 1080,
+ "time": 53
+}

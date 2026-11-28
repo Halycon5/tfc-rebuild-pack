@@ -1,0 +1,15 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:grout",
+ "pattern": [
+  "     ",
+  "X   X",
+  "X   X",
+  "XXXXX",
+  "     "
+ ],
+ "result": {
+  "item": "rzpack:unfired_seared_channel",
+  "count": 3
+ }
+}

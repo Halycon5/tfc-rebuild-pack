@@ -1,0 +1,22 @@
+{
+ "type": "tfmg:coking",
+ "ingredients": [
+  {
+   "tag": "minecraft:logs_that_burn"
+  }
+ ],
+ "processingTime": 600,
+ "results": [
+  {
+   "item": "minecraft:charcoal"
+  },
+  {
+   "amount": 50,
+   "fluid": "immersiveengineering:creosote"
+  },
+  {
+   "amount": 20,
+   "fluid": "nuclearcraft:carbon_dioxide"
+  }
+ ]
+}

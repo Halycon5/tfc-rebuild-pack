@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "farmersdelight:fruit_salad"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 3.82,
+ "water": 10.0,
+ "fruit": 3.2,
+ "vegetables": 0.6,
+ "__from": "farmersdelight:fruit_salad"
+}

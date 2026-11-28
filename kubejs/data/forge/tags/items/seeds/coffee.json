@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "extradelight:green_coffee"
+  ],
+  "remove": [
+    "rusticdelight:coffee_beans"
+  ]
+}

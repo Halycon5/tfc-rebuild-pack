@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:chorusjuiceitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.6,
+ "water": 10.0,
+ "fruit": 3.2,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodcore/chorusjuiceitem"
+}

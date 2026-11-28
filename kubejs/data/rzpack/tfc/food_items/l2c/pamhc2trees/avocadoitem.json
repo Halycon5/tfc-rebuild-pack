@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2trees:avocadoitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "water": 2,
+ "decay_modifier": 3.0,
+ "fruit": 0.75
+}

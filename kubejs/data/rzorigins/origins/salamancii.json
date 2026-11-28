@@ -1,0 +1,20 @@
+{
+  "name": "Salamancii",
+  "description": "Salamander-and-shark amphibians with denticled scales, venomous talons and fangs, lime-green toxic blood and glowing eyes. Ageless, deadly, and terribly fragile: open at full force, then get to the water. (Milk's Resonance Zero.)",
+  "icon": {
+    "item": "minecraft:axolotl_bucket"
+  },
+  "impact": 3,
+  "order": 50,
+  "powers": [
+    "rzorigins:salamancii/nightborn",
+    "rzorigins:salamancii/amphibious",
+    "rzorigins:salamancii/thermal",
+    "rzorigins:salamancii/venom",
+    "rzorigins:salamancii/caustic_spray",
+    "rzorigins:salamancii/frenzy",
+    "rzorigins:salamancii/silent",
+    "rzorigins:salamancii/frail",
+    "rzorigins:salamancii/ageless"
+  ]
+}

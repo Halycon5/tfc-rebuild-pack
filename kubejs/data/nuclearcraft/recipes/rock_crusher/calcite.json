@@ -1,0 +1,21 @@
+{
+ "type": "nuclearcraft:rock_crusher",
+ "input": [
+  {
+   "item": "tfc:rock/cobble/marble",
+   "count": 5
+  }
+ ],
+ "output": [
+  {
+   "count": 2,
+   "tag": "forge:dusts/calcium"
+  },
+  {
+   "tag": "forge:dusts/potassium"
+  }
+ ],
+ "powerModifier": 1,
+ "radiation": 1,
+ "timeModifier": 1
+}

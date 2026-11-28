@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/sterling_silver_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/sterling_silver",
+  "amount": 50
+ },
+ "temperature": 950,
+ "time": 35
+}

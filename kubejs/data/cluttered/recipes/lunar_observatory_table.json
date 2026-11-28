@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "f": {
+   "item": "tfc:wood/planks/spruce_fence"
+  },
+  "o": {
+   "item": "tfc:wood/planks/oak_slab"
+  },
+  "s": {
+   "item": "tfc:wood/planks/spruce"
+  }
+ },
+ "pattern": [
+  "sos",
+  "f f"
+ ],
+ "result": {
+  "item": "cluttered:lunar_observatory_table"
+ },
+ "show_notification": false
+}

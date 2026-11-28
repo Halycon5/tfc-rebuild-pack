@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/zinc_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/zinc",
+  "amount": 50
+ },
+ "temperature": 420,
+ "time": 24
+}

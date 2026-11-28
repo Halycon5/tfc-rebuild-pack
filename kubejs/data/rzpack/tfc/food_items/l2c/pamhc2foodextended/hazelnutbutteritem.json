@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:hazelnutbutteritem"
+ },
+ "hunger": 2,
+ "saturation": 1.2,
+ "decay_modifier": 1.5,
+ "dairy": 1.5
+}

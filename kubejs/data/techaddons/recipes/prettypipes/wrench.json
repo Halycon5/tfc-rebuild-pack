@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PI ",
+  "II ",
+  "  D"
+ ],
+ "key": {
+  "P": {
+   "item": "prettypipes:pipe"
+  },
+  "I": {
+   "tag": "forge:rods/copper"
+  },
+  "D": {
+   "tag": "forge:dyes/red"
+  }
+ },
+ "result": {
+  "item": "prettypipes:wrench"
+ }
+}

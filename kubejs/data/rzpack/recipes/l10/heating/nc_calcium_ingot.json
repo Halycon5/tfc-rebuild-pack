@@ -1,0 +1,10 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "tag": "forge:dusts/calcium"
+ },
+ "result_item": {
+  "item": "nuclearcraft:calcium_ingot"
+ },
+ "temperature": 1200
+}

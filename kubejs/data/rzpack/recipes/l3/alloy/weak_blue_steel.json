@@ -1,0 +1,26 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "fluid": "tfc:metal/black_steel",
+   "amount": 55
+  },
+  {
+   "fluid": "tfc:metal/steel",
+   "amount": 25
+  },
+  {
+   "fluid": "tfc:metal/bismuth_bronze",
+   "amount": 10
+  },
+  {
+   "fluid": "tfc:metal/sterling_silver",
+   "amount": 10
+  }
+ ],
+ "result": {
+  "fluid": "tfc:metal/weak_blue_steel",
+  "amount": 100
+ },
+ "temperature": 1540
+}

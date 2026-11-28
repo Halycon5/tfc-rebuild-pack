@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "delightfulburgers:chicken_burger"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.23,
+ "water": 2.5,
+ "grain": 0.82,
+ "vegetables": 2.2,
+ "protein": 1.95,
+ "__from": "delightfulburgers:chicken_burger_recipe"
+}

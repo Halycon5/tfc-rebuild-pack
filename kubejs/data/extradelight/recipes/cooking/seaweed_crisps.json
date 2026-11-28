@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredients": [
+    {
+      "item": "tfc:food/dried_kelp"
+    },
+    {
+      "item": "tfc:food/dried_kelp"
+    },
+    {
+      "tag": "c:flour"
+    },
+    {
+      "tag": "extradelight:frying_oil"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "extradelight:seaweed_crisps"
+  }
+}

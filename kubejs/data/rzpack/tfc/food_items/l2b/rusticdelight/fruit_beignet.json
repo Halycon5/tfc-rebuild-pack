@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:fruit_beignet"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 3.32,
+ "water": 2.5,
+ "grain": 0.74,
+ "fruit": 0.6,
+ "vegetables": 1.44,
+ "__from": "rusticdelight:cooking/fruit_beignet"
+}

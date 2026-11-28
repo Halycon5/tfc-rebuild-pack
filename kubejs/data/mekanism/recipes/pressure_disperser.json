@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "#": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "A": {
+   "tag": "mekanism:alloys/infused"
+  },
+  "S": {
+   "tag": "forge:ingots/steel"
+  }
+ },
+ "pattern": [
+  "S#S",
+  "#A#",
+  "S#S"
+ ],
+ "result": {
+  "item": "mekanism:pressure_disperser"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:naanitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.15,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/naanitem"
+}

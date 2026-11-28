@@ -1,0 +1,13 @@
+name = "MekaJadeUpgrades-Unofficial-1.1.0"
+filename = "MekaJadeUpgrades-Unofficial-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UI7pySh8/versions/Icycwjfn/MekaJadeUpgrades-Unofficial-1.1.0.jar"
+hash-format = "sha512"
+hash = "1b8f3432e02c05d1d4aa25fa2bc4b0e60f06802212228079f12740ad7ae34cdd36b6091d76329a4be5fe2ba90612a08f7ea1ef8080cf46e79e5f0583d9c3a276"
+
+[update]
+[update.modrinth]
+mod-id = "UI7pySh8"
+version = "Icycwjfn"

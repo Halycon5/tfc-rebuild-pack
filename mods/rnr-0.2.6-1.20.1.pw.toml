@@ -1,0 +1,13 @@
+name = "rnr-0.2.6-1.20.1"
+filename = "rnr-0.2.6-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ca9X1Phr/versions/D1Jm0lRN/rnr-0.2.6-1.20.1.jar"
+hash-format = "sha512"
+hash = "1ebb36ab2fda361b9552fdf4bb2e6bb469913b37ddecda57b97c0c8a7af4851d92cf2c2820aa2c272b81c391d1d19fec790dd1858d8d4504bb65fd766ddf3e78"
+
+[update]
+[update.modrinth]
+mod-id = "ca9X1Phr"
+version = "D1Jm0lRN"

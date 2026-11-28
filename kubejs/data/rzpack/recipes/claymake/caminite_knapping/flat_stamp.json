@@ -1,0 +1,14 @@
+{
+ "type": "tfc:knapping",
+ "knapping_type": "rzpack:caminite",
+ "pattern": [
+  "XXXXX",
+  "X   X",
+  "X   X",
+  "X   X",
+  "XXXXX"
+ ],
+ "result": {
+  "item": "embers:raw_flat_stamp"
+ }
+}

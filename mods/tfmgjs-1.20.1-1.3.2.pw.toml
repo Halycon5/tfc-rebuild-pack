@@ -1,0 +1,13 @@
+name = "tfmgjs-1.20.1-1.3.2"
+filename = "tfmgjs-1.20.1-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HXlL9LeK/versions/eydRRf0X/tfmgjs-1.20.1-1.3.2.jar"
+hash-format = "sha512"
+hash = "cc392c979d57e003064da91e731210cc3927601047b5139cf59b7547691323db4ea6ab696fb35682996d721c63982c403333a057f22a459d6419310661f0321a"
+
+[update]
+[update.modrinth]
+mod-id = "HXlL9LeK"
+version = "eydRRf0X"

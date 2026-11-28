@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "acacia_rack",
+ "pattern": [
+  "# #",
+  " B ",
+  "# #"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/acacia"
+  },
+  "B": {
+   "item": "tfc:poured_glass"
+  }
+ },
+ "result": {
+  "item": "vinery:acacia_wine_rack_mid"
+ }
+}

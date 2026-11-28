@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:tiropitaitem"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 1.2,
+ "water": 0.33,
+ "fruit": 0.47,
+ "vegetables": 0.1,
+ "protein": 0.23,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/tiropitaitem"
+}

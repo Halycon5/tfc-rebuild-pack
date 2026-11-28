@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:crops/hazelnut/shelled"
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:roasted_hazelnuts",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

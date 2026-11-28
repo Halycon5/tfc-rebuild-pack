@@ -1,0 +1,20 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "tag": "c:crops/coffee/green"
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:coffee_beans",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

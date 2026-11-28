@@ -1,0 +1,17 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "item": "minecraft:gunpowder"
+  },
+  {
+   "item": "tfc:powder/sulfur"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:medium_ammunition_gunpowder"
+  }
+ ]
+}

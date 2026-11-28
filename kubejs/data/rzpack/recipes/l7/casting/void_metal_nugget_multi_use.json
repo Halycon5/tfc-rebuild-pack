@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/multi_use/nugget"
+ },
+ "fluid": {
+  "fluid": "rzpack:molten_void_metal",
+  "amount": 10
+ },
+ "result": "thaumcraft:void_metal_nugget",
+ "cooling_time": 21
+}

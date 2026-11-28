@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:surfandturfitem"
+ },
+ "hunger": 4,
+ "saturation": 2.2,
+ "decay_modifier": 3.06,
+ "water": 0.85,
+ "vegetables": 0.75,
+ "protein": 1.63,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/surfandturfitem"
+}

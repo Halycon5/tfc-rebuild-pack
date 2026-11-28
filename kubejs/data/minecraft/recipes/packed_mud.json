@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "tfc:mud"
+  },
+  {
+   "item": "tfc:straw"
+  }
+ ],
+ "result": {
+  "item": "minecraft:packed_mud"
+ }
+}

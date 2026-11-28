@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "conditions": [
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_coffee"
+    },
+    {
+      "type": "rusticdelight:config_boolean",
+      "settingId": "enable_syrup_foods"
+    }
+  ],
+  "ingredients": [
+    {
+      "item": "extradelight:coffee"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "tag": "rusticdelight:syrup"
+    }
+  ],
+  "result": {
+    "item": "rusticdelight:syrup_coffee"
+  }
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:lemonlimesodaitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "fruit": 1.24,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/lemonlimesodaitem"
+}

@@ -1,0 +1,27 @@
+{
+ "type": "mine_workbenchs:workbench_5x5",
+ "pattern": [
+  "OIIIO",
+  "IDDDI",
+  "IDWDI",
+  "IDDDI",
+  "OIIIO"
+ ],
+ "key": {
+  "O": {
+   "item": "minecraft:obsidian"
+  },
+  "I": {
+   "tag": "forge:ingots/wrought_iron"
+  },
+  "D": {
+   "tag": "forge:gems/flawless"
+  },
+  "W": {
+   "item": "mine_workbenchs:workbench_5x5"
+  }
+ },
+ "result": {
+  "item": "mine_workbenchs:workbench_7x7"
+ }
+}

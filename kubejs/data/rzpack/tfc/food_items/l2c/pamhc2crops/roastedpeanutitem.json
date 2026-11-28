@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2crops:roastedpeanutitem"
+ },
+ "hunger": 4,
+ "saturation": 2.0,
+ "decay_modifier": 0.48,
+ "protein": 0.75,
+ "__from": "rzpack:l2c/heating/pamhc2crops/roastedpeanutitem_campfire"
+}

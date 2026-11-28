@@ -1,0 +1,36 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "minecraft:small_flowers"
+  },
+  {
+   "tag": "minecraft:small_flowers"
+  },
+  [
+   {
+    "item": "tfc:coral/horn_coral"
+   },
+   {
+    "item": "tfc:coral/brain_coral"
+   },
+   {
+    "item": "tfc:coral/tube_coral"
+   },
+   {
+    "item": "tfc:coral/bubble_coral"
+   },
+   {
+    "item": "tfc:coral/fire_coral"
+   }
+  ],
+  {
+   "item": "minecraft:bone_meal"
+  }
+ ],
+ "result": {
+  "count": 2,
+  "item": "create:tree_fertilizer"
+ }
+}

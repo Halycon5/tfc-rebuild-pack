@@ -1,0 +1,27 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:firmtofu"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:condiments/soysauce"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:spices/blackpepper"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:rawtofeakitem",
+  "count": 2
+ }
+}

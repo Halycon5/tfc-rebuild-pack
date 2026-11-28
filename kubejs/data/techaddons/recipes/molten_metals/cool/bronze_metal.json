@@ -1,0 +1,16 @@
+{
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "item": "molten_metals:molten_bronze_ingot_mold"
+  }
+ ],
+ "results": [
+  {
+   "item": "tfc:metal/ingot/bronze"
+  },
+  {
+   "item": "molten_metals:ingot_mold"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "Big_Globe-5.3.2-MC1.20.1"
+filename = "Big_Globe-5.3.2-MC1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xsng1aJf/versions/PHDI0Kvp/Big%20Globe-5.3.2-MC1.20.1.jar"
+hash-format = "sha512"
+hash = "a01178dace2f01b8ad343d9c4bfe58cb742bb7f252de6bd075f6e89c1bf62e6714190fd938c0e7100bcbb473256e3717eae82e60998d84b9bd8953c6befd1925"
+
+[update]
+[update.modrinth]
+mod-id = "xsng1aJf"
+version = "PHDI0Kvp"

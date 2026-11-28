@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "type": "tconstruct:no_container",
+  "item": "tconstruct:copper_can"
+ },
+ "result": {
+  "fluid": "tfc:metal/copper",
+  "amount": 100
+ },
+ "temperature": 1080,
+ "time": 53
+}

@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "oceansdelight:elder_guardian_slab"
+ },
+ "hunger": 5,
+ "saturation": 1.8,
+ "decay_modifier": 1.5
+}

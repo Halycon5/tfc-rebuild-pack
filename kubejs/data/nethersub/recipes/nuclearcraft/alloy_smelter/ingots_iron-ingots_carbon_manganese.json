@@ -1,0 +1,22 @@
+{
+ "type": "nuclearcraft:alloy_smelter",
+ "input": [
+  {
+   "count": 9,
+   "tag": "forge:ingots/steel"
+  },
+  {
+   "count": 1,
+   "tag": "forge:ingots/chromium"
+  }
+ ],
+ "output": [
+  {
+   "count": 10,
+   "item": "nuclearcraft:hsla_steel_ingot"
+  }
+ ],
+ "powerModifier": 2.5,
+ "radiation": 1,
+ "timeModifier": 8.5
+}

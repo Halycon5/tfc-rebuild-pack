@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/fig_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:yellow_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:yellow_floor_chair_cherry",
+  "count": 1
+ }
+}

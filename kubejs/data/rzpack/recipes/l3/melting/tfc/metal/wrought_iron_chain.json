@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/chain/wrought_iron"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 6
+ },
+ "temperature": 1535,
+ "time": 16
+}

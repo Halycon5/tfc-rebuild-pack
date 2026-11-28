@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:sweetpickleitem"
+ },
+ "hunger": 4,
+ "saturation": 2.3,
+ "decay_modifier": 2.41,
+ "vegetables": 0.64,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/sweetpickleitem"
+}

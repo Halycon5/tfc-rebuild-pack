@@ -1,0 +1,17 @@
+{
+ "type": "create:compacting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/lead"
+  },
+  {
+   "tag": "forge:sheets/copper"
+  }
+ ],
+ "results": [
+  {
+   "item": "prma:762x54_head",
+   "count": 10
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "tag": "forge:rods/gold"
+  },
+  {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  {
+   "item": "tfc_metallum_modern:metal/ingot/pewter"
+  },
+  {
+   "tag": "forge:slimeballs"
+  }
+ ],
+ "result": {
+  "item": "createaddition:large_connector",
+  "count": 2
+ }
+}

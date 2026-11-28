@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:caramel_custard"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 0.3,
+ "protein": 0.7,
+ "dairy": 1.72,
+ "__from": "extradelight:cooking/caramel_custard"
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "rzpack:seeds/salmonberry"
+  ],
+  "remove": [
+    "delightful:salmonberry_pips"
+  ]
+}

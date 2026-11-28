@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:food/beet"
+ },
+ "result": {
+  "amount": 50,
+  "tag": "forge:beetroot_soup"
+ },
+ "temperature": 100,
+ "time": 33
+}

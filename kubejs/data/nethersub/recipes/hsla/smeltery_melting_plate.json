@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "tag": "forge:plates/hsla_steel"
+ },
+ "result": {
+  "fluid": "nuclearcraft:hsla_steel",
+  "amount": 200
+ },
+ "temperature": 1400,
+ "time": 85
+}

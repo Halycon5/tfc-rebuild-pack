@@ -1,0 +1,133 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "tfc:black_bear",
+   "required": false
+  },
+  {
+   "id": "tfc:grizzly_bear",
+   "required": false
+  },
+  {
+   "id": "tfc:polar_bear",
+   "required": false
+  },
+  {
+   "id": "tfc:cougar",
+   "required": false
+  },
+  {
+   "id": "tfc:panther",
+   "required": false
+  },
+  {
+   "id": "tfc:lion",
+   "required": false
+  },
+  {
+   "id": "tfc:sabertooth",
+   "required": false
+  },
+  {
+   "id": "tfc:tiger",
+   "required": false
+  },
+  {
+   "id": "tfc:crocodile",
+   "required": false
+  },
+  {
+   "id": "tfc:wolf",
+   "required": false
+  },
+  {
+   "id": "tfc:direwolf",
+   "required": false
+  },
+  {
+   "id": "tfc:hyena",
+   "required": false
+  },
+  {
+   "id": "tfc:orca",
+   "required": false
+  },
+  {
+   "id": "tfc:boar",
+   "required": false
+  },
+  {
+   "id": "minecraft:polar_bear",
+   "required": false
+  },
+  {
+   "id": "minecraft:wolf",
+   "required": false
+  },
+  {
+   "id": "minecraft:iron_golem",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:bulwark",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:commando",
+   "required": false
+  },
+  {
+   "id": "immersiveengineering:fusilier",
+   "required": false
+  },
+  {
+   "id": "recruits:bowman",
+   "required": false
+  },
+  {
+   "id": "recruits:crossbowman",
+   "required": false
+  },
+  {
+   "id": "recruits:horseman",
+   "required": false
+  },
+  {
+   "id": "recruits:recruit",
+   "required": false
+  },
+  {
+   "id": "recruits:recruit_shieldman",
+   "required": false
+  },
+  {
+   "id": "recruits:nomad",
+   "required": false
+  },
+  {
+   "id": "recruits:scout",
+   "required": false
+  },
+  {
+   "id": "recruits:siege_engineer",
+   "required": false
+  },
+  {
+   "id": "embers:ancient_golem",
+   "required": false
+  },
+  {
+   "id": "thaumcraft:golem",
+   "required": false
+  },
+  {
+   "id": "thaumcraft:pech",
+   "required": false
+  },
+  {
+   "id": "thaumcraft:wisp",
+   "required": false
+  }
+ ]
+}

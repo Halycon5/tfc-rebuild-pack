@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/rich_magnetite"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 35
+ },
+ "temperature": 1535,
+ "time": 38,
+ "rate": "metal"
+}

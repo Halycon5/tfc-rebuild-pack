@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc_ie_addon:ore/poor_uraninite"
+  }
+ },
+ "output": {
+  "item": "tfc_ie_addon:powder/uraninite",
+  "count": 6
+ }
+}

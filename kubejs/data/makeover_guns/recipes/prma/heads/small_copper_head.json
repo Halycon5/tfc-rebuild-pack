@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/lead"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "item": "prma:small_copper_head",
+   "count": 24
+  }
+ ]
+}

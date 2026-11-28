@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "   ",
+  "GGG",
+  "PLP"
+ ],
+ "key": {
+  "P": {
+   "item": "engineersdecor:metal_bar"
+  },
+  "L": {
+   "item": "minecraft:glowstone"
+  },
+  "G": {
+   "item": "tfc:lamp_glass"
+  }
+ },
+ "result": {
+  "item": "engineersdecor:iron_inset_light",
+  "count": 8
+ }
+}

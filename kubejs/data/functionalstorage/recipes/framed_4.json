@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "C": {
+   "tag": "forge:chests/wooden"
+  },
+  "P": {
+   "tag": "forge:nuggets/iron"
+  }
+ },
+ "pattern": [
+  "CPC",
+  "PPP",
+  "CPC"
+ ],
+ "result": {
+  "count": 4,
+  "item": "functionalstorage:framed_4"
+ },
+ "show_notification": true
+}

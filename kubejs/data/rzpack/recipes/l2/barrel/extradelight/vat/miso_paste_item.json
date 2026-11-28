@@ -1,0 +1,21 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:soybeans/cooked"
+      }
+    },
+    "count": 3
+  },
+  "input_fluid": {
+    "ingredient": "tfc:brine",
+    "amount": 250
+  },
+  "output_item": {
+    "item": "extradelight:miso_paste_item",
+    "count": 3
+  },
+  "duration": 96000
+}

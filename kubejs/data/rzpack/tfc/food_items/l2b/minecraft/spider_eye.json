@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "minecraft:spider_eye"
+ },
+ "hunger": 2,
+ "saturation": 0.8,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

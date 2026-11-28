@@ -1,0 +1,24 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "type": "forge:partial_nbt",
+      "item": "rzpack:unbaked/sheet",
+      "nbt": {
+        "RzBake": "extradelight:nut_butter_cookie_block"
+      }
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:nut_butter_cookie_block",
+      "count": 4
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

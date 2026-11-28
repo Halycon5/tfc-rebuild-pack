@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "key": {
+  "X": {
+   "item": "tfc:metal/ingot/wrought_iron"
+  },
+  "B": {
+   "item": "minecraft:stick"
+  }
+ },
+ "pattern": [
+  " B ",
+  "XBX",
+  "XXX"
+ ],
+ "result": {
+  "item": "herbalbrews:cauldron"
+ }
+}

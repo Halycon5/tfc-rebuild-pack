@@ -1,0 +1,9 @@
+{
+ "type": "wizards_reborn:arcanum_dust_transmutation",
+ "from": {
+  "item": "tfc:ore/poor_native_gold/dolomite"
+ },
+ "to": {
+  "item": "rzpack:magic/arcane_gold_ore/dolomite"
+ }
+}

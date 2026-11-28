@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/red_steel_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/red_steel",
+  "amount": 50
+ },
+ "temperature": 1540,
+ "time": 45
+}

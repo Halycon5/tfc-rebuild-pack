@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:chocolatechippancakesitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 0.3,
+ "grain": 1.04,
+ "protein": 0.48,
+ "dairy": 0.64,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/chocolatechippancakesitem"
+}

@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:acacia_chest_boat"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:acacia_boat"
+    },
+    {
+      "item": "minecraft:chest"
+    }
+  ],
+  "tool": {
+    "tag": "minecraft:hoes"
+  }
+}

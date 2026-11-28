@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:briochebunitem"
+ },
+ "hunger": 5,
+ "saturation": 3.9,
+ "decay_modifier": 1.2,
+ "water": 1.83,
+ "fruit": 0.47,
+ "protein": 0.5,
+ "dairy": 0.6,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/briochebunitem"
+}

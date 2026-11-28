@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "miners_delight:insect_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.0,
+ "grain": 0.97,
+ "protein": 0.84,
+ "__from": "miners_delight:insect_sandwich"
+}

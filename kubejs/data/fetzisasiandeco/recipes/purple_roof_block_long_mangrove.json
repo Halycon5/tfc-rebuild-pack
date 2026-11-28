@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "##_",
+  "OO#"
+ ],
+ "key": {
+  "#": {
+   "item": "fetzisasiandeco:purple_mud_bricks"
+  },
+  "O": {
+   "item": "tfc:wood/planks/mangrove"
+  },
+  "_": {
+   "item": "fetzisasiandeco:purple_mud_brick_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:purple_roof_block_long_mangrove",
+  "count": 6
+ }
+}

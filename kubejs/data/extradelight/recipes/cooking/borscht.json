@@ -1,0 +1,44 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "extradelight:broth"
+    },
+    {
+      "tag": "extradelight:processed/beetroot"
+    },
+    {
+      "tag": "extradelight:processed/carrot"
+    },
+    {
+      "tag": "extradelight:processed/cabbage"
+    },
+    {
+      "tag": "extradelight:processed/potato"
+    },
+    {
+      "type": "extradelight:compound",
+      "children": [
+        {
+          "item": "extradelight:sliced_tomato"
+        },
+        {
+          "item": "firmalife:food/tomato_sauce"
+        },
+        {
+          "item": "tfc:food/tomato"
+        }
+      ]
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 4,
+    "id": "tfc_gourmet:borscht"
+  }
+}

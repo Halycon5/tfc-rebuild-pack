@@ -1,0 +1,53 @@
+{
+ "type": "farmersdelight:cooking",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:gourmetporkpattyitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:briochebunitem"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/tomato"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:leafyvegetables"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:crops/avocado"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "pamhc2foodextended:friedonionsitem"
+   }
+  }
+ ],
+ "result": {
+  "item": "pamhc2foodextended:gourmetporkburgeritem",
+  "count": 1
+ },
+ "cookingtime": 200,
+ "experience": 1.0,
+ "fluid": {
+  "amount": 100,
+  "ingredient": {
+   "tag": "rzpack:cooking_oil"
+  }
+ }
+}

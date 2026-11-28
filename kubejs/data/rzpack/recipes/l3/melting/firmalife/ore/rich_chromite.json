@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "firmalife:ore/rich_chromite"
+ },
+ "result": {
+  "fluid": "firmalife:metal/chromium",
+  "amount": 35
+ },
+ "temperature": 1250,
+ "time": 34
+}

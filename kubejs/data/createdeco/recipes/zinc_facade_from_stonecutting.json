@@ -1,0 +1,8 @@
+{
+ "type": "minecraft:stonecutting",
+ "count": 4,
+ "ingredient": {
+  "item": "tfc:metal/ingot/zinc"
+ },
+ "result": "createdeco:zinc_facade"
+}

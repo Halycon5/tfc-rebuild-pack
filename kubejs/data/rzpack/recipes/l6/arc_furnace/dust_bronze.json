@@ -1,0 +1,14 @@
+{
+ "type": "immersiveengineering:arc_furnace",
+ "input": {
+  "item": "mekanism:dust_bronze"
+ },
+ "results": [
+  {
+   "item": "tfc:metal/ingot/bronze"
+  }
+ ],
+ "additives": [],
+ "time": 100,
+ "energy": 51200
+}

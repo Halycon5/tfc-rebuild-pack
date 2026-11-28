@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "bigglobe:molten_cave",
+    "bigglobe:volcano"
+  ],
+  "spawners": {
+    "type": "thaumcraft:fire_bat",
+    "weight": 10,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

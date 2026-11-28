@@ -1,0 +1,45 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_barrel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "immersiveengineering:gunpart_hammer"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/black_steel"
+   },
+   "count": 2
+  },
+  {
+   "item": {
+    "tag": "forge:rods/black_steel"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "item": "create:precision_mechanism"
+   },
+   "count": 1
+  },
+  {
+   "item": {
+    "tag": "makeover_guns:polymer"
+   },
+   "count": 1
+  }
+ ],
+ "result": {
+  "type": "gun",
+  "id": "tacz:tec_9"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

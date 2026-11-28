@@ -1,0 +1,10 @@
+{
+	"type": "bigglobe:script",
+	"params": {
+		"type": "float",
+		"is_3d": false
+	},
+	"script": [
+		"return(float(9.0L + (21.0L * double(`bigglobe:overworld/raw/temperature`))))"
+	]
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "pamhc2trees:dragonfruititem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "water": 5.0,
+ "decay_modifier": 3.5,
+ "fruit": 1.0
+}

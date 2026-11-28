@@ -1,0 +1,13 @@
+{
+ "type": "immersivegeology:foundry",
+ "energy": 1152,
+ "input": {
+  "amount": 200,
+  "tag": "forge:steel"
+ },
+ "mold": "immersivegeology:mold_plate_graphite",
+ "result": {
+  "item": "tfc:metal/sheet/steel"
+ },
+ "time": 3
+}

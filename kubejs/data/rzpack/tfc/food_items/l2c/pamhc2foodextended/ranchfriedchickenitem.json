@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:ranchfriedchickenitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 2.56,
+ "water": 1.0,
+ "grain": 0.64,
+ "vegetables": 0.4,
+ "protein": 1.48,
+ "dairy": 0.44,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/ranchfriedchickenitem"
+}

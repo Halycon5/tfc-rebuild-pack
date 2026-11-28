@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/poor_native_gold"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 15
+ },
+ "temperature": 1060,
+ "time": 21,
+ "rate": "metal"
+}

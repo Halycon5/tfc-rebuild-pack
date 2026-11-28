@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodcore:porkpotpieitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 1.2,
+ "vegetables": 1.55,
+ "protein": 0.93,
+ "__from": "rzpack:l2c/oven/pamhc2foodcore/porkpotpieitem"
+}

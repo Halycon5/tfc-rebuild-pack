@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "# ",
+  "#W"
+ ],
+ "key": {
+  "#": {
+   "item": "tfc:wood/planks/spruce_slab"
+  },
+  "W": {
+   "item": "fetzisasiandeco:gray_cushion"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:gray_floor_chair_spruce",
+  "count": 1
+ }
+}

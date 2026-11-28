@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:seedsoupitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.0,
+ "water": 20.0,
+ "grain": 0.2,
+ "fruit": 0.44,
+ "vegetables": 1.08,
+ "protein": 0.07,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/seedsoupitem"
+}

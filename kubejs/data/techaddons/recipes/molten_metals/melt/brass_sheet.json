@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "tag": "forge:sheets/brass"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/brass",
+   "amount": 200
+  }
+ ]
+}

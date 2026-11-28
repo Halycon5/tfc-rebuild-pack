@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:mint_chip_ice_cream"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.0,
+ "grain": 0.08,
+ "vegetables": 0.08,
+ "dairy": 0.08,
+ "__from": "extradelight:chilling/mint_chip_ice_cream"
+}

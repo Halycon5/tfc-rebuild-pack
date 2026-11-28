@@ -1,0 +1,31 @@
+{
+ "type": "sophisticatedcore:upgrade_next_tier",
+ "conditions": [
+  {
+   "type": "sophisticatedcore:item_enabled",
+   "itemRegistryName": "sophisticatedbackpacks:battery_upgrade"
+  }
+ ],
+ "key": {
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "C": {
+   "item": "immersiveengineering:capacitor_lv"
+  },
+  "B": {
+   "item": "sophisticatedbackpacks:upgrade_base"
+  }
+ },
+ "pattern": [
+  "SRS",
+  "CBC",
+  "SRS"
+ ],
+ "result": {
+  "item": "sophisticatedbackpacks:battery_upgrade"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:bacon_egg_cheese_sandwich"
+ },
+ "hunger": 4,
+ "saturation": 2.6,
+ "decay_modifier": 2.0,
+ "protein": 1.8,
+ "dairy": 2.4,
+ "__from": "extradelight:crafting/bacon_egg_cheese_sandwich_egg"
+}

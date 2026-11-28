@@ -1,0 +1,22 @@
+{
+ "type": "tconstruct:alloy",
+ "inputs": [
+  {
+   "fluid": "tfc:metal/zinc",
+   "amount": 30
+  },
+  {
+   "fluid": "tfc:metal/copper",
+   "amount": 55
+  },
+  {
+   "fluid": "tfc:metal/bismuth",
+   "amount": 15
+  }
+ ],
+ "result": {
+  "fluid": "tfc:metal/bismuth_bronze",
+  "amount": 100
+ },
+ "temperature": 1080
+}

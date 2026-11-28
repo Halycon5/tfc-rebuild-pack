@@ -1,0 +1,36 @@
+{
+ "type": "thaumcraft:infusion",
+ "central": {
+  "item": "thaumcraft:arcane_lamp"
+ },
+ "components": [
+  {
+   "tag": "forge:ingots/gold"
+  },
+  {
+   "item": "tfc:food/wheat"
+  },
+  {
+   "item": "thaumcraft:shard_fire"
+  },
+  {
+   "tag": "forge:ingots/gold"
+  },
+  {
+   "item": "tfc:food/carrot"
+  },
+  {
+   "item": "thaumcraft:shard_fire"
+  }
+ ],
+ "aspects": {
+  "bestia": 16,
+  "victus": 16,
+  "lux": 8
+ },
+ "instability": 4,
+ "result": {
+  "item": "thaumcraft:lamp_fertility"
+ },
+ "research": "LAMPFERTILITY"
+}

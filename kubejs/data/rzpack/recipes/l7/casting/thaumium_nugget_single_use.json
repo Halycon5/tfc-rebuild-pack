@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "tag": "tconstruct:casts/single_use/nugget"
+ },
+ "fluid": {
+  "fluid": "rzpack:molten_thaumium",
+  "amount": 10
+ },
+ "result": "thaumcraft:thaumium_nugget",
+ "cooling_time": 21,
+ "cast_consumed": true
+}

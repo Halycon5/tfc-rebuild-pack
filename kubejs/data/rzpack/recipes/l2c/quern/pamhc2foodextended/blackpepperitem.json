@@ -1,0 +1,10 @@
+{
+ "type": "tfc:quern",
+ "ingredient": {
+  "tag": "forge:crops/peppercorn"
+ },
+ "result": {
+  "item": "pamhc2foodextended:blackpepperitem",
+  "count": 1
+ }
+}

@@ -1,0 +1,68 @@
+{
+  "type": "tfc:advanced_shapeless_crafting",
+  "ingredients": [
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "type": "extradelight:compound",
+        "children": [
+          {
+            "tag": "c:foods/cookie"
+          },
+          {
+            "tag": "c:graham_cracker"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "type": "extradelight:compound",
+        "children": [
+          {
+            "tag": "c:foods/cookie"
+          },
+          {
+            "tag": "c:graham_cracker"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "type": "extradelight:compound",
+        "children": [
+          {
+            "tag": "c:foods/cookie"
+          },
+          {
+            "tag": "c:graham_cracker"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "c:butter"
+      }
+    }
+  ],
+  "result": {
+    "stack": {
+      "item": "rzpack:unbaked/pie_dish",
+      "count": 1,
+      "nbt": {
+        "RzBake": "farmersdelight:pie_crust",
+        "display": {
+          "Name": "{\"translate\": \"rzpack.unbaked\", \"with\": [{\"translate\": \"item.farmersdelight.pie_crust\"}], \"italic\": false}"
+        }
+      }
+    },
+    "modifiers": [
+      "tfc:copy_oldest_food"
+    ]
+  }
+}

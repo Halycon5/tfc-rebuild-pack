@@ -1,0 +1,15 @@
+{
+ "type": "campfire_cooking",
+ "conditions": [
+  {
+   "type": "apotheosis:module",
+   "module": "village"
+  }
+ ],
+ "ingredient": {
+  "tag": "forge:rods/wooden"
+ },
+ "result": "minecraft:torch",
+ "experience": 0,
+ "cookingtime": 40
+}

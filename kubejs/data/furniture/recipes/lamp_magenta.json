@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "###",
+  "#B#",
+  "QB "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:stick"
+  },
+  "#": {
+   "item": "tfc:wool_cloth"
+  },
+  "Q": {
+   "tag": "forge:dyes/magenta"
+  }
+ },
+ "result": {
+  "item": "furniture:lamp_magenta",
+  "count": 2
+ }
+}

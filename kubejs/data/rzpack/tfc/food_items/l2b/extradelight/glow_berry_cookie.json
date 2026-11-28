@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:glow_berry_cookie"
+ },
+ "hunger": 2,
+ "saturation": 0.56,
+ "decay_modifier": 1.5,
+ "grain": 0.09,
+ "__from": "rzpack:l2/oven/extradelight/oven/glow_berry_cookie"
+}

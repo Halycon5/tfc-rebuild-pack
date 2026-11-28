@@ -1,0 +1,33 @@
+{
+ "type": "thaumcraft:infusion",
+ "central": {
+  "item": "thaumcraft:thaumium_helmet"
+ },
+ "components": [
+  {
+   "item": "thaumcraft:thaumium_ingot"
+  },
+  {
+   "item": "thaumcraft:thaumium_ingot"
+  },
+  {
+   "tag": "forge:ingots/gold"
+  },
+  {
+   "tag": "forge:ingots/gold"
+  },
+  {
+   "tag": "forge:gems/emerald"
+  }
+ ],
+ "aspects": {
+  "metallum": 24,
+  "tutamen": 16,
+  "praecantatio": 16
+ },
+ "instability": 3,
+ "result": {
+  "item": "thaumcraft:fortress_helmet"
+ },
+ "research": "ARMORFORTRESS"
+}

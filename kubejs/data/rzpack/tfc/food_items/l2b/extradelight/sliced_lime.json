@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "extradelight:sliced_lime"
+ },
+ "hunger": 2,
+ "saturation": 0.07,
+ "decay_modifier": 2.0,
+ "water": 1.67,
+ "fruit": 0.27,
+ "__from": "extradelight:cutting/sliced_lime_knife"
+}

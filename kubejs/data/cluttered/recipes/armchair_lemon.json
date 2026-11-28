@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "g": {
+   "item": "tfc:plant/dandelion"
+  },
+  "p": {
+   "tag": "minecraft:planks"
+  },
+  "w": {
+   "item": "tfc:wool_cloth"
+  }
+ },
+ "pattern": [
+  "www",
+  "gwg",
+  "ppp"
+ ],
+ "result": {
+  "item": "cluttered:armchair_lemon"
+ },
+ "show_notification": false
+}

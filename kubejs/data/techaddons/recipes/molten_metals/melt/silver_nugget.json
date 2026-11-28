@@ -1,0 +1,15 @@
+{
+ "type": "create:mixing",
+ "heatRequirement": "heated",
+ "ingredients": [
+  {
+   "tag": "forge:nuggets/silver"
+  }
+ ],
+ "results": [
+  {
+   "fluid": "tfc:metal/silver",
+   "amount": 10
+  }
+ ]
+}

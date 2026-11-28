@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pemmicanitem"
+ },
+ "hunger": 4,
+ "saturation": 3.1,
+ "decay_modifier": 2.06,
+ "water": 2.21,
+ "fruit": 0.68,
+ "protein": 1.51,
+ "__from": "rzpack:l2c/cooking/pamhc2foodextended/pemmicanitem"
+}

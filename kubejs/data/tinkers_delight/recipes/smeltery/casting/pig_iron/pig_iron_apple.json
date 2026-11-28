@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:casting_table",
+ "cast": {
+  "item": "tfc:food/red_apple"
+ },
+ "cast_consumed": true,
+ "fluid": {
+  "fluid": "tfc:metal/pig_iron",
+  "amount": 200
+ },
+ "result": "tinkers_delight:pig_iron_apple",
+ "cooling_time": 94
+}

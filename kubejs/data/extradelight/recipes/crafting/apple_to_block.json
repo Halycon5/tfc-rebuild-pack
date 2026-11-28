@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    },
+    {
+      "item": "tfc:food/red_apple"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "extradelight:apple_crate"
+  }
+}

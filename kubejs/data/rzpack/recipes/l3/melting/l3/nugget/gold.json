@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "minecraft:gold_nugget"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 10
+ },
+ "temperature": 1060,
+ "time": 17
+}

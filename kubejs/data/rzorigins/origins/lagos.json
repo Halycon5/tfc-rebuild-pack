@@ -1,0 +1,20 @@
+{
+  "name": "Lagos",
+  "description": "Scattered, warlike rabbit-folk who lost their world and learned nothing: small, spring-legged, spiteful, nearly impossible to kill, and devout to machines they cannot build. (Milk's Resonance Zero / Vulpera.)",
+  "icon": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "impact": 2,
+  "order": 60,
+  "powers": [
+    "rzorigins:lagos/small",
+    "rzorigins:lagos/legs",
+    "rzorigins:lagos/body",
+    "rzorigins:lagos/tenacity",
+    "rzorigins:lagos/spite",
+    "rzorigins:lagos/gospel",
+    "rzorigins:lagos/earth_mover",
+    "rzorigins:lagos/herbivore",
+    "rzorigins:lagos/machine_faith"
+  ]
+}

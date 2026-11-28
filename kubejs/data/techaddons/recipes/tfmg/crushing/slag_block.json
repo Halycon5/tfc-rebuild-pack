@@ -1,0 +1,18 @@
+{
+ "type": "create:crushing",
+ "ingredients": [
+  {
+   "item": "tfmg:slag_block"
+  }
+ ],
+ "results": [
+  {
+   "count": 2,
+   "item": "immersiveengineering:slag"
+  },
+  {
+   "chance": 0.3,
+   "item": "immersiveengineering:slag"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "TFC Metallum Modern 1.20.1-1.2.1.1"
+filename = "TFC Metallum Modern 1.20.1-1.2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bBcCWADW/versions/aFBtaEjw/TFC%20Metallum%20Modern%201.20.1-1.2.1.1.jar"
+hash-format = "sha512"
+hash = "a883715e4829dff64f23f9089f8d8202631b12d95ad13020ba7375792a9d4cea0c07aa359fad68b99d2286f0f6af57b5befa0b0f6f62067390b93169e0623422"
+
+[update]
+[update.modrinth]
+mod-id = "bBcCWADW"
+version = "aFBtaEjw"

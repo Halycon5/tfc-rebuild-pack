@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:pecanbutteritem"
+ },
+ "hunger": 2,
+ "saturation": 1.0,
+ "decay_modifier": 0.4,
+ "fruit": 0.25,
+ "protein": 0.5,
+ "__from": "rzpack:l2c/quern/pamhc2foodextended/pecanbutteritem"
+}

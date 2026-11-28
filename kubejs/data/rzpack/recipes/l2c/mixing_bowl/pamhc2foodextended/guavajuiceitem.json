@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/guava"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/guava"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:guavajuiceitem",
+  "count": 1
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:cactus"
+ },
+ "hunger": 2,
+ "saturation": 0.25,
+ "decay_modifier": 1.5,
+ "vegetables": 0.38,
+ "__from": "extradelight:cutting/sliced_cactus"
+}

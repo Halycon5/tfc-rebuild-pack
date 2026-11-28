@@ -1,0 +1,16 @@
+{
+ "type": "tfc:heating",
+ "ingredient": {
+  "item": "extradelight:sunflower_seeds"
+ },
+ "result_item": {
+  "stack": {
+   "item": "pamhc2foodcore:roastedsunflowerseedsitem",
+   "count": 1
+  },
+  "modifiers": [
+   "tfc:copy_food"
+  ]
+ },
+ "temperature": 200
+}

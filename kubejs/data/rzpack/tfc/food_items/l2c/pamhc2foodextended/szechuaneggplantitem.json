@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:szechuaneggplantitem"
+ },
+ "hunger": 5,
+ "saturation": 3.4,
+ "decay_modifier": 2.0,
+ "water": 2.0,
+ "vegetables": 3.5,
+ "protein": 1.03,
+ "__from": "rzpack:l2c/crafting/pamhc2foodextended/szechuaneggplantitem"
+}

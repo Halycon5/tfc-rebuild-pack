@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "c": {
+   "tag": "forge:chests/wooden"
+  },
+  "d": {
+   "item": "minecraft:yellow_dye"
+  },
+  "g": {
+   "item": "tfc:poured_glass"
+  },
+  "p": {
+   "tag": "minecraft:planks"
+  }
+ },
+ "pattern": [
+  "pdp",
+  "gcg",
+  "pdp"
+ ],
+ "result": {
+  "item": "cluttered:kitchen_set_yellow_cabinet_glass"
+ },
+ "show_notification": false
+}

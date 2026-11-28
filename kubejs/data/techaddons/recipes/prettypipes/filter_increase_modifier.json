@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "RMR",
+  " R "
+ ],
+ "key": {
+  "X": {
+   "item": "tfc:metal/bars/wrought_iron"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "prettypipes:blank_module"
+  }
+ },
+ "result": {
+  "item": "prettypipes:filter_increase_modifier"
+ }
+}

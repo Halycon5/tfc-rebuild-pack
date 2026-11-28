@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "#P",
+  "#P"
+ ],
+ "key": {
+  "#": {
+   "item": "afc:wood/planks/ironwood"
+  },
+  "P": {
+   "item": "fetzisasiandeco:japanese_3x3_item"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:japanese3_trapdoor_warped",
+  "count": 2
+ }
+}

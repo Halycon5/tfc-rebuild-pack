@@ -1,0 +1,16 @@
+{
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "rusticdelight:bell_pepper_orange"
+  },
+  "result_item": {
+    "stack": {
+      "item": "rusticdelight:roasted_bell_pepper_orange",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200
+}

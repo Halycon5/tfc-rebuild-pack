@@ -1,0 +1,13 @@
+name = "applied_kjs-1.0.0"
+filename = "applied_kjs-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iCP3w3D8/versions/zQj5KHOz/applied_kjs-1.0.0.jar"
+hash-format = "sha512"
+hash = "8054e90913c199876e0b99398219b364bdf54591fbbc182aed1575a8df3d06291b43612f9ea3de69fd21852aaba21fcf4c7db94d9ac2078ea4b457cc3c699c7d"
+
+[update]
+[update.modrinth]
+mod-id = "iCP3w3D8"
+version = "zQj5KHOz"

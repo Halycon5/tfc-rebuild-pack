@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "key": {
+  "B": {
+   "item": "minecraft:light_blue_dye"
+  },
+  "P": {
+   "item": "pneumaticcraft:plastic"
+  }
+ },
+ "pattern": [
+  " P ",
+  "PBP",
+  "PPP"
+ ],
+ "result": {
+  "item": "tfmg:cooling_fluid_bottle"
+ },
+ "show_notification": true
+}

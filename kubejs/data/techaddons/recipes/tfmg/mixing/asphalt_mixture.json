@@ -1,0 +1,20 @@
+{
+ "type": "create:mixing",
+ "ingredients": [
+  {
+   "tag": "forge:sand"
+  },
+  {
+   "item": "immersivepetroleum:bitumen"
+  },
+  {
+   "tag": "forge:gravel"
+  }
+ ],
+ "results": [
+  {
+   "count": 16,
+   "item": "tfmg:asphalt_mixture"
+  }
+ ]
+}

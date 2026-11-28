@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "PTP"
+ ],
+ "key": {
+  "P": {
+   "item": "create_new_age:heat_pipe"
+  },
+  "T": {
+   "item": "minecraft:redstone"
+  }
+ },
+ "result": {
+  "item": "create_new_age:heat_pump"
+ }
+}

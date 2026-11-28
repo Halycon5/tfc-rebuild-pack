@@ -1,0 +1,12 @@
+{
+  "type": "tconstruct:melting",
+  "ingredient": {
+    "item": "tfc_metallum_modern:metal/rod/pewter"
+  },
+  "result": {
+    "fluid": "tfc_metallum_modern:metal/pewter",
+    "amount": 50
+  },
+  "temperature": 270,
+  "time": 36
+}

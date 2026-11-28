@@ -1,0 +1,393 @@
+{
+ "type": "tfc:cluster_vein",
+ "config": {
+  "rarity": 160,
+  "density": 0.25,
+  "min_y": -635,
+  "max_y": -265,
+  "size": 16,
+  "random_name": "ig_thorite",
+  "blocks": [
+   {
+    "replace": [
+     "tfc:rock/raw/andesite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_andesite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_andesite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_andesite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/basalt"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_basalt"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_basalt"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_basalt"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/chalk"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_chalk"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_chalk"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_chalk"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/chert"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_chert"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_chert"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_chert"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/claystone"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_claystone"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_claystone"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_claystone"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/conglomerate"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_conglomerate"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_conglomerate"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_conglomerate"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/dacite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_dacite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_dacite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_dacite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/diorite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_diorite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_diorite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_diorite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/dolomite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_dolomite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_dolomite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_dolomite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gabbro"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_gabbro"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_gabbro"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_gabbro"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/gneiss"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_gneiss"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_gneiss"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_gneiss"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/granite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_granite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_granite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_granite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/limestone"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_limestone"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_limestone"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_limestone"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/marble"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_marble"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_marble"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_marble"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/phyllite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_phyllite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_phyllite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_phyllite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/quartzite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_quartzite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_quartzite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_quartzite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/rhyolite"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_rhyolite"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_rhyolite"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_rhyolite"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/schist"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_schist"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_schist"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_schist"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/shale"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_shale"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_shale"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_shale"
+     }
+    ]
+   },
+   {
+    "replace": [
+     "tfc:rock/raw/slate"
+    ],
+    "with": [
+     {
+      "weight": 50,
+      "block": "immersivegeology:tfc_poor_ore_block_thorite_slate"
+     },
+     {
+      "weight": 40,
+      "block": "immersivegeology:tfc_normal_ore_block_thorite_slate"
+     },
+     {
+      "weight": 10,
+      "block": "immersivegeology:tfc_rich_ore_block_thorite_slate"
+     }
+    ]
+   }
+  ]
+ }
+}

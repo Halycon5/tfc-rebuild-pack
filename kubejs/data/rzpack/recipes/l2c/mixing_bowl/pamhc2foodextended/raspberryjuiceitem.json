@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/raspberries"
+   }
+  },
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "tag": "forge:fruits/raspberries"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:raspberryjuiceitem",
+  "count": 1
+ }
+}

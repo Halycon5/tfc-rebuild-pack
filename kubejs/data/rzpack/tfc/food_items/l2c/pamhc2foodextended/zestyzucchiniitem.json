@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:zestyzucchiniitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 2.0,
+ "vegetables": 3.1,
+ "protein": 0.2,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/zestyzucchiniitem"
+}

@@ -1,0 +1,9 @@
+{
+ "type": "wizards_reborn:arcanum_dust_transmutation",
+ "from": {
+  "item": "tfc:ore/rich_native_gold/gneiss"
+ },
+ "to": {
+  "item": "rzpack:magic/arcane_gold_ore/gneiss"
+ }
+}

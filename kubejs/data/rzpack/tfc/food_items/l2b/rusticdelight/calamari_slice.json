@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "rusticdelight:calamari_slice"
+ },
+ "hunger": 3,
+ "saturation": 0.0,
+ "decay_modifier": 3.0,
+ "protein": 0.25,
+ "__from": "rusticdelight:cutting/calamari_slice"
+}

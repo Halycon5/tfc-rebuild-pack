@@ -1,0 +1,9 @@
+{
+ "tier": 3,
+ "fluid": "rzpack:molten_thaumium",
+ "melt_temperature": 1500,
+ "specific_heat_capacity": 0.00857,
+ "ingots": {
+  "item": "thaumcraft:thaumium_ingot"
+ }
+}

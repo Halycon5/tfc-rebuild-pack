@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:blood_chocolate_truffle"
+ },
+ "hunger": 2,
+ "saturation": 0.55,
+ "decay_modifier": 1.41,
+ "water": 0.09,
+ "fruit": 0.06,
+ "dairy": 0.08,
+ "__from": "extradelight:chilling/blood_chocolate_truffle"
+}

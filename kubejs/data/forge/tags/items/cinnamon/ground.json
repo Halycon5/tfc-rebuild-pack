@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "firmalife:spice/ground_cinnamon"
+  ],
+  "remove": [
+    "extradelight:ground_cinnamon"
+  ]
+}

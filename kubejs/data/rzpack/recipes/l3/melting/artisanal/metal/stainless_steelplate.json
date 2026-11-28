@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "artisanal:metal/stainless_steelplate"
+ },
+ "result": {
+  "fluid": "firmalife:metal/stainless_steel",
+  "amount": 50
+ },
+ "temperature": 1540,
+ "time": 45
+}

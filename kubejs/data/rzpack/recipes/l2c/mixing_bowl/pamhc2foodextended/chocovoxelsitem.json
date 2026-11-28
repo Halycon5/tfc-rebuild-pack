@@ -1,0 +1,21 @@
+{
+ "type": "firmalife:mixing_bowl",
+ "ingredients": [
+  {
+   "type": "tfc:not_rotten",
+   "ingredient": {
+    "item": "minecraft:cookie"
+   }
+  }
+ ],
+ "output_item": {
+  "item": "pamhc2foodextended:chocovoxelsitem",
+  "count": 1
+ },
+ "fluid_ingredient": {
+  "ingredient": {
+   "tag": "tfc:milks"
+  },
+  "amount": 100
+ }
+}

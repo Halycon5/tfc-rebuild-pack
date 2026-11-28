@@ -1,0 +1,10 @@
+{
+  "type": "script",
+  "dispatcher": [
+    ";Artisanal crude oil (sweet/sour), rescaled like the TFC veins",
+    "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/artisanal_normal_sour_crude_oil')",
+    "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/artisanal_normal_sweet_crude_oil')",
+    "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/artisanal_surface_sour_crude_oil')",
+    "placeFeature(minModifiableX, 0, minModifiableZ, 'rzpack:vein/artisanal_surface_sweet_crude_oil')"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "pack_name": "{pack.touhou_little_maid.maid.name}",
+  "author": [
+    "Succinum",
+    "Pajinyi",
+    "Hoishi",
+    "ZeniCrow",
+    "Paulzzh",
+    "Tian_mi",
+    "CrystalizedSun",
+    "FumoLover"
+  ],
+  "description": [
+    "{pack.touhou_little_maid.maid.desc}"
+  ],
+  "version": "1.0.0",
+  "date": "2019-07-14",
+  "icon": "minecraft_15th:textures/maid_icon.png",
+  "model_list": [
+    {
+      "model_id": "touhou_little_maid:hakurei_reimu",
+      "name": "Housemaid",
+      "model": "minecraft_15th:models/entity/alex.json",
+      "texture": "minecraft_15th:textures/entity/alex.png",
+      "description": [
+        "§7A plain working maid"
+      ]
+    }
+  ]
+}

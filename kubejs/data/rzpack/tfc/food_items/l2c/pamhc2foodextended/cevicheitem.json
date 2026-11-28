@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cevicheitem"
+ },
+ "hunger": 5,
+ "saturation": 3.5,
+ "decay_modifier": 1.2,
+ "water": 3.5,
+ "fruit": 0.6,
+ "vegetables": 2.0,
+ "protein": 0.75,
+ "__from": "rzpack:l2c/oven/pamhc2foodextended/cevicheitem"
+}

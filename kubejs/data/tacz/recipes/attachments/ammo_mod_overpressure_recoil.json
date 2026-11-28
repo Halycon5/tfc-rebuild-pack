@@ -1,0 +1,21 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:high_power_ammunition_gunpowder"
+   },
+   "count": 8
+  },
+  {
+   "item": {
+    "tag": "forge:sheets/steel"
+   },
+   "count": 2
+  }
+ ],
+ "result": {
+  "type": "attachment",
+  "id": "tacz:ammo_mod_overpressure_recoil"
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

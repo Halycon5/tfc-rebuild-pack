@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " C ",
+  "SMS",
+  " R "
+ ],
+ "key": {
+  "C": {
+   "item": "create:precision_mechanism"
+  },
+  "S": {
+   "tag": "forge:sheets/steel"
+  },
+  "R": {
+   "tag": "forge:dusts/redstone"
+  },
+  "M": {
+   "item": "prettypipes:medium_crafting_module"
+  }
+ },
+ "result": {
+  "item": "prettypipes:high_crafting_module"
+ }
+}

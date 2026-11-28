@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "extradelight:milk_chocolate_dipped_marshmallow"
+ },
+ "hunger": 2,
+ "saturation": 0.2,
+ "decay_modifier": 0.3,
+ "dairy": 1.5
+}

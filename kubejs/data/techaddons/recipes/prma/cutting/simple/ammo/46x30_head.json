@@ -1,0 +1,15 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "tag": "forge:plates/copper"
+  }
+ ],
+ "processingTime": 100,
+ "results": [
+  {
+   "count": 3,
+   "item": "prma:46x30_head"
+  }
+ ]
+}

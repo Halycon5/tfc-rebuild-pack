@@ -1,0 +1,14 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cheesesteakitem"
+ },
+ "hunger": 5,
+ "saturation": 3.0,
+ "decay_modifier": 2.0,
+ "water": 10.0,
+ "grain": 0.8,
+ "vegetables": 1.4,
+ "protein": 1.25,
+ "dairy": 1.35,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/cheesesteakitem"
+}

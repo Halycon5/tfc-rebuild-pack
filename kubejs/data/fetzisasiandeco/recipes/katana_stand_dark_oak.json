@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "/ /",
+  "___"
+ ],
+ "key": {
+  "/": {
+   "item": "minecraft:stick"
+  },
+  "_": {
+   "item": "tfc:wood/planks/blackwood_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:katana_stand_dark_oak",
+  "count": 1
+ }
+}

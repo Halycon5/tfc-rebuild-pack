@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "extradelight:brownie"
+ },
+ "hunger": 3,
+ "saturation": 0.9,
+ "decay_modifier": 1.5
+}

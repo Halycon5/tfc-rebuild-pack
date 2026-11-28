@@ -1,0 +1,17 @@
+{
+ "type": "create:filling",
+ "ingredients": [
+  {
+   "item": "molten_metals:ingot_mold"
+  },
+  {
+   "fluid": "tfc:metal/steel",
+   "amount": 100
+  }
+ ],
+ "results": [
+  {
+   "item": "molten_metals:molten_steel_ingot_mold"
+  }
+ ]
+}

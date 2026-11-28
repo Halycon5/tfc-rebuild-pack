@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:blueberrysmoothieitem"
+ },
+ "hunger": 4,
+ "saturation": 0.2,
+ "decay_modifier": 4.9,
+ "water": 10.0,
+ "fruit": 0.75,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/blueberrysmoothieitem"
+}

@@ -1,0 +1,15 @@
+{
+ "type": "mekanism:purifying",
+ "chemicalInput": {
+  "amount": 1,
+  "gas": "mekanism:oxygen"
+ },
+ "itemInput": {
+  "ingredient": {
+   "item": "minecraft:quartz"
+  }
+ },
+ "output": {
+  "item": "ae2:certus_quartz_crystal"
+ }
+}

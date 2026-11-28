@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "a a",
+  "bcb",
+  "d d"
+ ],
+ "key": {
+  "a": {
+   "item": "rustic_engineer:movable_parts"
+  },
+  "b": {
+   "item": "tfc:lens"
+  },
+  "c": {
+   "item": "minecraft:leather"
+  },
+  "d": {
+   "item": "tfc:metal/sheet/wrought_iron"
+  }
+ },
+ "result": {
+  "item": "rustic_engineer:rustic_goggles_helmet",
+  "count": 1
+ }
+}

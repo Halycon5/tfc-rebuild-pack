@@ -1,0 +1,11 @@
+{
+  "type": "firmalife:drying",
+  "ingredient": {
+    "item": "minecraft:kelp"
+  },
+  "result": {
+    "stack": {
+      "item": "tfc:food/dried_kelp"
+    }
+  }
+}

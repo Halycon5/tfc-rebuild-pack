@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "/ /",
+  "___"
+ ],
+ "key": {
+  "/": {
+   "item": "minecraft:stick"
+  },
+  "_": {
+   "item": "afc:wood/planks/ironwood_slab"
+  }
+ },
+ "result": {
+  "item": "fetzisasiandeco:katana_stand_warped",
+  "count": 1
+ }
+}

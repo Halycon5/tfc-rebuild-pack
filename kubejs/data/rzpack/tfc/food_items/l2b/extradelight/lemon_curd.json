@@ -1,0 +1,12 @@
+{
+ "ingredient": {
+  "item": "extradelight:lemon_curd"
+ },
+ "hunger": 5,
+ "saturation": 2.7,
+ "decay_modifier": 2.6,
+ "fruit": 0.6,
+ "protein": 0.68,
+ "dairy": 0.43,
+ "__from": "extradelight:cooking/lemon_curd"
+}

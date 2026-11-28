@@ -1,0 +1,14 @@
+{
+ "type": "create:cutting",
+ "ingredients": [
+  {
+   "item": "tfc:wood/planks/oak"
+  }
+ ],
+ "results": [
+  {
+   "item": "minecraft:oak_door"
+  }
+ ],
+ "processingTime": 50
+}

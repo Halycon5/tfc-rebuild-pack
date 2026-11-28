@@ -1,0 +1,24 @@
+{
+  "type": "firmalife:oven",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "type": "forge:partial_nbt",
+      "item": "rzpack:unbaked/loaf_pan",
+      "nbt": {
+        "RzBake": "extradelight:fruit_bread"
+      }
+    }
+  },
+  "result_item": {
+    "stack": {
+      "item": "extradelight:fruit_bread",
+      "count": 1
+    },
+    "modifiers": [
+      "tfc:copy_food"
+    ]
+  },
+  "temperature": 200,
+  "duration": 1000
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "tag": "forge:dusts/glowstone"
+  },
+  {
+   "tag": "forge:ingots/iron"
+  },
+  {
+   "item": "tfc:lamp_glass"
+  }
+ ],
+ "result": {
+  "item": "industrialrenewal:light"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "firmalife:metal/ingot/chromium"
+ },
+ "result": {
+  "fluid": "firmalife:metal/chromium",
+  "amount": 100
+ },
+ "temperature": 1250,
+ "time": 58
+}

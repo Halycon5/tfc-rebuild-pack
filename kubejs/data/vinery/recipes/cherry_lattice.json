@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "group": "vinery_lattices",
+ "pattern": [
+  "///",
+  " B ",
+  "/ /"
+ ],
+ "key": {
+  "/": {
+   "item": "minecraft:stick"
+  },
+  "B": {
+   "item": "afc:wood/planks/fig"
+  }
+ },
+ "result": {
+  "item": "vinery:cherry_lattice",
+  "count": 4
+ }
+}

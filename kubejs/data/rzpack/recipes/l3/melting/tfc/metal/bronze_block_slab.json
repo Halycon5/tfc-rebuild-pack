@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/block/bronze_slab"
+ },
+ "result": {
+  "fluid": "tfc:metal/bronze",
+  "amount": 50
+ },
+ "temperature": 950,
+ "time": 35
+}

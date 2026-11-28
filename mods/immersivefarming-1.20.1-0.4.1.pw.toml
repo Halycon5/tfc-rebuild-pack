@@ -1,0 +1,13 @@
+name = "immersivefarming-1.20.1-0.4.1"
+filename = "immersivefarming-1.20.1-0.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/FPVZXxB6/versions/95gBUfbr/immersivefarming-1.20.1-0.4.1.jar"
+hash-format = "sha512"
+hash = "8ec3e2371fb69face9fecd005c58e74f3fc0e6f89f114a84f3540b9e25f9e01b2357c29491716cf69191d195e1c77d7cc2ffadbcd56a3cc34f27578519e3a0da"
+
+[update]
+[update.modrinth]
+mod-id = "FPVZXxB6"
+version = "95gBUfbr"

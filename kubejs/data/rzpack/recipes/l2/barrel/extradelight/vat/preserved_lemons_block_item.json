@@ -1,0 +1,21 @@
+{
+  "type": "tfc:barrel_sealed",
+  "input_item": {
+    "ingredient": {
+      "type": "tfc:not_rotten",
+      "ingredient": {
+        "tag": "extradelight:processed/lemon"
+      }
+    },
+    "count": 4
+  },
+  "input_fluid": {
+    "ingredient": "artisanal:lemon_juice",
+    "amount": 250
+  },
+  "output_item": {
+    "item": "extradelight:preserved_lemons_block_item",
+    "count": 1
+  },
+  "duration": 96000
+}

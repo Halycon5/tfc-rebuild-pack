@@ -1,0 +1,23 @@
+{
+ "materials": [
+  {
+   "item": {
+    "item": "prma:medium_brass_medium_gunpowder_cartridge"
+   },
+   "count": 48
+  },
+  {
+   "item": {
+    "item": "prma:357mag_head"
+   },
+   "count": 48
+  }
+ ],
+ "result": {
+  "type": "ammo",
+  "group": "lc_specialized",
+  "id": "tacz:357mag",
+  "count": 48
+ },
+ "type": "tacz:gun_smith_table_crafting"
+}

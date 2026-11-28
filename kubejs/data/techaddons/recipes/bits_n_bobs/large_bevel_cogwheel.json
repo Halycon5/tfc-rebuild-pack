@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "create:large_cogwheel"
+  },
+  {
+   "tag": "forge:nuggets/iron"
+  }
+ ],
+ "result": {
+  "count": 1,
+  "item": "bits_n_bobs:large_flanged_cogwheel"
+ }
+}

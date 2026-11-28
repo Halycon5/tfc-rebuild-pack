@@ -1,0 +1,10 @@
+{
+ "ingredient": {
+  "item": "extradelight:roasted_carrot"
+ },
+ "hunger": 4,
+ "saturation": 2.5,
+ "decay_modifier": 0.7,
+ "vegetables": 1.0,
+ "__from": "extradelight:campfire/roasted_carrot_fire"
+}

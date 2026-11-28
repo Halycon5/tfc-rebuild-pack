@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:furnace_minecart"
+    }
+  ],
+  "result": [
+    {
+      "item": "minecraft:minecart"
+    },
+    {
+      "item": "minecraft:furnace"
+    }
+  ],
+  "sound": "minecraft:block.metal.break",
+  "tool": {
+    "tag": "minecraft:hoes"
+  }
+}

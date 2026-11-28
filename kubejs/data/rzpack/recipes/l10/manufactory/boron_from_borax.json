@@ -1,0 +1,17 @@
+{
+ "type": "nuclearcraft:manufactory",
+ "input": [
+  {
+   "count": 4,
+   "item": "nuclearcraft:borax_dust"
+  }
+ ],
+ "output": [
+  {
+   "item": "nuclearcraft:boron_dust"
+  }
+ ],
+ "powerModifier": 2,
+ "radiation": 1,
+ "timeModifier": 4
+}

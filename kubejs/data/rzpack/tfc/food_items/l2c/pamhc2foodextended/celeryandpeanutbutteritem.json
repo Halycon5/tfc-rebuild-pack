@@ -1,0 +1,13 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:celeryandpeanutbutteritem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.8,
+ "water": 2.5,
+ "vegetables": 0.63,
+ "protein": 0.18,
+ "dairy": 0.37,
+ "__from": "rzpack:l2c/knife/pamhc2foodextended/celeryandpeanutbutteritem"
+}

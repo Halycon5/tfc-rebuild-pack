@@ -1,0 +1,13 @@
+{
+ "type": "tconstruct:ore_melting",
+ "ingredient": {
+  "item": "tfc:ore/small_limonite"
+ },
+ "result": {
+  "fluid": "tfc:metal/cast_iron",
+  "amount": 10
+ },
+ "temperature": 1535,
+ "time": 20,
+ "rate": "metal"
+}

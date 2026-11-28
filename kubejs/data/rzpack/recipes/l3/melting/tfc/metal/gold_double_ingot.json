@@ -1,0 +1,12 @@
+{
+ "type": "tconstruct:melting",
+ "ingredient": {
+  "item": "tfc:metal/double_ingot/gold"
+ },
+ "result": {
+  "fluid": "tfc:metal/gold",
+  "amount": 200
+ },
+ "temperature": 1060,
+ "time": 75
+}

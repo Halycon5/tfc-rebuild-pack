@@ -1,0 +1,15 @@
+{
+  "type": "tfc:quern",
+  "ingredient": {
+    "type": "tfc:not_rotten",
+    "ingredient": {
+      "item": "tfc:food/rye_grain"
+    }
+  },
+  "result": {
+    "stack": {
+      "item": "tfc:food/rye_flour",
+      "count": 1
+    }
+  }
+}

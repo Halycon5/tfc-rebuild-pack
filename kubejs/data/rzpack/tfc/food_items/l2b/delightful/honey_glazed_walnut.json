@@ -1,0 +1,8 @@
+{
+ "ingredient": {
+  "item": "delightful:honey_glazed_walnut"
+ },
+ "hunger": 4,
+ "saturation": 3.0,
+ "decay_modifier": 0.3
+}

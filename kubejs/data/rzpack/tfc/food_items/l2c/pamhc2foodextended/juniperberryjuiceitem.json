@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:juniperberryjuiceitem"
+ },
+ "hunger": 4,
+ "saturation": 1.8,
+ "decay_modifier": 2.6,
+ "water": 10.0,
+ "fruit": 1.2,
+ "__from": "rzpack:l2c/mixing_bowl/pamhc2foodextended/juniperberryjuiceitem"
+}

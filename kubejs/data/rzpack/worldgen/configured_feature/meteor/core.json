@@ -1,0 +1,16 @@
+{
+ "type": "bigglobe:script",
+ "config": {
+  "script": [
+   ";AE2 meteorite: sky stone sphere, half buried in the crater floor, mysterious cube (all four inscriber presses) at its heart",
+   "int R = random.nextInt(4, 7)",
+   "int cy = originY - 2",
+   "for (int dy in range[-R, R], int dz in range[-R, R], int dx in range[-R, R]:",
+   "\tif (dx * dx + dy * dy + dz * dz <= R * R && (dx != 0 || dy != 0 || dz != 0) && isYLevelValid(cy + dy):",
+   "\t\tplaceBlockState(originX + dx, cy + dy, originZ + dz, 'ae2:sky_stone_block')",
+   "\t)",
+   ")",
+   "return(true)"
+  ]
+ }
+}

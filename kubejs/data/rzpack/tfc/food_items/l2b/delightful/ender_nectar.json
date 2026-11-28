@@ -1,0 +1,11 @@
+{
+ "ingredient": {
+  "item": "delightful:ender_nectar"
+ },
+ "hunger": 4,
+ "saturation": 2.7,
+ "decay_modifier": 2.38,
+ "fruit": 3.2,
+ "dairy": 0.6,
+ "__from": "delightful:food/cooking/ender_nectar"
+}

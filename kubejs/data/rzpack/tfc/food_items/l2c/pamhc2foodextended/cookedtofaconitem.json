@@ -1,0 +1,9 @@
+{
+ "ingredient": {
+  "item": "pamhc2foodextended:cookedtofaconitem"
+ },
+ "hunger": 4,
+ "saturation": 3.6,
+ "decay_modifier": 1.5,
+ "protein": 1.5
+}

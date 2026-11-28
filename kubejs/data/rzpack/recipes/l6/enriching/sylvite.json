@@ -1,0 +1,12 @@
+{
+ "type": "mekanism:enriching",
+ "input": {
+  "ingredient": {
+   "item": "tfc:ore/sylvite"
+  }
+ },
+ "output": {
+  "item": "tfc:powder/sylvite",
+  "count": 4
+ }
+}
