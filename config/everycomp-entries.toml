@@ -470,11 +470,6 @@
 			planks_5 = true
 			planks_6 = true
 
-		[entries.wood_type.functionalstorage]
-			1 = false
-			4 = false
-			2 = false
-
 		[entries.wood_type.storagedelight]
 			small_drawers = true
 			single_door_cabinet = true
