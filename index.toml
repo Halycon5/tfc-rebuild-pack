@@ -4634,7 +4634,7 @@ hash = "662908d46495113a7c30e5bae81cdbb2f3b1946d8c1d394e8a1ded6868017b4a"
 
 [[files]]
 file = "config/blazemap-client.toml"
-hash = "e0150c125eb7ea3a006040305635ff3a684f2f01d94d8e362731f2bb966a1a73"
+hash = "7500e7deca8950927e5293db3f649a53f5eaa1c6d909b670a0605b7c365d5503"
 
 [[files]]
 file = "config/blazemap-common.toml"
