@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Theurgy's apparatus needs wrought iron. Liquefaction breaks TFC ore pieces into alchemical sulfurs (more for richer ore); incubation turns them back into normal TFC ore pieces or raw gems, so it roughly **doubles ore**.",
+      "text": "Theurgy's apparatus needs [wrought iron](item://tfc:metal/ingot/wrought_iron). Liquefaction breaks TFC ore pieces into alchemical sulfurs (more for richer ore); incubation turns them back into normal TFC ore pieces or raw gems, so it roughly **doubles ore**.",
       "title": "Theurgy",
       "use_markdown_in_title": false
     },

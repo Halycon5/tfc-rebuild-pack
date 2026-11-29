@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "**Grout** is TFC fire clay, sand and gravel. Fire it in TFC heat (about 1400 degrees) into seared bricks. The seared heater needs a wrought iron sheet; the smeltery controller is cast from cast iron.",
+      "text": "**[Grout](item://tconstruct:grout)** is TFC [fire clay](item://tfc:fire_clay), sand and gravel. Fire it in TFC heat (about 1400 degrees) into [seared bricks](item://tconstruct:seared_brick). The [seared heater](item://tconstruct:seared_heater) needs a [wrought iron](item://tfc:metal/ingot/wrought_iron) sheet; the smeltery controller is cast from cast iron.",
       "title": "Tinkers' Smeltery",
       "use_markdown_in_title": false
     },

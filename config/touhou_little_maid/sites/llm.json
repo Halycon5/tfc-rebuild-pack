@@ -16,7 +16,7 @@
   "deepseek": {
     "id": "deepseek",
     "api_type": "openai",
-    "enabled": true,
+    "enabled": false,
     "icon": "touhou_little_maid:textures/gui/ai_chat/deepseek.png",
     "url": "https://api.deepseek.com/chat/completions",
     "secret_key": "",
@@ -130,7 +130,7 @@
   "openrouter": {
     "id": "openrouter",
     "api_type": "openai",
-    "enabled": false,
+    "enabled": true,
     "icon": "touhou_little_maid:textures/gui/ai_chat/openrouter.png",
     "url": "https://openrouter.ai/api/v1/chat/completions",
     "secret_key": "",
@@ -139,9 +139,8 @@
       "X-OpenRouter-Title": "Touhou Little Maid Mod (Minecraft)"
     },
     "models": [
-      "x-ai/grok-4.1-fast",
-      "xiaomi/mimo-v2-flash",
-      "google/gemini-3-flash-preview"
+      "anthropic/claude-haiku-5.5",
+      "anthropic/claude-sonnet-5.5"
     ]
   },
   "player2": {

@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Once you have wrought iron, the Tinkers smeltery becomes a bulk TFC metalworks: it melts everything TFC's crucible melts, at TFC amounts and temperatures, and it is the only machine that **alloys**.",
+      "text": "Once you have [wrought iron](item://tfc:metal/ingot/wrought_iron), the Tinkers smeltery becomes a bulk TFC metalworks: it melts everything TFC's [crucible](item://tfc:crucible) melts, at TFC amounts and temperatures, and it is the only machine that **alloys**.",
       "title": "Bulk Metal",
       "use_markdown_in_title": false
     },

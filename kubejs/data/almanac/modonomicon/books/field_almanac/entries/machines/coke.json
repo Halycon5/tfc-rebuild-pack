@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "The TFMG coke oven is the **only** coke oven. It needs cast iron and Create industrial iron. Bituminous coal or lignite becomes **coal coke** plus creosote; logs become charcoal plus creosote.",
+      "text": "The TFMG coke oven is the **only** coke oven. It needs cast iron and Create industrial iron. Bituminous coal or lignite becomes **[coal coke](item://immersiveengineering:coal_coke)** plus creosote; logs become charcoal plus creosote.",
       "title": "Coke Oven",
       "use_markdown_in_title": false
     },
@@ -38,7 +38,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Coke superheats the firebox and feeds IE and TFMG. Creosote makes **IE treated wood**, so treated wood also arrives at this tier.",
+      "text": "Coke superheats the firebox and feeds IE and TFMG. Creosote makes **[IE treated wood](item://immersiveengineering:treated_wood_horizontal)**, so treated wood also arrives at this tier.",
       "title": "",
       "use_markdown_in_title": false
     }

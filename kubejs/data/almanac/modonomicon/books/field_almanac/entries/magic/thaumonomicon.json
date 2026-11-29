@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Wand caps start at iron, and the crucible comes from a cauldron ritual, so Thaumcraft opens at wrought iron.",
+      "text": "Wand caps start at iron, and the crucible comes from a cauldron ritual, so Thaumcraft opens at [wrought iron](item://tfc:metal/ingot/wrought_iron).",
       "title": "",
       "use_markdown_in_title": false
     }

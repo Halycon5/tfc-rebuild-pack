@@ -29,7 +29,7 @@
       "item": {
         "item": "create:water_wheel"
       },
-      "text": "Wooden Cog makes Create TFC-aware. Shafts, cogwheels, water wheels, the millstone and the basin come early. Belts use leather.",
+      "text": "Wooden Cog makes Create TFC-aware. Shafts, cogwheels, water wheels, the [millstone](item://create:millstone) and the basin come early. Belts use leather.",
       "title": ""
     },
     {

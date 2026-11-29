@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "The TFC **quern** grinds grain into flour, spices, nut butters, sugar and powders (it also grinds Thaumcraft's salis mundus).",
+      "text": "The TFC **[quern](item://tfc:quern)** grinds grain into flour, spices, nut butters, sugar and powders (it also grinds Thaumcraft's [salis mundus](item://thaumcraft:salis_mundus)).",
       "title": "",
       "use_markdown_in_title": false
     }

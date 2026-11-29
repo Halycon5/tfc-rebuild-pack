@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "The arcane workbench needs thaumium. **Arcanum** is an ore deep in metamorphic rock that needs a wrought iron pick. Arcane gold comes from TFC native gold ore transmuted with arcanum dust.",
+      "text": "The arcane workbench needs thaumium. **[Arcanum](item://wizards_reborn:arcanum)** is an ore deep in metamorphic rock that needs a [wrought iron](item://tfc:metal/ingot/wrought_iron) pick. Arcane gold comes from TFC native gold ore transmuted with arcanum dust.",
       "title": "Wizard's Reborn",
       "use_markdown_in_title": false
     },

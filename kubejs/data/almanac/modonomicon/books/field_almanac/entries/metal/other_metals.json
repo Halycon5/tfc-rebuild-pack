@@ -38,7 +38,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Firmalife's chromite gives **chromium** and stainless steel. Immersive Geology adds deep minerals (titanium, tungsten, platinum, cobalt and more) that it processes in its own machines.\n\nThaumium and void metal are TFC metals too: they melt and cast like the rest.",
+      "text": "Firmalife's chromite gives **chromium** and stainless steel. Immersive Geology adds deep minerals (titanium, tungsten, platinum, cobalt and more) that it processes in its own machines.\n\n[Thaumium](item://thaumcraft:thaumium_ingot) and void metal are TFC metals too: they melt and cast like the rest.",
       "title": "",
       "use_markdown_in_title": false
     }

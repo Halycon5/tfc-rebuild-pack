@@ -38,7 +38,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Osmium is Metallum's native osmium ore, smelted in the bloomery.\n\nNo machine alloying, no precision sawmill and no energized smelter here. Thermal evaporation boils TFC salt water into brine.",
+      "text": "[Osmium](item://tfc_metallum_modern:metal/ingot/osmium) is Metallum's native osmium ore, smelted in the [bloomery](item://tfc:bloomery).\n\nNo machine alloying, no precision sawmill and no energized smelter here. Thermal evaporation boils TFC salt water into brine.",
       "title": "",
       "use_markdown_in_title": false
     }

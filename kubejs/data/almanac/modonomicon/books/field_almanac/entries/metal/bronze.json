@@ -29,7 +29,7 @@
       "item": {
         "item": "tfc:metal/ingot/bronze"
       },
-      "text": "Alloys are made by melting the right mix together in a **small vessel or crucible** (or later the Tinkers smeltery). Main ones:",
+      "text": "Alloys are made by melting the right mix together in a **[small vessel](item://tfc:ceramic/vessel) or [crucible](item://tfc:crucible)** (or later the Tinkers smeltery). Main ones:",
       "title": ""
     },
     {
@@ -50,7 +50,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Each has a range; the Field Guide lists them. The bronzes make tier II tools and the bronze anvil, which you need for wrought iron.\n\nRose gold, sterling silver and the weak steels are made the same way later.",
+      "text": "Each has a range; the Field Guide lists them. The bronzes make tier II tools and the bronze anvil, which you need for [wrought iron](item://tfc:metal/ingot/wrought_iron).\n\nRose gold, sterling silver and the weak steels are made the same way later.",
       "title": "",
       "use_markdown_in_title": false
     }

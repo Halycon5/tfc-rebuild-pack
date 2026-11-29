@@ -42,7 +42,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "**Jade**: look at a block to see its state, heat and progress.\n\n**Ponder**: hold **W** over a Create item to watch it work.\n\n**TFC Field Guide**: the deep reference for TerraFirmaCraft and Firmalife (anvils, alloys, crops, animals). This Almanac points into it a lot.",
+      "text": "**JEI works inside this book.** Hover the item shown on an entry, or an item name in the text, and press **R** or **U**. Clicking an item name opens its recipe too (shift-click for uses).\n\n**Jade**: look at a block to see its state, heat and progress.",
       "title": "",
       "use_markdown_in_title": false
     },
@@ -53,7 +53,18 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "One rule runs the whole pack: **TFC metal tiers gate everything.** Every mod's machines sit on a TFC metal: copper, bronze, wrought iron, steel, then the black, blue and red steels.",
+      "text": "**Ponder**: hold **W** over a Create item to watch it work.\n\n**TFC Field Guide**: the deep reference for TerraFirmaCraft and Firmalife (anvils, alloys, crops, animals). This Almanac points into it a lot.",
+      "title": "",
+      "use_markdown_in_title": false
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "One rule runs the whole pack: **TFC metal tiers gate everything.** Every mod's machines sit on a TFC metal: copper, bronze, [wrought iron](item://tfc:metal/ingot/wrought_iron), steel, then the black, blue and red steels.",
       "title": "",
       "use_markdown_in_title": false
     }

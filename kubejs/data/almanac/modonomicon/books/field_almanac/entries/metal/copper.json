@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Native copper, malachite and tetrahedrite give copper. Put ore in a small vessel, heat it in a firepit or charcoal forge until the contents melt, and pour into fired molds for ingots or tool heads.",
+      "text": "Native copper, malachite and tetrahedrite give copper. Put ore in a [small vessel](item://tfc:ceramic/vessel), heat it in a firepit or charcoal forge until the contents melt, and pour into fired molds for ingots or tool heads.",
       "title": "Copper",
       "use_markdown_in_title": false
     },
@@ -38,7 +38,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Copper tools are a big step up from stone. Copper also opens the thaumometer, Create's first casings, and IE's copper wire.",
+      "text": "Copper tools are a big step up from stone. Copper also opens the [thaumometer](item://thaumcraft:thaumometer), Create's first casings, and IE's copper wire.",
       "title": "",
       "use_markdown_in_title": false
     }

@@ -29,7 +29,7 @@
       "item": {
         "item": "ae2:controller"
       },
-      "text": "AE2 sits at the Mekanism tier: the inscriber and charger need Mekanism steel casing.",
+      "text": "AE2 sits at the Mekanism tier: the [inscriber](item://ae2:inscriber) and charger need Mekanism steel casing.",
       "title": ""
     },
     {
@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "**Certus quartz** is nether quartz (from IE quartz geodes) in a Mekanism purification chamber. The **inscriber presses** can be crafted (TFC steel sheets around the processor material) or found inside a rare **meteor crater**. **Sky stone** comes from the Mekanism combiner (basalt cobble and powdered obsidian) or from the crater.",
+      "text": "**[Certus quartz](item://ae2:certus_quartz_crystal)** is nether quartz (from IE quartz geodes) in a Mekanism [purification chamber](item://mekanism:purification_chamber). The **inscriber presses** can be crafted (TFC steel sheets around the processor material) or found inside a rare **meteor crater**. **[Sky stone](item://ae2:sky_stone_block)** comes from the Mekanism combiner (basalt cobble and powdered obsidian) or from the crater.",
       "title": "",
       "use_markdown_in_title": false
     }

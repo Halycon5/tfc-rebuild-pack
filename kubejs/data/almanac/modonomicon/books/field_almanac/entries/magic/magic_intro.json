@@ -32,7 +32,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "- **Copper**: the thaumometer\n- **Wrought iron**: Thaumcraft proper, Theurgy\n- **Thaumium**: Wizard's Reborn, Theurgy's reformation\n- **Steel**: Apotheosis enchanting, tool levelling",
+      "text": "- **Copper**: the [thaumometer](item://thaumcraft:thaumometer)\n- **Wrought iron**: Thaumcraft proper, Theurgy\n- **[Thaumium](item://thaumcraft:thaumium_ingot)**: Wizard's Reborn, Theurgy's reformation\n- **Steel**: Apotheosis enchanting, tool levelling",
       "title": "",
       "use_markdown_in_title": false
     },

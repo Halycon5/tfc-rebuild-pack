@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "There are no blazes. The low heat source is the **Brick Brazier**. The blaze burner is replaced by the **Draught Firebox** (fire bricks, TFC bellows and a wrought iron sheet). Feed it fuel to heat; **coal coke superheats** it.",
+      "text": "There are no blazes. The low heat source is the **[Brick Brazier](item://createlowheated:basic_burner)**. The blaze burner is replaced by the **Draught Firebox** ([fire bricks](item://tfc:fire_bricks), TFC [bellows](item://tfc:bellows) and a [wrought iron](item://tfc:metal/ingot/wrought_iron) sheet). Feed it fuel to heat; **[coal coke](item://immersiveengineering:coal_coke) superheats** it.",
       "title": "Heat for Create",
       "use_markdown_in_title": false
     },

@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Make a firestarter from sticks, throw sticks and kindling such as straw on the ground, and work the firestarter on them to light a **firepit**. Feed it logs. A firepit cooks food, boils a pot and heats small items.\n\nLater you build a charcoal forge for metal. Charcoal comes from a covered, lit log pile (charcoal pit).",
+      "text": "Make a firestarter from sticks, throw sticks and kindling such as [straw](item://tfc:straw) on the ground, and work the firestarter on them to light a **firepit**. Feed it logs. A firepit cooks food, boils a pot and heats small items.\n\nLater you build a charcoal forge for metal. Charcoal comes from a covered, lit log pile (charcoal pit).",
       "title": "",
       "use_markdown_in_title": false
     }

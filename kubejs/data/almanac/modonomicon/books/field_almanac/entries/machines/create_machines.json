@@ -29,7 +29,7 @@
       "item": {
         "item": "create:mechanical_press"
       },
-      "text": "With wrought iron: mechanical **press, mixer, encased fan, deployer, drill, saw** and the mechanical crafter.",
+      "text": "With [wrought iron](item://tfc:metal/ingot/wrought_iron): mechanical **press, mixer, [encased fan](item://create:encased_fan), [deployer](item://create:deployer), drill, saw** and the [mechanical crafter](item://create:mechanical_crafter).",
       "title": ""
     },
     {
@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Create presses do not make one-ingot sheets: a TFC sheet is two ingots wherever it is made.\n\nThe **Create Sifter** works TFC ore deposits like a pan, with better meshes giving more ore.",
+      "text": "Create presses do not make one-ingot sheets: a TFC sheet is two ingots wherever it is made.\n\nThe **[Create Sifter](item://createsifter:sifter)** works TFC ore deposits like a pan, with better meshes giving more ore.",
       "title": "",
       "use_markdown_in_title": false
     }

@@ -29,7 +29,7 @@
       "item": {
         "item": "create:andesite_casing"
       },
-      "text": "Everything that used andesite alloy takes **pewter** now (see Metallurgy). The casing is still called a casing, made of pewter.",
+      "text": "Everything that used andesite alloy takes **[pewter](item://tfc_metallum_modern:metal/ingot/pewter)** now (see Metallurgy). The casing is still called a casing, made of pewter.",
       "title": ""
     },
     {

@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "**Blue steel**: weak blue steel (black steel, bismuth bronze, sterling silver, steel) welded with black steel. **Red steel**: weak red steel (black steel, brass, rose gold, steel) welded with black steel.",
+      "text": "**Blue steel**: weak blue steel ([black steel](item://tfc:metal/ingot/black_steel), bismuth bronze, sterling silver, steel) welded with black steel. **Red steel**: weak red steel (black steel, brass, rose gold, steel) welded with black steel.",
       "title": "Blue and Red Steel",
       "use_markdown_in_title": false
     },

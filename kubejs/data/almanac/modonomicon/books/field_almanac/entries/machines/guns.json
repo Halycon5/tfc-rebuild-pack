@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "The gun smith table needs steel and a steel anvil. Old lever, bolt and break-action guns and revolvers are steel; modern pistols and rifles are black steel; snipers and machine guns blue steel; launchers and the minigun red steel.",
+      "text": "The gun smith table needs steel and a [steel anvil](item://tfc:metal/anvil/steel). Old lever, bolt and break-action guns and revolvers are steel; modern pistols and rifles are [black steel](item://tfc:metal/ingot/black_steel); snipers and machine guns blue steel; launchers and the minigun red steel.",
       "title": "Guns",
       "use_markdown_in_title": false
     },

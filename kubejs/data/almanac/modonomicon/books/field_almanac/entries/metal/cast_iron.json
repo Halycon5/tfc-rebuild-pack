@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Cast iron matters for the Tinkers smeltery controller and for the TFMG coke oven, which is the pack's only coke oven (coal coke and creosote for treated wood).",
+      "text": "Cast iron matters for the Tinkers [smeltery controller](item://tconstruct:smeltery_controller) and for the TFMG [coke oven](item://tfmg:coke_oven), which is the pack's only coke oven ([coal coke](item://immersiveengineering:coal_coke) and creosote for treated wood).",
       "title": "",
       "use_markdown_in_title": false
     }

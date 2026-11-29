@@ -158,14 +158,14 @@
 
 [ai]
 	#Whether or not to enable the AI LLM feature
-	LLMEnabled = false
+	LLMEnabled = true
 	#Whether to automatically generate the maid's settings
 	AutoGenSettingEnabled = false
 	#LLM AI Proxy Address, such as 127.0.0.1:1080, empty is no proxy, SOCKS proxies are not supported
 	LLMProxyAddress = ""
 	#Compress the maid's LLM chat history before the next player message when the previous chat request reaches this token count, in K tokens (1K = 1024 tokens)
 	#Range: 8 ~ 1024
-	MaidHistoryCompressTokenLimit = 48
+	MaidHistoryCompressTokenLimit = 8
 	#The maximum tokens that a player can use
 	#Range: > 1
 	MaxTokensPerPlayer = 2147483647

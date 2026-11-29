@@ -31,6 +31,17 @@
       },
       "text": "When you die your things go into a grave where you fell. Go back and open it to get them back.",
       "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "anchor": "",
+      "condition": {
+        "type": "modonomicon:none"
+      },
+      "show_title_separator": false,
+      "text": "You come back as a ghost for two minutes. A ghost flies fast and passes through rock, but can't touch, take or break anything. Open your grave or punch a block to become solid again. Far from where you died, you wake on the surface above you.",
+      "title": "",
+      "use_markdown_in_title": false
     }
   ]
 }

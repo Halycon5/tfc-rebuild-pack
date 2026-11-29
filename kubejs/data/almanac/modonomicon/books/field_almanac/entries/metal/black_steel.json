@@ -29,7 +29,7 @@
       "item": {
         "item": "tfc:metal/ingot/black_steel"
       },
-      "text": "Melt **weak steel** (steel, nickel and black bronze), cast it, then weld it with pig iron and work the result into **black steel**.",
+      "text": "Melt **weak steel** (steel, nickel and black bronze), cast it, then weld it with [pig iron](item://tfc:metal/ingot/pig_iron) and work the result into **black steel**.",
       "title": ""
     },
     {
@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Black steel makes tier V tools, the black steel anvil and modern guns.",
+      "text": "Black steel makes tier V tools, the black [steel anvil](item://tfc:metal/anvil/steel) and modern guns.",
       "title": "",
       "use_markdown_in_title": false
     }

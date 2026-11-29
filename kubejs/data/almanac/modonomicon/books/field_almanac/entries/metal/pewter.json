@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Create's andesite alloy does not exist here. **Pewter** replaces it in every recipe: a TFC metal of about 90 percent tin and 10 percent copper, melted together in a vessel or crucible (or 90/10 in the Tinkers smeltery). It melts at a low temperature.",
+      "text": "Create's andesite alloy does not exist here. **Pewter** replaces it in every recipe: a TFC metal of about 90 percent tin and 10 percent copper, melted together in a vessel or [crucible](item://tfc:crucible) (or 90/10 in the Tinkers smeltery). It melts at a low temperature.",
       "title": "Pewter",
       "use_markdown_in_title": false
     },

@@ -29,7 +29,7 @@
       "item": {
         "item": "immersiveengineering:hammer"
       },
-      "text": "Copper wire comes at copper. With wrought iron: the Engineer's hammer, kinetic dynamo, windmill, light engineering blocks and conveyors.",
+      "text": "Copper wire comes at copper. With [wrought iron](item://tfc:metal/ingot/wrought_iron): the Engineer's hammer, [kinetic dynamo](item://immersiveengineering:dynamo), windmill, light engineering blocks and conveyors.",
       "title": ""
     },
     {

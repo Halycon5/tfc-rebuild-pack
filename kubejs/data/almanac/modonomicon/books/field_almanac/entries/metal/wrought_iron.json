@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Iron ore (hematite, limonite, magnetite) will not simply melt into usable iron. Build a **bloomery** (crafted from bronze double sheets, with a stone chimney), fill it with ore and charcoal and light it.",
+      "text": "Iron ore (hematite, limonite, magnetite) will not simply melt into usable iron. Build a **[bloomery](item://tfc:bloomery)** (crafted from bronze double sheets, with a stone chimney), fill it with ore and charcoal and light it.",
       "title": "Bloomery and Wrought Iron",
       "use_markdown_in_title": false
     },
@@ -49,7 +49,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Osmium (Metallum native osmium ore) is also a bloomery metal at this tier; Mekanism needs it later.",
+      "text": "[Osmium](item://tfc_metallum_modern:metal/ingot/osmium) (Metallum native osmium ore) is also a bloomery metal at this tier; Mekanism needs it later.",
       "title": "",
       "use_markdown_in_title": false
     }

@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Hire a maid with a **Hiring Contract**: paper, a feather, black dye, a gold ingot and a wrought iron ingot. Use it on the ground and a maid appears, already working for you.",
+      "text": "Hire a maid with a **Hiring Contract**: paper, a feather, black dye, a gold ingot and a [wrought iron](item://tfc:metal/ingot/wrought_iron) ingot. Use it on the ground and a maid appears, already working for you.",
       "title": "Hired Help",
       "use_markdown_in_title": false
     },
@@ -38,7 +38,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "If a maid dies she drops a **Film**; use it on the ground to bring her back with her gear. Up to 8 maids per player. The Housekeeper's Handbook covers their jobs.",
+      "text": "If a maid dies she drops a **[Film](item://touhou_little_maid:film)**; use it on the ground to bring her back with her gear. Up to 8 maids per player. The Housekeeper's Handbook covers their jobs.",
       "title": "",
       "use_markdown_in_title": false
     }

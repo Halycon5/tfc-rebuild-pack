@@ -29,7 +29,7 @@
       "item": {
         "item": "thaumictinkerer:share_tome"
       },
-      "text": "Thaumic Tinkerer, the infusion matrix, golems and the node stabiliser all open at wrought iron. The arcane bore needs steel.",
+      "text": "Thaumic Tinkerer, the infusion matrix, golems and the node stabiliser all open at [wrought iron](item://tfc:metal/ingot/wrought_iron). The arcane bore needs steel.",
       "title": ""
     }
   ]

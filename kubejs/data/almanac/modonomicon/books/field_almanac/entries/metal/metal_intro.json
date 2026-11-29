@@ -20,7 +20,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Metal is the spine of the pack. The ladder is: **copper -> bronzes -> wrought iron -> steel -> black steel -> blue and red steel**. Every other mod's tech hangs off a rung of this ladder, so the other tabs keep pointing back here.",
+      "text": "Metal is the spine of the pack. The ladder is: **copper -> bronzes -> [wrought iron](item://tfc:metal/ingot/wrought_iron) -> steel -> [black steel](item://tfc:metal/ingot/black_steel) -> blue and red steel**. Every other mod's tech hangs off a rung of this ladder, so the other tabs keep pointing back here.",
       "title": "How Metal Works",
       "use_markdown_in_title": false
     },

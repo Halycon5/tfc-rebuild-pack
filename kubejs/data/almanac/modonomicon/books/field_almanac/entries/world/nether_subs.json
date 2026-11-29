@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "- Netherite: **red steel** (decor uses black steel)\n- Nether star: a top **TFC gem**\n- Dragon breath: sapphire; echo shard: opal\n- Shulker shell: black steel sheet\n- End stone: chalk; purpur: amethyst",
+      "text": "- Netherite: **red steel** (decor uses [black steel](item://tfc:metal/ingot/black_steel))\n- Nether star: a top **TFC gem**\n- Dragon breath: sapphire; echo shard: opal\n- Shulker shell: black steel sheet\n- End stone: chalk; purpur: amethyst",
       "title": "",
       "use_markdown_in_title": false
     },

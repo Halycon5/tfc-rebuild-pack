@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Cut tall grass for **straw** once you have a knife. Straw is kindling, thatch and the cover for a pit kiln.\n\nLook at the stones underfoot: the loose rocks show the rock type below you, and that decides which ores can be found nearby.",
+      "text": "Cut tall grass for **straw** once you have a knife. Straw is kindling, thatch and the cover for a [pit kiln](item://tfc:straw).\n\nLook at the stones underfoot: the loose rocks show the rock type below you, and that decides which ores can be found nearby.",
       "title": "",
       "use_markdown_in_title": false
     }

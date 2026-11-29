@@ -45,7 +45,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "The crusher turns a TFC ore piece into ore powder by grade; the **arc furnace** turns 20 powder into an ingot, about twice what a crucible gives. The metal press makes TFC sheets (two ingots) and rods. The arc furnace also makes steel from wrought iron and coke dust.",
+      "text": "The crusher turns a TFC ore piece into ore powder by grade; the **arc furnace** turns 20 powder into an ingot, about twice what a [crucible](item://tfc:crucible) gives. The metal press makes TFC sheets (two ingots) and rods. The arc furnace also makes steel from [wrought iron](item://tfc:metal/ingot/wrought_iron) and coke dust.",
       "title": "",
       "use_markdown_in_title": false
     },

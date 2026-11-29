@@ -32,7 +32,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "- **Stone/copper**: Wooden Cog's wooden parts, then Create with pewter and copper\n- **Bronze**: Create brass, arms, trains\n- **Wrought iron**: Create's real machines, Tinkers smeltery, IE basics, PneumaticCraft, Embers\n- **Cast iron**: TFMG coke oven\n- **Steel**: IE multiblocks, oil, guns",
+      "text": "- **Stone/copper**: Wooden Cog's wooden parts, then Create with [pewter](item://tfc_metallum_modern:metal/ingot/pewter) and copper\n- **Bronze**: Create brass, arms, trains\n- **Wrought iron**: Create's real machines, Tinkers smeltery, IE basics, PneumaticCraft, Embers\n- **Cast iron**: TFMG [coke oven](item://tfmg:coke_oven)\n- **Steel**: IE multiblocks, oil, guns",
       "title": "",
       "use_markdown_in_title": false
     },

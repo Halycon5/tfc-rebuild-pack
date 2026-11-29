@@ -31,7 +31,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "- Cutting: Farmer's Delight cutting board (with a knife)\n- Pot dishes: FD cooking pot on TFC heat\n- Baking: Firmalife oven\n- Mixing: Firmalife mixing bowl\n- Grinding: TFC quern\n- Drying: Firmalife drying mat\n- Fermenting and brining: TFC sealed barrel",
+      "text": "- Cutting: Farmer's Delight [cutting board](item://farmersdelight:cutting_board) (with a knife)\n- Pot dishes: FD cooking pot on TFC heat\n- Baking: [Firmalife oven](item://firmalife:oven_top)\n- Mixing: Firmalife [mixing bowl](item://firmalife:mixing_bowl)\n- Grinding: TFC [quern](item://tfc:quern)\n- Drying: Firmalife [drying mat](item://firmalife:drying_mat)\n- Fermenting and brining: TFC sealed barrel",
       "title": "",
       "use_markdown_in_title": false
     },

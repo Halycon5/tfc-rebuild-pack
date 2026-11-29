@@ -18,6 +18,6 @@
     "rzorigins:lagos"
   ],
   "enabled": true,
-  "allow_random": true,
+  "allow_random": false,
   "loading_priority": 100
 }

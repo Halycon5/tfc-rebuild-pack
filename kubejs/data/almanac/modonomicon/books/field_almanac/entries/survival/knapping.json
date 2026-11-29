@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "Hold two or more loose rocks and use them to open **knapping**. Chip out a shape to get a stone tool head: knife, axe, shovel, hoe, hammer or javelin. Put the head together with a stick in the crafting grid to make the tool.",
+      "text": "Hold two or more [loose rocks](item://tfc:rock/loose/granite) and use them to open **knapping**. Chip out a shape to get a stone tool head: knife, axe, shovel, hoe, hammer or javelin. Put the head together with a stick in the crafting grid to make the tool.",
       "title": "Stone Tools",
       "use_markdown_in_title": false
     },

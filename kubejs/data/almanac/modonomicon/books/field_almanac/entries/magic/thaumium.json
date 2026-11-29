@@ -29,7 +29,7 @@
       "item": {
         "item": "thaumcraft:thaumium_ingot"
       },
-      "text": "Thaumium is made in the crucible from a wrought iron ingot and praecantatio. It is a TFC metal: it melts and casts in molds and the smeltery.",
+      "text": "Thaumium is made in the crucible from a [wrought iron](item://tfc:metal/ingot/wrought_iron) ingot and praecantatio. It is a TFC metal: it melts and casts in molds and the smeltery.",
       "title": ""
     },
     {
@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "**Salis mundus** is a balanced shard ground in the TFC quern. **Quicksilver** comes from roasting TFC cinnabar (about 600 degrees). **Amber** drops sometimes from lignite and bituminous coal ore.\n\nGreatwood grows in cool, wet forests; silverwood is rarer and colder, with a pure node in its trunk.",
+      "text": "**Salis mundus** is a balanced shard ground in the TFC [quern](item://tfc:quern). **[Quicksilver](item://thaumcraft:quicksilver)** comes from roasting TFC cinnabar (about 600 degrees). **Amber** drops sometimes from lignite and bituminous coal ore.\n\nGreatwood grows in cool, wet forests; silverwood is rarer and colder, with a pure node in its trunk.",
       "title": "",
       "use_markdown_in_title": false
     }

@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "A **prospector's pick** (cast from your first metal) tells you what is nearby. Ores come in poor, normal and rich grades. A pan or a Create Sifter works TFC ore deposits in gravel and sand.",
+      "text": "A **[prospector's pick](item://tfc:metal/propick/copper)** (cast from your first metal) tells you what is nearby. Ores come in poor, normal and rich grades. A pan or a [Create Sifter](item://createsifter:sifter) works TFC ore deposits in gravel and sand.",
       "title": "",
       "use_markdown_in_title": false
     },

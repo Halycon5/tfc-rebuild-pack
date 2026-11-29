@@ -29,7 +29,7 @@
       "item": {
         "item": "pneumaticcraft:ingot_iron_compressed"
       },
-      "text": "PneumaticCraft sits at the IE tier. **Compressed iron** comes from TFC wrought iron blown up in an explosion. Its refinery takes Immersive Petroleum crude.",
+      "text": "PneumaticCraft sits at the IE tier. **Compressed iron** comes from TFC [wrought iron](item://tfc:metal/ingot/wrought_iron) blown up in an explosion. Its refinery takes Immersive Petroleum crude.",
       "title": ""
     }
   ]

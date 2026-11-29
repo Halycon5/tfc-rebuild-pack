@@ -39,7 +39,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": false,
-      "text": "Knap clay into a **small vessel**, **jug**, **bowls** and **ingot and tool molds**. Fire them in a **pit kiln**: place the pottery on the ground, cover it with straw and logs, and light it.\n\nA small vessel stores items and is your first way to melt ore. Molds turn that molten metal into ingots and tool heads.",
+      "text": "Knap clay into a **small vessel**, **[jug](item://tfc:ceramic/jug)**, **bowls** and **ingot and tool molds**. Fire them in a **[pit kiln](item://tfc:straw)**: place the pottery on the ground, cover it with straw and logs, and light it.\n\nA small vessel stores items and is your first way to melt ore. Molds turn that molten metal into ingots and tool heads.",
       "title": "",
       "use_markdown_in_title": false
     }

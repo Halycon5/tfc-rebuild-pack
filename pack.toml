@@ -1,12 +1,12 @@
 name = "TFC Rebuild"
 author = "Milk"
-version = "2026.11.28-1128"
+version = "2026.11.28-1729"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f87c94ee867e6235cdeacbeaa452731c1ffeca1eca04b1a8a1a411e27e649268"
+hash = "f3e7580423b0029de2bca5d6f2f86ddcb746730f08bbcc7c4192255877b6004d"
 
 [versions]
 minecraft = "1.20.1"

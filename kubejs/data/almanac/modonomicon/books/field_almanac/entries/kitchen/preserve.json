@@ -27,7 +27,7 @@
         "type": "modonomicon:none"
       },
       "show_title_separator": true,
-      "text": "The TFC **sealed barrel** does fermenting, brining, pickling and yogurt. Salt and brine meats, dry fruit and herbs on a Firmalife drying mat, and seal jams in jars.\n\nPreserved food decays much more slowly, which matters on long trips.",
+      "text": "The TFC **sealed barrel** does fermenting, brining, pickling and yogurt. Salt and brine meats, dry fruit and herbs on a Firmalife [drying mat](item://firmalife:drying_mat), and seal jams in jars.\n\nPreserved food decays much more slowly, which matters on long trips.",
       "title": "Preserving",
       "use_markdown_in_title": false
     }
