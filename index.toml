@@ -9229,8 +9229,16 @@ file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/weathe
 hash = "42001a45fb64dc9610048923c7d8d4a32fc7cf6323e297a86bf86ad0ef6a6d18"
 
 [[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/well.json"
+hash = "4f037639bfc7b10ee9e32214a4f2b9c501569d6541d917c54108dd11015b97c1"
+
+[[files]]
 file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/world/world_intro.json"
 hash = "d8a84a73e2904026a216ccb069605ce34e5e349ba5ad6a16931f2636a0aefebe"
+
+[[files]]
+file = "kubejs/data/almanac/modonomicon/multiblocks/well.json"
+hash = "93af29646f6bef7a73686b61d6e8104c55e3aa060f3643797b58b2b871e410b5"
 
 [[files]]
 file = "kubejs/data/apotheosis/affix_loot_entries/overworld/chainmail_boots.json"
@@ -85365,6 +85373,18 @@ file = "kubejs/data/rzpack/tags/blocks/road_surface.json"
 hash = "d1c5962b80d47f32997ddd0bb969a0398c510623ba9f3a5d653a7984d5522bbb"
 
 [[files]]
+file = "kubejs/data/rzpack/tags/blocks/well/beam.json"
+hash = "be11c0a2b108c13aaba8da242f46c16031516e79bd268656e149e8e133e23acb"
+
+[[files]]
+file = "kubejs/data/rzpack/tags/blocks/well/post.json"
+hash = "8dffead26ce4e85989bf33331a1176d72e5eafacfafd880db634ca3ea8ec62f1"
+
+[[files]]
+file = "kubejs/data/rzpack/tags/blocks/well/stone.json"
+hash = "f90c22b1f12bc7661f9f8f0e2f4be3d01887afc9b3b60b9ac811d817a82e2684"
+
+[[files]]
 file = "kubejs/data/rzpack/tags/entity_types/karma_neutral.json"
 hash = "5406c2318fadb9f7d0b9cacd0bf9504bf5b689d2c2f248872bcc1155e86d3d08"
 
@@ -120743,6 +120763,10 @@ hash = "fe74cc881b9f471514f867d8243f2cdc615ebb928aaa3729f262882ca393ae45"
 [[files]]
 file = "kubejs/server_scripts/tfcdecor/tfcdecor_recipes.js"
 hash = "c1b5bf3b0f33263ba22c0f18d3c43e158f07a5be08d10d1a6c41bfb71b86eb49"
+
+[[files]]
+file = "kubejs/server_scripts/well/rz_well.js"
+hash = "e5ca006d627c2498a43b38e92cb8c1288725954b9b5556a9b8586d25541dd307"
 
 [[files]]
 file = "kubejs/server_scripts/zz_rz_dump.js"
