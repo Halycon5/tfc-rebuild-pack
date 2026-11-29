@@ -1,9 +1,0 @@
-{
-  "type": "origins:modify_projectile_damage",
-  "modifier": {
-    "operation": "multiply_base",
-    "value": 0.35
-  },
-  "name": "Sharpshooter",
-  "description": "Trained on Avalon: your arrows and thrown weapons hit 35% harder."
-}

@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "herbalbrews:rooibos_leaf"
- },
- "hunger": 2,
- "saturation": 0.05,
- "decay_modifier": 1.5
-}

@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:apple_crisp"
- },
- "hunger": 4,
- "saturation": 1.8,
- "decay_modifier": 1.5,
- "fruit": 1.5
-}

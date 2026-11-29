@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:matcha_gummy"
- },
- "hunger": 2,
- "saturation": 0.5,
- "decay_modifier": 1.0,
- "__from": "delightful:gummy/matcha"
-}

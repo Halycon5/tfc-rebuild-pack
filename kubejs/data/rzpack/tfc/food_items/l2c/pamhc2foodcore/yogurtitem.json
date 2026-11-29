@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2foodcore:yogurtitem"
- },
- "hunger": 3,
- "saturation": 1.8,
- "decay_modifier": 1.5,
- "dairy": 1.5
-}

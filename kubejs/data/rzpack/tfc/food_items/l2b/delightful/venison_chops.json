@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:venison_chops"
- },
- "hunger": 2,
- "saturation": 0.15,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

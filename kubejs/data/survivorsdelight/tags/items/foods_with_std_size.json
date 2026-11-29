@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/tomato_sauce"
-  ],
-  "remove": [
-    "farmersdelight:tomato_sauce"
-  ]
-}

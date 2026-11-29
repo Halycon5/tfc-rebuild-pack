@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "wizards_reborn:feral_fruit"
- },
- "hunger": 3,
- "saturation": 2.0,
- "decay_modifier": 1.5,
- "fruit": 1.0
-}

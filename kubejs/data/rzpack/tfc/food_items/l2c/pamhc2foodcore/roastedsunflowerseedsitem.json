@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2foodcore:roastedsunflowerseedsitem"
- },
- "hunger": 2,
- "saturation": 0.55,
- "decay_modifier": 1.5,
- "__from": "rzpack:l2c/heating/minecraft/campfire_roastedsunflowerseedsitem"
-}

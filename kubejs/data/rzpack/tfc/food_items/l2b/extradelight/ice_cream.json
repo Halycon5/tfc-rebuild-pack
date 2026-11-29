@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:ice_cream"
- },
- "hunger": 2,
- "saturation": 0.5,
- "decay_modifier": 1.0,
- "__from": "extradelight:chilling/ice_cream"
-}

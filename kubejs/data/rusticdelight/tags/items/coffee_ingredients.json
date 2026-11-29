@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "extradelight:coffee_beans"
-  ],
-  "remove": [
-    "rusticdelight:roasted_coffee_beans"
-  ]
-}

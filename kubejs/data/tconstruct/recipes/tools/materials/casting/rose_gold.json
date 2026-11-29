@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material_fluid",
- "fluid": {
-  "fluid": "tfc:metal/rose_gold",
-  "amount": 100
- },
- "output": "tconstruct:rose_gold",
- "temperature": 960
-}

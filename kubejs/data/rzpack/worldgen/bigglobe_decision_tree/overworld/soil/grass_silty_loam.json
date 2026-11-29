@@ -1,9 +1,0 @@
-{
-	"result": {
-		"type": "constant",
-		"value": {
-			"surfaceState": "tfc:grass/silty_loam[snowy=false,north=false,east=false,south=false,west=false]",
-			"subsurfaceState": "tfc:dirt/silty_loam"
-		}
-	}
-}

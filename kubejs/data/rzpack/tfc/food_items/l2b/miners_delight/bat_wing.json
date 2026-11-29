@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "miners_delight:bat_wing"
- },
- "hunger": 2,
- "saturation": 0.05,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

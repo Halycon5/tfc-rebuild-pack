@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:easter_egg"
- },
- "hunger": 4,
- "saturation": 0.2,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

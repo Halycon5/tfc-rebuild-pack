@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/chevon"
-  ],
-  "remove": [
-    "delightful:raw_goat"
-  ]
-}

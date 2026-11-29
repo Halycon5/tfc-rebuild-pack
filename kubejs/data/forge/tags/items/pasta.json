@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/raw_egg_noodles"
-  ],
-  "remove": [
-    "farm_and_charm:raw_pasta"
-  ]
-}

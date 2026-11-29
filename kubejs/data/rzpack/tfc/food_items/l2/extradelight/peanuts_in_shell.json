@@ -1,9 +1,0 @@
-{
-  "ingredient": {
-    "item": "extradelight:peanuts_in_shell"
-  },
-  "hunger": 4,
-  "saturation": 1.5,
-  "decay_modifier": 0.6,
-  "protein": 0.75
-}

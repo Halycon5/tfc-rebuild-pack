@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "thaumcraft:void_metal_nugget"
- },
- "heat_capacity": 0.2857,
- "forging_temperature": 960,
- "welding_temperature": 1280
-}

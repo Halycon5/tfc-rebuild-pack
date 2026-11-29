@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "extradelight:cheeseburger"
-  ],
-  "remove": [
-    "delightful:cheeseburger"
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/milk_chocolate"
-  ],
-  "remove": [
-    "extradelight:milk_chocolate_bar"
-  ]
-}

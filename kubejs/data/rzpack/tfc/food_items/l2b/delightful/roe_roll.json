@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:roe_roll"
- },
- "hunger": 5,
- "saturation": 2.8,
- "decay_modifier": 1.5,
- "grain": 1.5
-}

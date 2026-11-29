@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/boiled_egg"
-  ],
-  "remove": [
-    "extradelight:boiled_egg"
-  ]
-}

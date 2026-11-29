@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "rzpack:seeds/cotton"
-  ],
-  "remove": [
-    "rusticdelight:cotton_seeds"
-  ]
-}

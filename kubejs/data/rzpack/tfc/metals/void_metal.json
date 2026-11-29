@@ -1,9 +1,0 @@
-{
- "tier": 5,
- "fluid": "rzpack:molten_void_metal",
- "melt_temperature": 1600,
- "specific_heat_capacity": 0.00857,
- "ingots": {
-  "item": "thaumcraft:void_metal_ingot"
- }
-}

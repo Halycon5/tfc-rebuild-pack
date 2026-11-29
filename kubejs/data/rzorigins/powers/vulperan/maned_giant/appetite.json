@@ -1,9 +1,0 @@
-{
-  "type": "origins:modify_exhaustion",
-  "modifier": {
-    "operation": "multiply_base",
-    "value": 0.3999999999999999
-  },
-  "name": "Giant Appetite",
-  "description": "Feeding this body: 40% more exhaustion."
-}

@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:sinigang_cup"
- },
- "hunger": 4,
- "saturation": 1.05,
- "decay_modifier": 1.5
-}

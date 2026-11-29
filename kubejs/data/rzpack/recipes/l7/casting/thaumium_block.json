@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "rzpack:molten_thaumium",
-  "amount": 100
- },
- "result": "thaumcraft:thaumium_block",
- "cooling_time": 66
-}

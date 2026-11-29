@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "item": "afc:wood/log/ironwood"
- },
- "result": "yuushya:raw_warped_wood",
- "count": 1
-}

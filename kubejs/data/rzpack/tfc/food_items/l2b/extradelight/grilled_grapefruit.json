@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:grilled_grapefruit"
- },
- "hunger": 4,
- "saturation": 0.6,
- "decay_modifier": 1.5,
- "fruit": 1.5
-}

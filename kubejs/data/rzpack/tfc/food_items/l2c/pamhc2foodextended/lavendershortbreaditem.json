@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2foodextended:lavendershortbreaditem"
- },
- "hunger": 4,
- "saturation": 0.59,
- "decay_modifier": 1.97,
- "__from": "rzpack:l2c/oven/pamhc2foodextended/lavendershortbreaditem"
-}

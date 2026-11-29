@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/rice"
-  ],
-  "remove": [
-    "farmersdelight:rice_panicle"
-  ]
-}

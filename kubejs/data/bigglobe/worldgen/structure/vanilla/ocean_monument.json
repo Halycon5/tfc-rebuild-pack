@@ -1,5 +1,0 @@
-{
- "type": "bigglobe:delegating",
- "delegate": "minecraft:monument",
- "biomes": []
-}

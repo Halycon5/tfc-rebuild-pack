@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "create:copper_nugget"
- },
- "heat_capacity": 0.2857,
- "forging_temperature": 648,
- "welding_temperature": 864
-}

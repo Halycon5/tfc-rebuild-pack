@@ -1,9 +1,0 @@
-{
- "type": "tfc:quern",
- "ingredient": {
-  "item": "thaumcraft:shard_balanced"
- },
- "result": {
-  "item": "thaumcraft:salis_mundus"
- }
-}

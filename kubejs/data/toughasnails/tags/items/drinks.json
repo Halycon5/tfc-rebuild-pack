@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "herbalbrews:green_tea"
-  ],
-  "remove": [
-    "extradelight:tea"
-  ]
-}

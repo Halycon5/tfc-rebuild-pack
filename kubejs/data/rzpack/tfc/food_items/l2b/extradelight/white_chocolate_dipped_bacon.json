@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:white_chocolate_dipped_bacon"
- },
- "hunger": 2,
- "saturation": 0.3,
- "decay_modifier": 0.3,
- "protein": 1.5
-}

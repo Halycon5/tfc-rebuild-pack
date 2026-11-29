@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/rabbit"
-  ],
-  "remove": [
-    "minecraft:rabbit"
-  ]
-}

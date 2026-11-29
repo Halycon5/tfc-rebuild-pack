@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material_fluid",
- "fluid": {
-  "fluid": "tfc:metal/bronze",
-  "amount": 100
- },
- "output": "tconstruct:bronze",
- "temperature": 950
-}

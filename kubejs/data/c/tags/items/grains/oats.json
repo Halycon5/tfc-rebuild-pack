@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/oat"
-  ],
-  "remove": [
-    "farm_and_charm:oat"
-  ]
-}

@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:jalapeno_popper"
- },
- "hunger": 4,
- "saturation": 1.8,
- "decay_modifier": 1.5
-}

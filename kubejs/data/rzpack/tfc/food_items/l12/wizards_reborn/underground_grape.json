@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "wizards_reborn:underground_grape"
- },
- "hunger": 2,
- "saturation": 0.4,
- "decay_modifier": 1.5,
- "fruit": 1.0
-}

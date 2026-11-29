@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:dark_chocolate_dipped_sweet_berry"
- },
- "hunger": 2,
- "saturation": 0.1,
- "decay_modifier": 0.3,
- "fruit": 1.5
-}

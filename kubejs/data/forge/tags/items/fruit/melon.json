@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/melon_slice"
-  ],
-  "remove": [
-    "minecraft:melon_slice"
-  ]
-}

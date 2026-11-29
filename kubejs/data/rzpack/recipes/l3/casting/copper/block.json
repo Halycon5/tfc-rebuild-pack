@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "tfc:metal/copper",
-  "amount": 100
- },
- "result": "tfc:metal/block/copper",
- "cooling_time": 61
-}

@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "tfc:wood/planks/mangrove"
- },
- "result": "fetzisasiandeco:mangrove_fence",
- "count": 1
-}

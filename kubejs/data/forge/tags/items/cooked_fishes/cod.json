@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/cooked_cod"
-  ],
-  "remove": [
-    "minecraft:cooked_cod"
-  ]
-}

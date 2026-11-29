@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/cooked_chevon"
-  ],
-  "remove": [
-    "delightful:cooked_goat"
-  ]
-}

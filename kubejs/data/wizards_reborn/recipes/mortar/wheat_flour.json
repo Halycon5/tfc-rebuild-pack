@@ -1,9 +1,0 @@
-{
- "type": "wizards_reborn:mortar",
- "from": {
-  "item": "tfc:food/wheat"
- },
- "to": {
-  "item": "wizards_reborn:wheat_flour"
- }
-}

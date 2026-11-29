@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "tfc_metallum_modern:metal/osmium",
-  "amount": 100
- },
- "result": "tfc_metallum_modern:metal/block/osmium",
- "cooling_time": 66
-}

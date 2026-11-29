@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "firmalife:metal/stainless_steel",
-  "amount": 100
- },
- "result": "firmalife:metal/block/stainless_steel",
- "cooling_time": 66
-}

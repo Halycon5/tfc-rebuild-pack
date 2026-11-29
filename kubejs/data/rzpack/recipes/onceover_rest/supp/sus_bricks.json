@@ -1,9 +1,0 @@
-{
-  "type": "supplementaries:sus_crafting",
-  "ingredient": {
-    "item": "supplementaries:gravel_bricks"
-  },
-  "result": {
-    "item": "supplementaries:suspicious_gravel_bricks"
-  }
-}

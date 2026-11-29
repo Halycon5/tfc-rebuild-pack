@@ -1,9 +1,0 @@
-{
-  "type": "origins:invulnerability",
-  "damage_condition": {
-    "type": "origins:in_tag",
-    "tag": "minecraft:is_freezing"
-  },
-  "name": "Dense Coat",
-  "description": "Cold cannot touch you: no freezing, no climate penalty in the cold."
-}

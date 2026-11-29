@@ -1,5 +1,0 @@
-{
- "type": "bigglobe:delegating",
- "delegate": "minecraft:pillager_outpost",
- "biomes": []
-}

@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:empty_jar"
-  ],
-  "remove": [
-    "bakery:jar"
-  ]
-}

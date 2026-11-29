@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "extradelight:smore"
-  ],
-  "remove": [
-    "delightful:smore"
-  ]
-}

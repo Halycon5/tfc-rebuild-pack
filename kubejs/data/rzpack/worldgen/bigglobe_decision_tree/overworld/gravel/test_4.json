@@ -1,8 +1,0 @@
-{
-	"condition": {
-		"type": "script",
-		"script": "`rzpack:overworld/geo_rock_0` == 4"
-	},
-	"if_true": "rzpack:overworld/gravel/claystone",
-	"if_false": "rzpack:overworld/gravel/test_5"
-}

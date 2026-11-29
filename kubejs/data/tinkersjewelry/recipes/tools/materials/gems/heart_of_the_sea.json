@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material",
- "ingredient": {
-  "item": "wizards_reborn:water_crystal"
- },
- "material": "tinkersjewelry:heart_of_the_sea",
- "needed": 1,
- "value": 1
-}

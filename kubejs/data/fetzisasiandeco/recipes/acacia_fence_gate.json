@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "tfc:wood/planks/acacia"
- },
- "result": "fetzisasiandeco:acacia_fence_gate",
- "count": 1
-}

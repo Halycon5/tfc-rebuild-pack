@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:stuffed_mushrooms"
- },
- "hunger": 4,
- "saturation": 1.5,
- "decay_modifier": 1.5,
- "vegetables": 1.5
-}

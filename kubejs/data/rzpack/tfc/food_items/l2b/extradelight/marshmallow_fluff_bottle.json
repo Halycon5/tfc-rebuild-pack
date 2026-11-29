@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:marshmallow_fluff_bottle"
- },
- "hunger": 2,
- "saturation": 0.4,
- "decay_modifier": 0.3
-}

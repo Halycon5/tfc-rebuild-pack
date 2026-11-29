@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:cheese_souffle"
- },
- "hunger": 5,
- "saturation": 3.9,
- "decay_modifier": 1.5,
- "dairy": 1.5
-}

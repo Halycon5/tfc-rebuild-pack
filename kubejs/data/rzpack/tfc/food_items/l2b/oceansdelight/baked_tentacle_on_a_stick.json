@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "oceansdelight:baked_tentacle_on_a_stick"
- },
- "hunger": 4,
- "saturation": 1.8,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

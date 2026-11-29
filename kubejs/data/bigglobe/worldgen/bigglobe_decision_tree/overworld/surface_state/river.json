@@ -1,8 +1,0 @@
-{
-	"condition": {
-		"type": "script",
-		"script": "true"
-	},
-	"if_true": "rzpack:overworld/gravel/test_0",
-	"if_false": "rzpack:overworld/gravel/test_0"
-}

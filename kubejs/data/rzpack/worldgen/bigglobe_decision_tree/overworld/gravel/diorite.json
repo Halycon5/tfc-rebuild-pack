@@ -1,9 +1,0 @@
-{
-	"result": {
-		"type": "constant",
-		"value": {
-			"surfaceState": "tfc:rock/gravel/diorite",
-			"subsurfaceState": "tfc:rock/gravel/diorite"
-		}
-	}
-}

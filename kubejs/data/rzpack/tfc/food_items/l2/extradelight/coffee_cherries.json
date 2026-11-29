@@ -1,9 +1,0 @@
-{
-  "ingredient": {
-    "item": "extradelight:coffee_cherries"
-  },
-  "hunger": 2,
-  "saturation": 0,
-  "decay_modifier": 2.0,
-  "fruit": 0.25
-}

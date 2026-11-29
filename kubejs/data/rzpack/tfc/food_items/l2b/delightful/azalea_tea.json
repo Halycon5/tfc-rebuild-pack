@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:azalea_tea"
- },
- "hunger": 2,
- "saturation": 0.0,
- "decay_modifier": 1.5,
- "water": 5.0
-}

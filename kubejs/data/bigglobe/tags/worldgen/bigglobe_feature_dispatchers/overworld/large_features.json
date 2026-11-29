@@ -1,9 +1,0 @@
-{
-	"replace": true,
-	"values": [
-		"bigglobe:overworld/glacier_surface",
-		"bigglobe:overworld/swamp_water",
-		"rzpack:overworld/roads",
-		"bigglobe:overworld/trees"
-	]
-}

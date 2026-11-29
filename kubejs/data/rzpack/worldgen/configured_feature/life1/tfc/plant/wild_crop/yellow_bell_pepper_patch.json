@@ -1,9 +1,0 @@
-{
- "type": "minecraft:random_patch",
- "config": {
-  "tries": 1,
-  "xz_spread": 0,
-  "y_spread": 0,
-  "feature": "tfc:plant/wild_crop/yellow_bell_pepper"
- }
-}

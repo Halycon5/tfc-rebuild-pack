@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "count": 8,
- "ingredient": {
-  "item": "tfc:metal/block/copper"
- },
- "result": "minecraft:cut_copper_slab"
-}

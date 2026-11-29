@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/cooked_egg"
-  ],
-  "remove": [
-    "farmersdelight:fried_egg"
-  ]
-}

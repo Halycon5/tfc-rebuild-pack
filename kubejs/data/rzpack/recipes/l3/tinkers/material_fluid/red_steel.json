@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material_fluid",
- "fluid": {
-  "fluid": "tfc:metal/red_steel",
-  "amount": 100
- },
- "output": "rzpack:red_steel",
- "temperature": 1540
-}

@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/orange"
-  ],
-  "remove": [
-    "extradelight:orange"
-  ]
-}

@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "afc:wood/planks/ipe"
- },
- "result": "fetzisasiandeco:bamboo_fence_gate",
- "count": 1
-}

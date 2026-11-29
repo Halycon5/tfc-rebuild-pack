@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "extradelight:peanut_butter_bottle"
-  ],
-  "remove": [
-    "delightful:nut_butter_bottle"
-  ]
-}

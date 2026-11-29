@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:chopped_clover"
- },
- "hunger": 2,
- "saturation": 0.17,
- "decay_modifier": 1.5
-}

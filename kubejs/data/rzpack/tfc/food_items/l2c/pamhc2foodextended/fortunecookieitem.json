@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2foodextended:fortunecookieitem"
- },
- "hunger": 4,
- "saturation": 2.3,
- "decay_modifier": 1.2,
- "__from": "rzpack:l2c/oven/pamhc2foodextended/fortunecookieitem"
-}

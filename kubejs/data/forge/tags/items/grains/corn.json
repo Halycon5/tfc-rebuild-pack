@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/maize"
-  ],
-  "remove": [
-    "farm_and_charm:corn"
-  ]
-}

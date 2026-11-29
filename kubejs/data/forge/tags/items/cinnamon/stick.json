@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:spice/cinnamon"
-  ],
-  "remove": [
-    "extradelight:cinnamon_stick"
-  ]
-}

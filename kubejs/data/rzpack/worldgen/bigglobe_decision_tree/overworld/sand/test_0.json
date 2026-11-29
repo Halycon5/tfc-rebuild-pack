@@ -1,8 +1,0 @@
-{
-	"condition": {
-		"type": "script",
-		"script": "`rzpack:overworld/top_sand` == 0"
-	},
-	"if_true": "rzpack:overworld/sand/brown",
-	"if_false": "rzpack:overworld/sand/test_1"
-}

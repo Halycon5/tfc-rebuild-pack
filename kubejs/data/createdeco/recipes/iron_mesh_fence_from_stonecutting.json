@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "count": 4,
- "ingredient": {
-  "item": "tfc:metal/ingot/wrought_iron"
- },
- "result": "createdeco:iron_mesh_fence"
-}

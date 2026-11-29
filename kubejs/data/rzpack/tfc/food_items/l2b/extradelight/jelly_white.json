@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:jelly_white"
- },
- "hunger": 2,
- "saturation": 0.15,
- "decay_modifier": 1.5,
- "fruit": 1.5
-}

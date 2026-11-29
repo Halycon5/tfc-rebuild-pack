@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "immersiveengineering:nugget_constantan"
- },
- "heat_capacity": 0.2857,
- "forging_temperature": 450,
- "welding_temperature": 600
-}

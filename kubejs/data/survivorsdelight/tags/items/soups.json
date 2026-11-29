@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc_gourmet:fried_rice"
-  ],
-  "remove": [
-    "farmersdelight:fried_rice"
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/cocoa_powder"
-  ],
-  "remove": [
-    "extradelight:cocoa_powder"
-  ]
-}

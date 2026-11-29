@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material",
- "ingredient": {
-  "tag": "forge:ingots/black_steel"
- },
- "material": "rzpack:black_steel",
- "value": 1,
- "needed": 1
-}

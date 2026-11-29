@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "afc:wood/planks/fig"
- },
- "result": "fetzisasiandeco:cherry_fence",
- "count": 1
-}

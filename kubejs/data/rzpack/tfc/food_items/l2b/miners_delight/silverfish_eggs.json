@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "miners_delight:silverfish_eggs"
- },
- "hunger": 2,
- "saturation": 0.03,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

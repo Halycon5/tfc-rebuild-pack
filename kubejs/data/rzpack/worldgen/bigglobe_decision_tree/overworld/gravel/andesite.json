@@ -1,9 +1,0 @@
-{
-	"result": {
-		"type": "constant",
-		"value": {
-			"surfaceState": "tfc:rock/gravel/andesite",
-			"subsurfaceState": "tfc:rock/gravel/andesite"
-		}
-	}
-}

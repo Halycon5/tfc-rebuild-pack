@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "afc:wood/planks/mahogany"
- },
- "result": "fetzisasiandeco:crimson_fence_gate",
- "count": 1
-}

@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:seeds/cabbage"
-  ],
-  "remove": [
-    "farmersdelight:cabbage_seeds"
-  ]
-}

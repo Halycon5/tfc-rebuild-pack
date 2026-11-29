@@ -1,9 +1,0 @@
-{
- "biomes": [
-  "bigglobe:frozen_cave"
- ],
- "type": "minecraft:stray",
- "weight": 80,
- "minCount": 1,
- "maxCount": 2
-}

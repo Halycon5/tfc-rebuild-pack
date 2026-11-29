@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/cooked_chicken"
-  ],
-  "remove": [
-    "minecraft:cooked_chicken"
-  ]
-}

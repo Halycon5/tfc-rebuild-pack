@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material_melting",
- "input": "tconstruct:iron",
- "result": {
-  "fluid": "tfc:metal/cast_iron",
-  "amount": 100
- },
- "temperature": 1535
-}

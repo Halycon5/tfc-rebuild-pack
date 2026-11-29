@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/sugar_cookie"
-  ],
-  "remove": [
-    "extradelight:sugar_cookie"
-  ]
-}

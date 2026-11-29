@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "minecraft:honey_bottle"
- },
- "hunger": 2,
- "saturation": 0.5,
- "decay_modifier": 0.3,
- "__from": "vinery:apple_fermenting/honey_bottle"
-}

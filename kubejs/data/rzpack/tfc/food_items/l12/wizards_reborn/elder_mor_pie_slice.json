@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "wizards_reborn:elder_mor_pie_slice"
- },
- "hunger": 2,
- "saturation": 0.45,
- "decay_modifier": 1.5,
- "grain": 0.75
-}

@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:egg_in_the_basket"
- },
- "hunger": 4,
- "saturation": 1.5,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

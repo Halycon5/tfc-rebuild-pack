@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "rzpack:seeds/cantaloupe"
-  ],
-  "remove": [
-    "delightful:cantaloupe_seeds"
-  ]
-}

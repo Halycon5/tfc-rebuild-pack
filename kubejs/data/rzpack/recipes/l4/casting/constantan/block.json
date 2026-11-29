@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "tfc_ie_addon:metal/constantan",
-  "amount": 100
- },
- "result": "tfc_ie_addon:metal/block/constantan",
- "cooling_time": 57
-}

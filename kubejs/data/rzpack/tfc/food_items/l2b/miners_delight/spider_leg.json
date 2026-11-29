@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "miners_delight:spider_leg"
- },
- "hunger": 4,
- "saturation": 0.6,
- "decay_modifier": 1.5,
- "protein": 1.5
-}

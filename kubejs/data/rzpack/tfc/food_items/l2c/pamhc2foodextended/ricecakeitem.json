@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2foodextended:ricecakeitem"
- },
- "hunger": 4,
- "saturation": 0.5,
- "decay_modifier": 2.0,
- "__from": "rzpack:l2c/oven/pamhc2foodextended/ricecakeitem"
-}

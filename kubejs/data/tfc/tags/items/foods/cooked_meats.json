@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/cooked_bacon"
-  ],
-  "remove": [
-    "farmersdelight:cooked_bacon"
-  ]
-}

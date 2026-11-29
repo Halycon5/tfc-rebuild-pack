@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:marshmallow_slice"
- },
- "hunger": 2,
- "saturation": 0.2,
- "decay_modifier": 0.3
-}

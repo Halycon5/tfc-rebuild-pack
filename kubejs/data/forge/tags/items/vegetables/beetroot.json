@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/beet"
-  ],
-  "remove": [
-    "minecraft:beetroot"
-  ]
-}

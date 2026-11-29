@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "count": 1,
- "ingredient": {
-  "item": "tfc:metal/ingot/wrought_iron"
- },
- "result": "cuisinedelight:spatula"
-}

@@ -1,7 +1,0 @@
-{
- "biomes": [],
- "type": "minecraft:drowned",
- "weight": 5,
- "minCount": 1,
- "maxCount": 1
-}

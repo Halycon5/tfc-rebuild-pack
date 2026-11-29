@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "pamhc2crops:alfalfaitem"
- },
- "hunger": 1,
- "saturation": 0,
- "decay_modifier": 1.5,
- "vegetables": 0.25
-}

@@ -1,8 +1,0 @@
-{
- "type": "minecraft:stonecutting",
- "ingredient": {
-  "item": "afc:wood/planks/ironwood"
- },
- "result": "fetzisasiandeco:warped_fence_extension",
- "count": 1
-}

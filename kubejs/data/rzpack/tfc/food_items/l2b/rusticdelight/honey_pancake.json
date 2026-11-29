@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "rusticdelight:honey_pancake"
- },
- "hunger": 2,
- "saturation": 0.08,
- "decay_modifier": 0.3,
- "__from": "rusticdelight:cutting/honey_pancakes"
-}

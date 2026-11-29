@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "firmalife:metal/chromium",
-  "amount": 100
- },
- "result": "firmalife:metal/block/chromium",
- "cooling_time": 71
-}

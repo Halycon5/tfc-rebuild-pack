@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/maize_grain"
-  ],
-  "remove": [
-    "extradelight:corn_seeds"
-  ]
-}

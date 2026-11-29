@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "item": "tfc:wood/log/oak"
- },
- "result": "yuushya:raw_oak_wood",
- "count": 1
-}

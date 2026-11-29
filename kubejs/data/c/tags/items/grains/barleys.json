@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:food/barley"
-  ],
-  "remove": [
-    "farm_and_charm:barley"
-  ]
-}

@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "item": "tfc:wood/log/birch"
- },
- "result": "yuushya:raw_birch_wood",
- "count": 1
-}

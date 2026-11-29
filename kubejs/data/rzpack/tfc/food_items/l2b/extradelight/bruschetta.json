@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:bruschetta"
- },
- "hunger": 2,
- "saturation": 0.6,
- "decay_modifier": 1.5
-}

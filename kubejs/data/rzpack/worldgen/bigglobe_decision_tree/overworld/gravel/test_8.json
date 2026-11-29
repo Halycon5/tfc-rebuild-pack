@@ -1,8 +1,0 @@
-{
-	"condition": {
-		"type": "script",
-		"script": "`rzpack:overworld/geo_rock_0` == 8"
-	},
-	"if_true": "rzpack:overworld/gravel/dolomite",
-	"if_false": "rzpack:overworld/gravel/test_9"
-}

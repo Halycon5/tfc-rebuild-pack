@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:stuffing"
- },
- "hunger": 4,
- "saturation": 1.75,
- "decay_modifier": 1.5
-}

@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "tfc:metal/gold",
-  "amount": 100
- },
- "result": "tfc:metal/block/gold",
- "cooling_time": 60
-}

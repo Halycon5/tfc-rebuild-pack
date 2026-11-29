@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:plant/moss"
-  ],
-  "remove": [
-    "miners_delight:moss"
-  ]
-}

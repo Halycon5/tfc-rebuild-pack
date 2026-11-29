@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "tag": "tfc:rock/raw"
- },
- "result": "yuushya:stone_with_dot",
- "count": 1
-}

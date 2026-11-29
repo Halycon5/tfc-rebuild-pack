@@ -1,9 +1,0 @@
-{
-  "type": "origins:invulnerability",
-  "damage_condition": {
-    "type": "origins:in_tag",
-    "tag": "minecraft:is_freezing"
-  },
-  "name": "Frozen South",
-  "description": "Born to the ice: no freezing, no climate penalty in the cold."
-}

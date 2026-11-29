@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "herbalbrews:lavender_tea"
-  ],
-  "remove": [
-    "delightful:lavender_tea"
-  ]
-}

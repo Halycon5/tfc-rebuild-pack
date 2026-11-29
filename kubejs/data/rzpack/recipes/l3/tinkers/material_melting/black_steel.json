@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material_melting",
- "input": "rzpack:black_steel",
- "result": {
-  "fluid": "tfc:metal/black_steel",
-  "amount": 100
- },
- "temperature": 1485
-}

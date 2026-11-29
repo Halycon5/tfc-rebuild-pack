@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:material",
- "ingredient": {
-  "item": "wizards_reborn:fractured_void_crystal"
- },
- "material": "tinkersjewelry:echo_shard",
- "needed": 1,
- "value": 1
-}

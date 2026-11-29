@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "brewery:hops"
- },
- "hunger": 4,
- "saturation": 0.6,
- "decay_modifier": 1.5
-}

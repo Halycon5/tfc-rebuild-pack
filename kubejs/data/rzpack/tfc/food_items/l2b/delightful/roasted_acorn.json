@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "delightful:roasted_acorn"
- },
- "hunger": 4,
- "saturation": 1.0,
- "decay_modifier": 1.5,
- "grain": 1.5
-}

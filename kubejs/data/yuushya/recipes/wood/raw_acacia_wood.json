@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "item": "tfc:wood/log/acacia"
- },
- "result": "yuushya:raw_acacia_wood",
- "count": 1
-}

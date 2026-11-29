@@ -1,9 +1,0 @@
-{
- "type": "tconstruct:casting_basin",
- "fluid": {
-  "fluid": "tfc:metal/tin",
-  "amount": 100
- },
- "result": "tfc:metal/block/tin",
- "cooling_time": 50
-}

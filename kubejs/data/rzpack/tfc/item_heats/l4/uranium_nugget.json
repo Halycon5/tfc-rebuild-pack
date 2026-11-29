@@ -1,8 +1,0 @@
-{
- "ingredient": {
-  "item": "immersiveengineering:nugget_uranium"
- },
- "heat_capacity": 0.2857,
- "forging_temperature": 750,
- "welding_temperature": 1000
-}

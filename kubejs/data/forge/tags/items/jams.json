@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc:jar/strawberry_unsealed"
-  ],
-  "remove": [
-    "bakery:strawberry_jam"
-  ]
-}

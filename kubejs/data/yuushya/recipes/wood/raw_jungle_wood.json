@@ -1,8 +1,0 @@
-{
- "type": "stonecutting",
- "ingredient": {
-  "item": "tfc:wood/log/kapok"
- },
- "result": "yuushya:raw_jungle_wood",
- "count": 1
-}

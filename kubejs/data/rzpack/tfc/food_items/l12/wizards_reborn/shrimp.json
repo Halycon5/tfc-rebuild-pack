@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "wizards_reborn:shrimp"
- },
- "hunger": 3,
- "saturation": 1.0,
- "decay_modifier": 1.5,
- "protein": 1.0
-}

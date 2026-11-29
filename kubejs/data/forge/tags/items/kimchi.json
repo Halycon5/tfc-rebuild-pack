@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "tfc_gourmet:kimchi"
-  ],
-  "remove": [
-    "extradelight:kimchi_item"
-  ]
-}

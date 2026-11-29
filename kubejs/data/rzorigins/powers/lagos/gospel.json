@@ -1,9 +1,0 @@
-{
-  "type": "origins:modify_projectile_damage",
-  "modifier": {
-    "operation": "multiply_base",
-    "value": 0.25
-  },
-  "name": "Gunpowder Gospel",
-  "description": "Ranged weapons are holy: +25% projectile damage."
-}

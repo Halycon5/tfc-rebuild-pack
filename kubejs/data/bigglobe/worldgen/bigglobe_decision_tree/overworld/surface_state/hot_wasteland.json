@@ -1,9 +1,0 @@
-{
-	"result": {
-		"type": "constant",
-		"value": {
-			"surfaceState": "tfc:sand/red",
-			"subsurfaceState": "tfc:sand/red"
-		}
-	}
-}

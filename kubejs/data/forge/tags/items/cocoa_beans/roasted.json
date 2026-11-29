@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "firmalife:food/roasted_cocoa_beans"
-  ],
-  "remove": [
-    "extradelight:roasted_cocoa_beans"
-  ]
-}

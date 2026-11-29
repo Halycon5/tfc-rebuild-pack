@@ -1,9 +1,0 @@
-{
- "ingredient": {
-  "item": "extradelight:white_chocolate_dipped_apple_slice"
- },
- "hunger": 4,
- "saturation": 0.6,
- "decay_modifier": 0.3,
- "fruit": 1.5
-}
