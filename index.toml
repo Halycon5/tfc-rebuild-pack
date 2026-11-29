@@ -9149,6 +9149,10 @@ file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/steel.
 hash = "9ceeec870c13ca3b726250b4f0b9eea46334641df57cefb05a301e4404a1bbb9"
 
 [[files]]
+file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/supports.json"
+hash = "728963fdd1e894dbbf82c596687c74b45b79a5a9b48ad5fb991e1a0251af76d0"
+
+[[files]]
 file = "kubejs/data/almanac/modonomicon/books/field_almanac/entries/metal/wrought_iron.json"
 hash = "d9ce7471737f3b13b16623b7afdea289a0ea538bbc733be2913df4134dda0acc"
 
@@ -93107,6 +93111,38 @@ hash = "a0395d55e9cfc43f14cc95762378aabf4cb74666afadb3e0c3f4a9040e5a250e"
 [[files]]
 file = "kubejs/data/rzpack/tfc/metals/void_metal.json"
 hash = "0c25e1ab2f0cd7fdc828af8cb593f07c5335da2902f951973f4cc58c92071708"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/concrete_beam.json"
+hash = "819a0f66728c3e7fb32b6a31dda49c109e37671839ec08710ea53fca753bc152"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/concrete_post.json"
+hash = "86cb727f76a69b7585bb8aa711343451e46bf461e74fc393f8446fb2efd0dfa0"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/metal_beam.json"
+hash = "4ab3c506f37fa15d99f50fd5d5fae60a22ebf51c8112e0865ecd3efc6dd94254"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/metal_post.json"
+hash = "e5eaf83a3a8520fdc7b3f7b9cdbef13483322803a603121203adcf449e39217d"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/treated_beam.json"
+hash = "efd6e61978fb1d2b12b4f3b27b90a9654a9681e0bf179d92b1b688f2a1d2bc75"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/treated_post.json"
+hash = "8726629bdef3952f4f1e9f0feca8c51c3c810a227881664922437db408f91f35"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/wood_beam.json"
+hash = "5494e6bf08f055cd0c4b02d810b55d908480d39ebc3260aa3ec7a08bb6bb1176"
+
+[[files]]
+file = "kubejs/data/rzpack/tfc/supports/wood_post.json"
+hash = "2ae7d4484196e8ae08dbd941c97e5c9ba703e37c2c99cf77bca894cbcf2a1c76"
 
 [[files]]
 file = "kubejs/data/rzpack/thaumcraft_aspects/l12_magic.json"
