@@ -139,7 +139,6 @@
       "X-OpenRouter-Title": "Touhou Little Maid Mod (Minecraft)"
     },
     "models": [
-      "anthropic/claude-sonnet-5.5",
       "anthropic/claude-haiku-5.5"
     ]
   },
