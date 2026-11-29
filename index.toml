@@ -120693,6 +120693,10 @@ file = "kubejs/server_scripts/rz_origins.js"
 hash = "3f42de1b9e82417e84a151109edce6eb14962e934f03146dd0a78b2c116f5b48"
 
 [[files]]
+file = "kubejs/server_scripts/rz_straw_fix.js"
+hash = "cfad6e14f2233e9099ddda47818bce73c985fafc1d371b495cde65594c23768a"
+
+[[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"
 hash = "0f86b97d9c5f9550b00663977222ae1c8ae5ab4354957010153afcb0979638b7"
 
