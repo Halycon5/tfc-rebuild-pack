@@ -121746,6 +121746,10 @@ file = "mods/rzdatapack-1.0.0.jar"
 hash = "639ecd0418b17ae388a933a3b3d52276bd4fe9ff6995a8b0b29cc4b5a2cf63a9"
 
 [[files]]
+file = "mods/rzghost-1.0.0.jar"
+hash = "dae9c4d331edf14972ea3c9248d58eaf0ee3628364a8fa3f4c546ee2e4087d67"
+
+[[files]]
 file = "mods/rzlogpile-1.0.0.jar"
 hash = "5a38cb8ec975ed5fe213e50b45174a6b92cbd1bc4abe543126e1cb120214ab1f"
 
