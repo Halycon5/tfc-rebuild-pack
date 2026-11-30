@@ -1,0 +1,185 @@
+// Powah config, TFC Rebuild (gen_powah.py). Devices section left at Powah defaults.
+{
+  "worldgen": {
+    "disable_all": true,
+    "poor_uraninite_veins_per_chunk": 0,
+    "uraninite_veins_per_chunk": 0,
+    "dense_uraninite_veins_per_chunk": 0,
+    "dry_ice_veins_per_chunk": 0
+  },
+  "general": {
+    "player_aerial_pearl": true,
+    "dimensional_binding_card": true,
+    "lens_of_ender": true,
+    "magmatic_fluids": {
+      "minecraft:lava": 10000
+    },
+    "coolant_fluids": {
+      "minecraft:water": 1,
+      "tfc:salt_water": 1,
+      "tfc:spring_water": 1
+    },
+    "heat_blocks": {
+      "minecraft:lava": 1000,
+      "minecraft:magma_block": 800,
+      "powah:blazing_crystal_block": 2800,
+      "tfc:rock/magma/granite": 800,
+      "tfc:rock/magma/diorite": 800,
+      "tfc:rock/magma/gabbro": 800,
+      "tfc:rock/magma/rhyolite": 800,
+      "tfc:rock/magma/basalt": 800,
+      "tfc:rock/magma/andesite": 800,
+      "tfc:rock/magma/dacite": 800
+    },
+    "energy_per_fuel_tick": 15,
+    "energizing_range": 4,
+    "energizing_energy_ratio": 1.0
+  },
+  "generators": {
+    "furnators": {
+      "capacities": {
+        "starter": 10000,
+        "basic": 30000,
+        "hardened": 80000,
+        "blazing": 200000,
+        "niotic": 500000,
+        "spirited": 1200000,
+        "nitro": 3000000
+      },
+      "transfer_rates": {
+        "starter": 40,
+        "basic": 120,
+        "hardened": 320,
+        "blazing": 800,
+        "niotic": 2000,
+        "spirited": 4800,
+        "nitro": 12000
+      },
+      "generation_rates": {
+        "starter": 10,
+        "basic": 30,
+        "hardened": 80,
+        "blazing": 200,
+        "niotic": 500,
+        "spirited": 1200,
+        "nitro": 3000
+      }
+    },
+    "magmators": {
+      "capacities": {
+        "starter": 10000,
+        "basic": 30000,
+        "hardened": 80000,
+        "blazing": 200000,
+        "niotic": 500000,
+        "spirited": 1200000,
+        "nitro": 3000000
+      },
+      "transfer_rates": {
+        "starter": 40,
+        "basic": 120,
+        "hardened": 320,
+        "blazing": 800,
+        "niotic": 2000,
+        "spirited": 4800,
+        "nitro": 12000
+      },
+      "generation_rates": {
+        "starter": 10,
+        "basic": 30,
+        "hardened": 80,
+        "blazing": 200,
+        "niotic": 500,
+        "spirited": 1200,
+        "nitro": 3000
+      }
+    },
+    "reactors": {
+      "capacities": {
+        "starter": 100000,
+        "basic": 300000,
+        "hardened": 800000,
+        "blazing": 2000000,
+        "niotic": 5000000,
+        "spirited": 12000000,
+        "nitro": 30000000
+      },
+      "transfer_rates": {
+        "starter": 400,
+        "basic": 1200,
+        "hardened": 3200,
+        "blazing": 8000,
+        "niotic": 20000,
+        "spirited": 48000,
+        "nitro": 120000
+      },
+      "generation_rates": {
+        "starter": 100,
+        "basic": 300,
+        "hardened": 800,
+        "blazing": 2000,
+        "niotic": 5000,
+        "spirited": 12000,
+        "nitro": 30000
+      }
+    },
+    "solar_panels": {
+      "capacities": {
+        "starter": 2000,
+        "basic": 6000,
+        "hardened": 12000,
+        "blazing": 25000,
+        "niotic": 50000,
+        "spirited": 100000,
+        "nitro": 200000
+      },
+      "transfer_rates": {
+        "starter": 8,
+        "basic": 24,
+        "hardened": 48,
+        "blazing": 100,
+        "niotic": 200,
+        "spirited": 400,
+        "nitro": 800
+      },
+      "generation_rates": {
+        "starter": 2,
+        "basic": 6,
+        "hardened": 12,
+        "blazing": 25,
+        "niotic": 50,
+        "spirited": 100,
+        "nitro": 200
+      }
+    },
+    "thermo_generators": {
+      "capacities": {
+        "starter": 2000,
+        "basic": 6000,
+        "hardened": 12000,
+        "blazing": 25000,
+        "niotic": 50000,
+        "spirited": 100000,
+        "nitro": 200000
+      },
+      "transfer_rates": {
+        "starter": 8,
+        "basic": 24,
+        "hardened": 48,
+        "blazing": 100,
+        "niotic": 200,
+        "spirited": 400,
+        "nitro": 800
+      },
+      "generation_rates": {
+        "starter": 2,
+        "basic": 6,
+        "hardened": 12,
+        "blazing": 25,
+        "niotic": 50,
+        "spirited": 100,
+        "nitro": 200
+      }
+    }
+  }
+}

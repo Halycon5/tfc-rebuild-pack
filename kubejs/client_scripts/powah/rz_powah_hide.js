@@ -1,0 +1,10 @@
+// Powah: retired ores (worldgen off, uraninite comes from uranium ingots)
+;(typeof JEIEvents_hideItems_moved == 'function' ? JEIEvents_hideItems_moved : () => {})(e => {
+  e.hide('powah:uraninite_ore')
+  e.hide('powah:uraninite_ore_poor')
+  e.hide('powah:uraninite_ore_dense')
+  e.hide('powah:deepslate_uraninite_ore')
+  e.hide('powah:deepslate_uraninite_ore_poor')
+  e.hide('powah:deepslate_uraninite_ore_dense')
+  e.hide('powah:uraninite_raw')
+})

@@ -3078,31 +3078,59 @@ hash = "95579ec7b4533d6dcd844ab2de97acab2763cbfcf4d9e95339543a31686747f6"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_basic.cfg"
-hash = "62db644084e4890b151672e766f79047cd26de1e7b92557cfc43d43a18ab349a"
+hash = "c2dbbebe4cd3ac70e4db65ffc4a38c8b4127e0f806bd11839253b25902856090"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_blazing.cfg"
-hash = "bcaefb4477546816943c54ebe27a385953fc645ddc906cf84aae553bc4ed02fe"
+hash = "a324405074fe730d1003f547fa860b100f69907472942f05289b073b3b3f82cd"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_hardened.cfg"
-hash = "d305fe6fdeba3a20eab75c8dbb08006334a875c4f33179b640c97ca2bd24c960"
+hash = "4337dd0a3e100b86fc6c6952a42426fd192d03ef1156756516ae9e2dca346b8b"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_niotic.cfg"
-hash = "fec2f233f5c0011cdc2334e032f2dee32dfc6ba30ed04efaa676e5ec491bf0ee"
+hash = "e63dd43d8c38f4bda70e92e52c57c3c1eb58847443a156e40a19d2ede5efee4b"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_nitro.cfg"
-hash = "db373d6ecceac919c782ebd20606096ce80d53f82eed516cdbc394e2e521b979"
+hash = "391cbd6bcdda583d975e22ad87d018dd11c888f8897fd56b8634b2af913ea075"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_spirited.cfg"
-hash = "36814e33b7455cfed1bb26860461931bbc2e813af90351c6a318a2cef035bf58"
+hash = "0d7125ff17acda74be287d9e8c450f266571eda9f879198603f4463fd0ceedb5"
 
 [[files]]
 file = "config/adpother/Emitters/powah$furnator_starter.cfg"
-hash = "8464e9f389c020b9d61334aac9ac693aa87146163be6cf794c2d3ce4b11a0791"
+hash = "61f368d586aecba9611e32d1f5f5d6549680aa121601a6edec5b04959f27681b"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_basic.cfg"
+hash = "d50b27200922fae40618129f46b56fb611ecdeb6dfc815c5a92a06fef0e97a49"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_blazing.cfg"
+hash = "8dcfa2e8ad9c428fba1589bc38a3c8c487f9931412e61ebcadc8307761542f4a"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_hardened.cfg"
+hash = "2c9d5488656188aa432ac364acf178940d937469871eb161740db9546b1e746c"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_niotic.cfg"
+hash = "6449f3d93f5b96263027b5272a78ddb82e6ca5cf77e10d5c67d9de651821def3"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_nitro.cfg"
+hash = "3fe4cf0acd3200e3032eb79c84a0cb6adecbd04a70be2626a1dc45f32b9ef555"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_spirited.cfg"
+hash = "43db1cfc359ae372dc939715d010ff60ee290d21486bb442462309669ec177da"
+
+[[files]]
+file = "config/adpother/Emitters/powah$magmator_starter.cfg"
+hash = "269be26fd29e7bb9d30e4c2fe90afdcbe9814fdcd2f3fe79b9a83496bbbc0f47"
 
 [[files]]
 file = "config/adpother/Emitters/productivemetalworks$foundry_controllers.cfg"
@@ -5255,6 +5283,10 @@ hash = "dae067116866b85d2c04f1756484bb1d55b5d386db91df434446cc6ccb00cc82"
 [[files]]
 file = "config/ponder-client.toml"
 hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
+
+[[files]]
+file = "config/powah.json5"
+hash = "cce82eda07d3b4bf356cfe21db579a8757d6fb17cccfa2707be773a93297b791"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -7541,6 +7573,42 @@ file = "kubejs/assets/rzpack/textures/block/unfired_seared/table_top.png"
 hash = "376b57b3b7bc17d28dfd81a86a9db5c7076f27a8590637febdabc945113ce8ae"
 
 [[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/sheet/greatwood.png"
+hash = "1a45c48f64718af0751b3e362a85dfecbe1e1a0bdd2df4b52281069d05a01c92"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/sheet/silverwood.png"
+hash = "5172cf9d164d998496ed74ad07d997483e7dd0497e2877fd2c0c0578d9528257"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/stripped_log/greatwood.png"
+hash = "1789a1698566a8923fd3e21676d55653dd43533b6623803ed4eaeffb3f984de8"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/stripped_log/silverwood.png"
+hash = "5938aa8e4eac7775e570a5174569b39a77ce660424ece9624a962b47e2fb02fd"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/stripped_log_top/greatwood.png"
+hash = "a9f08831143a0aa319ba4533da71e98a59328c0e3a96dbc54343284342099d9d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/stripped_log_top/silverwood.png"
+hash = "d21f1e6e5cbf881c30305bce5ce0238d9ee972221473d1c690d4596538442690"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/seared_controller_mold.png"
+hash = "9f0cad169b628a50d001baeb59a2f4427ce3d9917a2afd13ce8e7caec602b963"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/seared_controller_mold_overlay.png"
+hash = "7b2963d2c8be6629fd5f2f882d4e7c4349328934cf1f37db3b1bed466d8a0ca0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/seared_mortar.png"
+hash = "2b8969fc137998d3a772bd39256dbf75a4dc93aa95247f5ff3a488e53f9a02a8"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/item/unfired_big_flower_pot.png"
 hash = "4be216b5dfff5d6b02b2e02e57a20fd203f04335acdd3512fc7418397c55f858"
 
@@ -7559,6 +7627,14 @@ hash = "7276565eb1551e50e25632e9df7be23ece3935c0e2395cf262eeb9f07279bb43"
 [[files]]
 file = "kubejs/assets/rzpack/textures/item/unfired_seared_brick.png"
 hash = "accad3e49942995ed2ed46adae94d716441eb081fcfed0d1a449f15234b1222a"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/lumber/greatwood.png"
+hash = "f6573132a3cafeec75de9811144a7dd465db5a278b68898fa93b98683f29c22f"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/lumber/silverwood.png"
+hash = "5df8368f0fdd90eee8de6f5f52417623f709e6cb18a18d587fa21a3e06a1af04"
 
 [[files]]
 file = "kubejs/assets/rzpack/tinkering/materials/bismuth_bronze.json"
@@ -7598,6 +7674,14 @@ hash = "71892892817d528eea95ce54737bf1097260a5380a2d2aa0ee18169da42c49c5"
 
 [[files]]
 file = "kubejs/assets/tfc/textures/gui/knapping/grout_disabled.png"
+hash = "ecb792ad0a63d407a31e2beb1c7480a741b5a52443530e74e96f57afce4c4d05"
+
+[[files]]
+file = "kubejs/assets/tfc/textures/gui/knapping/seared_mortar.png"
+hash = "71892892817d528eea95ce54737bf1097260a5380a2d2aa0ee18169da42c49c5"
+
+[[files]]
+file = "kubejs/assets/tfc/textures/gui/knapping/seared_mortar_disabled.png"
 hash = "ecb792ad0a63d407a31e2beb1c7480a741b5a52443530e74e96f57afce4c4d05"
 
 [[files]]
@@ -8002,11 +8086,15 @@ hash = "df9fbc71838573bc4b805b3649dafb02a6568412c73f78e43014fe40408cb202"
 
 [[files]]
 file = "kubejs/client_scripts/aaa_rz_jei_fast.js"
-hash = "33afe4b757ac841e9ac136e348b99f68f9f2e3de2e560d668bec59318b19f38a"
+hash = "497ec6d7102e6bc0403d67d317a1e14d0bd5840dc445091ae6e7753a0b22da67"
 
 [[files]]
 file = "kubejs/client_scripts/almanac/rz_almanac_hide.js"
 hash = "d04fe4e3abd42bbb5c06be0fb2ba702cdec34f738f26f6f79b4f59c13bb422cd"
+
+[[files]]
+file = "kubejs/client_scripts/claymake/rz_claymake_hide.js"
+hash = "cb09862fcd2ad72e73f30060c101eac67395459d4ce7bbf854b2423ee11dea29"
 
 [[files]]
 file = "kubejs/client_scripts/createground/rz_cg_hide.js"
@@ -8067,6 +8155,10 @@ hash = "c888c11864bba16ebf4e316ecb1c0157ec8efd90cd1089d3f9ba48bdedcc1a95"
 [[files]]
 file = "kubejs/client_scripts/onceover_tech/rz_onceover_tech_hide.js"
 hash = "97dfafbece444b6f22c8a6dbc238686066bd3b8606e4b1e8e0d94827c6089c2c"
+
+[[files]]
+file = "kubejs/client_scripts/powah/rz_powah_hide.js"
+hash = "ab8af0855bff649f0c39ca82a10a8b1a0a896aeef6061d56c4866fc58c349ad2"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l10_hide.js"
@@ -8950,15 +9042,19 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "e44b7b208d783ef7184715e812ffe9b7dcfad343484d98620fa5129edc1eca3e"
+hash = "172bb33e3dd17359453933d1e9e1d4147594a7bd779c7262e4b5f26c8b17ca77"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
 hash = "6a4eff6a3c02ebe64748b96d09b3fb5539f5059ac024b03824dcc03183b6b9be"
 
 [[files]]
+file = "kubejs/server_scripts/claymake/rz_claymake_fluid_tags.js"
+hash = "b0d869517a3396e3cbce0e05ba2a6b4abd9f5d064f19da2dfdc9c8b06dee018d"
+
+[[files]]
 file = "kubejs/server_scripts/claymake/rz_claymake_tags.js"
-hash = "652b8c0c3c0695d8ea1d14825ed9908032d9c0c58a345c940cacb3b055c384fc"
+hash = "f89ca0868b3b477c526fa046e6d4fdf2e0a70b0608064b41e4b8340a88448f0a"
 
 [[files]]
 file = "kubejs/server_scripts/createground/rz_cg_recipes.js"
@@ -9041,6 +9137,10 @@ file = "kubejs/server_scripts/playtest_create/rz_pc_recipes.js"
 hash = "5840da9eaffd8071e74ee99a1226e468d43eeb631a9921977da8d696eb67e730"
 
 [[files]]
+file = "kubejs/server_scripts/powah/rz_powah.js"
+hash = "602d58c7a25124dc08fa2e73f6ce5632270ebcba9cee03db08ae8a7a02de1c6d"
+
+[[files]]
 file = "kubejs/server_scripts/rz_fox_berries.js"
 hash = "eacdc0b55476b3180ff6418f9aeb1caa46808ac1b8e49205facce63bf64b8e02"
 
@@ -9101,6 +9201,10 @@ file = "kubejs/server_scripts/rz_straw_fix.js"
 hash = "cfad6e14f2233e9099ddda47818bce73c985fafc1d371b495cde65594c23768a"
 
 [[files]]
+file = "kubejs/server_scripts/rz_tcwood.js"
+hash = "aa7352d911ba632499621af7179154a04fe1f29b76a162a8336c2cb8358cce68"
+
+[[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"
 hash = "0f86b97d9c5f9550b00663977222ae1c8ae5ab4354957010153afcb0979638b7"
 
@@ -9122,7 +9226,7 @@ hash = "d7da0b9a099dfe43c2ff734ecafcd11623bfc83ebebf2a565bf77f3742793828"
 
 [[files]]
 file = "kubejs/startup_scripts/claymake/rz_claymake_items.js"
-hash = "9a5d3d49498423f814463735a6bb706a0cfdb79e086a07b612065d8c67585d43"
+hash = "8ba39964a4c13095e3c3f9d3d93952a1380897969eef527286f9b21146204b1e"
 
 [[files]]
 file = "kubejs/startup_scripts/example.js"
@@ -9149,6 +9253,10 @@ file = "kubejs/startup_scripts/rz_l7_blocks.js"
 hash = "60e867b8c36a9179002660b4f18c6408afbc5061c61560dae746a6dafb73d0b5"
 
 [[files]]
+file = "kubejs/startup_scripts/rz_tcwood_blocks.js"
+hash = "2d9ac6990a156e4864bff9d12ad4a3a40b0f6d2dfb865c4b6e1d426bf77d0601"
+
+[[files]]
 file = "kubejs/startup_scripts/tfcdecor/tfcdecor_estrogen.js"
 hash = "00f08ed724da77f0030d923156ea79e5d21d92f08df32241007246575b8af87d"
 
@@ -9157,8 +9265,16 @@ file = "moddata/cynosure/README.txt"
 hash = "75cc40b447ea218630793d6150d0853db3008bda46051b099818acb0139b08e9"
 
 [[files]]
+file = "mods/.index/cloth-config.pw.toml"
+hash = "5145e78584076f57dad9d3b46949eb935521e490e71ab98a00ea8559c8500de4"
+
+[[files]]
 file = "mods/.index/packet-fixer.pw.toml"
 hash = "23b515509d98a6816fe1337aea9e14854e5dda5656aa0e31ff0631212c440321"
+
+[[files]]
+file = "mods/.index/powah.pw.toml"
+hash = "3c9420cfd7406a5e58c04c6080772db5fc92a2cf73e4d479d6cf1051389f74b2"
 
 [[files]]
 file = "mods/1.20.1-maid_useful_task-1.4.2.pw.toml"
@@ -9442,6 +9558,11 @@ hash = "309ab66c0e975eeee3394443561f99c8f0f9b64d141957e0e62c1d0d700b60f5"
 metafile = true
 
 [[files]]
+file = "mods/Powah-5.0.11.pw.toml"
+hash = "d0c5a0cd98b76903e44c448f6272d7b05a9720448e830aead5530044b8c6e36f"
+metafile = true
+
+[[files]]
 file = "mods/Presence Footsteps [FORGE] 1.0.0.pw.toml"
 hash = "095a7845ffb34bdc3a9946e3f8962ebf4e6b8f2934fdf4b801d268eb81ab1264"
 metafile = true
@@ -9606,6 +9727,11 @@ hash = "37495445e79df8b30a3a038a0051f3c8aa8447f91a9d0aa0d20baef69dda9368"
 [[files]]
 file = "mods/camps_castles_carriages-2.3.4.pw.toml"
 hash = "03c7ffd392d5a992781249b05616ac1ab888beb1dbbb01baea5d2be64523b455"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11.1.136-forge.pw.toml"
+hash = "307c8fe03c3a2d0ea63606a5a0682cfc0841556481a0d771107511812ba4cfb6"
 metafile = true
 
 [[files]]
@@ -10174,7 +10300,7 @@ hash = "5ffd6673ce598bc51eb55063fa38c54cb7aadb180e255d7ea90e4271a931cee2"
 
 [[files]]
 file = "mods/rztrees-1.0.0.jar"
-hash = "8684f7ddbe49b8e37156c4bbb085a6975c30246ce150148cbc985ba2e37d8f68"
+hash = "f0f5b8b1deed5e7051673b7aff7d070552a5044a51b9d4f6ad45a7b04221ea0a"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
