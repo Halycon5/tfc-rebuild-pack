@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "eefa6a9bf7c562f76876d24b016621f824990749cb44c4cc6da14de69c5c9b0b"
+hash = "1b19432082f0d3c52e0704b4e6bcc9f2dbb0ff6d205159a54407df342faeb56b"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "43efce972bfeb2970f2a4d500017e3786e132812f4be996f715f362f777b34db"
+hash = "a4427152ccc1f191b852aee4d070ecbf6d9b445582a43ccdb4cff1c95a016b8e"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4798,7 +4798,7 @@ hash = "acbf3eeb36178f72245106d52191422f8ffca259ec7ca4555e6ce96ca0b63f00"
 
 [[files]]
 file = "config/dttfc-common.toml"
-hash = "74960660764cecc65219fbc0944b284da01a659930e49aefc3265858e9238290"
+hash = "11582a1b663f4f20bcec67178b36e7b11e046263eb91eddbea5cafc740322852"
 
 [[files]]
 file = "config/dynamictrees-common.toml"
@@ -4854,7 +4854,7 @@ hash = "662ecbc927ea1b7936eddef9fc99e9fa222a31f7394e71e2e4115e3fdeb3b4a7"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "273185c43ccbc5129dde4788945819e7e053bb6c9c8cdaa56a07ac2cbbd7cea4"
+hash = "50581ce793c3399ba8b1f6d9d71f95404d0f203ceac988931a2c70d6902efd95"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0d3b51b8f1132913e789873549ac1e98fd2eb6067d5e66cd8f1da205c359c611"
+hash = "ccabe28e6939d2a92e84aefb65ff221823eba8ec6740c6dd5d4387e87d845820"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4971,6 +4971,10 @@ hash = "008bc3c0285a6bce803c2f33f0baad168f0bed049aa1bf9dbb8049b34f0b5a15"
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$oceanic_volcanic_arc.cfg"
 hash = "5aee4d16d0a3670b22a2d76e00586f7ec794822a72cb940bc92ded58cd6e88a5"
+
+[[files]]
+file = "config/forgeendertech/Biomes/tfc$tidal_flats.cfg"
+hash = "c8e6c7fe6204137cd917df93be089eeb7b43f010314e7d11c5296bfe9b212be2"
 
 [[files]]
 file = "config/forgeendertech/Wind.cfg"
@@ -5106,7 +5110,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "0109555bdbec2cc7f12533d94d4cda64645fcc697bd96fcaa2e5380e077e2d58"
+hash = "26c578ba915d8de45f667189d8a61bcab36e28729671f2972d9b90f287d144bf"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -5114,7 +5118,7 @@ hash = "5e435a99725f6cd8866969fa561d0269e39e34fcfe662b85698dc3f589e57a65"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "0fb3937744401748b4f3fa906e0713aae4e70e563e56486a8eb31a3c48837cc8"
+hash = "14e933c212fe647c2982658ee19d6d9844a3f035bd3b02b7deceb060d514eead"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -5123,6 +5127,10 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
 hash = "32ce030094c056c5503727775418d25ad31f4ddee30d4264d8cbe7d680474115"
+
+[[files]]
+file = "config/jei/world/local/New World (9)/lookupHistory.ini"
+hash = "fa3cbffeda800691bd06a36937df582a0197eae4b5bc1301863e70112b35ccce"
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (104_194_9_34 25595)/lookupHistory.ini"
@@ -5206,7 +5214,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "77b7ea3f79a02b30be9f6555cf56f2af38d948b10421d0ed1863947709fe6a9f"
+hash = "102c1495ccf034fa44a6f085e2e8433e8a39c9c5b72d743f104f7ec70a213aaa"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5214,7 +5222,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "e7006e9778e3e59c7e06af46d1a06ba8e28c0dd9e7bfca8eb2b746e7ea79b2d9"
+hash = "e9a73d298328f5aba8c13bfe3207b932c92056fa92aee2a6cc796c526825608d"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5286,7 +5294,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "cce82eda07d3b4bf356cfe21db579a8757d6fb17cccfa2707be773a93297b791"
+hash = "4926e50c9571ae6fc9e2eedbdf1e081a05723bbe8d11d7752fceac2a804f8075"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5342,7 +5350,7 @@ hash = "ac9d2a2ec5c20f249df384023535bbb70317b87e11d89ea4f917c5fce7333270"
 
 [[files]]
 file = "config/sculkhorde_config.toml"
-hash = "32725695ffd8280c4f62dc839e3372c0a140cb7a79d783c58d67ac36a75f545b"
+hash = "7f1e9a454fd044b08ba025e9612fbb8c76b33311e8835b842df57c7f1f8e9d3b"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
@@ -5378,7 +5386,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "d54f8f0afcf43acb759a40626182088b4d1a99e9d5fef6616ad28882a922d113"
+hash = "ddade5bd4220faf825e8e693f11f89d39856eeea088973488917234b82066b8c"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -5406,7 +5414,11 @@ hash = "370cb0d795cd5143f878dbaa489ba2ec7cbd14228cafa07d4a86a27a2e08f923"
 
 [[files]]
 file = "config/sporeconfig.toml"
-hash = "1619c680a62b77588f72c8105c54a852ee904e82f6cb3f1611adf6bfa5c82226"
+hash = "e41e85254a4bcaaeaf4b6499bd2def30087b9620011dab65d12e5c0dfa8a2e8a"
+
+[[files]]
+file = "config/sporedata.toml"
+hash = "bce5fb1e9bfcbc8bb281271e0dcd7df603ffc00d3789a06b342ea4a5ddeca18f"
 
 [[files]]
 file = "config/steampowered-common.toml"
@@ -10315,8 +10327,8 @@ file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.11.0.jar"
-hash = "c0563f8267c0fe57b9dd5cc4a0b13b6be79768f83161198e11831e88e1f188a3"
+file = "mods/rzshrine-0.12.0.jar"
+hash = "fc8c830a1643560f4e6c45278fbe0b1f1fd36b1c2e1ef62e2df8277d6958feb8"
 
 [[files]]
 file = "mods/rzstructures-1.3.0.jar"

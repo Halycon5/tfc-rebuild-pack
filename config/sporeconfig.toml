@@ -31,6 +31,7 @@
 	"The block breaking hardness of calamities" = 0
 	"The block breaking hardness of hyper evolveds" = 0
 	"The block breaking hardness of experiments" = 0
+
 ["Global Variables"]
 	"The amount of needed Proto Hiveminds for the world to change (Proto World Modifier)" = 3
 	"Global Damage Modifier" = 0.5
@@ -90,6 +91,7 @@
 		"Minimum amount of kills to start the evolution" = 3
 		#Default 7
 		"Minimum amount of kills to start the hyper evolution" = 14
+
 	["Mob Evolutions and Infection System".Infections]
 		#Default true
 		"Should the player be infected on death?" = false
