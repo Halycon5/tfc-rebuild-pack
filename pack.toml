@@ -1,6 +1,6 @@
 name = "TFC Rebuild"
 author = "Milk"
-version = "2026.11.29-2021"
+version = "2026.11.29-2023"
 pack-format = "packwiz:1.1.0"
 
 [index]
