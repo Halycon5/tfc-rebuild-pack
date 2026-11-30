@@ -91,10 +91,10 @@ BlockEvents.rightClicked(e => {
     if (!nbt || !nbt.contains('MaidInfo')) return
     const opt = RzMaidEntityType.create(nbt.getCompound('MaidInfo'), e.level)
     if (!opt.isPresent()) return
-    const maid = opt.get()
-    maid.setPos(x, y, z)
-    maid.setHealth(maid.getMaxHealth())
-    e.level.addFreshEntity(maid)
+    const revived = opt.get()   // own name: Rhino scopes const per function, so a 2nd 'maid' throws 'redeclaration of var maid'
+    revived.setPos(x, y, z)
+    revived.setHealth(revived.getMaxHealth())
+    e.level.addFreshEntity(revived)
     e.item.shrink(1)
     player.tell(Text.gray('She pulls through, and is back on her feet.'))
     try { player.unlockAdvancement('touhou_little_maid:maid_base/reborn_maid') } catch (err) {}

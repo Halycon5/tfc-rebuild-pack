@@ -6,7 +6,7 @@ growthFolding = 400
 [seeds]
 	#The rate at which seeds drop from leaves.
 	#Range: 0.0 ~ 64.0
-	leavesSeedDropRate = 1.0
+	leavesSeedDropRate = 0.02
 	#The rate at which seeds voluntarily drop from branches
 	#Range: 0.0 ~ 1.0
 	voluntarySeedDropRate = 0.01
@@ -29,10 +29,10 @@ growthFolding = 400
 	growthMultiplier = 1.5
 	#Factor that multiplies the wood returned from harvesting a tree.  You cheat.
 	#Range: 0.0 ~ 128.0
-	harvestMultiplier = 1.0
+	harvestMultiplier = 1.5
 	#Maximum harvesting hardness that can be calculated. Regardless of tree thickness.
 	#Range: 1.0 ~ 200.0
-	maxTreeHardness = 20.0
+	maxTreeHardness = 150.0
 	#A multiplier of tree hardness. Higher values make trees slower to chop, lower values makes them faster to chop.
 	#Range: 0.0078125 ~ 32.0
 	treeHardnessMultiplier = 1.0
@@ -63,7 +63,7 @@ growthFolding = 400
 #Interaction Settings
 [interaction]
 	#If enabled all leaves will be passable. If the Passable Foliage mod is installed this config is overridden
-	isLeavesPassable = false
+	isLeavesPassable = true
 	#If enabled player movement on leaves will not be enhanced
 	vanillaLeavesCollision = false
 	#If enabled then thinner branches can be climbed

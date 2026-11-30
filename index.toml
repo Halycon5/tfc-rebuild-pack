@@ -4634,7 +4634,7 @@ hash = "662908d46495113a7c30e5bae81cdbb2f3b1946d8c1d394e8a1ded6868017b4a"
 
 [[files]]
 file = "config/blazemap-client.toml"
-hash = "7500e7deca8950927e5293db3f649a53f5eaa1c6d909b670a0605b7c365d5503"
+hash = "cc48c9e53ca502b3790e56264df81363465714fd1f16c452657286ee087e247a"
 
 [[files]]
 file = "config/blazemap-common.toml"
@@ -4770,7 +4770,7 @@ hash = "acbf3eeb36178f72245106d52191422f8ffca259ec7ca4555e6ce96ca0b63f00"
 
 [[files]]
 file = "config/dttfc-common.toml"
-hash = "de84d78b59266bf55cefe6f3c7bb5f9727c74b81cbe8035770fbd46b74e5e62b"
+hash = "74960660764cecc65219fbc0944b284da01a659930e49aefc3265858e9238290"
 
 [[files]]
 file = "config/dynamictrees-common.toml"
@@ -4790,7 +4790,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "b4b0aaec74cd2c37a2d0d384a4195768d8d7cbc9f86c7d993694e394fa35664d"
+hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
 
 [[files]]
 file = "config/embers-client.toml"
@@ -5098,7 +5098,7 @@ hash = "32ce030094c056c5503727775418d25ad31f4ddee30d4264d8cbe7d680474115"
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (104_194_9_34 25595)/lookupHistory.ini"
-hash = "e807333ddf8fc9fdbc6a0370e1ae7886bc73a68bff8f58f324064995811c9166"
+hash = "1218ab2ad0cfb6b56afd533737e7df5b82911ffbe7b5af5ebaa62010d2aef4cd"
 
 [[files]]
 file = "config/kittyconfig.json5"
@@ -5178,7 +5178,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "3236f8909479e9d1a27f9c7586beb2c570092beb0513d4e09691c1e09c2d67d1"
+hash = "77b7ea3f79a02b30be9f6555cf56f2af38d948b10421d0ed1863947709fe6a9f"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5585,6 +5585,10 @@ file = "config/touhou_little_maid-common.toml"
 hash = "a1647c6d670463085b0d7031b7651b1acbd439f7706394423b8942f60eddbb64"
 
 [[files]]
+file = "config/touhou_little_maid/file/2b_test_sound-1.0.0.zip"
+hash = "2f2f8dd4cd7dd781285487e1e9458a28857442c18340aac8cc3426e9f52d5a5c"
+
+[[files]]
 file = "config/touhou_little_maid/info.json"
 hash = "b796821e4450c1f5c01799fb4cc49d2c8d08b8abdc20ee745934c8142bf6f84b"
 
@@ -5634,7 +5638,7 @@ hash = "56dcdc36f4d3fe993c688cd6d60c2ef0d83480a63305425e068d171f8fcda7db"
 
 [[files]]
 file = "defaultconfigs/dynamictrees-server.toml"
-hash = "c638d87c85a9aff6ef3ce157373e26d598a0a7b247ceeb5f19b96714533a5312"
+hash = "dc96cec5579b89ae3369597f1d8a2f1286fe1fa0a72cc8c1f72aeb19e10adaa0"
 
 [[files]]
 file = "defaultconfigs/immersivegeology-server.toml"
@@ -5671,6 +5675,10 @@ hash = "b67083de00546c9eeac202218681a07c00dfaf09ee25197b75c4a011a0efa197"
 [[files]]
 file = "kubejs/assets/avali/textures/gui/resource_bar_points_02.png"
 hash = "83c8d1a6c5603dacec7a1b6e0e811187d38767c09adbeb52439a70d2719c24b7"
+
+[[files]]
+file = "kubejs/assets/claymake/lang/en_us.json"
+hash = "eb93233b7cba1b273b7056436442db7a62d9f2855b5352fcb1f9f3f6541801bc"
 
 [[files]]
 file = "kubejs/assets/cluttered/lang/en_us.json"
@@ -8942,7 +8950,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "85597399304c720a0f4a16624cd94033c7a3e5edaeedbcca185c25ee70e30177"
+hash = "e44b7b208d783ef7184715e812ffe9b7dcfad343484d98620fa5129edc1eca3e"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -8950,7 +8958,7 @@ hash = "6a4eff6a3c02ebe64748b96d09b3fb5539f5059ac024b03824dcc03183b6b9be"
 
 [[files]]
 file = "kubejs/server_scripts/claymake/rz_claymake_tags.js"
-hash = "b59c46a8150da48434515f44089bedb04494ed492a5632dd1722d8dc9691e665"
+hash = "652b8c0c3c0695d8ea1d14825ed9908032d9c0c58a345c940cacb3b055c384fc"
 
 [[files]]
 file = "kubejs/server_scripts/createground/rz_cg_recipes.js"
@@ -8982,7 +8990,7 @@ hash = "ab36729920fa1184f759d4e819cd6233e91805e8f84a8d405b4910f91fa9e5ac"
 
 [[files]]
 file = "kubejs/server_scripts/maids/rz_maids.js"
-hash = "454c240a9335ac8a9069cf3729d770c99cd426d16c44c2df21d14d055b6a61a2"
+hash = "f4975151bf78dafb6226914a119466932c6e828dcd2748af07948b0eaaa021f0"
 
 [[files]]
 file = "kubejs/server_scripts/makeover_guns/rz_makeover_guns.js"
@@ -9959,9 +9967,8 @@ hash = "3720d113ec84f2716993bfb960821514b20f77ca428670bb42ca5427c88b2c54"
 metafile = true
 
 [[files]]
-file = "mods/maidmining-1.0.0.pw.toml"
-hash = "90b1ee8a8f943b6b159122148026a5cc244871a13c26b6ad7680cc8ea8c90d92"
-metafile = true
+file = "mods/maidmining-1.0.0-rz.jar"
+hash = "2f552d7a4157333f764a06ccdf66b97593b9e5be85b7caf2881a534574ad1ca8"
 
 [[files]]
 file = "mods/maidsconstruct-1.0.1-forge+mc1.20.1.pw.toml"
@@ -27191,6 +27198,10 @@ hash = "fd675c36ce192dec5d56e5d5e5dd8380deac32071007847a380d3e91e7e92472"
 [[files]]
 file = "tacz/tacz_default_gun/gunpack.meta.json"
 hash = "5419a196ae5d34b22b9209369cd70147ac889ed45facb46e527f35ad7633f8d7"
+
+[[files]]
+file = "tlm_custom_pack/2b_test_sound-1.0.0.zip"
+hash = "2f2f8dd4cd7dd781285487e1e9458a28857442c18340aac8cc3426e9f52d5a5c"
 
 [[files]]
 file = "tlm_custom_pack/touhou_little_maid-1.0.0/assets/authors_and_credits/animation/arm.js"
