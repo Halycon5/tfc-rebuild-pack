@@ -10283,6 +10283,10 @@ file = "mods/rzghost-1.0.0.jar"
 hash = "dae9c4d331edf14972ea3c9248d58eaf0ee3628364a8fa3f4c546ee2e4087d67"
 
 [[files]]
+file = "mods/rzhotswap-1.0.0.jar"
+hash = "5b4ac580a957ac25c50307a2e418587a1ac4231f3f91475d91cd7937d2904760"
+
+[[files]]
 file = "mods/rzlogpile-1.0.0.jar"
 hash = "5a38cb8ec975ed5fe213e50b45174a6b92cbd1bc4abe543126e1cb120214ab1f"
 
