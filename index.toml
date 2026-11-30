@@ -5341,6 +5341,10 @@ file = "config/rzrender.properties"
 hash = "ac9d2a2ec5c20f249df384023535bbb70317b87e11d89ea4f917c5fce7333270"
 
 [[files]]
+file = "config/sculkhorde_config.toml"
+hash = "32725695ffd8280c4f62dc839e3372c0a140cb7a79d783c58d67ac36a75f545b"
+
+[[files]]
 file = "config/simplebedrockmodel-client.toml"
 hash = "b37982e0286a75e47ba11061f60d5cd721494e82603d5c1eb89714e1f77f180c"
 
@@ -5399,6 +5403,10 @@ hash = "ad2d93625c17340af17d4f8160853cb2a8db338ebc5e8989c574798039379f56"
 [[files]]
 file = "config/sounds/world.json"
 hash = "370cb0d795cd5143f878dbaa489ba2ec7cbd14228cafa07d4a86a27a2e08f923"
+
+[[files]]
+file = "config/sporeconfig.toml"
+hash = "1619c680a62b77588f72c8105c54a852ee904e82f6cb3f1611adf6bfa5c82226"
 
 [[files]]
 file = "config/steampowered-common.toml"
@@ -9042,7 +9050,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "172bb33e3dd17359453933d1e9e1d4147594a7bd779c7262e4b5f26c8b17ca77"
+hash = "56acd4c392c7d8ed584868418380d0e133065e4da7e5ad75dff41a85a60addff"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -9075,6 +9083,10 @@ hash = "520869eeb518cbf2017a38880dfb3bc2184d03991678a07865acf05e32106d31"
 [[files]]
 file = "kubejs/server_scripts/feedback/rz_fb_spawns.js"
 hash = "2d7ac5f4c57a3fc5c2d9df235331013d97b4f2c23fdb837152c6b83ed3ff0f60"
+
+[[files]]
+file = "kubejs/server_scripts/hostiles/rz_hostiles.js"
+hash = "4031c37e85f4e6c5aa4ce024ed2247af8a8a6318172c4a7c947ecee2d16eb1e1"
 
 [[files]]
 file = "kubejs/server_scripts/magic/rz_l12_apotheosis.js"
@@ -10287,6 +10299,10 @@ file = "mods/rzhotswap-1.0.0.jar"
 hash = "5b4ac580a957ac25c50307a2e418587a1ac4231f3f91475d91cd7937d2904760"
 
 [[files]]
+file = "mods/rzinfection-1.0.0.jar"
+hash = "b84ec144d48e3ebcb76a6bb6e01d97c451dda8ac161712f5092139c62b802340"
+
+[[files]]
 file = "mods/rzlogpile-1.0.0.jar"
 hash = "5a38cb8ec975ed5fe213e50b45174a6b92cbd1bc4abe543126e1cb120214ab1f"
 
@@ -10311,6 +10327,11 @@ file = "mods/rztrees-1.0.0.jar"
 hash = "f0f5b8b1deed5e7051673b7aff7d070552a5044a51b9d4f6ad45a7b04221ea0a"
 
 [[files]]
+file = "mods/sculkhorde-1.20.1-0.12.7.pw.toml"
+hash = "fab1840f8837d7718a05f73d262eb2e965a590e057cdaf8ab8af2c7670e9641a"
+metafile = true
+
+[[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
 hash = "53769c4f3326c8cf7a630b2c0ad4d762c85d8c2d87053895d5d44e421990604e"
 metafile = true
@@ -10331,6 +10352,11 @@ hash = "d0881bf634ee03ad8c38497f09a3bc3fe2c252af88791a4e7147f2f36cff3493"
 [[files]]
 file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.pw.toml"
 hash = "a2c038291b8a838191ba2251dc6d08183836ccc34ff1ad99e404ca6509a5efd0"
+metafile = true
+
+[[files]]
+file = "mods/spore_1.20.1_2.2.0j.pw.toml"
+hash = "29734cf021f675a16c833b36030f0415aeea457e53a21ad6f1562d077c39b4fb"
 metafile = true
 
 [[files]]

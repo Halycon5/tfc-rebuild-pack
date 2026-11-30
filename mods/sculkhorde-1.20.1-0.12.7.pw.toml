@@ -1,0 +1,13 @@
+name = "sculkhorde-1.20.1-0.12.7"
+filename = "sculkhorde-1.20.1-0.12.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tBbdvEJc/versions/C2sIsEEd/sculkhorde-1.20.1-0.12.7.jar"
+hash-format = "sha512"
+hash = "e308995f167ec8e77cc309b50745716762ff994eb243b7ee4d0d56aa335f8764bb014935bc137837152ca32fb87d5cdf8f5e5401e07c6a4931143ba52ad1e801"
+
+[update]
+[update.modrinth]
+mod-id = "tBbdvEJc"
+version = "C2sIsEEd"
