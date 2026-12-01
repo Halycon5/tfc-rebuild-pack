@@ -4638,7 +4638,7 @@ hash = "6a6ccd51b77c9fad53449f783d1f12d2c46f424bdd6bfba0c8f98d5211dd6237"
 
 [[files]]
 file = "config/bigglobe/Big Globe.json5"
-hash = "476cad2f5d157bca9b1495fdfb44fac9c43243714468666eb63fbf664629a28c"
+hash = "a5602269c61a4d1bdb2103709389ccbf0e46c36af342090223745522eacc31cb"
 
 [[files]]
 file = "config/bigglobe/mixins.properties"
@@ -4818,7 +4818,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "5a7d03c2c9843a2620b9f8db4c991120c83e8159090a8a99dd0f56ee38fa3c1e"
+hash = "b78e1a745d5080dc2e50dd192982aeb59f32b1645626b77ac38a2b725ea52122"
 
 [[files]]
 file = "config/embers-client.toml"
@@ -5226,7 +5226,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "0d29a403e77f16efe3fa34f5b8ad452d72aef516dc63755bdbc10b06b31c76d6"
+hash = "f3640628d3c03bbe413de36901b6a0fe614602aec2b8c622b94c5bbd721e1985"
 
 [[files]]
 file = "config/origins-common.toml"
