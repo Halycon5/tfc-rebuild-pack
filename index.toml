@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "1b19432082f0d3c52e0704b4e6bcc9f2dbb0ff6d205159a54407df342faeb56b"
+hash = "a22f5c4d313a5440eaac3543afa67b962ef3122e02a9ff027e7f09eaf969f1d2"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "a4427152ccc1f191b852aee4d070ecbf6d9b445582a43ccdb4cff1c95a016b8e"
+hash = "ab37310cc67650a3d0f5585174cb33d3a50263e2394187a01dde267f4877ae5d"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "2d3005af7e863ea9de8a4aa38c65d8ef97bc271e188fd056cc51f67c41114544"
+hash = "008dc826e08aec5ec75b599201f081afbfe355b4127a8ad51ed1a26627a9f90e"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4935,6 +4935,10 @@ hash = "892eb58ca26186254c0cc142c569ae1427ebe7a040ce120682ceaa31672df50d"
 [[files]]
 file = "config/forgeendertech/Biomes/bigglobe$beach.cfg"
 hash = "b0974b6b0f403054fb2b8e713320748ec7724addd2e8e56c96ebbeb7205021be"
+
+[[files]]
+file = "config/forgeendertech/Biomes/bigglobe$generic_cave.cfg"
+hash = "b3f9a4b08cababb05e1b2d9e0949e332bc54c2ac7b529eeb4e9019baba68b5a2"
 
 [[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$snowblossom_grove.cfg"
@@ -5226,7 +5230,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "f3640628d3c03bbe413de36901b6a0fe614602aec2b8c622b94c5bbd721e1985"
+hash = "0b07f5307fa015efd0f6ab06322378c43687d92c8a79700871a8ed9516df0453"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5234,7 +5238,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "31c6f0b7119ae02336fba0eae732025a83f58fb92fbcd9dcc3cab0b7768b63d4"
+hash = "e15e9eac4c017013693f3b92a7af503206e20ef47cf0b70344aefc4bfb633539"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5306,7 +5310,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "8df71b5ae83b7fdefe6e5dea8994ee08681bd5ffa2cda5fb893d08846e123a85"
+hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -10339,8 +10343,8 @@ file = "mods/rztrees-1.0.0.jar"
 hash = "f0f5b8b1deed5e7051673b7aff7d070552a5044a51b9d4f6ad45a7b04221ea0a"
 
 [[files]]
-file = "mods/rzyokai-0.5.0.jar"
-hash = "2c880087accc8cb49a4a76aee00243d0ecc9b38bd1342a0d9d3dd11cedbeb825"
+file = "mods/rzyokai-0.7.0.jar"
+hash = "25fa93366d455d5492541a8a1a780a7bf091182f6e4afd44e643617aa62d99e0"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
