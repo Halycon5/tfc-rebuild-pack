@@ -112,7 +112,7 @@
 		//The number of quads Big Globe will allow itself to render.
 		//More quads will allow higher quality LOD rendering.
 		//Fewer quads will use less VRAM.
-		"Maximum Quad Count": 50000000,
+		"Maximum Quad Count": 20000000,
 
 		//Factor controlling how far away LOD terrain can render before it gets replaced with a lower quality version of that terrain.
 		//Higher quality will use higher quality models for further distances.

@@ -13,9 +13,6 @@
 		[types.crystal_type.ae2]
 			quartz = true
 
-		[types.crystal_type.sculkhorde]
-			soulite = true
-
 	[types.dust_type]
 
 		[types.dust_type.ae2]
@@ -210,12 +207,6 @@
 		[types.stone_type.thaumcraft]
 			arcane_stone = true
 
-		[types.stone_type.sculkhorde]
-			infested_stone = true
-
-		[types.stone_type.spore]
-			infested_stone = true
-
 	[types.mud_type]
 
 		[types.mud_type.tfc]
@@ -223,9 +214,6 @@
 			loam = true
 			sandy_loam = true
 			silty_loam = true
-
-		[types.mud_type.sculkhorde]
-			infested_mud = true
 
 	[types.wood_type]
 
@@ -313,9 +301,6 @@
 
 		[types.wood_type.bigglobe]
 			charred = true
-
-		[types.wood_type.spore]
-			rotten = true
 
 	[types.leaves_type]
 
