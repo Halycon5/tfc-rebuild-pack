@@ -92,7 +92,6 @@ ServerEvents.tags('item', e => {
   e.remove('forge:flour/wheat', ["create:wheat_flour"])
   e.remove('forge:ingots', ["create:brass_ingot", "create:zinc_ingot", "minecraft:copper_ingot", "minecraft:gold_ingot", "minecraft:iron_ingot", "tconstruct:pig_iron_ingot", "tconstruct:rose_gold_ingot", "tconstruct:steel_ingot"])
   e.remove('forge:ingots/brass', ["create:brass_ingot"])
-  e.add('forge:ingots/cast_iron', ["tfc:metal/ingot/wrought_iron"])
   e.remove('forge:ingots/cast_iron', ["minecraft:iron_ingot"])
   e.remove('forge:ingots/copper', ["minecraft:copper_ingot"])
   e.remove('forge:ingots/gold', ["minecraft:gold_ingot"])
