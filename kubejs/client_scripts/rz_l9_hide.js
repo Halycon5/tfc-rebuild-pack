@@ -201,6 +201,8 @@
   event.hide('tfc:wood/sapling/willow')
   event.hide('thaumcraft:greatwood_sapling')
   event.hide('vinery:dark_cherry_sapling')
+  event.hide('wizards_reborn:arcane_wood_sapling')
+  event.hide('wizards_reborn:innocent_wood_sapling')
   event.hide(/^dynamictrees:.*_(sapling|leaves)$/)
   event.hide('dynamictrees:staff')
   event.hide('dynamictrees:dirt_bucket')

@@ -17,6 +17,7 @@
   "offscreenRocks": 2.0,
   "offscreenClay": 3.0,
   "offscreenOre": 1.0,
+  "offscreenGravel": 3.0,
   "readySticks": 12,
   "readyStraw": 12,
   "readyLogs": 6,

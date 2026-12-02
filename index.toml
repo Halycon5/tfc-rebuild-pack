@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "a22f5c4d313a5440eaac3543afa67b962ef3122e02a9ff027e7f09eaf969f1d2"
+hash = "b816e1503d4332c1d4928cad598b93417690ed6059f7e928f773d6d220833f2a"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "ab37310cc67650a3d0f5585174cb33d3a50263e2394187a01dde267f4877ae5d"
+hash = "0ef35a1399f35a97c7a6767e802385b6ffaf3f7329b0f7cc90e7fa11855c0540"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "c5041b64bcf87e8eb7eb0a5e7c895e041ac70f9a748b29f04bf9dc2cb7503e69"
+hash = "e61536ff67ceeb65833170ecd049ce6002d4815de10daa18c7d8834be6131ef3"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4963,6 +4963,10 @@ hash = "332e0daa459238f210a95f3e1f0eeb6dbd3a2902d9829832a9aef1e64817507c"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$the_void.cfg"
 hash = "63a1a6676924be6e465ff0260676e85a34e4bfd2a42987799448bbbab14a2823"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$windswept_savanna.cfg"
+hash = "18101747a23118956419d02b58649d49c94fbf908df74cfd76a58332fc2ac138"
 
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$cenote_highlands.cfg"
@@ -5146,7 +5150,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
-hash = "3696b31977b0c233fb720a389ee41321f24b0f6434e266506941a360fdb1b0c2"
+hash = "d5dddcfed0ba4fc53d8e8b3f94f0afb3c749e7be14c3ea5b387660b5e3ed9c88"
 
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
@@ -5238,7 +5242,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "cc1680adb6027a3fb653563b55ef036882176452e79bd4dd5be1cde05a7cb5b4"
+hash = "d3f78d6fcf4c51e19da36824d13f02b6bef8b84b68a63fb5da8ee60cb541ad20"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5246,7 +5250,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "fbb328da91d7864b810969f729b764c0d95d812e6a74f8f482769baffa7d314a"
+hash = "7f9287c85ef9aee8781217fe88a133440d4cac640da4172ecea14ed3edfd26b1"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5318,7 +5322,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "472a956c24defd966da3ebcb027bac5ec1e7e07ab36a15c9e2425fd2503235f5"
+hash = "58df8fd024b9039f1b9f002555193ff34e5bd1da5ebb025284e84f6a0cb89b76"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5378,7 +5382,7 @@ hash = "342abdd80591b5b5df64ef06487265a39b5044d368e10532baf573d281f3dda3"
 
 [[files]]
 file = "config/rzyokai.json"
-hash = "47b14d324dae8baac9830ccbc00ad3956225e7c3579e6cc7a4c6ca7cddeb0d9a"
+hash = "18e967e07d41ccffdfa182c9b36fb48d877ed88d0a04d5bf0757181191e4d6ba"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
@@ -7577,12 +7581,40 @@ file = "kubejs/assets/rzpack/models/item/unfired/seared_table.json"
 hash = "cde0336753a5076507208dfdf451dcf7bfee51237f8347220c411cc1572fcfb7"
 
 [[files]]
+file = "kubejs/assets/rzpack/models/item/wood/stripped_log/greatwood.json"
+hash = "b953fbcc2cb73b3c64af3fd48949fe6daab469cf2a6dccebc11170e6dc8715f3"
+
+[[files]]
+file = "kubejs/assets/rzpack/models/item/wood/stripped_log/silverwood.json"
+hash = "185d1ef25a59ec3bb2a33d503066f933426d25d4d12daf00039d8d70220be438"
+
+[[files]]
+file = "kubejs/assets/rzpack/models/item/wood/stripped_wood/greatwood.json"
+hash = "9f147ff24a26a26c251ca676807e95f4ada2abc40411d21ec82e1148496ff4fb"
+
+[[files]]
+file = "kubejs/assets/rzpack/models/item/wood/stripped_wood/silverwood.json"
+hash = "3bb59d9db98e61ad1a7d7f914e24703738e746b819774257f332b24dc473f202"
+
+[[files]]
+file = "kubejs/assets/rzpack/models/item/wood/wood/greatwood.json"
+hash = "d24b919ff3bd6a23db6dfeb62cdea54509534992b03132ae272f1f0454b2705b"
+
+[[files]]
+file = "kubejs/assets/rzpack/models/item/wood/wood/silverwood.json"
+hash = "d51d0297c853bcbf012b5c14a3ddda77e65099214c8aeae73388ffeb4f162b6d"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/block/magic/arcane_gold_ore_overlay.png"
 hash = "d37175bc5b08958b013fb6d26a6847013e71709d2e2c42c0bb7f457d75e50e88"
 
 [[files]]
 file = "kubejs/assets/rzpack/textures/block/magic/arcanum_ore_overlay.png"
 hash = "877a1da93fa20386e4fdc723391c80bbc02c55aea4627c031ab8cea7d49eb7f4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/rock/cobble/wisestone.png"
+hash = "baab8248aaaefe9692ba39a9a715329f408d79f17d8995b272e49a8f1dcb5945"
 
 [[files]]
 file = "kubejs/assets/rzpack/textures/block/unfired_seared/basin_bottom.png"
@@ -7613,8 +7645,20 @@ file = "kubejs/assets/rzpack/textures/block/unfired_seared/table_top.png"
 hash = "376b57b3b7bc17d28dfd81a86a9db5c7076f27a8590637febdabc945113ce8ae"
 
 [[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/sheet/arcane_wood.png"
+hash = "ce1d232fd22114ec1a7f8df5798c1ff38c14e3d9166b96c6773ba9b8018b0a45"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/sheet/cork_bamboo.png"
+hash = "4a8a136cb1e556e5f70d9015073f3585734db3c2866ead378c2dfad99fe2fa27"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/block/wood/sheet/greatwood.png"
 hash = "1a45c48f64718af0751b3e362a85dfecbe1e1a0bdd2df4b52281069d05a01c92"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/wood/sheet/innocent_wood.png"
+hash = "2fd635297bd179a6d942b70207e7d64880a405997fd0362c9e27a9affd132867"
 
 [[files]]
 file = "kubejs/assets/rzpack/textures/block/wood/sheet/silverwood.png"
@@ -7635,6 +7679,14 @@ hash = "a9f08831143a0aa319ba4533da71e98a59328c0e3a96dbc54343284342099d9d"
 [[files]]
 file = "kubejs/assets/rzpack/textures/block/wood/stripped_log_top/silverwood.png"
 hash = "d21f1e6e5cbf881c30305bce5ce0238d9ee972221473d1c690d4596538442690"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/rock/brick/wisestone.png"
+hash = "118a41723a7cb28084ef73a7f094866167055e2953f2a7f089309126949ac17e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/rock/loose/wisestone.png"
+hash = "dce3a53ad952f2baa4155d9fc614595faffba3912e4b1487b49b10ebcd7c7959"
 
 [[files]]
 file = "kubejs/assets/rzpack/textures/item/seared_controller_mold.png"
@@ -7669,12 +7721,88 @@ file = "kubejs/assets/rzpack/textures/item/unfired_seared_brick.png"
 hash = "accad3e49942995ed2ed46adae94d716441eb081fcfed0d1a449f15234b1222a"
 
 [[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/log/arcane_wood.png"
+hash = "f9452b3c79b407afff5676219708aa1f35d336ec2a633822abb9ba63b9a7c4a5"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/log/greatwood.png"
+hash = "4fcfa8dd19112e393c3cfd6d358a598a7d18e100fe0cfb128c97434feb8d4410"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/log/innocent_wood.png"
+hash = "d6a36089fec0659753f4fa5ccac02a1b3155e9876a53c1792ab2785e6ea62d5a"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/log/silverwood.png"
+hash = "62a2df7d1aa0b411aaa9cc55762f4a265617ba43a384b9b8bb16505ac4374772"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/lumber/arcane_wood.png"
+hash = "5418ee714d6bb24526e517f39ff47dfd11ae9a3685d22fd815422a803b933237"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/lumber/cork_bamboo.png"
+hash = "2e4c86aed90208cd8229fea1f62ca580e8bb5179ea50619eeefe15c3e1e7a798"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/item/wood/lumber/greatwood.png"
 hash = "f6573132a3cafeec75de9811144a7dd465db5a278b68898fa93b98683f29c22f"
 
 [[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/lumber/innocent_wood.png"
+hash = "e837bf9f86fb29a933b35a0080c6d39bbd8fb0ce3accabbd059c204ef9c6e9ed"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/item/wood/lumber/silverwood.png"
 hash = "5df8368f0fdd90eee8de6f5f52417623f709e6cb18a18d587fa21a3e06a1af04"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_log/arcane_wood.png"
+hash = "83a18e180c75d94f6a81ac39c4c140c6ee32347b28822fad8b5765787ad74d60"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_log/greatwood.png"
+hash = "92646785a5a8b61ada4b0ee69e2a7c13411a5b27b8271bbbd5ba220021877dc8"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_log/innocent_wood.png"
+hash = "9addd6fe07889883e388fb6daee0caa8cd8ea38028413f9c03962de996ffa237"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_log/silverwood.png"
+hash = "094155df543ea6b7c4d48776648250bdb0fcef21ebdd66797161c70430cd1696"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_wood/arcane_wood.png"
+hash = "412ab17bdb1fc1d6ff7896c35450d5c9672b26671c97b5c381008ac0d72fd9ac"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_wood/greatwood.png"
+hash = "8897bbc0e5bf4290ee7a9e92a262b97a6a814496458c381f8536f98f048a0e5b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_wood/innocent_wood.png"
+hash = "8aff39b10db03ca121f71b043feabd85c238edf15a2d9b49fb54b21bf9913307"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/stripped_wood/silverwood.png"
+hash = "72ad84b3a064af4ad58c2b88d0382a0ac59f71d629a070fe895a4864bdb9a4ff"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/wood/arcane_wood.png"
+hash = "4f6ab326569a7328a2b737a76ce5c53ac857e03e4cc82c645fce52093f7ad9ac"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/wood/greatwood.png"
+hash = "b2c4a97f7fcc460338add8249b657151cd52a5730400fb02dcc6f9702f430d6b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/wood/innocent_wood.png"
+hash = "7bf2b6756dbca0f0568f35edd8d6d8c0c8bfc634e8d2fab1dfef09b1a3cec7ba"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/item/wood/wood/silverwood.png"
+hash = "657b69e02bd263245a5c453d45fb8dd11ba76363561978caa96d9f04d4dbc9db"
 
 [[files]]
 file = "kubejs/assets/rzpack/tinkering/materials/bismuth_bronze.json"
@@ -7723,6 +7851,14 @@ hash = "71892892817d528eea95ce54737bf1097260a5380a2d2aa0ee18169da42c49c5"
 [[files]]
 file = "kubejs/assets/tfc/textures/gui/knapping/seared_mortar_disabled.png"
 hash = "ecb792ad0a63d407a31e2beb1c7480a741b5a52443530e74e96f57afce4c4d05"
+
+[[files]]
+file = "kubejs/assets/thaumcraft/models/item/greatwood_log.json"
+hash = "fdf376fb4f82a7e8424c03672d17f02e0a42abb4e7d542fa84b1f4ec8b91e8f9"
+
+[[files]]
+file = "kubejs/assets/thaumcraft/models/item/silverwood_log.json"
+hash = "f2281f472fa2cc2d4322f6f63ccc5681e1f749be2048d5c9a68329c1435faa1a"
 
 [[files]]
 file = "kubejs/assets/touhou_little_maid/lang/en_us.json"
@@ -8121,12 +8257,44 @@ file = "kubejs/assets/vinery/textures/item/dark_cherry_shelf.png"
 hash = "93cb5f0b9ccf9992bc8bb6371f0ff36efacafc411d3a17cfe157c1ae8096133e"
 
 [[files]]
+file = "kubejs/assets/wizards_reborn/models/item/arcane_wood.json"
+hash = "9b6d1d9d81d4129a33851e5c1a9009581679a6a48af8d7a6ab54aade3001c043"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/arcane_wood_log.json"
+hash = "8d9c948ff4c3abb1da46b5a7ca83a90e833d6249a536f82bcc98d59e146d138e"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/innocent_wood.json"
+hash = "1ec0c29f11948b75075cf66dc0bd723ae1421f7ddaea545e26c910a3e60d6648"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/innocent_wood_log.json"
+hash = "5099b44dde5dc53b732d47499870475053391837da087776064a83910da8a0cc"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/stripped_arcane_wood.json"
+hash = "344cff87b3ab14e24174a6133e8f8f1135a043347367a3e8c88ebee3dfd043d0"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/stripped_arcane_wood_log.json"
+hash = "99639b116d51462b5afaf56386883ba2b31e36e4cf3c7a86ee2f3041197be376"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/stripped_innocent_wood.json"
+hash = "e1d490f3004234fd7eee47690dcd30c8457061da068b03f12934d31412e3dda1"
+
+[[files]]
+file = "kubejs/assets/wizards_reborn/models/item/stripped_innocent_wood_log.json"
+hash = "ec7d006d76c5705c76b88fd381c7d28920f5014a9b2a4fc0d4032405cef31bd2"
+
+[[files]]
 file = "kubejs/assets/yuushya/lang/en_us.json"
 hash = "df9fbc71838573bc4b805b3649dafb02a6568412c73f78e43014fe40408cb202"
 
 [[files]]
 file = "kubejs/client_scripts/aaa_rz_jei_fast.js"
-hash = "497ec6d7102e6bc0403d67d317a1e14d0bd5840dc445091ae6e7753a0b22da67"
+hash = "72d21e2e1633e0bd8f109c81d3c74f08c05be7d37f1fac6b433ad8a1cee7ae80"
 
 [[files]]
 file = "kubejs/client_scripts/almanac/rz_almanac_hide.js"
@@ -8242,7 +8410,7 @@ hash = "6fc2a0d7a22a9e7d51e909679f13df9e2790b2abc9243de87ec8b1b79097099c"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l9_hide.js"
-hash = "6d7d10a87163ee69a1e5aee66d1c864423d214c231f15ee0ff5af8594fdd4e00"
+hash = "007b6401bc393788aec0c44282dd75760dbf0ed033ac68644714e7da20797218"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l9b_hide.js"
@@ -9082,7 +9250,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "172bb33e3dd17359453933d1e9e1d4147594a7bd779c7262e4b5f26c8b17ca77"
+hash = "774f2f42a2c5d9794c849fc3d20f9b6ed8d38466201ba6473c5da931e1106add"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -9222,7 +9390,7 @@ hash = "0b4fdc7df70f40975067c9e55b1d5ec80abf08a0fb87fa2d7e650ee413e097dd"
 
 [[files]]
 file = "kubejs/server_scripts/rz_l9_seeds.js"
-hash = "6bb5cc3b2c6adea3fd0e4d0d740d745c37653ad031a8122eb3faad7fc139e804"
+hash = "97fc2c9746fb4add446568059b52b1e0c0dd8635fde28f2b19cbd5ba0e88f9e1"
 
 [[files]]
 file = "kubejs/server_scripts/rz_l9_tags.js"
@@ -9242,7 +9410,7 @@ hash = "cfad6e14f2233e9099ddda47818bce73c985fafc1d371b495cde65594c23768a"
 
 [[files]]
 file = "kubejs/server_scripts/rz_tcwood.js"
-hash = "aa7352d911ba632499621af7179154a04fe1f29b76a162a8336c2cb8358cce68"
+hash = "c4625358cca93a75a0ad83c6c7edc269f93e187fb68db5fdff7176978734cf51"
 
 [[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"
@@ -9294,7 +9462,7 @@ hash = "60e867b8c36a9179002660b4f18c6408afbc5061c61560dae746a6dafb73d0b5"
 
 [[files]]
 file = "kubejs/startup_scripts/rz_tcwood_blocks.js"
-hash = "2d9ac6990a156e4864bff9d12ad4a3a40b0f6d2dfb865c4b6e1d426bf77d0601"
+hash = "591349180999363e45b10ed94bd80e7fc98ddf92919509557df0f8028b8490cc"
 
 [[files]]
 file = "kubejs/startup_scripts/tfcdecor/tfcdecor_estrogen.js"
@@ -10348,11 +10516,11 @@ hash = "5ffd6673ce598bc51eb55063fa38c54cb7aadb180e255d7ea90e4271a931cee2"
 
 [[files]]
 file = "mods/rztrees-1.0.0.jar"
-hash = "f0f5b8b1deed5e7051673b7aff7d070552a5044a51b9d4f6ad45a7b04221ea0a"
+hash = "16d7dc8425cd77d689eda37f7824eb32521fe2651b9a1f0d3a2c6d2f7a8b8690"
 
 [[files]]
-file = "mods/rzyokai-0.8.0.jar"
-hash = "a9ca3e2e30b0d2d21fc9b7ab3d604f504ebca7a35e489f75669a7bbb66587c99"
+file = "mods/rzyokai-0.15.0.jar"
+hash = "fa7bc0d6bc6a38e40e5bb24c2e93d3caac879d1808704c4df2d789e260a37732"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
