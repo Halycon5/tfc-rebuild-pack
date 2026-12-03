@@ -5158,7 +5158,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
-hash = "053ba14ec525eaa7938337ef63c976ff2d2450e988b162095ce4cd3f17caf1fe"
+hash = "fef9a5a5f42c76df427bf6f4f8cbe15e654c85f0769e71d1a341477e08145bdb"
 
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
@@ -9418,7 +9418,7 @@ hash = "cfad6e14f2233e9099ddda47818bce73c985fafc1d371b495cde65594c23768a"
 
 [[files]]
 file = "kubejs/server_scripts/rz_tcwood.js"
-hash = "c4625358cca93a75a0ad83c6c7edc269f93e187fb68db5fdff7176978734cf51"
+hash = "0e74f7f6c75d7fd384dae658e2a47d7ebf015ae9fd43332bb85e81655d95d120"
 
 [[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"

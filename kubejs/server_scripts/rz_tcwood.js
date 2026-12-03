@@ -277,6 +277,18 @@ ServerEvents.tags('block', e => {
   "wizards_reborn:innocent_wood",
   "wizards_reborn:stripped_innocent_wood_log",
   "wizards_reborn:stripped_innocent_wood"
+ ],
+ "tfc:support_beams": [
+  "rzpack:wood/support/greatwood",
+  "rzpack:wood/support/greatwood_horizontal",
+  "rzpack:wood/support/silverwood",
+  "rzpack:wood/support/silverwood_horizontal",
+  "rzpack:wood/support/arcane_wood",
+  "rzpack:wood/support/arcane_wood_horizontal",
+  "rzpack:wood/support/innocent_wood",
+  "rzpack:wood/support/innocent_wood_horizontal",
+  "rzpack:wood/support/cork_bamboo",
+  "rzpack:wood/support/cork_bamboo_horizontal"
  ]
 }
   Object.keys(T).forEach(t => e.add(t, T[t]))
