@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f25412b4e362707aad926954fd8070ba5c25684fee39ae4f2396612ca0ea46de"
+hash = "9a7a092758ac582d5cc75ac6a06cd084cc739d6a6484c23f25221e15ba437114"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4963,6 +4963,10 @@ hash = "608c5073d0423d952e7208233ef8de06a6065e1a32706392882ba104b80402d2"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$lukewarm_ocean.cfg"
 hash = "ddb5e923bae712f5fc9de33927c4f5ade7e285ed6826dcbfc89234f5c1faf10f"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$savanna.cfg"
+hash = "849bc0857e02d7102f657b647b577db09a2c9edeaeb3b3b4db0d3a4954a5af30"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$snowy_taiga.cfg"
@@ -5250,7 +5254,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "d2dacd2e6d8e1a6397d27e7f3f86d417f9e97acb56ad27726a61f5d1ddf39549"
+hash = "270cbee64e2c4ff98e47d2f1bb4dac5977eb23c55ba5ab7d8118208598d72646"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5258,7 +5262,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "93804e5844cfef1c7d2ad32146cd015d0cffdc6f77eee42bf370f7377049c315"
+hash = "970f523240cc74e5967da0acc27e93979363316ed14ec2be0bd29e195be69cb1"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -10499,8 +10503,8 @@ file = "mods/rzghost-1.0.0.jar"
 hash = "dae9c4d331edf14972ea3c9248d58eaf0ee3628364a8fa3f4c546ee2e4087d67"
 
 [[files]]
-file = "mods/rzhotswap-1.0.0.jar"
-hash = "5b4ac580a957ac25c50307a2e418587a1ac4231f3f91475d91cd7937d2904760"
+file = "mods/rzhotswap-1.1.0.jar"
+hash = "9fac409d5825cad56e7fc635445f8e52601663cc3ecb3e85c89f592795e20b8d"
 
 [[files]]
 file = "mods/rzlogpile-1.0.0.jar"
