@@ -10531,8 +10531,8 @@ file = "mods/rztrees-1.0.0.jar"
 hash = "16d7dc8425cd77d689eda37f7824eb32521fe2651b9a1f0d3a2c6d2f7a8b8690"
 
 [[files]]
-file = "mods/rzyokai-0.28.0.jar"
-hash = "d5c391cada82c31e25e700b01ecbb05ec848e441937d0cf99e800339d19a8640"
+file = "mods/rzyokai-0.29.0.jar"
+hash = "aa99b88c77dcb7639ff2c0bf279ac03310592b7ea3c498b8741abcf8c6b5b244"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
