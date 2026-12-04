@@ -10531,16 +10531,16 @@ file = "mods/rzshrine-0.23.0.jar"
 hash = "32a9a3aa550e74850196bfb58b6a55d6aaa9f08f001b4851547047ba9741a005"
 
 [[files]]
-file = "mods/rzstructures-1.3.1.jar"
-hash = "236e738b6517789cf44e65dcf7468fab69480d47d8aa398d321fe2a370641c42"
+file = "mods/rzstructures-1.3.2.jar"
+hash = "b917018fcf8ced28db2ec82c7fc6de1e6eb16df2054401f5391c9b5fa9f9aeff"
 
 [[files]]
 file = "mods/rztrees-1.0.0.jar"
 hash = "16d7dc8425cd77d689eda37f7824eb32521fe2651b9a1f0d3a2c6d2f7a8b8690"
 
 [[files]]
-file = "mods/rzyokai-0.38.0.jar"
-hash = "c3c990dafe64b888992cbdcc9451bc4e9e7e1edbf55ffb70f91969375af966a5"
+file = "mods/rzyokai-0.39.0.jar"
+hash = "409a033f8335ca00d58004d72543fab4aa2b64f16eb31cc0a3d5bd7833b3e7ba"
 
 [[files]]
 file = "mods/simpleclouds-0.7.3+1.20.1-forge-all.pw.toml"
