@@ -10519,8 +10519,8 @@ file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.12.1.jar"
-hash = "69e503ed937360e1499137019690d3ec41960fcfa5fe891546352ae91d5703dd"
+file = "mods/rzshrine-0.13.0.jar"
+hash = "3600e21c8504a6eaddd9b56245c2d4cc5268c8e35b47cb1fcece825f74d181fd"
 
 [[files]]
 file = "mods/rzstructures-1.3.0.jar"
