@@ -280,5 +280,6 @@
   "material.rzpack.blue_steel.flavor": "TFC Blue Steel, cast in bulk",
   "material.rzpack.red_steel": "Red Steel",
   "material.rzpack.red_steel.flavor": "TFC Red Steel, cast in bulk",
-  "rzpack.unbaked": "Unbaked %s"
+  "rzpack.unbaked": "Unbaked %s",
+  "effect.rzshrine.civ_mark": "Civilization Mark"
 }

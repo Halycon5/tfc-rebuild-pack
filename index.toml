@@ -7330,7 +7330,7 @@ hash = "ef08336bc61b5c512e6663721b7943baf7587b11fd4358276aa478d76cabbe99"
 
 [[files]]
 file = "kubejs/assets/rzpack/lang/en_us.json"
-hash = "a0bcdabbc4d85fd4bb3e2d0103dd5457d1011f02c5ab233fe771264d74adfc17"
+hash = "ce5f235481f37cf9c4600a8b14f794d8e02700bc73330d5d558b71b659f96bb0"
 
 [[files]]
 file = "kubejs/assets/rzpack/models/block/infused/andesite.json"
@@ -8433,6 +8433,10 @@ file = "kubejs/client_scripts/rz_l9c_hide.js"
 hash = "5f1b110fb10b6e68387c81b37696fed2494112c82b4de5837ecd8cc0a1763c59"
 
 [[files]]
+file = "kubejs/client_scripts/rzlore/rz_lore_tooltips.js"
+hash = "d39f5f46494982ef4cfa4039df3df717ff6876de27c552fd03284bb994d0993e"
+
+[[files]]
 file = "kubejs/client_scripts/techaddons/rz_l12_hide.js"
 hash = "3429f3d1bb55b862ff2149dcda12fac6f6b0dc6337cf79484469a791a7a5a846"
 
@@ -9262,7 +9266,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "774f2f42a2c5d9794c849fc3d20f9b6ed8d38466201ba6473c5da931e1106add"
+hash = "08c4c4d8ae20c1ab404df3c5e5014a34977c397a85832ca571590a24484962be"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -9423,6 +9427,10 @@ hash = "cfad6e14f2233e9099ddda47818bce73c985fafc1d371b495cde65594c23768a"
 [[files]]
 file = "kubejs/server_scripts/rz_tcwood.js"
 hash = "0e74f7f6c75d7fd384dae658e2a47d7ebf015ae9fd43332bb85e81655d95d120"
+
+[[files]]
+file = "kubejs/server_scripts/rzlore/rz_lore.js"
+hash = "f41d016510e8e55b5ab8766d4846994502d9754eb4c38aff033b084f9b34ed9d"
 
 [[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"
@@ -10519,8 +10527,8 @@ file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.21.0.jar"
-hash = "bf67b0064c7bab008be3365afb18f55af084b5382938dc03ba900ffde5213ca9"
+file = "mods/rzshrine-0.22.0.jar"
+hash = "42c63ca66b04b5346de32f88d652b1e0584c8a3795ad73181f48fe8ecf7da9b4"
 
 [[files]]
 file = "mods/rzstructures-1.3.1.jar"
