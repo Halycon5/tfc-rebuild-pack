@@ -9266,7 +9266,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "08c4c4d8ae20c1ab404df3c5e5014a34977c397a85832ca571590a24484962be"
+hash = "12f285b04ddbcc001d3b10b4bef58c81c199a04ce7db8d41309e6d9165bda685"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
