@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8a9c89b71a069bb73269c4225aac4b9f3e80ec3b1355710bb049cddc105842a4"
+hash = "ca083acb55336d5d567e92a4d77062ba14a74e804c02bb743b2e6aee64fdb557"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5254,7 +5254,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "fccb40805fabc60b037297aa0c463d5436935e1563d6ce77a81c96800e7cf488"
+hash = "e7f8c82553948b328f4686a653a65083b8c07b3b7123bc27d3c26891357a5bac"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5262,7 +5262,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "bd9f18fdfe70412825c224f7313c396c7886bcc9357fc5b95d90c2d139c735bb"
+hash = "be05cc517bea897915669d9960bbd0e885ac46b24f008d1bbe63d8e8562c01be"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5334,7 +5334,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "4926e50c9571ae6fc9e2eedbdf1e081a05723bbe8d11d7752fceac2a804f8075"
+hash = "58df8fd024b9039f1b9f002555193ff34e5bd1da5ebb025284e84f6a0cb89b76"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5379,6 +5379,10 @@ hash = "1f660c8bd0c374799862392ef7a56253544f5adaf653e59386cd1eb34f94fa2f"
 [[files]]
 file = "config/rusticdelight-common.toml"
 hash = "07fc087d0547876374947d182f43904cf7d6e4f8bff0067cd7028dacbe0aeffd"
+
+[[files]]
+file = "config/rzfarmhand-common.toml"
+hash = "80631e2d03a7dddad7bc49325d3660199a9ae4681c2e72b3b927c91a97d0c3b5"
 
 [[files]]
 file = "config/rzghost.properties"
@@ -10507,8 +10511,8 @@ file = "mods/rzdatapack-1.0.0.jar"
 hash = "639ecd0418b17ae388a933a3b3d52276bd4fe9ff6995a8b0b29cc4b5a2cf63a9"
 
 [[files]]
-file = "mods/rzfarmhand-1.0.0.jar"
-hash = "7be141da6c9cdba2065227bdb964774953fc383e28dee5ff6ef6fb20be84c322"
+file = "mods/rzfarmhand-1.0.1.jar"
+hash = "be9a1de841d9d6726a58269985b38a591d9a16e33eab920dad4bf009a51e5070"
 
 [[files]]
 file = "mods/rzghost-1.0.0.jar"

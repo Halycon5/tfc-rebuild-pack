@@ -1,0 +1,12 @@
+
+[logging]
+	#Maids only fell a Dynamic Trees tree once the trunk at its base is at least this thick (radius in
+	#1/16 blocks: 8 = a full block wide). Species that never grow that thick are felled at their own maximum.
+	#Range: 1 ~ 24
+	minTrunkRadius = 6
+
+[mineshaft]
+	#How many blocks below her home point the Mineshaft task's staircase goes.
+	#Range: 4 ~ 256
+	depth = 32
+
