@@ -6,10 +6,10 @@ growthFolding = 400
 [seeds]
 	#The rate at which seeds drop from leaves.
 	#Range: 0.0 ~ 64.0
-	leavesSeedDropRate = 0.02
+	leavesSeedDropRate = 0.1
 	#The rate at which seeds voluntarily drop from branches
 	#Range: 0.0 ~ 1.0
-	voluntarySeedDropRate = 0.01
+	voluntarySeedDropRate = 0.03
 	#The rate at which seeds voluntarily plant themselves in their ideal biomes
 	#Range: 0.0 ~ 1.0
 	seedPlantRate = 0.5
