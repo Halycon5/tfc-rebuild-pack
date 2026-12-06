@@ -5162,7 +5162,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
-hash = "fef9a5a5f42c76df427bf6f4f8cbe15e654c85f0769e71d1a341477e08145bdb"
+hash = "ca42acaa86f78bb55577885b72893c75de66720dd728bd61227878eaa2f72ff2"
 
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
@@ -10511,8 +10511,8 @@ file = "mods/rzdatapack-1.0.0.jar"
 hash = "639ecd0418b17ae388a933a3b3d52276bd4fe9ff6995a8b0b29cc4b5a2cf63a9"
 
 [[files]]
-file = "mods/rzfarmhand-1.0.2.jar"
-hash = "feba45c071f31587f7d34b341d1dc0b87c9d81df75bb4f7412feb387ebdb71e6"
+file = "mods/rzfarmhand-1.0.3.jar"
+hash = "be996a7592e61157e43d44ccaef2c46241be595ef63b589983426c9b943366c2"
 
 [[files]]
 file = "mods/rzghost-1.0.0.jar"
