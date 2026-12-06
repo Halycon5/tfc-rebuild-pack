@@ -66,6 +66,23 @@ EntityEvents.spawned('touhou_little_maid:fairy', e => e.cancel())
 
 const RzMaidEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 
+// Rhino threw 'redeclaration of var' on block-scoped consts in the film branch (2026-12-05, twice), so the
+// revive lives in its own function with no block-scoped declarations
+function rzReviveFromFilm(e, player, x, y, z) {
+  var tag = e.item.nbt
+  if (!tag || !tag.contains('MaidInfo')) return
+  var opt = RzMaidEntityType.create(tag.getCompound('MaidInfo'), e.level)
+  if (!opt.isPresent()) return
+  var revived = opt.get()
+  revived.setPos(x, y, z)
+  revived.setHealth(revived.getMaxHealth())
+  e.level.addFreshEntity(revived)
+  e.item.shrink(1)
+  player.tell(Text.gray('She pulls through, and is back on her feet.'))
+  try { player.unlockAdvancement('touhou_little_maid:maid_base/reborn_maid') } catch (err) {}
+  e.cancel()
+}
+
 BlockEvents.rightClicked(e => {
   if (String(e.hand) !== 'MAIN_HAND') return
   const id = e.item.id
@@ -87,17 +104,6 @@ BlockEvents.rightClicked(e => {
     e.cancel()
   } else {
     // a film is what a maid leaves behind; using it brings her back where you stand, gear and all
-    const nbt = e.item.nbt
-    if (!nbt || !nbt.contains('MaidInfo')) return
-    const opt = RzMaidEntityType.create(nbt.getCompound('MaidInfo'), e.level)
-    if (!opt.isPresent()) return
-    const revived = opt.get()   // own name: Rhino scopes const per function, so a 2nd 'maid' throws 'redeclaration of var maid'
-    revived.setPos(x, y, z)
-    revived.setHealth(revived.getMaxHealth())
-    e.level.addFreshEntity(revived)
-    e.item.shrink(1)
-    player.tell(Text.gray('She pulls through, and is back on her feet.'))
-    try { player.unlockAdvancement('touhou_little_maid:maid_base/reborn_maid') } catch (err) {}
-    e.cancel()
+    rzReviveFromFilm(e, player, x, y, z)
   }
 })

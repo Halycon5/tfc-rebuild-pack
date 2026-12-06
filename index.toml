@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "138dd3201b0febbb876d6901442292036d1e05243fff1066da20b9d0b5c0683a"
+hash = "8f8da52949c57034c71435e4ff94f958eaca7bf375b35d0b5f8abfe24dc1cc64"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "9faf82ffd41f316f5e7680866fb135b14473b991b6fca397f0637c7c116d298e"
+hash = "391523c14b7ca7a04f37eb46e117eba3884a57e0a17775f74d509c9d2bafb518"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9a7a092758ac582d5cc75ac6a06cd084cc739d6a6484c23f25221e15ba437114"
+hash = "8a9c89b71a069bb73269c4225aac4b9f3e80ec3b1355710bb049cddc105842a4"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5018,7 +5018,7 @@ hash = "19819ad82a0658d152f95aae9c14b57d4ba4fa5f251cf11c733462c2bd2968a4"
 
 [[files]]
 file = "config/forgeendertech/cached.dat"
-hash = "d2b5fc58ae3666ab0e138450847ce8babd7e467b6f88c4985ad151ffb41aae6a"
+hash = "d4dfbcd8827440483d2eb78815f9c2b146872ecdaaa9718398a3fb93359b6f29"
 
 [[files]]
 file = "config/framedblocks-client.toml"
@@ -5254,7 +5254,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "270cbee64e2c4ff98e47d2f1bb4dac5977eb23c55ba5ab7d8118208598d72646"
+hash = "fccb40805fabc60b037297aa0c463d5436935e1563d6ce77a81c96800e7cf488"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5262,7 +5262,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "970f523240cc74e5967da0acc27e93979363316ed14ec2be0bd29e195be69cb1"
+hash = "bd9f18fdfe70412825c224f7313c396c7886bcc9357fc5b95d90c2d139c735bb"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5394,7 +5394,7 @@ hash = "342abdd80591b5b5df64ef06487265a39b5044d368e10532baf573d281f3dda3"
 
 [[files]]
 file = "config/rzyokai.json"
-hash = "18e967e07d41ccffdfa182c9b36fb48d877ed88d0a04d5bf0757181191e4d6ba"
+hash = "240b157c14b31bd56dec804035c4012f5ffb8baaa6cae25b02b3e5e8bbf40cfa"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
@@ -9310,7 +9310,7 @@ hash = "ab36729920fa1184f759d4e819cd6233e91805e8f84a8d405b4910f91fa9e5ac"
 
 [[files]]
 file = "kubejs/server_scripts/maids/rz_maids.js"
-hash = "f4975151bf78dafb6226914a119466932c6e828dcd2748af07948b0eaaa021f0"
+hash = "7e36a3ab457736ff5cfd939c3815153a171219dde71a3a6034c0581b9d7ceedc"
 
 [[files]]
 file = "kubejs/server_scripts/makeover_guns/rz_makeover_guns.js"
@@ -10505,6 +10505,10 @@ hash = "abb7b67e10fccdf0dea4c9f6071b3b3f8ce52707e246035e29695b30d6db3a57"
 [[files]]
 file = "mods/rzdatapack-1.0.0.jar"
 hash = "639ecd0418b17ae388a933a3b3d52276bd4fe9ff6995a8b0b29cc4b5a2cf63a9"
+
+[[files]]
+file = "mods/rzfarmhand-1.0.0.jar"
+hash = "7be141da6c9cdba2065227bdb964774953fc383e28dee5ff6ef6fb20be84c322"
 
 [[files]]
 file = "mods/rzghost-1.0.0.jar"
