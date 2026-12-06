@@ -6,7 +6,35 @@
 	minTrunkRadius = 6
 
 [mineshaft]
+	#All mineshaft values reload live when this file is saved (no restart). Geometry that a mine is
+	#already built on (depth once the corridor starts, branch spacing) is fixed per mine.
 	#How many blocks below her home point the Mineshaft task's staircase goes.
 	#Range: 4 ~ 256
 	depth = 32
+	#Length of the main corridor at the bottom of the shaft.
+	#Range: 3 ~ 512
+	corridorLength = 30
+	#Length of each side branch.
+	#Range: 0 ~ 128
+	branchLength = 12
+	#Corridor slices between side branches (fixed per mine when its corridor starts).
+	#Range: 2 ~ 32
+	branchEvery = 3
+	#A torch every this many slices in the shaft and corridor, if she carries torches. 0 = never.
+	#Range: 0 ~ 64
+	torchEvery = 6
+	#She goes home to restock when she has fewer supports than this (a full frame takes 9-11).
+	#Range: 1 ~ 256
+	supportReserve = 12
+	#Seconds without getting closer before she hops to her stand spot in the tunnel (or home while hauling).
+	#Range: 2 ~ 120
+	unstickSeconds = 6
+
+[chopping]
+	#How hard a Dynamic Trees branch or trunk piece is to chop, in logs, per full block of its thickness.
+	#Only the piece you hit counts (thin branches go fast, a 3x3 trunk takes 3x a 1-block one), times DT's
+	#treeHardnessMultiplier and capped by its maxTreeHardness. 0 = Dynamic Trees' own rule (grows with thickness
+	#squared, x8). Reloads live; keep the client's copy the same as the server's.
+	#Range: 0.0 ~ 64.0
+	chopScale = 2.0
 

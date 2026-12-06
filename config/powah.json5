@@ -28,9 +28,9 @@
 		},
 		// List of heat source blocks used under Thermo Generator.
 		"heat_blocks": {
+			"minecraft:lava": 1000,
 			"minecraft:magma_block": 800,
 			"powah:blazing_crystal_block": 2800,
-			"minecraft:lava": 1000,
 			"tfc:rock/magma/granite": 800,
 			"tfc:rock/magma/diorite": 800,
 			"tfc:rock/magma/gabbro": 800,

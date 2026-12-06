@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "8f8da52949c57034c71435e4ff94f958eaca7bf375b35d0b5f8abfe24dc1cc64"
+hash = "19bc82d48ab9a0810eb6aed0040cecf444c9b171a565146057ee476ea03f78a6"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "391523c14b7ca7a04f37eb46e117eba3884a57e0a17775f74d509c9d2bafb518"
+hash = "12fbb6647c057f1d5d90c2cff79c94052c42d1a51176784920bb8ddb6ddc61a6"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f450fa386587e5c3837d7905134f20b6ee03eb54b63067608b61330dfa7549ca"
+hash = "4ae5f424cabbb7fe06b13d6f690b85327fce86ca0494aee34f28103a57242d54"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4943,6 +4943,10 @@ hash = "b3f9a4b08cababb05e1b2d9e0949e332bc54c2ac7b529eeb4e9019baba68b5a2"
 [[files]]
 file = "config/forgeendertech/Biomes/bigglobe$nether_wastes.cfg"
 hash = "3300757ca36aa4e706006e91071a84fa7ca94e7c5e2510a174bbbface00936fe"
+
+[[files]]
+file = "config/forgeendertech/Biomes/biomesoplenty$end_wilds.cfg"
+hash = "e2e3927b96d93800ab3c186b9b14f5c0ea33e92df1c54bac5bef18f95675967a"
 
 [[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$prairie.cfg"
@@ -5254,7 +5258,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "5a8fdefe56e481a4c4a029e77a52cb68e3f3f8e04fe8d3d4fc94d54e5bdfce43"
+hash = "772e165490368e935955c8c49825d325421df251dabd6694e4a159ddf3e22445"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5262,7 +5266,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "eca27599f8832f15cc9e3938dabda7d90b6da4cfaafdfc706dfce5d853fddf9e"
+hash = "6b4bfaf48bf68e37a13ffa130ac3db2eaede9c6f8e54561c25b92f7727f7f64e"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5334,7 +5338,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "472a956c24defd966da3ebcb027bac5ec1e7e07ab36a15c9e2425fd2503235f5"
+hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5382,7 +5386,7 @@ hash = "07fc087d0547876374947d182f43904cf7d6e4f8bff0067cd7028dacbe0aeffd"
 
 [[files]]
 file = "config/rzfarmhand-common.toml"
-hash = "80631e2d03a7dddad7bc49325d3660199a9ae4681c2e72b3b927c91a97d0c3b5"
+hash = "b187ace77692d0c696ddf3eaf04722dd43c4e8cb229ac9aae72f252eca619679"
 
 [[files]]
 file = "config/rzghost.properties"
@@ -9270,7 +9274,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "9dd9defae1b18918f50ec417ec1adaa3577aeb8fdd864a1abfb39a3155f618fd"
+hash = "04c1cbd02cd49ebc879575ed34fec411d2bde3bc5858bdeddaf7f55df19edc6b"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -9435,6 +9439,10 @@ hash = "0e74f7f6c75d7fd384dae658e2a47d7ebf015ae9fd43332bb85e81655d95d120"
 [[files]]
 file = "kubejs/server_scripts/rzlore/rz_lore.js"
 hash = "f41d016510e8e55b5ab8766d4846994502d9754eb4c38aff033b084f9b34ed9d"
+
+[[files]]
+file = "kubejs/server_scripts/rzshrine/rz_shrine_recipes.js"
+hash = "d02bc248bd6b5e2c816fd8b45d6a9b878fd69925b8038d8c5f7dd661ade5d8f5"
 
 [[files]]
 file = "kubejs/server_scripts/techaddons/rz_l12_recipes.js"
