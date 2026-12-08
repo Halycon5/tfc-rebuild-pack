@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "19bc82d48ab9a0810eb6aed0040cecf444c9b171a565146057ee476ea03f78a6"
+hash = "52f58f42a60d97adb05e6c434eb6b6d67efe08d63b10522cc4ad7ac3e7f61613"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "12fbb6647c057f1d5d90c2cff79c94052c42d1a51176784920bb8ddb6ddc61a6"
+hash = "7c9e741a6203f5d1448507ed8fbc40c2bf40f6db66edbf103953935894f83ae0"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4662,7 +4662,7 @@ hash = "662908d46495113a7c30e5bae81cdbb2f3b1946d8c1d394e8a1ded6868017b4a"
 
 [[files]]
 file = "config/blazemap-client.toml"
-hash = "cc48c9e53ca502b3790e56264df81363465714fd1f16c452657286ee087e247a"
+hash = "95d3fd9cde140dc6933b08c559ec3a057fbf8202ccb0dde77c4c9bea1a2a30af"
 
 [[files]]
 file = "config/blazemap-common.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4ae5f424cabbb7fe06b13d6f690b85327fce86ca0494aee34f28103a57242d54"
+hash = "210ff093f7953ae8c44b9d8de787738ffef524075e23cd159d5dba4da175e82d"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4959,6 +4959,10 @@ hash = "0209563037d0a953632c22c9f991cebcb9e14b43a96d4412ae57e46851eb5a6c"
 [[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$woodland.cfg"
 hash = "affe618b76ce75d2b4d816650f2fd3bbde91c3431b7a1d966258c68cbf27355e"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$badlands.cfg"
+hash = "bba9c8997ba65149cf77b2836a75f082a9011ea376bafa16488b136c5c93287c"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$grove.cfg"
@@ -5166,7 +5170,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
-hash = "ca42acaa86f78bb55577885b72893c75de66720dd728bd61227878eaa2f72ff2"
+hash = "e644d7f8a8d04478c3d2baca044ad6095a47a7cd7a48b69b6d155f12e81ca772"
 
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
@@ -5258,7 +5262,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "772e165490368e935955c8c49825d325421df251dabd6694e4a159ddf3e22445"
+hash = "4f4f9a0149afc4a49f91e6fe424af52c6890412778c1acdfefde3cb15baafb88"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5266,7 +5270,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "6b4bfaf48bf68e37a13ffa130ac3db2eaede9c6f8e54561c25b92f7727f7f64e"
+hash = "ec9aaabefc8299ba267e76d874d641b3468dda81e6202ff4ba2c47bba3bf9831"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5338,7 +5342,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
+hash = "4926e50c9571ae6fc9e2eedbdf1e081a05723bbe8d11d7752fceac2a804f8075"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -10543,8 +10547,8 @@ file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.23.0.jar"
-hash = "32a9a3aa550e74850196bfb58b6a55d6aaa9f08f001b4851547047ba9741a005"
+file = "mods/rzshrine-0.26.0.jar"
+hash = "f6168646e53b5839dadd37473b5c7f30f0729e470156055e71230cd806d9f56d"
 
 [[files]]
 file = "mods/rzstructures-1.3.2.jar"
