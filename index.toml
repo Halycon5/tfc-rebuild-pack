@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "126b282d8276254ab8be6a5de181c8259e4602e45718e9a375be117ba188e27c"
+hash = "b7a259e85cf51e1478ea22e4dd15a994b34af6c8fe6ab9e79a7c8be2e84929fc"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "6d64de6f429672c1737d1ffdd00173b8be132dc3f069f7f551013d208cdb2d9e"
+hash = "653f791fd1549a3b6a2354d86367c5e604ac4267dd2409ab1374d2f62fa4323a"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "72faecc0882b98a2f125f79d4a4a4847cba00a1c70b8d961e50a84f88b142ff7"
+hash = "7a6c07dea9e71f4a89b9630986fa95313225dfc90e62295cfde26e5fae3ff581"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5274,7 +5274,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "2dae43fbaac8a4d376d189943534b7ef8e7e30a6adba760669f8928f6c4387da"
+hash = "b50a356ed3491b2a6752d44cc7323eb3c5da648a5f0a274db3165fe7c03e7bd1"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5282,7 +5282,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "400c3ec9d6b4cf94a7eabd329f0f45f2897c147ec58c31b5ea4b4a9b65d7d27a"
+hash = "dff643438f95983822f9440fad03cbb144d6448780651e28c950a718fe9c0621"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5354,7 +5354,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "4c8ed70cfe9069b84449181988d284709b79a954f8f2c394211f9935d35bc346"
+hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5418,7 +5418,7 @@ hash = "342abdd80591b5b5df64ef06487265a39b5044d368e10532baf573d281f3dda3"
 
 [[files]]
 file = "config/rzyokai.json"
-hash = "37ebc9287123ad1aafa3ce794ec0541b6bfacb6a30a56de8f1d37be869689c18"
+hash = "91a9d9c11f04ec81b949e656d3bace98e67ff35ac255f530a78017283bf3b1cc"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
@@ -11195,8 +11195,8 @@ file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.27.0.jar"
-hash = "831028e34c3369fa9cf5d650fca1aab21420fe831cdf8cadb5484b48185a0d3c"
+file = "mods/rzshrine-0.28.0.jar"
+hash = "dcccc13616b497e348da2f644daefa01e899cfb97a96ed98680f8e11fcfcc440"
 
 [[files]]
 file = "mods/rzstructures-1.3.2.jar"
