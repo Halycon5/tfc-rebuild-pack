@@ -1,5 +1,5 @@
 {
-  "possessionChancePerNight": 0.12,
+  "possessionChancePerNight": 0.0,
   "graceDays": 3,
   "maxPopulation": 12,
   "maxCamps": 4,

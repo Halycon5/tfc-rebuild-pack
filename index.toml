@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "52f58f42a60d97adb05e6c434eb6b6d67efe08d63b10522cc4ad7ac3e7f61613"
+hash = "126b282d8276254ab8be6a5de181c8259e4602e45718e9a375be117ba188e27c"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "7c9e741a6203f5d1448507ed8fbc40c2bf40f6db66edbf103953935894f83ae0"
+hash = "6d64de6f429672c1737d1ffdd00173b8be132dc3f069f7f551013d208cdb2d9e"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "210ff093f7953ae8c44b9d8de787738ffef524075e23cd159d5dba4da175e82d"
+hash = "72faecc0882b98a2f125f79d4a4a4847cba00a1c70b8d961e50a84f88b142ff7"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4965,6 +4965,10 @@ file = "config/forgeendertech/Biomes/minecraft$badlands.cfg"
 hash = "bba9c8997ba65149cf77b2836a75f082a9011ea376bafa16488b136c5c93287c"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$desert.cfg"
+hash = "369b0f1ddcbe84fa8988fc1c6733441319f2a97c9c268b19ea9333b97ce3fd16"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$grove.cfg"
 hash = "608c5073d0423d952e7208233ef8de06a6065e1a32706392882ba104b80402d2"
 
@@ -5019,6 +5023,10 @@ hash = "5aee4d16d0a3670b22a2d76e00586f7ec794822a72cb940bc92ded58cd6e88a5"
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$tidal_flats.cfg"
 hash = "c8e6c7fe6204137cd917df93be089eeb7b43f010314e7d11c5296bfe9b212be2"
+
+[[files]]
+file = "config/forgeendertech/Biomes/thaumcraft$eldritch_lands.cfg"
+hash = "beebb5ae7b9333cca5243279d5d7844e575bb3d0ec57a1d3e0905dde3135f72d"
 
 [[files]]
 file = "config/forgeendertech/Wind.cfg"
@@ -5169,6 +5177,10 @@ file = "config/jei/server/world/default/jei-server.ini"
 hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
+file = "config/jei/world/local/Bamboo Mangrove Flat/lookupHistory.ini"
+hash = "77d39bd27a49d33df4e3aa4fddc493347075244162b575702b016dbb5e9eb7fa"
+
+[[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
 hash = "e644d7f8a8d04478c3d2baca044ad6095a47a7cd7a48b69b6d155f12e81ca772"
 
@@ -5262,7 +5274,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "4f4f9a0149afc4a49f91e6fe424af52c6890412778c1acdfefde3cb15baafb88"
+hash = "2dae43fbaac8a4d376d189943534b7ef8e7e30a6adba760669f8928f6c4387da"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5270,7 +5282,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "ec9aaabefc8299ba267e76d874d641b3468dda81e6202ff4ba2c47bba3bf9831"
+hash = "400c3ec9d6b4cf94a7eabd329f0f45f2897c147ec58c31b5ea4b4a9b65d7d27a"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5342,7 +5354,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "4926e50c9571ae6fc9e2eedbdf1e081a05723bbe8d11d7752fceac2a804f8075"
+hash = "4c8ed70cfe9069b84449181988d284709b79a954f8f2c394211f9935d35bc346"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5406,7 +5418,7 @@ hash = "342abdd80591b5b5df64ef06487265a39b5044d368e10532baf573d281f3dda3"
 
 [[files]]
 file = "config/rzyokai.json"
-hash = "240b157c14b31bd56dec804035c4012f5ffb8baaa6cae25b02b3e5e8bbf40cfa"
+hash = "37ebc9287123ad1aafa3ce794ec0541b6bfacb6a30a56de8f1d37be869689c18"
 
 [[files]]
 file = "config/simplebedrockmodel-client.toml"
@@ -7629,6 +7641,638 @@ file = "kubejs/assets/rzpack/models/item/wood/wood/silverwood.json"
 hash = "d51d0297c853bcbf012b5c14a3ddda77e65099214c8aeae73388ffeb4f162b6d"
 
 [[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/agave.png"
+hash = "0a24dcbffe56d59a038c4d62a8bce9f928c3ac737bdff64f17b70c02130ec3c4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/agave_young.png"
+hash = "2fb142d957f5ecca97ec774b3a7d59856615887b0685f3f493b075cb4a03a052"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/alfalfa.png"
+hash = "5223452d394ca19e011446974dc7e72cf4d267721529aeda4984a9714e36efa9"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/alfalfa_young.png"
+hash = "e771da19ea7aff41e83369bb8531ee4e83fd4eadba790a77b1e2bc8da14165e4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/aloe.png"
+hash = "d0772e6cb044b3abb6ac6385fffd4225eafe247323cf8aac0947868ceccd645c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/aloe_young.png"
+hash = "683845bead5ef0af730bc05c9c0a1cc45be6d7efa9901fdd2db4cd1141f00316"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/amaranth.png"
+hash = "5214be5c2f972d65e7dd5407e5dfbe303ff621e022e3a59160ad98dc54bf0fab"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/amaranth_young.png"
+hash = "d2715bf942a32554c8556277f4f9fa0b3a47550fd2d01695ff5a3c92e65c9c98"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/arrowroot.png"
+hash = "be33ab1d2695f061c766f1c8a7b46f6659d77b1f9db84d9c7ef772edf0d0b116"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/arrowroot_young.png"
+hash = "d3384bfa2012dae9fc997c9976c13a5eef0624ad37bc061b9956bbd305585b6c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/artichoke.png"
+hash = "437f0f1e45cb70363d17eb762570ec66eaa4b8724da66a017340757b8f7ad22e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/artichoke_young.png"
+hash = "04690ba570c0e2cd627f72af68ed56437e11f8deb24d220f457d03d71dd7022e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/asparagus.png"
+hash = "8ee217e5d3dc47b4b52723e0c542322cca18156cd9bab5ffb8c64c062a8d23ef"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/asparagus_young.png"
+hash = "e454b3c4d3c2b520b8f02211e09d894228f8abdce9d081352e207c116bb14048"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/barrelcactus.png"
+hash = "ba01920347abb23cd56404ab755cd4a4214833f81ef043eb08b08d657db2af5a"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/barrelcactus_young.png"
+hash = "897f658aaf43a6446419e9cc394fabf4447fa8b99a3b6ba5a6313753a0696e37"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/bokchoy.png"
+hash = "e0904594b35184c32cd37b7f8f1472adafadfc119a5ee571e36f35a14b3af29b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/bokchoy_young.png"
+hash = "6740d75364fc668552a8a2a741627bf3bdeedda62dbe7a45fa5e594231a11182"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/broccoli.png"
+hash = "3d1ff9ec6d45212e62ecac47a03bdbc0cd6a3e626b50d2f0a3e4d8a2f45c9574"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/broccoli_young.png"
+hash = "7b9372cd2c2d6c6d2e92bc53ac7b57280a720148084b09d3ed335c78f0a2715c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/brusselsprout.png"
+hash = "54ebbbed75d5dc749eb28890a2b8776887df0aba5cbeacd122d2fd7c5a782bff"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/brusselsprout_young.png"
+hash = "2a9c62ed765d567de033e47cae524e4a046ba70a2e1f3bafe9a6f2857217fc2e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cactusfruit.png"
+hash = "800007cc161e46f9b4054bb81d74aa67a181f6f4c0d86ba3d4204388c3eed953"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cactusfruit_young.png"
+hash = "93f0a047cbbb3bd6b39c0515885e380f8696e59961448d8bd358538324421950"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/calabash.png"
+hash = "5d59a1547d3b58bce4f5c48bc518f4156ff025af3cf1e6e10b6d6468f28ea4e0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/calabash_young.png"
+hash = "3ca624cdcae9ac2fa03ea0ba447b934b66a94dd2c290cf3b8af78f517316a40b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/candleberry.png"
+hash = "38a7fc0e9a1fce32b713c2c8f198cc3ce3c3bc1b4c776edf67d7f5fcf67c1286"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/candleberry_young.png"
+hash = "708a5c499f74f0c8dd15055606b0ed51fe3d0a68827d069ea0fe86f789b5b600"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/canola.png"
+hash = "e10c759c19a2fc98540f101c78e57b1a2baa0ad58b2f919f36c3d48ec11fa5bf"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/canola_young.png"
+hash = "6121e0be60fb710c4cddf2ab5adfaee1feadb20c8bb649eb6e75281845aa8e34"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cantaloupe.png"
+hash = "970452e0bcba46c9ed7dd175a8d7f00dcddc47e2fdd93d8c80d5a024d4114395"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cantaloupe_young.png"
+hash = "970452e0bcba46c9ed7dd175a8d7f00dcddc47e2fdd93d8c80d5a024d4114395"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cassava.png"
+hash = "85246f91bf794a1dc8c8ba124e9a11b6d247592b3605c09ad6c8666b9c1d212e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cassava_young.png"
+hash = "6a37cbf9f4dd7087978dc31df12eea467e0137bc8f74a7c5a891b155e1feba18"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cauliflower.png"
+hash = "eacebde5907f8d479d7ad4a64041fb7d09c807764732ce08fed906e8e7377c7f"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cauliflower_young.png"
+hash = "14ea69557cb019ea919840e6bb2d70f23622a1887708f17573450c4587e2b342"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cave_carrot.png"
+hash = "eba1699897969a04e2ae29b56ae39f0d89d9b2a939099b7d9d2a52aa690ee383"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cave_carrot_young.png"
+hash = "5c150821c6469aaa988eb8127b10f4665d946ba6205118d832c895a9cda99be1"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/celery.png"
+hash = "837b7f22467f1ecabbe20d99511283d3e1c9da9fb28ed18532ecc8cf8faf43b0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/celery_young.png"
+hash = "3d875a91940baa8939fac664df60fd2f5ddd31ea238fcb2cd9953f8ddeb01764"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chia.png"
+hash = "51f0cfd17655e8a39fe6ba6a1a85eb1de4d5cbf44056a96cf75e6f756c6d83e4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chia_young.png"
+hash = "bebe962b17a3422a00c40fcce3c5fcf7194263012c13e70478f7a6ddb2ce9263"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chickpea.png"
+hash = "5f28ca4eb35f29cd85a9b46d5db74f7238020f5914f8c3dca7758ced7ad0620b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chickpea_young.png"
+hash = "82cf43400731ec70a3ddcb3e5ada1609bd1a23876ef4bd98bf5709aada0dec32"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chili.png"
+hash = "a24e0fddb81bfb3d266a56b22f831c867f2bc9667c1a8492748717be3248a62d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/chili_young.png"
+hash = "93c1d026a7e0e4f4c9d18900f02b2c9b13c92c1f012e8736d0123aec9fa3999d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/coffee.png"
+hash = "5aed73baffcc0e255eff29184cc4d477e673c43a87cf0348353d83874423b3e7"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/coffee_young.png"
+hash = "478014db1877e6f212a32588183713dd247ab215c0840ac5c3cad75be299b5a4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cotton.png"
+hash = "cc543f4e3bb09bf05fa2b0b215d8aa87f336ed7f19b21f720339a33013f7c1e6"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cotton_young.png"
+hash = "57aeed51ff6a5c9ccc9920a30c5a0de8b4b91b17a3c5c6312044f25500b58709"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cucumber.png"
+hash = "bb371d74efcf17211422c8b6c9bd9a5a5d2dd27a42abb8fa24fc5c4d3f30b291"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/cucumber_young.png"
+hash = "74e1a2df14bfabd996a39ed7e555a6b43fd240a82a9445fa4c852cfc118e8c75"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/dark_bell_pepper.png"
+hash = "8ee38b4c1bb4cbb497a6ffaad1ccad2a516aa3f622e6686ab35c60f136ca3e97"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/dark_bell_pepper_young.png"
+hash = "3ea23e69b81eccff027ad239366930116d15677187be7d08d1b246aa64ad7967"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/eggplant.png"
+hash = "5b33a15afd2834fbe3893a246a8cf87d37cc2326c3e0b9ff8c96e43df3d253e2"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/eggplant_young.png"
+hash = "bce5ab0d69452f950ae2e4df0cb56129cebc11b6f79f06111018a6aac615e8a6"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/flax.png"
+hash = "09526411d24c731866e7e7a9720bdb55a79b909eb1b53fbb73255caa14b9c126"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/flax_young.png"
+hash = "d884ba1e7534d36205121c5b68b946da264806663f692a76f75efdb11bfae033"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/ginger.png"
+hash = "965a724d8f8dbca8eeb536213b6b4d790ba0d3913c50b8a3c46564fc2d024eb9"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/ginger_young.png"
+hash = "5536e79820abd6b6b45cdddd570e4d6cab791860b78b285fd9030a6329335117"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/guarana.png"
+hash = "0dd662db35dbcb0b6c858b2f2f93e0585b682fd1a02ec7f9b21743da3fab2554"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/guarana_young.png"
+hash = "d6bf6624f6103021ec993b74a56a478fa925b419805ce4aeb559d074ea8e6491"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/hops.png"
+hash = "64756b7e3d929dabd2774d348a042e1ddd2d42e804c5cb11566fc78d2f8eabd1"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/hops_young.png"
+hash = "e60b687353d8044adf7926e515b8a856ecd9d6efe9c5f226626e6de8f7ebb052"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/huckleberry.png"
+hash = "d82712db0b6725e51583efea0c1a0b0ba7b2e84536f116e13cee2c417924b232"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/huckleberry_young.png"
+hash = "91b8e59b6164c6893236910babb2346d2ce8947cb975d99e94bd0186a445d350"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/jicama.png"
+hash = "a5e0506a864fe7651eac2926b8dee2fadf097c154d11b8e08e892bb14f2d4c45"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/jicama_young.png"
+hash = "9837ff99a8bd1d35d3a6bf430d8662b2fffd3dce73c11df22582eca28571d869"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/juniperberry.png"
+hash = "d7b6dc72628ec1735520c9fa3a4ca7f2a94c470a2b709b51c74f14c50a682d2e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/juniperberry_young.png"
+hash = "2f36a4e52545cfb7e99efdd82793e69212ba55208bc06373d4fd34714ac0b481"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kale.png"
+hash = "1e0d422d82ce68e835005b63b981f839363ba97b671a65010f5678a7c77d2dc0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kale_young.png"
+hash = "56f3f65d9a11004693b4d036172972a76beba9581a57c4244fbd248c5e18a224"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kenaf.png"
+hash = "1bb460d70a7dec70be83d1fe10e2242d2e187df0ee9810309dd427d860ca4863"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kenaf_young.png"
+hash = "d7f210a9003caf53be44258c9d644783c574ecf7869b822ab0b0674cf4f5e771"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kiwi.png"
+hash = "fc3116c0d8dcfd08a2ff67076b31e87852af4e9777116a4d507725a10591b743"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kiwi_young.png"
+hash = "3054c919e9d0afbf9fd8bbe193ea6e4ab4d70d236e13a1c24b638d18bc59488e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kohlrabi.png"
+hash = "2bdcc6f267f06a215d21671e165ffcab3dc47dd4e0aa52bf7d6bc91a87a37069"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/kohlrabi_young.png"
+hash = "bd4b109d3bacb770be731e731b6bb742bacec6dc77b09d5dcce7de2052fd5a63"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/leek.png"
+hash = "9ebbd229e6226b79275053313e2d9ae6c4576c2b2832502cb53c6c79566a359d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/leek_young.png"
+hash = "c89cb240a4ca91ac840a69621b01f4dc40de053d8ae726edaa80a198b5881a01"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/lentil.png"
+hash = "0fc2b205db260e128dcdcb21e4790502aac11c06e7d297bcc3acfddaa745d711"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/lentil_young.png"
+hash = "140e3127d18e1c5efc44164baa4ea6c5b975d0b326d37c730cdb1fadb461526e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/lettuce.png"
+hash = "378427e05a6046758f7f13f426844a8d3db4d8825e8d03782fbc890459efaf58"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/lettuce_young.png"
+hash = "04f426d962ac1939d4e60c29b3ed599fa42d53c3d2563e8850d4c01074055090"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mallow_root.png"
+hash = "6f740237dc39995c3525f7622b68cc0dcfa40997cd4d162a486085a5fe2cec27"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mallow_root_young.png"
+hash = "9fbb2cd8370811ecd1e1ca4598101fa5453ec2dbb5d72c905df45b1cc97782fb"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/millet.png"
+hash = "bcf5dfed27a9129720c4ce34f22f60c90b4b3c106fcf5b096169496646269de9"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/millet_young.png"
+hash = "10aeb08e648f684a29c8e4b8249e86a608a33d3961466aee0558aff71bea1115"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mint.png"
+hash = "1855ab95cbbe4901f8b92409e8113d2e90c1c313aa51d654fbbb337649a8565d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mint_young.png"
+hash = "1855ab95cbbe4901f8b92409e8113d2e90c1c313aa51d654fbbb337649a8565d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mulberry.png"
+hash = "4a8d1dc9d77df2eb6d3087cae851e2604c96e685d2fea52d5d3d8f3836f3ad05"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mulberry_young.png"
+hash = "868601fc6b1e34ac3d2f3e7d8bb96a39236fd9286589823c091b16187e25d6bb"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mustardseeds.png"
+hash = "45c46c6ba163c55f19b9e397988f8b3adbf571f5c390a08ff60374e37a4b6fa0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/mustardseeds_young.png"
+hash = "2991b362f23a327a61155fa5615aef6834050528daa23f3c6a5304347a915540"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/nettles.png"
+hash = "0d88d75f4c7328c55293c55657c249bd1a464141c2e7bb855911ba79fcdac483"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/nettles_young.png"
+hash = "414944b72c2aa86673d1017464002e0935fcfdba59ac6afddbff3bdfb48360a1"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/nopales.png"
+hash = "c95be47dd299c2ef8d1900f542f948c4947b5171ccae3f3b7493794d886d06c5"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/nopales_young.png"
+hash = "2d7f8208dab161d6474240f473296adac96d97e0760cd2ded47932c6df631068"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/okra.png"
+hash = "30765f90fbd18d499aed918bd5ad33a45163d151ab01033e7e3e389d7fdc6890"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/okra_young.png"
+hash = "ca159b7baaf0dd36b522a8a09d55e52e6bb07d589c57bc4fa636219bc7e73e4c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/pale_bell_pepper.png"
+hash = "7b9e556879611e964afae206a96f3b8ce3c68b8347b56dc1a7a3027fb19b948e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/pale_bell_pepper_young.png"
+hash = "fa98a074d5b3b7e5376787ccc7783f47571d303eb4ae913e68ac1a78464df09d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/parsnip.png"
+hash = "a47ea50f735492ce3ca02ebb4905a31c373f11113cc69daea1a1e66f29dc2890"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/parsnip_young.png"
+hash = "02110230dd5c77b2c145dcb843c992ff3ccee013fe674063ba8cf297fa1329a1"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/peanut.png"
+hash = "a3d426271df149483e06d1c3eeaeb33f961501f67edb3f47c47272f5aa29a5cb"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/peanut_young.png"
+hash = "8cda592dca847ddbacbdba18158d39cfcdfd719d1e53bea52fb800671beb765d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/peas.png"
+hash = "cbab6d542e2aaf3523c40f2c51984acce41c1dc7736c7bf8a2c092b00abfe575"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/peas_young.png"
+hash = "d471740c311e06e2056e2da3e28819f58cdda628fed2426645498593273edbde"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/quinoa.png"
+hash = "d3465a5a2d140f6399b1f0b85a26a9b7b27a6ca8c450dcfeb795dab030340c15"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/quinoa_young.png"
+hash = "a3548f953388df66b8c8e3e9b4772bd0c5ff3440da7ea1e86ca8522280bd5bba"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/radish.png"
+hash = "2b67cbf610c776a80949d7093bda70273450fec64d8216bf3158f4850cf6bfd0"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/radish_young.png"
+hash = "5770dbbafc0fda880273cf1471557b294d780646f74a254a286edf818934ddb2"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rhubarb.png"
+hash = "ae99b12cbd7399e0b8c4c47e1d83cd016511b200a74d9b046e9ca03fe02bfce7"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rhubarb_young.png"
+hash = "da306c4237d97cc56b9ea65ecf70673bdb5e9ac7c90ce3cb344790cb37beeaf7"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rooibos.png"
+hash = "be9ba468f6aaebdd38f7fd44e9eb62227acccb322ec8a058d5edb4202d674426"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rooibos_young.png"
+hash = "7c7b38446223566512b85afdb0a80f5125d94c25f01488fd5345da8bd3980e71"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rutabaga.png"
+hash = "00b8d7e4d7f63da45f346ed79e86374a3585fca8420021d0c964a92ddae35bdc"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/rutabaga_young.png"
+hash = "ad2f3cb5f0c976d24badc13fd5df5a41178087090e477e6f4fd660169a9ca009"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/salmonberry.png"
+hash = "9f03b6f6bfadd228250046fbe896813d9ee2e5433a0a709b3af3a3842784ff23"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/salmonberry_young.png"
+hash = "bbeff4986fefd44109d0b31f28f739d18997dc0871db2de212a8d2abf5b3d888"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/scallion.png"
+hash = "8a0a9ec868d5681fd31a8be2df2cf75b2641d2d9fd5619d188d088e762af2350"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/scallion_young.png"
+hash = "f9d4445c38457c57aee7930ac2a515e8d283450580d671f1b31050b556a912c3"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sesameseeds.png"
+hash = "bab46c290926ff0bd82fb6538c444db5b48bab9d5769d973270f1f443e6448b5"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sesameseeds_young.png"
+hash = "2e5906c32b6a44eec1fa5302e94056271e9bacb6110e5cf87d3d7dc6c398a57e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sisal.png"
+hash = "9f528073bac5d0195fd5b837685cac2c0a951711721e07daebf2929500913e78"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sisal_young.png"
+hash = "d0174414a104f62e74cdaff6280c510c931619dfd83c6a3c577eec3eda4cd944"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sorghum.png"
+hash = "9eb9809ed4a9121db88e637b0b9bf7d6cd2856182d8dd63408ec68a57d8d310b"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sorghum_young.png"
+hash = "44e0d54743b3c914688a5cda282cc2b08f0dbe65a0330048af17585661bbd80d"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/spiceleaf.png"
+hash = "7e633dd09221d9462b5364e4b3cb9f80c6d5e7dc5eb9256f601150e15bb9fc33"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/spiceleaf_young.png"
+hash = "2288590c65699beb03abc2216581fb51f188b09289a81b3114b3834f70c2be89"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/spinach.png"
+hash = "a46e0a66bee9d92c411d411db72d024d274069c9e76787370760885b204c7c1e"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/spinach_young.png"
+hash = "2a1729e671898a488ca2442d667275bf97ecb9038e2e3353a6a4ee223d631ad6"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sunchoke.png"
+hash = "16b037d5a6528aadb3407a50bb6229722878d7db3c1c72d452464fd6f28c0cf6"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sunchoke_young.png"
+hash = "d9b28f0a0bb6511401120d5ec4648ac003051ee302c216194cd5b544e9306ae9"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sweetpotato.png"
+hash = "4cdac6062138b5b92e45196ab0f149be7dd33e422883e83cd646cb5b9608d4ed"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/sweetpotato_young.png"
+hash = "f0b14163efa6c36e233d6e7a04c0d8f97c7bbb7118989bf1485e862de0eeac39"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/taro.png"
+hash = "515cfdfd02c1134714627ef2d05c4044aab2941649f6ba23690291380cc96a3c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/taro_young.png"
+hash = "fc0288ed4e0538874648ade738131b0b2bd3dbfa101c1db93f41cdb6a0336895"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/tea.png"
+hash = "0c58c75a281b271547ba496ad803b79d44872297cadc74b028d003cf0ae0292c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/tea_young.png"
+hash = "61a16a2c5773d6ea2ed4b30162cb3d74efe0fb802aacb9d6bdeb8ef2d39b9f8f"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/tomatillo.png"
+hash = "1c9230ef8835949e05d445dcc56a49922f63fe87462d09bfa93680d98d4db49a"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/tomatillo_young.png"
+hash = "15ad2c62739b700ddd6a2bbcc5659bf3aff1d36da9b5ae04924343aa55881205"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/truffle.png"
+hash = "c9b4a9ed0cf7dd39decdee2f2847df92d04f13f1e0bd9e142bc231d15b3f1bd2"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/truffle_young.png"
+hash = "d32c190ead48d16150528a47a1c01e0d326c2dea0ed768111c5c2ccb2a892518"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/turnip.png"
+hash = "adaef6cd948e39f292fc7d1e61575e209d7a210ffc8b6d144d5f26d87ac5bf0f"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/turnip_young.png"
+hash = "3225b7aec185adb8c7f46af1f6c9cdabb2e4b65f58251a6af7890579cedd4b0c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/waterchestnut.png"
+hash = "3041dd74d4118551b21dff1c30702f9094cb295ab481bd2b61adbf14e1e8239c"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/waterchestnut_young.png"
+hash = "709bdad673183b643ecb1151710b3da92f6628d21a4f2e8b14c8cb9d10f2994f"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/whitemushroom.png"
+hash = "35498de5f11c048906fac6f1a77e29ffdab601b37481ee6f6a9704309270a332"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/whitemushroom_young.png"
+hash = "86edba78bf69cff2e0c7b41ad08ff8c636143498bb52c66913e4e02ffec20ea4"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/wolfberry.png"
+hash = "b98d036e08c07aeb4d6d72a232f38c27fcd69baabd9deea7bac097f30081c2eb"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/wolfberry_young.png"
+hash = "18ce13b53ef18a19a4babbc816f0a89e892cc269f4520fbcbb1b0c8524fa8da1"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/yerba_mate.png"
+hash = "fcf64a72702a6fb734756ce39df7e675b76284335928ece6093004c2ec15ead5"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/yerba_mate_young.png"
+hash = "0178d6521621dc9dc9e3489062e5861f3e7ae0ac929ae1f62a66c5a1177b15fa"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/yucca.png"
+hash = "d5ab2850fb3bccc6222c5863e74e13290b8bb0d360f7f022b7c89187b99d3855"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/yucca_young.png"
+hash = "1b30b32db35834856fec1b610135ea2e9d42117fdf150ec80b3842a5a8024285"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/zucchini.png"
+hash = "7f25fc1c2e28d52b9a4342488b092b35ec7df1ba5454553ecef276d06e90b1e3"
+
+[[files]]
+file = "kubejs/assets/rzpack/textures/block/dead_crop/zucchini_young.png"
+hash = "403ecac537d7a625b88776575772a6fef4c587e64f7206b25641b0fc349441da"
+
+[[files]]
 file = "kubejs/assets/rzpack/textures/block/magic/arcane_gold_ore_overlay.png"
 hash = "d37175bc5b08958b013fb6d26a6847013e71709d2e2c42c0bb7f457d75e50e88"
 
@@ -9486,11 +10130,11 @@ hash = "13c11d8eb3dd45e0d04bc3b5aed6eb6d1f8a9273148c82e0b02e8bc863b999f7"
 
 [[files]]
 file = "kubejs/startup_scripts/rz_l2_crops.js"
-hash = "730d01465af6c41b6e5183cfb78fc9733213963a78fbce45ca61ac08fc8a1221"
+hash = "6808e38aa23dae4a5e0dd4e6bedfe211362e1f64e5360ba8d863a40bbcdda705"
 
 [[files]]
 file = "kubejs/startup_scripts/rz_l2c_crops.js"
-hash = "381ae8b9dd2637bcd74b1ea1bd76e2b09404128a2bca90c6a2d51965bcc597e5"
+hash = "97005fa8bb30dfcf5d5fedfca9ba60d53e1a108bb5fc1c2f562842dcd74ab10c"
 
 [[files]]
 file = "kubejs/startup_scripts/rz_l7_blocks.js"
@@ -10543,12 +11187,16 @@ file = "mods/rzmusic-1.0.0.jar"
 hash = "6c1ce5faae6f8d1e27ecf16df8a5741e1439bfe160492091385d911d33f018ed"
 
 [[files]]
+file = "mods/rzplanner-0.1.0.jar"
+hash = "9879239b0c8061fdab0238760756a0600cf18a137da52794f4fe6d9f957182f3"
+
+[[files]]
 file = "mods/rzrender-1.2.7.jar"
 hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
 
 [[files]]
-file = "mods/rzshrine-0.26.0.jar"
-hash = "f6168646e53b5839dadd37473b5c7f30f0729e470156055e71230cd806d9f56d"
+file = "mods/rzshrine-0.27.0.jar"
+hash = "831028e34c3369fa9cf5d650fca1aab21420fe831cdf8cadb5484b48185a0d3c"
 
 [[files]]
 file = "mods/rzstructures-1.3.2.jar"
