@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "b7a259e85cf51e1478ea22e4dd15a994b34af6c8fe6ab9e79a7c8be2e84929fc"
+hash = "1842f1d884a58796c5d7fe0d99a87ebb82337c7248317a71a74b4f378b6e100e"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "653f791fd1549a3b6a2354d86367c5e604ac4267dd2409ab1374d2f62fa4323a"
+hash = "d0d2586e2b55c2974c2326924dc07e4cd6d61b6135d4b282a93f63a69d588308"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "7a6c07dea9e71f4a89b9630986fa95313225dfc90e62295cfde26e5fae3ff581"
+hash = "f191b840e88c58c86eb226b8d4404e358b2240d59446a7b46e1d96fced9b23bc"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4983,6 +4983,10 @@ hash = "849bc0857e02d7102f657b647b577db09a2c9edeaeb3b3b4db0d3a4954a5af30"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$snowy_taiga.cfg"
 hash = "332e0daa459238f210a95f3e1f0eeb6dbd3a2902d9829832a9aef1e64817507c"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$stony_peaks.cfg"
+hash = "874078a2a4bac08fe2a6e287c344e9fefbdd82a76a0134c10587e55b42e64fd4"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$the_void.cfg"
@@ -5178,7 +5182,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/jei/world/local/Bamboo Mangrove Flat/lookupHistory.ini"
-hash = "77d39bd27a49d33df4e3aa4fddc493347075244162b575702b016dbb5e9eb7fa"
+hash = "aec7235afa49bd457b7afe8eeb81de5aa5ae05f3e387ff24b3bfb23804b25aed"
 
 [[files]]
 file = "config/jei/world/local/New World (10)/lookupHistory.ini"
@@ -5274,7 +5278,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "b50a356ed3491b2a6752d44cc7323eb3c5da648a5f0a274db3165fe7c03e7bd1"
+hash = "a4a01ff6c670a90cf601efa6aa9d5c6da737a89b6232502619e7f4f3f897b2ad"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5282,7 +5286,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "dff643438f95983822f9440fad03cbb144d6448780651e28c950a718fe9c0621"
+hash = "62d8a6e5012863bc426a7d1aee0bce7b1c8724ad7340ed3db322c104abd5e35d"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5354,7 +5358,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
+hash = "4c8ed70cfe9069b84449181988d284709b79a954f8f2c394211f9935d35bc346"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5426,7 +5430,7 @@ hash = "b37982e0286a75e47ba11061f60d5cd721494e82603d5c1eb89714e1f77f180c"
 
 [[files]]
 file = "config/simpleclouds-client.toml"
-hash = "aa905c55e16cf3a443b679e460294806e707a307a870822f265da43bfd4e4619"
+hash = "aead63b1ff51eca7a02593d732c47d033a22bd17836aaa2eb7905f275a180127"
 
 [[files]]
 file = "config/simpleclouds-common.toml"
@@ -10113,6 +10117,10 @@ file = "kubejs/server_scripts/zz_rz_dump.js"
 hash = "d7da0b9a099dfe43c2ff734ecafcd11623bfc83ebebf2a565bf77f3742793828"
 
 [[files]]
+file = "kubejs/server_scripts/zz_rz_settle.js"
+hash = "6decdfcc00a53fbeba38800b19aadb63a173a961419204a72e57b6b4fa035fb5"
+
+[[files]]
 file = "kubejs/startup_scripts/claymake/rz_claymake_items.js"
 hash = "8ba39964a4c13095e3c3f9d3d93952a1380897969eef527286f9b21146204b1e"
 
@@ -11191,8 +11199,12 @@ file = "mods/rzplanner-0.1.0.jar"
 hash = "9879239b0c8061fdab0238760756a0600cf18a137da52794f4fe6d9f957182f3"
 
 [[files]]
-file = "mods/rzrender-1.2.7.jar"
-hash = "5a502d68f39a37fa3389ca565dbef88b1ab6d354e518ef933e8ce9434015e115"
+file = "mods/rzrender-1.2.8.jar"
+hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
+
+[[files]]
+file = "mods/rzrender-1.2.8.jar"
+hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
 
 [[files]]
 file = "mods/rzshrine-0.28.0.jar"
