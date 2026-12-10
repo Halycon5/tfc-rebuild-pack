@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "1842f1d884a58796c5d7fe0d99a87ebb82337c7248317a71a74b4f378b6e100e"
+hash = "64cb51a5c19fe1498ab6e5be2670e78b09aabfc4fe300299c229ccd3ec25d0df"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "d0d2586e2b55c2974c2326924dc07e4cd6d61b6135d4b282a93f63a69d588308"
+hash = "794d279d5c46eda1bc21d786a1ff07581593deabb15260d9a9c18674dfdbb50f"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -4662,7 +4662,7 @@ hash = "662908d46495113a7c30e5bae81cdbb2f3b1946d8c1d394e8a1ded6868017b4a"
 
 [[files]]
 file = "config/blazemap-client.toml"
-hash = "95d3fd9cde140dc6933b08c559ec3a057fbf8202ccb0dde77c4c9bea1a2a30af"
+hash = "e0150c125eb7ea3a006040305635ff3a684f2f01d94d8e362731f2bb966a1a73"
 
 [[files]]
 file = "config/blazemap-common.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f191b840e88c58c86eb226b8d4404e358b2240d59446a7b46e1d96fced9b23bc"
+hash = "8377e1e7b0bde471e37c48fddb1c6c11fd9eb47c625ce83889983fbad8ce2373"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4969,8 +4969,16 @@ file = "config/forgeendertech/Biomes/minecraft$desert.cfg"
 hash = "369b0f1ddcbe84fa8988fc1c6733441319f2a97c9c268b19ea9333b97ce3fd16"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$forest.cfg"
+hash = "42d6c3f055a3d1fe3bde2fdf6f615a0b194542d068fc746010b7b3e77d320f75"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$grove.cfg"
 hash = "608c5073d0423d952e7208233ef8de06a6065e1a32706392882ba104b80402d2"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$jagged_peaks.cfg"
+hash = "d529088cd63d0cb18f69b90293eec9e7ffee22b9bf5f3203f38fbdf0142ad23d"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$lukewarm_ocean.cfg"
@@ -4991,6 +4999,10 @@ hash = "874078a2a4bac08fe2a6e287c344e9fefbdd82a76a0134c10587e55b42e64fd4"
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$the_void.cfg"
 hash = "63a1a6676924be6e465ff0260676e85a34e4bfd2a42987799448bbbab14a2823"
+
+[[files]]
+file = "config/forgeendertech/Biomes/minecraft$warped_forest.cfg"
+hash = "a3819b0aa13a67c818899dc26c55f5f9b6aab337790b6c5e168085225cf807cc"
 
 [[files]]
 file = "config/forgeendertech/Biomes/minecraft$windswept_savanna.cfg"
@@ -5027,6 +5039,10 @@ hash = "5aee4d16d0a3670b22a2d76e00586f7ec794822a72cb940bc92ded58cd6e88a5"
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$tidal_flats.cfg"
 hash = "c8e6c7fe6204137cd917df93be089eeb7b43f010314e7d11c5296bfe9b212be2"
+
+[[files]]
+file = "config/forgeendertech/Biomes/tfc$volcanic_oceanic_mountain_lake.cfg"
+hash = "bdc359f628e4f068b947061054d6b2dd3e07c17639bfbf7c64b6df4447c65aa9"
 
 [[files]]
 file = "config/forgeendertech/Biomes/thaumcraft$eldritch_lands.cfg"
@@ -5189,6 +5205,10 @@ file = "config/jei/world/local/New World (10)/lookupHistory.ini"
 hash = "e644d7f8a8d04478c3d2baca044ad6095a47a7cd7a48b69b6d155f12e81ca772"
 
 [[files]]
+file = "config/jei/world/local/New World (12)/lookupHistory.ini"
+hash = "0bfef4de350202fc2849aebbc74ab6ce11a9f813cf6d56972fee2d2a2316be91"
+
+[[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
 hash = "32ce030094c056c5503727775418d25ad31f4ddee30d4264d8cbe7d680474115"
 
@@ -5278,7 +5298,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "a4a01ff6c670a90cf601efa6aa9d5c6da737a89b6232502619e7f4f3f897b2ad"
+hash = "1fec54c99cc14f42a92f1cfb8f63755b3e88bab1ed3f4229b628d5e93614dedc"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5286,7 +5306,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "62d8a6e5012863bc426a7d1aee0bce7b1c8724ad7340ed3db322c104abd5e35d"
+hash = "eab1e308e8f1af6855a6191c0d4a0f065099b0bedd656cda630760a5148f6df8"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5358,7 +5378,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "4c8ed70cfe9069b84449181988d284709b79a954f8f2c394211f9935d35bc346"
+hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -9926,7 +9946,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "04c1cbd02cd49ebc879575ed34fec411d2bde3bc5858bdeddaf7f55df19edc6b"
+hash = "fc67a014939eecd225c713f2aae8db85a19388776edfacc316d7692fd723d5c6"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -10115,10 +10135,6 @@ hash = "e5ca006d627c2498a43b38e92cb8c1288725954b9b5556a9b8586d25541dd307"
 [[files]]
 file = "kubejs/server_scripts/zz_rz_dump.js"
 hash = "d7da0b9a099dfe43c2ff734ecafcd11623bfc83ebebf2a565bf77f3742793828"
-
-[[files]]
-file = "kubejs/server_scripts/zz_rz_settle.js"
-hash = "6decdfcc00a53fbeba38800b19aadb63a173a961419204a72e57b6b4fa035fb5"
 
 [[files]]
 file = "kubejs/startup_scripts/claymake/rz_claymake_items.js"
