@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "8377e1e7b0bde471e37c48fddb1c6c11fd9eb47c625ce83889983fbad8ce2373"
+hash = "6914a1b106143aa0f1943807f89d59fb035ff651a13b213c7c66f238d67f67b4"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5218,7 +5218,7 @@ hash = "7f05e006d337af447dff78b950b2eba4eb83e4c5cab7dc5c63f57039773eb589"
 
 [[files]]
 file = "config/jei/world/server/Minecraft Server (104_194_9_34 25595)/lookupHistory.ini"
-hash = "3cfcd1a8ba18d755e0616a774763e6db5ebaca5753fb6c77ff64cb4b43682485"
+hash = "bb6f31af4385f1f90cf37eedc0c42c8ad17637817a20c6c7a751b6532c2492ac"
 
 [[files]]
 file = "config/kittyconfig.json5"
@@ -5298,7 +5298,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "1fec54c99cc14f42a92f1cfb8f63755b3e88bab1ed3f4229b628d5e93614dedc"
+hash = "bb7c7de43323b94e4f829148cde8c5d315689e3d4bd49cdcbd8632db806d714a"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5306,7 +5306,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "eab1e308e8f1af6855a6191c0d4a0f065099b0bedd656cda630760a5148f6df8"
+hash = "b23f2db6d8051770904c85bf08cb8c899242025b68794fe31c3c34b0a4da0aed"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5378,7 +5378,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "445a5d396d0883ba1a2ce5919314a274f71a4e87cbaa2e7ddd34079d5fc7baf7"
+hash = "472a956c24defd966da3ebcb027bac5ec1e7e07ab36a15c9e2425fd2503235f5"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -10131,6 +10131,10 @@ hash = "c1b5bf3b0f33263ba22c0f18d3c43e158f07a5be08d10d1a6c41bfb71b86eb49"
 [[files]]
 file = "kubejs/server_scripts/well/rz_well.js"
 hash = "e5ca006d627c2498a43b38e92cb8c1288725954b9b5556a9b8586d25541dd307"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_audit.js"
+hash = "4f03fd5513d109daf7d3efbeaf737c3d6fb9faf10c4a9ef072be2204e33ff846"
 
 [[files]]
 file = "kubejs/server_scripts/zz_rz_dump.js"
