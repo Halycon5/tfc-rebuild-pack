@@ -2,11 +2,11 @@ hash-format = "sha256"
 
 [[files]]
 file = "bivrik/common.json"
-hash = "64cb51a5c19fe1498ab6e5be2670e78b09aabfc4fe300299c229ccd3ec25d0df"
+hash = "6efd2bb9301adc6105183d280c9b724e90ad7ef0bd745ff5bb7b65e040530f33"
 
 [[files]]
 file = "bivrik/mods/fancytoasts.json"
-hash = "794d279d5c46eda1bc21d786a1ff07581593deabb15260d9a9c18674dfdbb50f"
+hash = "931711651c2fe1ceea8976df7b8f59c0c5c75062d43bb1d4353f31944c955ce6"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -42,7 +42,7 @@ hash = "b3c50755f421aff5ba6b23a9b1aa8dddf9be0d200b363635134db3ee68e11338"
 
 [[files]]
 file = "config/Mekanism/generators.toml"
-hash = "c861d7b1b9438b6950d503a80e9e16cf64b010bf2688d2c3e003410590682560"
+hash = "1caeaba344a21fe229a0cc31d5da23c8bff54c245cf7ba6bb4ada1fbf4f94a42"
 
 [[files]]
 file = "config/Mekanism/machine-storage.toml"
@@ -222,7 +222,7 @@ hash = "add0fa231fc3c69f17315e3a370a71dce91a4002f8f03d2ecfb5ff69bea7cea9"
 
 [[files]]
 file = "config/NuclearCraft/common.toml"
-hash = "b7991f59af57b42e62858fa4c59b3b468f4ea74e4431d9d8ca7e2a608ea346af"
+hash = "292520f8cd0583dd7b06b6f89ef97e736a9607ed81b1be9ae92a576ddd37054a"
 
 [[files]]
 file = "config/NuclearCraft/fission.toml"
@@ -4566,7 +4566,7 @@ hash = "963acbfdc0b2bdcdadcc84dfc83c3e9cbb239ac37e00633e589e2195ea516c96"
 
 [[files]]
 file = "config/ae2/common.json"
-hash = "f390a5328244fa4f300041b581369bd17fbb6194824574a7cae47523ed01b046"
+hash = "991ed1dd790f40d67ef1deec0e957219390b6de6bb253ae2686e8e37ceae6366"
 
 [[files]]
 file = "config/aetherworks-common.toml"
@@ -4730,11 +4730,11 @@ hash = "6c43ef83a82c7bfb82f3f5fc39bcdd9fe1cf56c76ca035971cc067f99153fbad"
 
 [[files]]
 file = "config/create_new_age-common.toml"
-hash = "09ec101ccce748742e3067ec1fffe6e6017c4b2ad31ca8749ffb4ecfb7549fd3"
+hash = "54be854fa6964dfc26b46401755a7ed5668c278be554f42717abf41486f67e9a"
 
 [[files]]
 file = "config/createaddition-common.toml"
-hash = "97d4858e0b7612ff5926755455d9e0c5b1b91b566e0b576027d16dd4b23d2891"
+hash = "4f2edfe43c179abbe7bea5114a1ddfab6e50ec91c112949a7aa438a336f34814"
 
 [[files]]
 file = "config/createcafe-common.toml"
@@ -4870,7 +4870,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "6914a1b106143aa0f1943807f89d59fb035ff651a13b213c7c66f238d67f67b4"
+hash = "e7fff71e9588208fdda44ba524e2a65e857bfd1a34e2090f5c49d676ea14885e"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -4945,12 +4945,28 @@ file = "config/forgeendertech/Biomes/bigglobe$nether_wastes.cfg"
 hash = "3300757ca36aa4e706006e91071a84fa7ca94e7c5e2510a174bbbface00936fe"
 
 [[files]]
+file = "config/forgeendertech/Biomes/bigglobe$the_core.cfg"
+hash = "fbca65a9059d38936f891fd09083dc3082d2b99dd2ef0ef19a39141e1956c614"
+
+[[files]]
+file = "config/forgeendertech/Biomes/biomesoplenty$bog.cfg"
+hash = "9b519b39c733e12db327ce98ed9b9c90359ba914d240b605887f8e271bd722a8"
+
+[[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$end_wilds.cfg"
 hash = "e2e3927b96d93800ab3c186b9b14f5c0ea33e92df1c54bac5bef18f95675967a"
 
 [[files]]
+file = "config/forgeendertech/Biomes/biomesoplenty$moor.cfg"
+hash = "9b3f8b9a8c19beeb2b7a2a3d470d7e6c39aae3525fcf669b1aacfaedf74e1eb8"
+
+[[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$prairie.cfg"
 hash = "a5c7d98c8995adfc5c5e8239a5660fd61434b098c22a992cc2a457d54daa1a23"
+
+[[files]]
+file = "config/forgeendertech/Biomes/biomesoplenty$pumpkin_patch.cfg"
+hash = "b3a6f0a5cdcd95e883b8f626130822367036f3328cf31ef5f06fbc4fda9a829f"
 
 [[files]]
 file = "config/forgeendertech/Biomes/biomesoplenty$snowblossom_grove.cfg"
@@ -5005,8 +5021,16 @@ file = "config/forgeendertech/Biomes/minecraft$warped_forest.cfg"
 hash = "a3819b0aa13a67c818899dc26c55f5f9b6aab337790b6c5e168085225cf807cc"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$windswept_forest.cfg"
+hash = "068ff89a2fa991fab7a8c8b5e1f2fbad7ab419b68d9f517eaa9f4a57e0941a05"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$windswept_savanna.cfg"
 hash = "18101747a23118956419d02b58649d49c94fbf908df74cfd76a58332fc2ac138"
+
+[[files]]
+file = "config/forgeendertech/Biomes/tfc$canyons.cfg"
+hash = "936f996deb10c2ee17a8fe8a886b7d3fa6cc18b6fd9e204c5acf23acd46f8545"
 
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$cenote_highlands.cfg"
@@ -5019,6 +5043,10 @@ hash = "eaac46bafc6dcf13a61ca8dcc1607b11816b65aa19a1f8697af0bf9c881a7ff5"
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$ice_sheet_tuyas.cfg"
 hash = "60f40d2379c1599e8b5b1ed6730eb6fa83d5f6ce00c4f760981b9030223836e5"
+
+[[files]]
+file = "config/forgeendertech/Biomes/tfc$low_canyons.cfg"
+hash = "24aa5c6d31944bac3d3344ddd79d61251add3314396aebdf90ca75c0d853170c"
 
 [[files]]
 file = "config/forgeendertech/Biomes/tfc$meltwater_lake.cfg"
@@ -5182,7 +5210,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "767fd4b61ac3d863eacabda79f2f3a9d549ef1ca9f9d59a0008634b481b8e1a5"
+hash = "7b2fff24bc231074dd31028a8b277b9f552ecfdcb2251c97afa30f86d2fa3430"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -5190,7 +5218,7 @@ hash = "5e435a99725f6cd8866969fa561d0269e39e34fcfe662b85698dc3f589e57a65"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "14e933c212fe647c2982658ee19d6d9844a3f035bd3b02b7deceb060d514eead"
+hash = "072093d4938260e9d6c75da3151661bcd013c3391d4b13ae0646767f7ada2185"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -5207,6 +5235,14 @@ hash = "e644d7f8a8d04478c3d2baca044ad6095a47a7cd7a48b69b6d155f12e81ca772"
 [[files]]
 file = "config/jei/world/local/New World (12)/lookupHistory.ini"
 hash = "0bfef4de350202fc2849aebbc74ab6ce11a9f813cf6d56972fee2d2a2316be91"
+
+[[files]]
+file = "config/jei/world/local/New World (13)/bookmarks.json"
+hash = "8c36e6f1f49215fb74f3e7b111d64922a4231dc0bf5d8407eda36fbbbb1285cc"
+
+[[files]]
+file = "config/jei/world/local/New World (13)/lookupHistory.ini"
+hash = "63a41db65faa357f8580a6c2d857b8176cb42595891b5afc4ade807598f27b39"
 
 [[files]]
 file = "config/jei/world/local/New World (6)/lookupHistory.ini"
@@ -5298,7 +5334,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "bb7c7de43323b94e4f829148cde8c5d315689e3d4bd49cdcbd8632db806d714a"
+hash = "9391e7641cccd846db4c9c0353a59f01576c126ae8dc5d7ec93bca692d4a80c8"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5306,7 +5342,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "b23f2db6d8051770904c85bf08cb8c899242025b68794fe31c3c34b0a4da0aed"
+hash = "a8864bed1379a3d34edc1deadf96a4526b1160204bfa7425840db82137825ffa"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5342,7 +5378,7 @@ hash = "5bf93a3e928906316ed4c2538e333b496ad61bbdc140a9cc6c7c1b4630465c97"
 
 [[files]]
 file = "config/pneumaticcraft-common.toml"
-hash = "72a800d878606ae8438c06ccd174ebf8e745fd3c386a6dfa349cca7c6bfb3f1c"
+hash = "1abaa608fa1ef25f711807b658596466a36141e99df91269d3650b8c926b2434"
 
 [[files]]
 file = "config/pneumaticcraft/ArmorFeatureStatus.cfg"
@@ -5378,7 +5414,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "472a956c24defd966da3ebcb027bac5ec1e7e07ab36a15c9e2425fd2503235f5"
+hash = "ecf6ac8e915c86e1d745a6db347f3fb66755d37d1856abc8dfb2abeddda8df63"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5433,8 +5469,20 @@ file = "config/rzghost.properties"
 hash = "c62b65025768060320ea8af2ee7a841b00870ac848043fd1b7b8323aa8c4d553"
 
 [[files]]
+file = "config/rzkinetic.properties"
+hash = "45b03d50b85417b60cb3a9a9e7255a826321b5ec2b221f53168d0988302de2cb"
+
+[[files]]
 file = "config/rzrender.properties"
 hash = "ac9d2a2ec5c20f249df384023535bbb70317b87e11d89ea4f917c5fce7333270"
+
+[[files]]
+file = "config/rztabs/report.tsv"
+hash = "54fec6604e929a35550273b2c064d75e85a9a6d43f8597f63e4f97dff5931d9f"
+
+[[files]]
+file = "config/rztabs/untabbed.tsv"
+hash = "762c0a0c9abdde20cb4e568d77c85cc8818a8f62c8cc0ac7df70bbd40ee6d1e6"
 
 [[files]]
 file = "config/rzyokai-combat.json"
@@ -5478,7 +5526,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "ddade5bd4220faf825e8e693f11f89d39856eeea088973488917234b82066b8c"
+hash = "8f1039e451c3523985def45c35150532a685684ddf74c0e0d0875beaebe2de00"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -5506,7 +5554,7 @@ hash = "370cb0d795cd5143f878dbaa489ba2ec7cbd14228cafa07d4a86a27a2e08f923"
 
 [[files]]
 file = "config/steampowered-common.toml"
-hash = "32aa70b470f9d0ac1fce75bca28046cff24b6f24d57c71fc039e879985127dd1"
+hash = "df66b9e71d6e8e43d718d93dc1f0bdcf15473f2e597d30bb7d8e825d9269d8d2"
 
 [[files]]
 file = "config/stonezone-common.toml"
@@ -5777,8 +5825,20 @@ file = "defaultconfigs/dynamictrees-server.toml"
 hash = "9d316e3f2da710c4aabed443bcf59fd70fa39da2a1b89a2096c50229744adda7"
 
 [[files]]
+file = "defaultconfigs/immersiveengineering-server.toml"
+hash = "325facdddcb86196210a66f920ccbbd97557117133dfbe8447eb11033493ff7d"
+
+[[files]]
 file = "defaultconfigs/immersivegeology-server.toml"
 hash = "0fbb81a68bbd3e570705513b4d9a8cf8d9a4ce05e8a93626308ad78eee7a2a64"
+
+[[files]]
+file = "defaultconfigs/immersivepetroleum-server.toml"
+hash = "aa81aa12cc1cb2b820a31af7076ae14966520e63af28ca1739fc1920bac17d88"
+
+[[files]]
+file = "defaultconfigs/immersivetechnology-server.toml"
+hash = "0f48178f64ad95633d3afd9141aae15ae20c39782a967b342303ff742d26cd09"
 
 [[files]]
 file = "defaultconfigs/tfc-server.toml"
@@ -5818,7 +5878,7 @@ hash = "eb93233b7cba1b273b7056436442db7a62d9f2855b5352fcb1f9f3f6541801bc"
 
 [[files]]
 file = "kubejs/assets/cluttered/lang/en_us.json"
-hash = "4c7105cea1475daa179f98f0e308a6782175ba6947c760d8c6724cee72c10dd3"
+hash = "5124561ec6776e1302bd9a9b867718ff58a4f28780922aca4a2729986026d4a3"
 
 [[files]]
 file = "kubejs/assets/create/lang/en_us.json"
@@ -6674,7 +6734,7 @@ hash = "3405a7d6a2836ba56bfdff5c2114f5ac6a61cb61012bb0b41cc545f5aefd1c98"
 
 [[files]]
 file = "kubejs/assets/createcasing/lang/en_us.json"
-hash = "89872959913a1573e52c370cabdb9db49f41bf9125a0a16f26180b1a76f02c0e"
+hash = "b86f9d66f7c1c2cd0f1b51c65cc3efdf5f6b6569bb0a88394d74211b7690d80e"
 
 [[files]]
 file = "kubejs/assets/createcasing/models/block/cogwheel/acacia.json"
@@ -7330,7 +7390,7 @@ hash = "80c951ee47d9346976806b9e65723749c750fc6430420f1c5bfcc0725690a235"
 
 [[files]]
 file = "kubejs/assets/fetzisasiandeco/lang/en_us.json"
-hash = "74e0283c1391323fdc0799de6ab3bee89cf6590dbb855419c40b248d0fe6f64e"
+hash = "69e8f179cac0ccfb6f67cbfb087726c40eaa0d98ff2f46016c7e566f78e112c4"
 
 [[files]]
 file = "kubejs/assets/fxntstorage/lang/en_us.json"
@@ -7373,12 +7433,16 @@ file = "kubejs/assets/railways/lang/en_us.json"
 hash = "f3111b26f2860d06918743fe52425da3476d4e5f09fd5d6e0c757f9c27640acb"
 
 [[files]]
+file = "kubejs/assets/rzcastiron/lang/en_us.json"
+hash = "bd7c411321ba6abaf892698fafed24783af008efe4b8f10a7cb736ccbe2f0eac"
+
+[[files]]
 file = "kubejs/assets/rzkeys/lang/en_us.json"
 hash = "ef08336bc61b5c512e6663721b7943baf7587b11fd4358276aa478d76cabbe99"
 
 [[files]]
 file = "kubejs/assets/rzpack/lang/en_us.json"
-hash = "ce5f235481f37cf9c4600a8b14f794d8e02700bc73330d5d558b71b659f96bb0"
+hash = "887ec5b42ca195164491c4b8b0ee8205b37b4b95deee6eec04b0371cda38b9a3"
 
 [[files]]
 file = "kubejs/assets/rzpack/models/block/infused/andesite.json"
@@ -8982,11 +9046,11 @@ hash = "ec7d006d76c5705c76b88fd381c7d28920f5014a9b2a4fc0d4032405cef31bd2"
 
 [[files]]
 file = "kubejs/assets/yuushya/lang/en_us.json"
-hash = "df9fbc71838573bc4b805b3649dafb02a6568412c73f78e43014fe40408cb202"
+hash = "b1e10c345bad583d46d975ee1c7c224173d583fa8a86a6cb61fdc8cfdfff59bb"
 
 [[files]]
 file = "kubejs/client_scripts/aaa_rz_jei_fast.js"
-hash = "72d21e2e1633e0bd8f109c81d3c74f08c05be7d37f1fac6b433ad8a1cee7ae80"
+hash = "dc9e4319542d3f88c12be10f5860aae57de016d032d594dca7afeecfdadabfb6"
 
 [[files]]
 file = "kubejs/client_scripts/almanac/rz_almanac_hide.js"
@@ -9057,8 +9121,20 @@ file = "kubejs/client_scripts/onceover_tech/rz_onceover_tech_hide.js"
 hash = "97dfafbece444b6f22c8a6dbc238686066bd3b8606e4b1e8e0d94827c6089c2c"
 
 [[files]]
+file = "kubejs/client_scripts/parts/rz_parts_hide.js"
+hash = "581079a1cc268ae3cf2f3a8f57dc7d81d3becc27e6c7caa1a479152e76a01df5"
+
+[[files]]
 file = "kubejs/client_scripts/powah/rz_powah_hide.js"
 hash = "ab8af0855bff649f0c39ca82a10a8b1a0a896aeef6061d56c4866fc58c349ad2"
+
+[[files]]
+file = "kubejs/client_scripts/rz_castiron_hide.js"
+hash = "ef5e271f5b69f8f066d7251794cbd067afe0ce27d368cb26e8915c8dfbbca2d5"
+
+[[files]]
+file = "kubejs/client_scripts/rz_createdeco_hide.js"
+hash = "1296dd1757dc2b487a00261684520d71604b270be4d72b5330e615336bebcc9e"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l10_hide.js"
@@ -9090,7 +9166,7 @@ hash = "2a1a5997835d4eaf36d06333a2b8af4d773455afa5b03d57ea417fd25eaea5e3"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l6_hide.js"
-hash = "9d54df001b308040854bf3a8142721abc490ecf6e74cc4710fe08ff613e35771"
+hash = "8569432ebfe682d2b20aca2834795d20de4bbc453af1c8452029eb1cc00e56c5"
 
 [[files]]
 file = "kubejs/client_scripts/rz_l7_hide.js"
@@ -9111,6 +9187,18 @@ hash = "965dcc5a0073cae5638e660baddf45efbcc6ea0d77c9f3a847bb8b3dd02df9bd"
 [[files]]
 file = "kubejs/client_scripts/rz_l9c_hide.js"
 hash = "5f1b110fb10b6e68387c81b37696fed2494112c82b4de5837ecd8cc0a1763c59"
+
+[[files]]
+file = "kubejs/client_scripts/rz_metallum_hide.js"
+hash = "6d24387dc85d79294f91bce361e5d0aa4a4005ca5fbb4bdb084b4cc2a35671a4"
+
+[[files]]
+file = "kubejs/client_scripts/rz_orenug_tooltip.js"
+hash = "cd1712bff2c113cafc405980204dca12297dc0640b777eb0ed1d38e1b7f7dd47"
+
+[[files]]
+file = "kubejs/client_scripts/rz_steam_hide.js"
+hash = "a4a591bfc6617957cfabbe6a07a170a78a1b649643618d8c076fdee2a238aae6"
 
 [[files]]
 file = "kubejs/client_scripts/rzlore/rz_lore_tooltips.js"
@@ -9946,7 +10034,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "fc67a014939eecd225c713f2aae8db85a19388776edfacc316d7692fd723d5c6"
+hash = "96d16a7d71249cc305d96269c4596354ec8e4bb3af619605f7c267c5101f3bcc"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -10137,8 +10225,40 @@ file = "kubejs/server_scripts/zz_rz_audit.js"
 hash = "4f03fd5513d109daf7d3efbeaf737c3d6fb9faf10c4a9ef072be2204e33ff846"
 
 [[files]]
+file = "kubejs/server_scripts/zz_rz_castiron.js"
+hash = "d1a1fc23d1d7132e20d92115f12eb2b6fe370330914d993f4dfed7cf6bcc6f9c"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_createdeco.js"
+hash = "23b2c0bf6a1e1a4de3b3748e6c9a6a98057c374e7f32dffda9aa1b9387f510dd"
+
+[[files]]
 file = "kubejs/server_scripts/zz_rz_dump.js"
 hash = "d7da0b9a099dfe43c2ff734ecafcd11623bfc83ebebf2a565bf77f3742793828"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_kinetic.js"
+hash = "5e547008f6acc54dd4e2003822db60a6c71d7ceff8746b273e5e1574d25852da"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_know.js"
+hash = "0f0e10698b784b6e36836a2e07d2eece465c01a610356b2436862a7b4540871a"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_metallum.js"
+hash = "3ebfa9efb53d47b12640409363bc851973053b0b4d4eb35016dfa1c3038208c9"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_mine.js"
+hash = "b83b4f4d4c7aec840d49ea30c3d21d00b93f101700716c0d236a2e308e51139b"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_orders.js"
+hash = "1e0e9740c499456ec8aa5d1726adbca252e01c6faca6b181267779ba0c62f774"
+
+[[files]]
+file = "kubejs/server_scripts/zz_rz_steam.js"
+hash = "ee7de720c65ace7566659808b7ef8c867706d3f0610a2d5edc5fdb9258eb3765"
 
 [[files]]
 file = "kubejs/startup_scripts/claymake/rz_claymake_items.js"
@@ -10175,6 +10295,10 @@ hash = "591349180999363e45b10ed94bd80e7fc98ddf92919509557df0f8028b8490cc"
 [[files]]
 file = "kubejs/startup_scripts/tfcdecor/tfcdecor_estrogen.js"
 hash = "00f08ed724da77f0030d923156ea79e5d21d92f08df32241007246575b8af87d"
+
+[[files]]
+file = "kubejs/startup_scripts/zz_rz_power_fuels.js"
+hash = "f61513ac1f61f94a6dd7add96e57e6dda88d2e1adcbed8f4a2a9bb8f2ca88a5b"
 
 [[files]]
 file = "moddata/cynosure/README.txt"
@@ -11199,12 +11323,20 @@ file = "mods/rzfarmhand-1.0.3.jar"
 hash = "be996a7592e61157e43d44ccaef2c46241be595ef63b589983426c9b943366c2"
 
 [[files]]
+file = "mods/rzflue-0.1.0.jar"
+hash = "314e803fd6a20ec422e6b0f0f7637610ef72a43a458abeba67a45e5f8031434a"
+
+[[files]]
 file = "mods/rzghost-1.0.0.jar"
 hash = "dae9c4d331edf14972ea3c9248d58eaf0ee3628364a8fa3f4c546ee2e4087d67"
 
 [[files]]
-file = "mods/rzhotswap-1.1.0.jar"
-hash = "9fac409d5825cad56e7fc635445f8e52601663cc3ecb3e85c89f592795e20b8d"
+file = "mods/rzhotswap-1.2.0.jar"
+hash = "7a62ff6954c4f4dd0f761cbbb503fa729e4ae59d427f2e983942e98ef643e474"
+
+[[files]]
+file = "mods/rzkinetic-1.2.0.jar"
+hash = "5b7ac4fd40acf304f75b7c16b0abcc871c86deef3796f6d25a693f4b09147d58"
 
 [[files]]
 file = "mods/rzlogpile-1.0.0.jar"
@@ -11223,12 +11355,16 @@ file = "mods/rzrender-1.2.8.jar"
 hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
 
 [[files]]
-file = "mods/rzrender-1.2.8.jar"
-hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
+file = "mods/rzsengoku-0.5.0.jar"
+hash = "22b09f374f00918734afc958a23e7545143d5e896ef61307f5ea44f9d07b786a"
 
 [[files]]
-file = "mods/rzshrine-0.28.0.jar"
-hash = "dcccc13616b497e348da2f644daefa01e899cfb97a96ed98680f8e11fcfcc440"
+file = "mods/rzshrine-0.29.0.jar"
+hash = "3604ee237cbfddfcfa9cd1fa47571e03d2717027ab3749a197ee50d6cd8595f5"
+
+[[files]]
+file = "mods/rzsoulframe-0.2.0.jar"
+hash = "1d77db613a3efc8947182c6ac2bdeadeb393d04daaca305c8842cd3fead7cc61"
 
 [[files]]
 file = "mods/rzstructures-1.3.2.jar"

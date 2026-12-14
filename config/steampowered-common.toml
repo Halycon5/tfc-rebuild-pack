@@ -38,7 +38,7 @@
 
 	[flywheel.bronze_flywheel]
 		#Range: 0 ~ 8192
-		bronzeFlywheelCapacity = 512
+		bronzeFlywheelCapacity = 2048
 		#Range: 0 ~ 8192
 		bronzeFlywheelSpeed = 32
 		#Range: 0 ~ 8192
@@ -50,7 +50,7 @@
 
 	[flywheel.cast_iron_flywheel]
 		#Range: 0 ~ 8192
-		castIronFlywheelCapacity = 1024
+		castIronFlywheelCapacity = 4096
 		#Range: 0 ~ 8192
 		castIronFlywheelSpeed = 32
 		#Range: 0 ~ 8192
@@ -62,7 +62,7 @@
 
 	[flywheel.steel_flywheel]
 		#Range: 0 ~ 8192
-		steelFlywheelCapacity = 2048
+		steelFlywheelCapacity = 8192
 		#Range: 0 ~ 8192
 		steelFlywheelSpeed = 32
 		#Range: 0 ~ 1048576
@@ -85,9 +85,9 @@
 	#Range: 0 ~ 8192
 	dynamoFeCapacity = 2048
 	#Range: 0 ~ 8192
-	dynamoImpact = 16
+	dynamoImpact = 512
 	#Range: 0.0 ~ 1.0
-	dynamoEfficiency = 0.75
+	dynamoEfficiency = 0.1875
 
 [cogwheel]
 	#For those who want to make the game more challenging, you can add stress impact to cogwheels!

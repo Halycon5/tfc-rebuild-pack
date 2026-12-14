@@ -40,7 +40,7 @@
 			"tfc:rock/magma/dacite": 800
 		},
 		// Energy produced per fuel tick in the Furnator.
-		"energy_per_fuel_tick": 15,
+		"energy_per_fuel_tick": 8,
 		"energizing_range": 4,
 		/* Multiplier to the required energy applied after an energizing recipe is read.
 		   Use this to adjust the cost of ALL energizing recipes.
