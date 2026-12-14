@@ -10038,7 +10038,7 @@ hash = "789474c83ad278b082fe60dbc019179226fd3807237a9161be9bc6c1828b51f5"
 
 [[files]]
 file = "kubejs/rzdata.zip"
-hash = "96d16a7d71249cc305d96269c4596354ec8e4bb3af619605f7c267c5101f3bcc"
+hash = "f59792cda7d9d0ac57aa6a1006e7aff341e47581a5115567ae1a6e48fe3e5e64"
 
 [[files]]
 file = "kubejs/server_scripts/almanac/rz_almanac.js"
@@ -11355,8 +11355,8 @@ file = "mods/rzplanner-0.1.0.jar"
 hash = "9879239b0c8061fdab0238760756a0600cf18a137da52794f4fe6d9f957182f3"
 
 [[files]]
-file = "mods/rzpower-1.0.0.jar"
-hash = "409c0671f38a0fe418ae924df925a19874f5d497dac607ecfa1950af53e53c7d"
+file = "mods/rzpower-1.1.0.jar"
+hash = "6e7e9d8885a2b349518563ac0feeb46b41a309198822122b0364c5a025ee192c"
 
 [[files]]
 file = "mods/rzrender-1.2.8.jar"
