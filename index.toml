@@ -5670,7 +5670,7 @@ hash = "c8cd9baffde757a964540d25fa957d00545454170c60ecdc8b499dbf1797c4bf"
 
 [[files]]
 file = "config/tfmg-common.toml"
-hash = "d91be8bffe5618e564ff447925bd23f3299f9bf0a7c928028d235505a4b7314e"
+hash = "0dea9d96eae5b9edfc1d724f8ffebe6ac5cee4a1b85811940974a749ab9fac37"
 
 [[files]]
 file = "config/theurgy-client.toml"
@@ -5839,6 +5839,10 @@ hash = "aa81aa12cc1cb2b820a31af7076ae14966520e63af28ca1739fc1920bac17d88"
 [[files]]
 file = "defaultconfigs/immersivetechnology-server.toml"
 hash = "0f48178f64ad95633d3afd9141aae15ae20c39782a967b342303ff742d26cd09"
+
+[[files]]
+file = "defaultconfigs/powergrid-server.toml"
+hash = "b2d7487b23b92a3a946454174d5250c4bcfbf5f1e3d42e359e31d26341408720"
 
 [[files]]
 file = "defaultconfigs/tfc-server.toml"
@@ -11351,6 +11355,10 @@ file = "mods/rzplanner-0.1.0.jar"
 hash = "9879239b0c8061fdab0238760756a0600cf18a137da52794f4fe6d9f957182f3"
 
 [[files]]
+file = "mods/rzpower-1.0.0.jar"
+hash = "409c0671f38a0fe418ae924df925a19874f5d497dac607ecfa1950af53e53c7d"
+
+[[files]]
 file = "mods/rzrender-1.2.8.jar"
 hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
 
@@ -11363,8 +11371,8 @@ file = "mods/rzshrine-0.29.0.jar"
 hash = "3604ee237cbfddfcfa9cd1fa47571e03d2717027ab3749a197ee50d6cd8595f5"
 
 [[files]]
-file = "mods/rzsoulframe-0.2.0.jar"
-hash = "1d77db613a3efc8947182c6ac2bdeadeb393d04daaca305c8842cd3fead7cc61"
+file = "mods/rzsoulframe-0.4.0.jar"
+hash = "01efb9e2a6cf8e7918a47a19192f30b869af887879aa82f82a745b6f01f96532"
 
 [[files]]
 file = "mods/rzstructures-1.3.2.jar"

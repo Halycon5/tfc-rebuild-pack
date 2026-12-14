@@ -18,7 +18,7 @@
 	#.
 	#Sets the internal resistance of the electric motor.
 	#Range: 0.0 ~ 3.4028234663852886E38
-	electricMotorInternalResistance = 15.0
+	electricMotorInternalResistance = 10.0
 	#.
 	#Determines the maximum size of coke ovens.
 	#Range: > 1
@@ -26,7 +26,7 @@
 	#.
 	#How much Forge Energy is in one watt-tick.
 	#Range: 0.0 ~ 3.4028234663852886E38
-	FEtoWattTickConversionRate = 1.0
+	FEtoWattTickConversionRate = 2580.0
 	#.
 	#The minimum electric current that will make graphite electrodes superheated.
 	#Range: > 1
@@ -82,7 +82,7 @@
 		#.
 		#Sets the maximum charging rate of converters.
 		#Range: > 1
-		converterChargingRate = 1000
+		converterChargingRate = 12900
 
 	#.
 	#Firebox
