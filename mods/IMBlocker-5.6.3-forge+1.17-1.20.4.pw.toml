@@ -1,0 +1,13 @@
+name = "IMBlocker-5.6.3-forge+1.17-1.20.4"
+filename = "IMBlocker-5.6.3-forge+1.17-1.20.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WMDesFsZ/versions/vuYG6QKA/IMBlocker-5.6.3-forge%2B1.17-1.20.4.jar"
+hash-format = "sha512"
+hash = "6c3b1b77ae60ca28679a174f9f243e327031175663bab27ac2abc374a2e1f24e01d0fd20bc299988e691be7a1ae9f4de4e0cf81c57d05b5ef8295e7c82c426fd"
+
+[update]
+[update.modrinth]
+mod-id = "WMDesFsZ"
+version = "vuYG6QKA"

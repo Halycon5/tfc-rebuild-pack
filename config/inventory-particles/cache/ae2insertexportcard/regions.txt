@@ -1,0 +1,12 @@
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_0	0	0	8	8
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_1	8	0	8	8
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_2	16	0	8	8
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_3	24	0	8	8
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_4	32	0	8	8
+ae2insertexportcard:export_card	inventory_particles:export_card/fallback/standard_5	40	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_0	48	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_1	56	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_2	64	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_3	72	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_4	80	0	8	8
+ae2insertexportcard:insert_card	inventory_particles:insert_card/fallback/standard_5	88	0	8	8

@@ -1,0 +1,13 @@
+name = "surveyor-1.1.2+1.20"
+filename = "surveyor-1.1.2+1.20.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4KjqhPc9/versions/ykwbsgaV/surveyor-1.1.2%2B1.20.jar"
+hash-format = "sha512"
+hash = "2f58895e7f03a4f4f74dbb944c2245f361cc78cb9c38f5b45847ffd5a741310285f1ced50d8bb9f2bc5a72f5320d0f0af6d16b56bda079cf59693e7df0d15fa6"
+
+[update]
+[update.modrinth]
+mod-id = "4KjqhPc9"
+version = "ykwbsgaV"

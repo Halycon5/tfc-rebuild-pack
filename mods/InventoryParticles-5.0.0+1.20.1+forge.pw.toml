@@ -1,0 +1,13 @@
+name = "InventoryParticles-5.0.0+1.20.1+forge"
+filename = "InventoryParticles-5.0.0+1.20.1+forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XYnKrsxH/versions/X6nRkOdt/InventoryParticles-5.0.0%2B1.20.1%2Bforge.jar"
+hash-format = "sha512"
+hash = "994e60242decdf484a79e8b2f15637e394e51d2a29fd8c835075a95fae1e7e871ed8cffda01a6db3d6c5b6ee58727ffb2919564763bc99edef01578c30cf3b22"
+
+[update]
+[update.modrinth]
+mod-id = "XYnKrsxH"
+version = "X6nRkOdt"

@@ -1,0 +1,12 @@
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_0	0	0	8	8
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_1	8	0	8	8
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_2	16	0	8	8
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_3	24	0	8	8
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_4	32	0	8	8
+tfcelectriccooking:electric_oven	inventory_particles:electric_oven/fallback/standard_5	40	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_0	48	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_1	56	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_2	64	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_3	72	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_4	80	0	8	8
+tfcelectriccooking:electric_soup_pot	inventory_particles:electric_soup_pot/fallback/standard_5	88	0	8	8

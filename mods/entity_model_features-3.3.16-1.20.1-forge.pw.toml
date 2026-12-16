@@ -1,0 +1,13 @@
+name = "entity_model_features-3.3.16-1.20.1-forge"
+filename = "entity_model_features-3.3.16-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/iFX8r3e5/entity_model_features-3.3.16-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "36a131816ec665786ff633236d596c3c36300464e9936dff67c817320c186a4368b2701e35564e475ae270a16597b1516d39be94245ac147792ba8ee3f123d6c"
+
+[update]
+[update.modrinth]
+mod-id = "4I1XuqiY"
+version = "iFX8r3e5"

@@ -1,0 +1,13 @@
+name = "entity_texture_features-7.2.10-1.20.1-forge"
+filename = "entity_texture_features-7.2.10-1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/xvfvqTcZ/entity_texture_features-7.2.10-1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "373e2a6986a97c2f695fc5144eb84003c836d9ea184ebfadda62d858c6b73d20bc919fb2054f8017a2c8122d20c14168d9ec67b365dde24baba9a4cf5fb2f73a"
+
+[update]
+[update.modrinth]
+mod-id = "BVzZfTc1"
+version = "xvfvqTcZ"

@@ -1,0 +1,6 @@
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_0	0	0	8	8
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_1	8	0	8	8
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_2	16	0	8	8
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_3	24	0	8	8
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_4	32	0	8	8
+createlowheated:basic_burner	inventory_particles:basic_burner/fallback/standard_5	40	0	8	8
