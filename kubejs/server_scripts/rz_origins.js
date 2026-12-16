@@ -65,6 +65,10 @@ function rzoSetScore(server, player, objective, value) {
 PlayerEvents.tick(event => {
   let p = event.player
   if (p.level.isClientSide() || p.age % 40 != 0) return
+  // 2026-12-15 dream rules (rzsoulframe 0.13.0): in the Soulframe's dream (Paradice, once called the Reverie) your body is
+  // held where you lay down, so the climate scores keep their values from before (rzsoulframe freezes TFC hunger/thirst itself)
+  let dim = String(p.level.dimension().location())
+  if (dim == 'rzsoulframe:paradice' || dim == 'rzsoulframe:reverie') return
   try {
     let pos = p.blockPosition()
     rzoSetScore(p.server, p, 'rz_temp', $Climate.getTemperature(p.level, pos))

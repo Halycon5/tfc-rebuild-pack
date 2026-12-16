@@ -954,7 +954,7 @@ gemsrealm:c/tconstruct/cheese_tiles	building
 gemsrealm:c/tconstruct/cinderslime_table_cloth	furniture
 gemsrealm:c/tconstruct/cobalt_ladder	building
 gemsrealm:c/tconstruct/cobalt_scaffolding	building
-gemsrealm:c/tconstruct/cobalt_sheet	building
+gemsrealm:c/tconstruct/cobalt_sheet	unused
 gemsrealm:c/tconstruct/cobalt_shingles	building
 gemsrealm:c/tconstruct/cobalt_table_cloth	furniture
 gemsrealm:c/tconstruct/cobalt_tiles	building
@@ -970,7 +970,7 @@ gemsrealm:c/tconstruct/pig_iron_tiles	building
 gemsrealm:c/tconstruct/queens_slime_table_cloth	furniture
 gemsrealm:c/tconstruct/rose_gold_ladder	building
 gemsrealm:c/tconstruct/rose_gold_scaffolding	building
-gemsrealm:c/tconstruct/rose_gold_sheet	building
+gemsrealm:c/tconstruct/rose_gold_sheet	unused
 gemsrealm:c/tconstruct/rose_gold_shingles	building
 gemsrealm:c/tconstruct/rose_gold_table_cloth	furniture
 gemsrealm:c/tconstruct/rose_gold_tiles	building
@@ -978,7 +978,7 @@ gemsrealm:c/tconstruct/slimesteel_table_cloth	furniture
 gemsrealm:c/tconstruct/soulsteel_table_cloth	furniture
 gemsrealm:c/tconstruct/steel_ladder	building
 gemsrealm:c/tconstruct/steel_scaffolding	building
-gemsrealm:c/tconstruct/steel_sheet	building
+gemsrealm:c/tconstruct/steel_sheet	unused
 gemsrealm:c/tconstruct/steel_shingles	building
 gemsrealm:c/tconstruct/steel_table_cloth	furniture
 gemsrealm:c/tconstruct/steel_tiles	building
@@ -1145,7 +1145,6 @@ minecraft:birch_stairs	unused
 minecraft:birch_trapdoor	unused
 minecraft:black_banner	building
 minecraft:black_bed	furniture
-minecraft:black_candle	unused
 minecraft:black_carpet	building
 minecraft:black_concrete	unused
 minecraft:black_concrete_powder	building
@@ -1164,7 +1163,6 @@ minecraft:blaze_powder	dusts
 minecraft:blaze_rod	unused
 minecraft:blue_banner	building
 minecraft:blue_bed	furniture
-minecraft:blue_candle	unused
 minecraft:blue_carpet	building
 minecraft:blue_concrete	unused
 minecraft:blue_concrete_powder	building
@@ -1188,7 +1186,6 @@ minecraft:brick_wall	unused
 minecraft:bricks	unused
 minecraft:brown_banner	building
 minecraft:brown_bed	furniture
-minecraft:brown_candle	unused
 minecraft:brown_carpet	building
 minecraft:brown_concrete	unused
 minecraft:brown_concrete_powder	building
@@ -1201,15 +1198,12 @@ minecraft:brown_stained_glass_pane	unused
 minecraft:brown_terracotta	building
 minecraft:brown_wool	building
 minecraft:brush	?
-minecraft:bucket	unused
 minecraft:cactus	flora
 minecraft:cake	unused
 minecraft:calcite	unused
 minecraft:calibrated_sculk_sensor	unused
-minecraft:candle	unused
 minecraft:carrot	unused
 minecraft:carrot_on_a_stick	unused
-minecraft:cartography_table	unused
 minecraft:cauldron	unused
 minecraft:chain	building
 minecraft:charcoal	heatwork
@@ -1238,7 +1232,6 @@ minecraft:cobblestone_slab	unused
 minecraft:cobblestone_stairs	unused
 minecraft:cobblestone_wall	unused
 minecraft:cobweb	unused
-minecraft:cocoa_beans	unused
 minecraft:cod	food
 minecraft:comparator	unused
 minecraft:compass	unused
@@ -1285,7 +1278,6 @@ minecraft:cut_sandstone	unused
 minecraft:cut_sandstone_slab	unused
 minecraft:cyan_banner	building
 minecraft:cyan_bed	furniture
-minecraft:cyan_candle	unused
 minecraft:cyan_carpet	building
 minecraft:cyan_concrete	unused
 minecraft:cyan_concrete_powder	building
@@ -1348,7 +1340,6 @@ minecraft:elytra	unused
 minecraft:emerald	unused
 minecraft:emerald_block	unused
 minecraft:enchanted_golden_apple	unused
-minecraft:enchanting_table	unused
 minecraft:ender_chest	unused
 minecraft:ender_eye	unused
 minecraft:ender_pearl	unused
@@ -1391,7 +1382,6 @@ minecraft:grass_block	unused
 minecraft:gravel	unused
 minecraft:gray_banner	building
 minecraft:gray_bed	furniture
-minecraft:gray_candle	unused
 minecraft:gray_carpet	building
 minecraft:gray_concrete	unused
 minecraft:gray_concrete_powder	building
@@ -1404,7 +1394,6 @@ minecraft:gray_terracotta	building
 minecraft:gray_wool	building
 minecraft:green_banner	building
 minecraft:green_bed	furniture
-minecraft:green_candle	unused
 minecraft:green_carpet	building
 minecraft:green_concrete	unused
 minecraft:green_concrete_powder	building
@@ -1415,7 +1404,6 @@ minecraft:green_stained_glass	unused
 minecraft:green_stained_glass_pane	unused
 minecraft:green_terracotta	building
 minecraft:green_wool	building
-minecraft:grindstone	unused
 minecraft:gunpowder	dusts
 minecraft:hay_block	unused
 minecraft:heavy_weighted_pressure_plate	unused
@@ -1457,7 +1445,6 @@ minecraft:ladder	unused
 minecraft:lantern	unused
 minecraft:lapis_block	unused
 minecraft:lapis_lazuli	unused
-minecraft:lava_bucket	unused
 minecraft:lead	unused
 minecraft:leather	materials
 minecraft:leather_boots	unused
@@ -1469,7 +1456,6 @@ minecraft:lectern	unused
 minecraft:lever	unused
 minecraft:light_blue_banner	building
 minecraft:light_blue_bed	furniture
-minecraft:light_blue_candle	unused
 minecraft:light_blue_carpet	building
 minecraft:light_blue_concrete	unused
 minecraft:light_blue_concrete_powder	building
@@ -1482,7 +1468,6 @@ minecraft:light_blue_terracotta	building
 minecraft:light_blue_wool	building
 minecraft:light_gray_banner	building
 minecraft:light_gray_bed	furniture
-minecraft:light_gray_candle	unused
 minecraft:light_gray_carpet	building
 minecraft:light_gray_concrete	unused
 minecraft:light_gray_concrete_powder	building
@@ -1500,7 +1485,6 @@ minecraft:lily_of_the_valley	unused
 minecraft:lily_pad	unused
 minecraft:lime_banner	building
 minecraft:lime_bed	furniture
-minecraft:lime_candle	unused
 minecraft:lime_carpet	building
 minecraft:lime_concrete	unused
 minecraft:lime_concrete_powder	building
@@ -1513,10 +1497,8 @@ minecraft:lime_terracotta	building
 minecraft:lime_wool	building
 minecraft:lingering_potion	unused
 minecraft:lodestone	unused
-minecraft:loom	unused
 minecraft:magenta_banner	building
 minecraft:magenta_bed	furniture
-minecraft:magenta_candle	unused
 minecraft:magenta_carpet	building
 minecraft:magenta_concrete	unused
 minecraft:magenta_concrete_powder	building
@@ -1544,7 +1526,6 @@ minecraft:mangrove_trapdoor	unused
 minecraft:map	unused
 minecraft:melon	unused
 minecraft:melon_slice	unused
-minecraft:milk_bucket	unused
 minecraft:minecart	unused
 minecraft:mojang_banner_pattern	unused
 minecraft:moss_block	unused
@@ -1611,7 +1592,6 @@ minecraft:observer	unused
 minecraft:obsidian	unused
 minecraft:orange_banner	building
 minecraft:orange_bed	furniture
-minecraft:orange_candle	unused
 minecraft:orange_carpet	building
 minecraft:orange_concrete	unused
 minecraft:orange_concrete_powder	building
@@ -1637,7 +1617,6 @@ minecraft:piglin_banner_pattern	unused
 minecraft:piglin_head	unused
 minecraft:pink_banner	building
 minecraft:pink_bed	furniture
-minecraft:pink_candle	unused
 minecraft:pink_carpet	building
 minecraft:pink_concrete	unused
 minecraft:pink_concrete_powder	building
@@ -1696,7 +1675,6 @@ minecraft:pumpkin	unused
 minecraft:pumpkin_pie	food
 minecraft:purple_banner	building
 minecraft:purple_bed	furniture
-minecraft:purple_candle	unused
 minecraft:purple_carpet	building
 minecraft:purple_concrete	unused
 minecraft:purple_concrete_powder	building
@@ -1720,7 +1698,6 @@ minecraft:raiser_armor_trim_smithing_template	unused
 minecraft:recovery_compass	unused
 minecraft:red_banner	building
 minecraft:red_bed	furniture
-minecraft:red_candle	unused
 minecraft:red_carpet	building
 minecraft:red_concrete	unused
 minecraft:red_concrete_powder	building
@@ -1773,7 +1750,6 @@ minecraft:skeleton_skull	unused
 minecraft:skull_banner_pattern	unused
 minecraft:slime_ball	unused
 minecraft:slime_block	unused
-minecraft:smithing_table	unused
 minecraft:smooth_quartz	unused
 minecraft:smooth_quartz_slab	unused
 minecraft:smooth_quartz_stairs	unused
@@ -1820,7 +1796,6 @@ minecraft:stone_button	unused
 minecraft:stone_pressure_plate	unused
 minecraft:stone_slab	unused
 minecraft:stone_stairs	unused
-minecraft:stonecutter	unused
 minecraft:string	unused
 minecraft:stripped_bamboo_block	unused
 minecraft:stripped_crimson_hyphae	unused
@@ -1885,7 +1860,6 @@ minecraft:wheat	unused
 minecraft:wheat_seeds	unused
 minecraft:white_banner	unused
 minecraft:white_bed	unused
-minecraft:white_candle	unused
 minecraft:white_carpet	unused
 minecraft:white_concrete	unused
 minecraft:white_concrete_powder	building
@@ -1903,7 +1877,6 @@ minecraft:wither_skeleton_skull	unused
 minecraft:writable_book	misc
 minecraft:yellow_banner	building
 minecraft:yellow_bed	furniture
-minecraft:yellow_candle	unused
 minecraft:yellow_carpet	building
 minecraft:yellow_concrete	unused
 minecraft:yellow_concrete_powder	building
@@ -2159,6 +2132,7 @@ rustic_engineer:iron_placed	unused
 rustic_engineer:logo_01	unused
 rustic_engineer:remote_crontrol	unused
 rustic_engineer:timber_cutter	unused
+rzdeep:breath_pod	unused
 rzshrine:corrupted_altar	building
 rzshrine:kitsune_statue	furniture
 rzshrine:ofuda	misc
@@ -2166,6 +2140,7 @@ rzshrine:sanctum_core	building
 rzshrine:scaffold	building
 rzshrine:shrine_heart	building
 rzshrine:wayshrine	building
+rzsoulframe:dream_brush	unused
 rzyokai:combat_test_archer_spawn_egg	unused
 rzyokai:combat_test_soldier_spawn_egg	unused
 rzyokai:corrupted_sand	unused
@@ -2178,7 +2153,6 @@ rzyokai:petrified_soil	unused
 rzyokai:petrified_stone	unused
 rzyokai:petrified_wood	unused
 rzyokai:tatari_stone	unused
-steampowered:steam_bucket	unused
 stonezone:c/tconstruct/cut_scorched_stone	building
 stonezone:c/tconstruct/cut_scorched_stone_brick_slab	building
 stonezone:c/tconstruct/cut_scorched_stone_brick_stairs	building
@@ -5138,3 +5112,4 @@ yuushya:white_bow_small_gift_box_market_block_mixed	building
 yuushya:white_bow_small_gift_box_market_block_purple	building
 yuushya:white_bow_small_gift_box_market_block_red	building
 yuushya:white_bow_small_gift_box_white_concrete	building
+rzplanner:ink_line	materials

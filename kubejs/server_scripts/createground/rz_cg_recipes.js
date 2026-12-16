@@ -1020,7 +1020,7 @@ ServerEvents.recipes(e => {
   // the alloy block's one real use: New Age generator coil core -> a wrought iron block
   e.replaceInput({ input: 'create:andesite_alloy_block' }, 'create:andesite_alloy_block', '#forge:storage_blocks/iron')
   // Power Grid magnet: magnetise a wrought iron rod
-  e.custom({ type: 'powergrid:magnetization', ingredients: [{ tag: 'forge:rods/wrought_iron' }], results: [{ item: 'powergrid:magnet' }] }).id('createground:powergrid/magnet_from_wrought_iron_rod')
+  e.custom({ type: 'powergrid:magnetization', ingredients: [{ tag: 'forge:rods/wrought_iron' }], results: [{ item: 'tfmg:magnet' }] }).id('createground:powergrid/magnet_from_wrought_iron_rod')   // one magnet (TFMG's): parts thread 2026-12-14
   // TFMG air intake grille: wrought iron bars
   e.replaceInput({ id: 'tfmg:crafting/kinetics/air_intake' }, 'create:andesite_bars', 'tfc:metal/bars/wrought_iron')
 
