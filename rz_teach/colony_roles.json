@@ -1,0 +1,2557 @@
+{
+ "about": "Colony roles (Milk 2026-12-08). Each kitsune picks the role the colony needs most that nobody holds (base + how far its materials are below target). tools: what her work needs (fetched from the tool yard, else asked of the toolsmith). answers: how her role answers a request. duties: tried in order; when = below <material> | has <item re> | store_has <item re> | place <name> | chance | all | not. '@place' in with = a colony place. away [min,max] = a random point that far from the centre, as $away. importance (1-5): how much the colony needs a material; with help it goes on the triage list, which idle kitsune work from (score = importance x urgency; a duty with needs {material: n} that is due and short lifts the material to its role's importance and adds 1 to urgency). cap: most helpers at once (2, or 3 when a role waits on it; solo 1). noway: why there is no help yet.",
+ "layout": {
+  "woodyard": [
+   -10,
+   0,
+   2
+  ],
+  "toolyard": [
+   -3,
+   0,
+   4
+  ],
+  "field": [
+   -4,
+   0,
+   -12
+  ],
+  "clayyard": [
+   6,
+   0,
+   -8
+  ]
+ },
+ "tools": {
+  "axe": {
+   "item": "^tfc:stone/axe/",
+   "head": "tfc:rock_knapping/axe_head_igneous_extrusive",
+   "craft": "tfc:crafting/stone/axe_igneous_extrusive"
+  },
+  "knife": {
+   "item": "^tfc:stone/knife/",
+   "head": "tfc:rock_knapping/knife_head_igneous_extrusive",
+   "craft": "tfc:crafting/stone/knife_igneous_extrusive"
+  },
+  "shovel": {
+   "item": "^tfc:stone/shovel/",
+   "head": "tfc:rock_knapping/shovel_head_igneous_extrusive",
+   "craft": "tfc:crafting/stone/shovel_igneous_extrusive"
+  },
+  "hoe": {
+   "item": "^tfc:stone/hoe/",
+   "head": "tfc:rock_knapping/hoe_head_igneous_extrusive",
+   "craft": "tfc:crafting/stone/hoe_igneous_extrusive"
+  },
+  "hammer": {
+   "item": "^tfc:stone/hammer/",
+   "head": "tfc:rock_knapping/hammer_head_igneous_extrusive",
+   "craft": "tfc:crafting/stone/hammer_igneous_extrusive"
+  }
+ },
+ "materials": {
+  "mangrove": {
+   "item": "^(tfc:wood/log/mangrove|minecraft:mangrove_log)$",
+   "target": 64,
+   "help": {
+    "skill": "col_fell",
+    "tool": "axe",
+    "with": {
+     "tr": 90
+    }
+   },
+   "importance": 3,
+   "why": " 2026-12-09: trees within 40 of home were all felled for the house frames: tr 90."
+  },
+  "bamboo": {
+   "item": "^minecraft:bamboo$",
+   "target": 128,
+   "help": {
+    "skill": "col_gather",
+    "with": {
+     "re": "^minecraft:bamboo$",
+     "item": "~^minecraft:bamboo$",
+     "n": 6
+    }
+   },
+   "importance": 1.5
+  },
+  "basalt": {
+   "item": "^tfc:rock/loose/",
+   "target": 64,
+   "help": {
+    "skill": "col_gather",
+    "with": {
+     "re": "^tfc:rock/loose/",
+     "item": "~^tfc:rock/loose/",
+     "n": 12,
+     "r": 56
+    },
+    "near_find": "^loose rock: ",
+    "near_rotate": 6,
+    "near_optional": true
+   },
+   "importance": 3,
+   "why_wide": "2026-12-08: loose basalt within 40 is picked clean and there is no pickaxe yet; walk further but bring back 12 a trip",
+   "why_rotate": "2026-12-08 06:05: loose basalt within 64 of home picked clean, no pickaxe in the stone age; gather r 40 around the places scouts saw loose basalt, taking turns",
+   "why_any": "Milk 2026-12-10: 'she doesn't need specifically basalt... it's just a preferred resource': the stone stock counts any loose rock; tools pick the rock family she holds (basalt first)"
+  },
+  "sticks": {
+   "item": "^minecraft:stick$",
+   "target": 32,
+   "importance": 3,
+   "help": {
+    "skill": "col_make_sticks"
+   }
+  },
+  "clay": {
+   "item": "^minecraft:clay_ball$",
+   "target": 32,
+   "importance": 4,
+   "help": {
+    "skill": "col_gather",
+    "tool": "shovel",
+    "with": {
+     "re": "^tfc:clay(_grass)?/loam$",
+     "item": "~^minecraft:clay_ball$",
+     "n": 8,
+     "r": 3,
+     "tool": "~^tfc:stone/shovel/"
+    },
+    "at": "claypit"
+   },
+   "why_trench": "Milk 2026-12-08: the trench at x19-20 z18-22 is her endless clay and sand (pipes refill it). Dig there, never fill it.",
+   "why_place": "2026-12-09: the board reset lost the claypit place, so they dug round home and undermined the care package; claypit = her trench at 20,10,20, r 3"
+  },
+  "birch": {
+   "item": "^(tfc:wood/log/birch|minecraft:birch_log)$",
+   "target": 32,
+   "importance": 2,
+   "seek": true,
+   "noway": "no birch seen yet (a wide tree search freezes the server: the scout looks instead)",
+   "help": {
+    "skill": "col_fell",
+    "tool": "axe",
+    "near_find": "^tree: birch$",
+    "with": {
+     "tree": "^dynamictrees:birch_branch$",
+     "tr": 20
+    }
+   }
+  },
+  "rice": {
+   "item": "^tfc:(food/rice|seeds/rice)",
+   "target": 16,
+   "importance": 2,
+   "noway": "no seeds in the store and no wild rice seen yet",
+   "seek": true,
+   "help": {
+    "skill": "col_gather",
+    "near_find": "^wild crop: rice$",
+    "with": {
+     "re": "^tfc:wild_crop/rice$",
+     "item": "~^tfc:(seeds|food)/rice",
+     "n": 4,
+     "r": 24
+    }
+   }
+  },
+  "tea": {
+   "item": "^(rzpack:(food/tea|seeds/tea|tea)|delightful:green_tea_leaf|onceover_food:.*green_tea)",
+   "target": 16,
+   "importance": 2,
+   "noway": "green tea leaves come from cutting grass",
+   "help": {
+    "skill": "col_gather",
+    "tool": "knife",
+    "with": {
+     "re": "^tfc:plant/(orchard_grass|bluegrass|fountain_grass|switchgrass|timothy_grass|raddia_grass|ryegrass|bromegrass|tall_fescue_grass|scutch_grass|star_grass)$",
+     "item": "~^(delightful:green_tea_leaf|tfc:straw)$",
+     "n": 10,
+     "r": 32,
+     "tool": "~^tfc:stone/knife/"
+    }
+   }
+  },
+  "soybeans": {
+   "item": "^tfc:(food/soybean|seeds/soybean)",
+   "target": 16,
+   "importance": 2,
+   "noway": "no seeds in the store and no wild soybeans seen yet",
+   "seek": true,
+   "help": {
+    "skill": "col_gather",
+    "near_find": "^wild crop: soybean$",
+    "with": {
+     "re": "^tfc:wild_crop/soybean$",
+     "item": "~^tfc:(seeds|food)/soybean",
+     "n": 4,
+     "r": 24
+    }
+   }
+  },
+  "berries": {
+   "item": "^tfc:(food/.*berry|plant/.*berry_bush)",
+   "target": 16,
+   "importance": 2,
+   "noway": "no berry bushes seen yet",
+   "seek": true,
+   "help": {
+    "skill": "col_berries",
+    "near_find": "^bush: .*berry_bush$"
+   }
+  },
+  "paper": {
+   "item": "^(minecraft:paper|tfc:unrefined_paper)$",
+   "target": 16,
+   "blocked": "TFC paper needs papyrus (none grows here), a barrel and a loom",
+   "importance": 2
+  },
+  "food": {
+   "edible": true,
+   "target": 30,
+   "importance": 5,
+   "help": {
+    "skill": "col_food",
+    "near_find": "^fruit: (?!.*(leaves|branch)).*",
+    "near_rotate": 5,
+    "near_optional": true
+   }
+  },
+  "torches": {
+   "item": "^tfc:torch$",
+   "target": 32,
+   "importance": 2,
+   "help": {
+    "skill": "col_torches",
+    "solo": true,
+    "when": {
+     "site": "fire"
+    }
+   }
+  },
+  "straw": {
+   "item": "^tfc:straw$",
+   "target": 160,
+   "help": {
+    "skill": "col_straw",
+    "tool": "knife"
+   },
+   "importance": 3,
+   "why": "2026-12-08: the communal storage roof wants ~80 thatch + up to 163 roof blocks (thatch counts): 4 straw a thatch"
+  },
+  "sand": {
+   "item": "^tfc:sand/",
+   "target": 16,
+   "importance": 1.5,
+   "help": {
+    "skill": "col_gather",
+    "tool": "shovel",
+    "at": "claypit",
+    "with": {
+     "re": "^tfc:sand/(black|white)$",
+     "item": "~^tfc:sand/",
+     "n": 8,
+     "r": 3,
+     "tool": "~^tfc:stone/shovel/"
+    }
+   },
+   "why_place": "2026-12-09: the board reset lost the claypit place, so they dug round home and undermined the care package; claypit = her trench at 20,10,20, r 3"
+  },
+  "supports": {
+   "item": "^tfc:wood/support/",
+   "target": 64,
+   "importance": 2.5,
+   "help": {
+    "skill": "col_make_supports",
+    "with": {
+     "n": 8
+    }
+   },
+   "why": "Milk 2026-12-08: supports, temporary while digging and permanent in earthen builds; 2026-12-08 05:50: village builds wanted 126 at once with 27 in store, target raised to 64",
+   "stockpile": 128
+  },
+  "rope_fence": {
+   "item": "^farmersdelight:rope_fence$",
+   "target": 44,
+   "importance": 2.5,
+   "help": {
+    "skill": "col_rope_fence",
+    "with": {
+     "n": 5,
+     "wb": "@workbench"
+    }
+   },
+   "why": "Milk 2026-12-08: fence off the big field (field2, 12x12 at x-17..-6 z22..33) with a rope fence: 44 posts round it; 2026-12-08 13:00 unblocked: the village workbench stands by the store (10,10,18)"
+  },
+  "copper_ore": {
+   "item": "^tfc:ore/small_(native_copper|malachite|tetrahedrite)$",
+   "target": 30,
+   "importance": 3,
+   "noway": "no copper nuggets seen yet",
+   "seek": true,
+   "help": {
+    "skill": "col_nuggets",
+    "near_find": "^ore nugget: (native_copper|malachite|tetrahedrite)$",
+    "near_rotate": 4,
+    "with": {
+     "re": "^tfc:ore/small_(native_copper|malachite|tetrahedrite)$",
+     "item": "~^tfc:ore/small_",
+     "n": 8,
+     "r": 24
+    }
+   },
+   "why": "2026-12-08 night: the iron-age goal. 100 mB of copper (10 nuggets) makes a copper pickaxe head, and the pickaxe is what lets them mine stone and ore. Scouts saw native copper at 96,-39, malachite at -74,-38 and tetrahedrite at 101,-57. 2026-12-09 Milk: 10 nuggets = 100 mB = one tool mold (saw or pickaxe), so 20 covers both. Target 30 (Milk 2026-12-09): saw, pickaxe and chisel, 10 each."
+  },
+  "molds": {
+   "item": "^tfc:ceramic/pickaxe_head_mold$",
+   "target": 1,
+   "importance": 2,
+   "why": "fired pickaxe head mold for the first copper pickaxe (col_fire_molds)"
+  },
+  "vessels": {
+   "item": "^tfc:ceramic/vessel$",
+   "target": 1,
+   "importance": 2,
+   "why": "fired small vessel: copper nuggets melt in it"
+  },
+  "pickaxes": {
+   "item": "^tfc:metal/pickaxe/",
+   "target": 1,
+   "importance": 3,
+   "why": "metal pickaxes: mining stone and ore, the way to the iron age"
+  },
+  "spare_axes": {
+   "item": "^tfc:stone/axe/",
+   "target": 2,
+   "importance": 2.5,
+   "help": {
+    "skill": "col_make_tool",
+    "with": {
+     "head": "tfc:rock_knapping/axe_head_igneous_extrusive",
+     "craft": "tfc:crafting/stone/axe_igneous_extrusive",
+     "tool": "~^tfc:stone/axe/"
+    }
+   },
+   "why": "2026-12-08 06:20: supports and felling stalled on 'no stone axe in the tool yard' while the woodcutter held the only one. Keep 2 spare in the stores / tool yard. 2026-12-09: only axes in stores/tool yard count (the ones they carry made it read 7 while the yard was empty and supports stalled).",
+   "stored_only": true
+  },
+  "saw_molds": {
+   "item": "^tfc:ceramic/saw_blade_mold$",
+   "target": 1,
+   "importance": 2,
+   "why": "fired saw blade mold: a copper saw makes lumber (saw on a placed support), lumber makes planks, planks a workbench, chests and doors"
+  },
+  "saws": {
+   "item": "^tfc:metal/saw/",
+   "target": 1,
+   "importance": 2.5,
+   "why": "a metal saw: lumber, then workbench, chests and the rope fence"
+  },
+  "aqueducts": {
+   "item": "^tfc:rock/aqueduct/basalt$",
+   "target": 32,
+   "importance": 3,
+   "why": "overnight farm: the plan's channel needs (plan farm.needs): 171 for the first field on the save-file survey, about 1 per channel block plus the ditches",
+   "help_later": {
+    "skill": "col_aqueduct_make",
+    "with": {
+     "n": 8,
+     "store": "@store",
+     "wb": "@workbench"
+    }
+   },
+   "blocked": true,
+   "noway": "aqueduct blocks need mortar (sand + limewater in a barrel) and no kitsune makes it yet: the aqueduct waits for Milk or a mortar skill"
+  },
+  "mortar": {
+   "item": "^tfc:mortar$",
+   "target": 32,
+   "importance": 2.5,
+   "noway": "mortar is sand sealed in a barrel with limewater (barrel/mortar, 16 a batch): no kitsune skill makes it yet",
+   "why": "2 per aqueduct block, 4 per 4 brick blocks"
+  },
+  "chisel_molds": {
+   "item": "^tfc:ceramic/chisel_head_mold$",
+   "target": 1,
+   "importance": 2,
+   "noway": "the potter fires one in the kiln yard",
+   "why": "2026-12-09 Milk: a chisel after the saw and pickaxe, so they can start making bricks"
+  },
+  "chisels": {
+   "item": "^tfc:metal/chisel/",
+   "target": 1,
+   "importance": 2,
+   "noway": "the toolsmith casts one from 10 copper nuggets",
+   "why": "2026-12-09 Milk: chisel for bricks"
+  },
+  "bricks": {
+   "item": "^tfc:brick/basalt$",
+   "target": 64,
+   "importance": 2,
+   "noway": "the mason chisels them from loose basalt once there is a chisel",
+   "why": "2026-12-09 Milk: the mason makes bricks (5 bricks + 4 mortar -> 4 brick blocks; 3 bricks + 2 mortar -> an aqueduct)"
+  },
+  "marble": {
+   "item": "^tfc:rock/(mossy_)?loose/marble$",
+   "target": 24,
+   "importance": 2,
+   "help": {
+    "skill": "col_gather",
+    "at": "marble_mound",
+    "with": {
+     "re": "^tfc:rock/(mossy_)?loose/marble$",
+     "item": "~^tfc:rock/(mossy_)?loose/marble$",
+     "n": 12,
+     "r": 10
+    }
+   },
+   "why": "2026-12-09 Milk: 'you can create a mound of marble in the nw' (raised at -58,-38: loose marble on it, raw marble under for the pickaxe). Marble is fluxstone: flux -> lime -> limewater -> mortar."
+  },
+  "flux": {
+   "item": "^tfc:powder/flux$",
+   "target": 16,
+   "importance": 2,
+   "noway": "the mason grinds loose marble with a hammer",
+   "why": "2026-12-09: flux burns to lime (840 C) for limewater; also welding later"
+  }
+ },
+ "roles": {
+  "toolsmith": {
+   "title": "Toolsmith",
+   "base": 30,
+   "blurb": "nobody can fell, dig or farm without tools: every tool comes from one pair of hands",
+   "keeps": [],
+   "answers": {
+    "tool": {
+     "skill": "col_make_tool"
+    }
+   },
+   "duties": [
+    {
+     "skill": "col_workbench",
+     "when": {
+      "all": [
+       {
+        "not": {
+         "place": "workbench"
+        }
+       },
+       {
+        "not": {
+         "below": "saws"
+        }
+       },
+       {
+        "not": {
+         "below": "supports"
+        }
+       }
+      ]
+     },
+     "doing": "making the village workbench (saw, lumber, planks)",
+     "solo": true,
+     "why": "2026-12-09 Milk: the saw needs only 10 nuggets (100 mB, one ingot's worth); it no longer waits for the pickaxe first"
+    },
+    {
+     "skill": "col_smelt_copper",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "below": "saws"
+       },
+       {
+        "not": {
+         "below": "saw_molds"
+        }
+       },
+       {
+        "not": {
+         "below": "vessels"
+        }
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_4",
+      "mold": "^tfc:ceramic/saw_blade_mold$",
+      "mold_t": "~^tfc:ceramic/saw_blade_mold$",
+      "head": "^tfc:metal/saw_blade/copper$",
+      "craft": "tfc:crafting/metal/saw/copper"
+     },
+     "doing": "melting copper in the kiln yard for a saw",
+     "solo": true,
+     "needs": {
+      "straw": 8
+     },
+     "why": "2026-12-09 Milk: the saw needs only 10 nuggets (100 mB, one ingot's worth); it no longer waits for the pickaxe first"
+    },
+    {
+     "skill": "col_smelt_copper",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "below": "pickaxes"
+       },
+       {
+        "not": {
+         "below": "molds"
+        }
+       },
+       {
+        "not": {
+         "below": "vessels"
+        }
+       },
+       {
+        "not": {
+         "below": "copper_ore"
+        }
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_1"
+     },
+     "doing": "melting copper in the kiln yard for a pickaxe",
+     "solo": true,
+     "needs": {
+      "straw": 8
+     }
+    },
+    {
+     "skill": "col_smelt_copper",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "not": {
+         "below": "saws"
+        }
+       },
+       {
+        "not": {
+         "below": "pickaxes"
+        }
+       },
+       {
+        "below": "chisels"
+       },
+       {
+        "not": {
+         "below": "chisel_molds"
+        }
+       },
+       {
+        "not": {
+         "below": "vessels"
+        }
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_4",
+      "mold": "^tfc:ceramic/chisel_head_mold$",
+      "mold_t": "~^tfc:ceramic/chisel_head_mold$",
+      "head": "^tfc:metal/chisel_head/copper$",
+      "craft": "tfc:crafting/metal/chisel/copper"
+     },
+     "doing": "melting copper in the kiln yard for a chisel",
+     "solo": true,
+     "needs": {
+      "straw": 8
+     },
+     "why": "2026-12-09 Milk: a copper chisel after the saw and pickaxe, for bricks"
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "cook": {
+   "title": "Cook",
+   "base": 26,
+   "blurb": "ten mouths: someone has to keep the food store full",
+   "keeps": [
+    "food",
+    "berries"
+   ],
+   "tools": [
+    "knife"
+   ],
+   "answers": {
+    "food": {
+     "skill": "col_forage"
+    }
+   },
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": "^(camp_fire|kitchen)",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "doing": "building the village (cook's part)",
+     "solo": true,
+     "why": "2026-12-09: the village plan (settlement_plan.json, settle thread) in phase order replaces the per-blueprint duties (now in parked_duties). No borrow pit: earth for pads comes from the plan's levelling, stone from the quarry (Milk)."
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "farmer": {
+   "title": "Farmer",
+   "base": 22,
+   "blurb": "Milk left seeds in the chest: rice, tea, soybeans, berries and more want planting",
+   "keeps": [
+    "rice",
+    "tea",
+    "soybeans",
+    "berries"
+   ],
+   "tools": [
+    "hoe",
+    "shovel"
+   ],
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": "^farm_",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "doing": "building a field (level ground, ditches, rope fence)",
+     "solo": true,
+     "why": "overnight farm: the plan's fields (rz_field@farm_N) are sized to the colony's food and watered by the aqueduct; the farmer builds her own fields"
+    },
+    {
+     "skill": "col_field",
+     "with": {
+      "store": "@store",
+      "home": "@home"
+     },
+     "when": {
+      "place": "farm_1_done"
+     },
+     "doing": "tilling and sowing the fields",
+     "why": "overnight farm: once a field is built, till the plan's farmland, lay the farm paths, sow the strips whose turn it is (no field var: every built field, nearest cell first)"
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "woodcutter": {
+   "title": "Woodcutter",
+   "base": 20,
+   "blurb": "mangrove logs for everything else",
+   "keeps": [
+    "mangrove",
+    "birch"
+   ],
+   "tools": [
+    "axe"
+   ],
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": "^(saw|charcoal)",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "doing": "building the village (woodcutter's part)",
+     "solo": true,
+     "why": "2026-12-09: the village plan (settlement_plan.json, settle thread) in phase order replaces the per-blueprint duties (now in parked_duties). No borrow pit: earth for pads comes from the plan's levelling, stone from the quarry (Milk)."
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ],
+   "parked_duties": [
+    {
+     "skill": "col_fell",
+     "tool": "axe",
+     "with": {
+      "tree": "^dynamictrees:birch_branch$"
+     },
+     "when": {
+      "below": "birch"
+     },
+     "doing": "felling birch"
+    }
+   ],
+   "parked_why": "2026-12-08: no birch within 40 of home; each failed birch tree search froze the server ~1 s (5-7 s at r 90). Put back once the scout finds birch near home or Milk plants some."
+  },
+  "bamboo": {
+   "title": "Bamboo cutter",
+   "base": 18,
+   "blurb": "bamboo: the grove is right here and the colony wants a lot of it",
+   "keeps": [
+    "bamboo"
+   ],
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "mason": {
+   "title": "Mason, stone gatherer and road crew",
+   "base": 17,
+   "blurb": "basalt for knapping and building, bricks chiselled from it, and the village roads",
+   "keeps": [
+    "basalt"
+   ],
+   "duties": [
+    {
+     "skill": "col_gather",
+     "with": {
+      "re": "^tfc:rock/loose/basalt$",
+      "item": "~^tfc:rock/loose/basalt$",
+      "n": 12,
+      "r": 64
+     },
+     "when": {
+      "below": "basalt"
+     },
+     "doing": "collecting loose basalt"
+    },
+    {
+     "skill": "col_road",
+     "when": {
+      "road_due": true
+     },
+     "doing": "laying the village roads",
+     "solo": true,
+     "why": "after col_gather (basalt first when the colony is short). road_due: a road piece of the plan's current phase is unlaid, or laid but unlit while the store has torches"
+    },
+    {
+     "skill": "col_bricks",
+     "with": {
+      "n": 16,
+      "store": "@store"
+     },
+     "when": {
+      "all": [
+       {
+        "below": "bricks"
+       },
+       {
+        "not": {
+         "below": "chisels"
+        }
+       },
+       {
+        "store_has": "^tfc:rock/loose/basalt$"
+       }
+      ]
+     },
+     "doing": "chiselling basalt bricks",
+     "why": "2026-12-09 Milk: 'a mason is an important job'. Once the copper chisel exists and loose basalt waits in the store"
+    },
+    {
+     "skill": "col_flux",
+     "with": {
+      "n": 8,
+      "store": "@store"
+     },
+     "when": {
+      "all": [
+       {
+        "below": "flux"
+       },
+       {
+        "store_has": "^tfc:rock/(mossy_)?loose/marble$"
+       }
+      ]
+     },
+     "doing": "grinding marble into flux",
+     "why": "2026-12-09 Milk: mortar chain step 1"
+    },
+    {
+     "skill": "col_build",
+     "settle": "^aqueduct_",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "when": {
+      "store_has": "^tfc:rock/aqueduct/basalt$"
+     },
+     "doing": "building the aqueduct",
+     "solo": true,
+     "why": "overnight farm: someone builds the channel; the stone gatherer knows basalt. Only when aqueduct blocks wait in the store, so she does not stand on a half-built run"
+    },
+    {
+     "skill": "col_aqueduct_make",
+     "with": {
+      "n": 8,
+      "store": "@store",
+      "wb": "@workbench"
+     },
+     "when": {
+      "below": "aqueducts"
+     },
+     "doing": "making aqueduct blocks"
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ],
+   "tools": [
+    "axe",
+    "shovel",
+    "hammer"
+   ]
+  },
+  "potter": {
+   "title": "Potter",
+   "base": 14,
+   "blurb": "clay now, and the colony's storage: large vessels fired in a pit kiln",
+   "keeps": [
+    "clay",
+    "straw"
+   ],
+   "tools": [
+    "shovel",
+    "knife"
+   ],
+   "duties": [
+    {
+     "skill": "col_deposit",
+     "with": {
+      "dest": "@store",
+      "item": "~^tfc:ceramic/(saw_blade_mold|pickaxe_head_mold|chisel_head_mold|vessel)$"
+     },
+     "when": {
+      "has": "^tfc:ceramic/(saw_blade_mold|pickaxe_head_mold|chisel_head_mold|vessel)$"
+     },
+     "doing": "taking fired molds and vessels to the store",
+     "why": "2026-12-09: Kaede carried the fired saw and pickaxe molds around in her pack while building her house; the toolsmith looks in the stores, so the copper sat waiting"
+    },
+    {
+     "skill": "col_unload_ceramics",
+     "at_item": "^tfc:ceramic/(?!unfired)",
+     "doing": "taking fired pottery out of the kiln yard",
+     "solo": true,
+     "at_places": [
+      "kiln_pit_2",
+      "kiln_pit_3",
+      "kiln_pit_5"
+     ],
+     "why_places": "2026-12-08: pits 1 and 4 are the toolsmith melt pits; the pour takes the vessel, the potter twice carried hot copper off to cool in the store"
+    },
+    {
+     "skill": "col_fire_molds",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "below": "saw_molds"
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_2",
+      "knap": "tfc:clay_knapping/saw_blade_mold",
+      "unfired": "^tfc:ceramic/unfired_saw_blade_mold$",
+      "unfired_t": "~^tfc:ceramic/unfired_saw_blade_mold$"
+     },
+     "doing": "firing a saw blade mold and a vessel in the kiln yard",
+     "solo": true,
+     "needs": {
+      "clay": 10,
+      "straw": 8
+     },
+     "why": "2026-12-09 Milk: the saw first (roofs wait on planks); no longer waits for the pickaxe mold"
+    },
+    {
+     "skill": "col_fire_molds",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "any": [
+         {
+          "below": "molds"
+         },
+         {
+          "below": "vessels"
+         }
+        ]
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_3"
+     },
+     "doing": "firing a pickaxe mold and a vessel in the kiln yard",
+     "solo": true,
+     "needs": {
+      "clay": 10,
+      "straw": 8
+     }
+    },
+    {
+     "skill": "col_fire_molds",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "not": {
+         "below": "saw_molds"
+        }
+       },
+       {
+        "not": {
+         "below": "molds"
+        }
+       },
+       {
+        "below": "chisel_molds"
+       }
+      ]
+     },
+     "with": {
+      "k": "@kiln_pit_2",
+      "knap": "tfc:clay_knapping/chisel_head_mold",
+      "unfired": "^tfc:ceramic/unfired_chisel_head_mold$",
+      "unfired_t": "~^tfc:ceramic/unfired_chisel_head_mold$"
+     },
+     "doing": "firing a chisel mold and a vessel in the kiln yard",
+     "solo": true,
+     "needs": {
+      "clay": 10,
+      "straw": 8
+     },
+     "why": "2026-12-09 Milk: chisel mold after the saw and pickaxe molds"
+    },
+    {
+     "skill": "col_kiln_yard",
+     "when": {
+      "all": [
+       {
+        "place": "kiln_yard_done"
+       },
+       {
+        "any": [
+         {
+          "stores_below": 4
+         },
+         {
+          "not": {
+           "stores_room": 1
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "with": {
+      "p1": "@kiln_pit_1",
+      "p2": "@kiln_pit_2",
+      "p3": "@kiln_pit_3",
+      "p4": "@kiln_pit_4",
+      "p5": "@kiln_pit_5"
+     },
+     "doing": "firing large vessels in the kiln yard (storage)",
+     "solo": true,
+     "needs": {
+      "clay": 25,
+      "straw": 40
+     }
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "forager": {
+   "title": "Scout",
+   "base": 12,
+   "blurb": "someone should know what lies beyond the grove",
+   "keeps": [],
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "storekeeper": {
+   "title": "Storekeeper",
+   "base": 11,
+   "blurb": "things left lying about go into the store, and the board stays true",
+   "keeps": [
+    "sticks"
+   ],
+   "duties": [
+    {
+     "skill": "col_rice_bags",
+     "with": {
+      "store": "@store"
+     },
+     "when": {
+      "chance": 0.5
+     },
+     "doing": "opening the rice sacks from the care package",
+     "solo": true,
+     "why": "2026-12-09 Milk: 'they haven't even touched the sacks of rice'. Stops by itself once no bag is left (fails, 5-minute rest, fails again)"
+    },
+    {
+     "skill": "col_build",
+     "settle": "^(storehouse|store_|cellar)",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "doing": "building the village (storekeeper's part)",
+     "solo": true,
+     "why": "2026-12-09: the village plan (settlement_plan.json, settle thread) in phase order replaces the per-blueprint duties (now in parked_duties). No borrow pit: earth for pads comes from the plan's levelling, stone from the quarry (Milk)."
+    },
+    {
+     "skill": "col_build",
+     "settle": "own",
+     "with": {
+      "cobble": 0,
+      "forest": "@forest",
+      "blimit": 240
+     },
+     "doing": "building her own house",
+     "solo": true,
+     "why": "2026-12-09 overnight: each kitsune builds the house the village plan gave her once phase 2 opens (ten houses were all queued on the one builder)"
+    }
+   ]
+  },
+  "builder": {
+   "title": "Builder",
+   "base": 24,
+   "blurb": "the camp needs a fire and light before anything else gets built",
+   "keeps": [
+    "torches"
+   ],
+   "tools": [
+    "axe",
+    "shovel"
+   ],
+   "duties": [
+    {
+     "skill": "col_build",
+     "settle": true,
+     "with": {
+      "cobble": 0,
+      "forest": "@forest"
+     },
+     "doing": "building the village",
+     "solo": true,
+     "why": "2026-12-09: the village plan (settlement_plan.json, settle thread) in phase order replaces the per-blueprint duties (now in parked_duties). No borrow pit: earth for pads comes from the plan's levelling, stone from the quarry (Milk)."
+    }
+   ]
+  }
+ },
+ "parked_duties": [
+  {
+   "skill": "col_kiln",
+   "when": {
+    "any": [
+     {
+      "stores_below": 4
+     },
+     {
+      "not": {
+       "stores_room": 1
+      }
+     }
+    ]
+   },
+   "doing": "firing large vessels in a pit kiln (more storage: the vessels are full)",
+   "solo": true,
+   "needs": {
+    "clay": 5,
+    "straw": 8,
+    "mangrove": 8
+   },
+   "parked_why": "Milk 2026-12-08: 'they keep just digging them wherever, including in the middle of other kitsune' buildings.' Kilns only in the kiln yard pits now (col_kiln_yard)",
+   "role": "potter"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "village_firepit_site"
+     },
+     {
+      "not": {
+       "place": "village_firepit_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "village_firepit",
+    "site": "@village_firepit_site",
+    "mid": "@village_firepit_mid",
+    "pit": "@borrow_pit",
+    "done": "village_firepit_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village firepit (Milk's design)",
+   "solo": true,
+   "lend": 2,
+   "village": true,
+   "parked_from": "cook",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "simple_torii_site"
+     },
+     {
+      "not": {
+       "place": "simple_torii_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "simple_torii",
+    "site": "@simple_torii_site",
+    "mid": "@simple_torii_mid",
+    "pit": "@borrow_pit",
+    "done": "simple_torii_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the torii (Milk's design)",
+   "solo": true,
+   "lend": 2,
+   "village": true,
+   "parked_from": "farmer",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "lean_to_site"
+     },
+     {
+      "not": {
+       "place": "lean_to_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "lean_to",
+    "site": "@lean_to_site",
+    "mid": "@lean_to_mid",
+    "pit": "@borrow_pit",
+    "done": "lean_to_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the lean-to wood store (Milk's design)",
+   "solo": true,
+   "lend": 2,
+   "village": true,
+   "parked_from": "woodcutter",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "communal_storage_site"
+     },
+     {
+      "not": {
+       "place": "communal_storage_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "communal_storage",
+    "site": "@communal_storage_site",
+    "mid": "@communal_storage_mid",
+    "pit": "@borrow_pit",
+    "done": "communal_storage_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the communal storage (Milk's design)",
+   "solo": true,
+   "lend": 2,
+   "village": true,
+   "parked_from": "storekeeper",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "kiln_yard_site"
+     },
+     {
+      "not": {
+       "place": "kiln_yard_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "kiln_yard",
+    "site": "@kiln_yard_site",
+    "mid": "@kiln_yard_mid",
+    "pit": "@borrow_pit",
+    "done": "kiln_yard_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "clearing ground and building Milk's kiln yard",
+   "solo": true,
+   "needs": {
+    "basalt": 20
+   },
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "field2_fence_site"
+     },
+     {
+      "not": {
+       "place": "field2_fence_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "field2_fence",
+    "site": "@field2_fence_site",
+    "mid": "@field2",
+    "pit": "@borrow_pit",
+    "done": "field2_fence_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "fencing Milk's big field with rope fence",
+   "solo": true,
+   "needs": {
+    "rope_fence": 8
+   },
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "build_site"
+     },
+     {
+      "not": {
+       "place": "build_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "col_storehouse",
+    "site": "@build_site",
+    "mid": "@build_mid",
+    "pit": "@borrow_pit",
+    "done": "build_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "clearing the site and putting up the storehouse",
+   "solo": true,
+   "needs": {
+    "mangrove": 18,
+    "straw": 48
+   },
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_kitchen_site"
+     },
+     {
+      "not": {
+       "place": "vil_kitchen_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_kitchen",
+    "site": "@vil_kitchen_site",
+    "mid": "@vil_kitchen_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_kitchen_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village kitchen (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_smithy_site"
+     },
+     {
+      "not": {
+       "place": "vil_smithy_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_smithy",
+    "site": "@vil_smithy_site",
+    "mid": "@vil_smithy_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_smithy_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village smithy (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_charcoal_pit_site"
+     },
+     {
+      "not": {
+       "place": "vil_charcoal_pit_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_charcoal_pit",
+    "site": "@vil_charcoal_pit_site",
+    "mid": "@vil_charcoal_pit_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_charcoal_pit_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village charcoal pit (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_house_1_site"
+     },
+     {
+      "not": {
+       "place": "vil_house_1_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_house_1",
+    "site": "@vil_house_1_site",
+    "mid": "@vil_house_1_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_house_1_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village house 1 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_house_2_site"
+     },
+     {
+      "not": {
+       "place": "vil_house_2_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_house_2",
+    "site": "@vil_house_2_site",
+    "mid": "@vil_house_2_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_house_2_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village house 2 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_house_3_site"
+     },
+     {
+      "not": {
+       "place": "vil_house_3_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_house_3",
+    "site": "@vil_house_3_site",
+    "mid": "@vil_house_3_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_house_3_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village house 3 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_cellar_site"
+     },
+     {
+      "not": {
+       "place": "vil_cellar_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_cellar",
+    "site": "@vil_cellar_site",
+    "mid": "@vil_cellar_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_cellar_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village cellar (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_-25",
+    "site": "@vil_wall_rope_fence_-48_-25_site",
+    "mid": "@vil_wall_rope_fence_-48_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_-20_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_-20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_-20",
+    "site": "@vil_wall_rope_fence_-48_-20_site",
+    "mid": "@vil_wall_rope_fence_-48_-20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_-20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 -20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_0_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_0_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_0",
+    "site": "@vil_wall_rope_fence_-48_0_site",
+    "mid": "@vil_wall_rope_fence_-48_0_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_0_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 0 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_20_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_20",
+    "site": "@vil_wall_rope_fence_-48_20_site",
+    "mid": "@vil_wall_rope_fence_-48_20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_40_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_40_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_40",
+    "site": "@vil_wall_rope_fence_-48_40_site",
+    "mid": "@vil_wall_rope_fence_-48_40_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_40_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 40 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-48_60_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-48_60_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-48_60",
+    "site": "@vil_wall_rope_fence_-48_60_site",
+    "mid": "@vil_wall_rope_fence_-48_60_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-48_60_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -48 60 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-40_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-40_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-40_-25",
+    "site": "@vil_wall_rope_fence_-40_-25_site",
+    "mid": "@vil_wall_rope_fence_-40_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-40_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -40 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-40_75_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-40_75_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-40_75",
+    "site": "@vil_wall_rope_fence_-40_75_site",
+    "mid": "@vil_wall_rope_fence_-40_75_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-40_75_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -40 75 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-20_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-20_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-20_-25",
+    "site": "@vil_wall_rope_fence_-20_-25_site",
+    "mid": "@vil_wall_rope_fence_-20_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-20_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -20 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_-20_75_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_-20_75_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_-20_75",
+    "site": "@vil_wall_rope_fence_-20_75_site",
+    "mid": "@vil_wall_rope_fence_-20_75_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_-20_75_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence -20 75 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_0_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_0_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_0_-25",
+    "site": "@vil_wall_rope_fence_0_-25_site",
+    "mid": "@vil_wall_rope_fence_0_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_0_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 0 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_0_75_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_0_75_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_0_75",
+    "site": "@vil_wall_rope_fence_0_75_site",
+    "mid": "@vil_wall_rope_fence_0_75_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_0_75_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 0 75 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_20_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_20_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_20_-25",
+    "site": "@vil_wall_rope_fence_20_-25_site",
+    "mid": "@vil_wall_rope_fence_20_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_20_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 20 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_20_75_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_20_75_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_20_75",
+    "site": "@vil_wall_rope_fence_20_75_site",
+    "mid": "@vil_wall_rope_fence_20_75_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_20_75_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 20 75 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_40_-25_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_40_-25_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_40_-25",
+    "site": "@vil_wall_rope_fence_40_-25_site",
+    "mid": "@vil_wall_rope_fence_40_-25_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_40_-25_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 40 -25 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_59_-20_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_59_-20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_59_-20",
+    "site": "@vil_wall_rope_fence_59_-20_site",
+    "mid": "@vil_wall_rope_fence_59_-20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_59_-20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 59 -20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_59_0_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_59_0_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_59_0",
+    "site": "@vil_wall_rope_fence_59_0_site",
+    "mid": "@vil_wall_rope_fence_59_0_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_59_0_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 59 0 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_59_20_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_59_20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_59_20",
+    "site": "@vil_wall_rope_fence_59_20_site",
+    "mid": "@vil_wall_rope_fence_59_20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_59_20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 59 20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_59_40_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_59_40_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_59_40",
+    "site": "@vil_wall_rope_fence_59_40_site",
+    "mid": "@vil_wall_rope_fence_59_40_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_59_40_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 59 40 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_wall_rope_fence_40_60_site"
+     },
+     {
+      "not": {
+       "place": "vil_wall_rope_fence_40_60_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_wall_rope_fence_40_60",
+    "site": "@vil_wall_rope_fence_40_60_site",
+    "mid": "@vil_wall_rope_fence_40_60_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_wall_rope_fence_40_60_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village wall rope fence 40 60 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_-44_24_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_-44_24_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_-44_24",
+    "site": "@vil_decor_-44_24_site",
+    "mid": "@vil_decor_-44_24_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_-44_24_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor -44 24 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_-35_-1_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_-35_-1_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_-35_-1",
+    "site": "@vil_decor_-35_-1_site",
+    "mid": "@vil_decor_-35_-1_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_-35_-1_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor -35 -1 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_-35_15_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_-35_15_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_-35_15",
+    "site": "@vil_decor_-35_15_site",
+    "mid": "@vil_decor_-35_15_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_-35_15_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor -35 15 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_-36_20_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_-36_20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_-36_20",
+    "site": "@vil_decor_-36_20_site",
+    "mid": "@vil_decor_-36_20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_-36_20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor -36 20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_-20_20_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_-20_20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_-20_20",
+    "site": "@vil_decor_-20_20_site",
+    "mid": "@vil_decor_-20_20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_-20_20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor -20 20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_14_-27_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_14_-27_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_14_-27",
+    "site": "@vil_decor_14_-27_site",
+    "mid": "@vil_decor_14_-27_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_14_-27_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 14 -27 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_18_-14_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_18_-14_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_18_-14",
+    "site": "@vil_decor_18_-14_site",
+    "mid": "@vil_decor_18_-14_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_18_-14_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 18 -14 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_14_2_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_14_2_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_14_2",
+    "site": "@vil_decor_14_2_site",
+    "mid": "@vil_decor_14_2_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_14_2_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 14 2 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_18_34_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_18_34_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_18_34",
+    "site": "@vil_decor_18_34_site",
+    "mid": "@vil_decor_18_34_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_18_34_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 18 34 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_14_58_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_14_58_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_14_58",
+    "site": "@vil_decor_14_58_site",
+    "mid": "@vil_decor_14_58_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_14_58_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 14 58 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_14_66_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_14_66_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_14_66",
+    "site": "@vil_decor_14_66_site",
+    "mid": "@vil_decor_14_66_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_14_66_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 14 66 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_21_51_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_21_51_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_21_51",
+    "site": "@vil_decor_21_51_site",
+    "mid": "@vil_decor_21_51_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_21_51_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 21 51 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_20_60_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_20_60_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_20_60",
+    "site": "@vil_decor_20_60_site",
+    "mid": "@vil_decor_20_60_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_20_60_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 20 60 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_52_20_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_52_20_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_52_20",
+    "site": "@vil_decor_52_20_site",
+    "mid": "@vil_decor_52_20_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_52_20_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 52 20 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  },
+  {
+   "skill": "col_build",
+   "when": {
+    "all": [
+     {
+      "place": "vil_decor_60_24_site"
+     },
+     {
+      "not": {
+       "place": "vil_decor_60_24_done"
+      }
+     }
+    ]
+   },
+   "with": {
+    "bp": "vil_decor_60_24",
+    "site": "@vil_decor_60_24_site",
+    "mid": "@vil_decor_60_24_mid",
+    "pit": "@borrow_pit",
+    "done": "vil_decor_60_24_done",
+    "cobble": 0,
+    "forest": "@forest"
+   },
+   "doing": "building the village decor 60 24 (architect)",
+   "solo": true,
+   "parked_from": "builder",
+   "parked_why": "2026-12-09 replaced by the settle duty"
+  }
+ ]
+}

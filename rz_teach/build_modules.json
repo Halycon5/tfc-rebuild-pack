@@ -1,0 +1,1507 @@
+{
+ "format": 1,
+ "about": "Modular buildings for the kitsune (Milk 2026-12-09: 'Columns, Walls, Floors, Ceilings, Roofs, and other features should all be able to be mixed and matched dynamically, much as one can when building in the sims. Any size, any look, expandable, both horizontally and vertically. And furniture and pieces are built into it, not as tiles of it.'). Read by generator.py (offline) and zz_rz_settle_build.js (in game, as rz_teach/build_modules.json): same data, same output. KITS name the blocks for every role, with fallbacks in order (a kitsune uses the first one she has; 'optional' roles are left out when she has none). Each kit is read from one of Milk's own builds. STYLES pick a kit per element group (mix them freely, like design.js styles). PURPOSES say which parts a building of that kind takes and how big it grows from what the colony needs. FURNITURE is what gets built into the rooms. TOUCH is the per-kitsune role touch on her own house.",
+ "groups": {
+  "frame": [
+   "post",
+   "beam",
+   "post_foot",
+   "sup_post",
+   "sup_beam",
+   "lintel"
+  ],
+  "walls": [
+   "wall_base",
+   "wall",
+   "plinth",
+   "door",
+   "window",
+   "shoji",
+   "gable",
+   "rail",
+   "partition"
+  ],
+  "floor": [
+   "floor",
+   "floor_upper",
+   "ceiling",
+   "engawa",
+   "stairs",
+   "step"
+  ],
+  "roof": [
+   "eave",
+   "roof_wall",
+   "roof_slope",
+   "roof_fill",
+   "ridge",
+   "roof_flat",
+   "roof_cap",
+   "roof_half"
+  ],
+  "hearth": [
+   "chimney",
+   "hearth_floor",
+   "fire"
+  ],
+  "decor": [
+   "light",
+   "peg",
+   "bracket",
+   "screen",
+   "shelf"
+  ]
+ },
+ "slides": "^~?\\^?tfc:\\(?(dirt|grass|rooted_dirt|rock/cobble|rock/gravel|rock/mossy_cobble|sand|clay|mud)[/|)]",
+ "slides_why": "TFC landslide blocks (tfc_physics.md): dirt, grass, cobble, gravel, sand, clay. The generator never puts one over a gap, beside an opening without a jamb, or above an opening without a lintel. Slabs, stairs, bricks, mud bricks, logs, planks and thatch never slide.",
+ "kits": {
+  "minka": {
+   "from": "Milk's first house (styles.json mangrove_minka, x348-361 z-2011..-1992): dark exposed timber frame on a mud-brick base, tatami floors, lattice, long mangrove roof tiles over a thatch body, basalt hearth",
+   "post": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ],
+    "axis": "y"
+   },
+   "beam": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "lintel": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "post_foot": {
+    "blocks": [
+     "minecraft:mangrove_stairs",
+     "~^tfc:wood/planks/.*_stairs$",
+     "~_stairs$"
+    ],
+    "optional": true
+   },
+   "sup_post": {
+    "blocks": [
+     "tfc:wood/vertical_support/mangrove",
+     "~^tfc:wood/vertical_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "sup_beam": {
+    "blocks": [
+     "tfc:wood/horizontal_support/mangrove",
+     "~^tfc:wood/horizontal_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "wall_base": {
+    "blocks": [
+     "tfc:mud_bricks/loam",
+     "~^tfc:mud_bricks/[a-z_]+$",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "wall": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "gable": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "tfc:thatch"
+    ]
+   },
+   "plinth": {
+    "blocks": [
+     "tfc:mud_bricks/loam_stairs",
+     "~^tfc:mud_bricks/.*_stairs$",
+     "~^tfc:rock/cobble/.*_stairs$"
+    ],
+    "optional": true
+   },
+   "door": {
+    "blocks": [
+     "fetzisasiandeco:japanese_door_mangrove",
+     "~^tfc:wood/planks/[a-z_]+_door$",
+     "~_door$"
+    ],
+    "optional": true
+   },
+   "window": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "shoji": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$",
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "rail": {
+    "blocks": [
+     "fetzisasiandeco:mangrove_handrail",
+     "~handrail$",
+     "~^tfc:wood/planks/[a-z_]+_fence$"
+    ],
+    "optional": true
+   },
+   "partition": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "floor": {
+    "blocks": [
+     "farmersdelight:tatami",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "keep"
+    ]
+   },
+   "floor_upper": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "ceiling": {
+    "blocks": [
+     "tfc:rock/bricks/basalt_slab",
+     "~^tfc:rock/bricks/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ],
+    "half": "bottom"
+   },
+   "engawa": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "keep"
+    ]
+   },
+   "stairs": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_stairs",
+     "~^tfc:wood/planks/.*_stairs$"
+    ]
+   },
+   "step": {
+    "blocks": [
+     "tfc:mud_bricks/loam_stairs",
+     "~^tfc:wood/planks/.*_stairs$",
+     "~^tfc:rock/cobble/.*_stairs$"
+    ],
+    "optional": true
+   },
+   "eave": {
+    "blocks": [
+     "fetzisasiandeco:roof_slab_long_mangrove",
+     "~roof_slab",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_wall": {
+    "blocks": [
+     "fetzisasiandeco:roof_block_long_mangrove",
+     "~roof_block",
+     "tfc:thatch"
+    ]
+   },
+   "roof_slope": {
+    "blocks": [
+     "fetzisasiandeco:roof_stairs_long_mangrove",
+     "~roof_stairs",
+     "~^tfc:wood/planks/.*_stairs$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_fill": {
+    "blocks": [
+     "tfc:thatch",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "ridge": {
+    "blocks": [
+     "fetzisasiandeco:roof_small_long_mangrove",
+     "~roof_small",
+     "tfc:thatch"
+    ]
+   },
+   "roof_half": {
+    "blocks": [
+     "fetzisasiandeco:roof_slab_long_mangrove",
+     "~roof_slab",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_flat": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "roof_cap": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$"
+    ],
+    "half": "bottom"
+   },
+   "chimney": {
+    "blocks": [
+     "tfc:rock/bricks/basalt",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:rock/(smooth|raw)/[a-z_]+$"
+    ]
+   },
+   "hearth_floor": {
+    "blocks": [
+     "tfc:rock/bricks/basalt",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:rock/cobble/[a-z_]+$"
+    ]
+   },
+   "fire": {
+    "blocks": [
+     "tfc:firepit"
+    ],
+    "optional": true,
+    "makes": "a log and three sticks dropped on the ground, lit (col_firepit)"
+   },
+   "light": {
+    "blocks": [
+     "tfc:wall_torch",
+     "~wall_torch$"
+    ],
+    "items": [
+     "tfc:torch",
+     "~torch$"
+    ],
+    "optional": true
+   },
+   "peg": {
+    "blocks": [
+     "embers:caminite_button",
+     "~_button$"
+    ],
+    "optional": true
+   },
+   "bracket": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "screen": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "shelf": {
+    "blocks": [
+     "fetzisasiandeco:mangrove_handrail",
+     "~handrail$"
+    ],
+    "optional": true
+   }
+  },
+  "earthen": {
+   "from": "Milk's Communal storage (blueprints_milk/communal_storage, Bamboo Mangrove Flat x149-161 z30-40) and her Lean-to (lean_to): packed earth walls between stripped mangrove corner posts, a ring of TFC supports at the top course (posts at both ends, beams between), flat thatch roof capped with basalt cobble slabs, earth floor",
+   "post": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ],
+    "axis": "y"
+   },
+   "beam": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "lintel": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "sup_post": {
+    "blocks": [
+     "tfc:wood/vertical_support/mangrove",
+     "~^tfc:wood/vertical_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "sup_beam": {
+    "blocks": [
+     "tfc:wood/horizontal_support/mangrove",
+     "~^tfc:wood/horizontal_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "wall_base": {
+    "blocks": [
+     "~^tfc:(dirt|grass|rooted_dirt)/"
+    ],
+    "items": [
+     "~^tfc:dirt/"
+    ]
+   },
+   "wall": {
+    "blocks": [
+     "~^tfc:(dirt|grass|rooted_dirt)/"
+    ],
+    "items": [
+     "~^tfc:dirt/"
+    ]
+   },
+   "gable": {
+    "blocks": [
+     "tfc:thatch",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "door": {
+    "blocks": [
+     "air"
+    ]
+   },
+   "window": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "shoji": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "rail": {
+    "blocks": [
+     "farmersdelight:rope_fence",
+     "~^tfc:wood/planks/[a-z_]+_fence$"
+    ],
+    "optional": true
+   },
+   "floor": {
+    "blocks": [
+     "~^tfc:(dirt|grass|rooted_dirt)/",
+     "keep"
+    ],
+    "items": [
+     "~^tfc:dirt/"
+    ]
+   },
+   "floor_upper": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "ceiling": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "stairs": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_stairs",
+     "~^tfc:wood/planks/.*_stairs$"
+    ]
+   },
+   "eave": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_wall": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_slope": {
+    "blocks": [
+     "~^tfc:wood/planks/.*_stairs$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_fill": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "ridge": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_half": {
+    "blocks": [
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_flat": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "roof_cap": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$",
+     "~^tfc:wood/planks/.*_slab$"
+    ],
+    "half": "bottom"
+   },
+   "chimney": {
+    "blocks": [
+     "tfc:rock/bricks/basalt",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:mud_bricks/[a-z_]+$"
+    ]
+   },
+   "hearth_floor": {
+    "blocks": [
+     "tfc:rock/cobble/basalt",
+     "~^tfc:rock/cobble/[a-z_]+$",
+     "~^tfc:rock/bricks/[a-z_]+$"
+    ]
+   },
+   "fire": {
+    "blocks": [
+     "tfc:firepit"
+    ],
+    "optional": true,
+    "makes": "a log and three sticks dropped on the ground, lit (col_firepit)"
+   },
+   "light": {
+    "blocks": [
+     "tfc:wall_torch",
+     "~wall_torch$"
+    ],
+    "items": [
+     "tfc:torch",
+     "~torch$"
+    ],
+    "optional": true
+   },
+   "bracket": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "screen": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "shelf": {
+    "blocks": [
+     "tfc:wood/jar_shelf/mangrove",
+     "~jar_shelf/"
+    ],
+    "optional": true
+   }
+  },
+  "gatehouse": {
+   "from": "Milk's wall modules on the sky island (blueprints_milk/walls: thatch_gatehouse, birch_gatehouse_sod_roof, birch_frame_basalt_wall): basalt cobble footing course, stripped-log posts, plank infill, thatch roof body under plank-stair slopes and slab eaves, cobble floors",
+   "post": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ],
+    "axis": "y"
+   },
+   "beam": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "lintel": {
+    "blocks": [
+     "tfc:wood/stripped_log/mangrove",
+     "~^tfc:wood/stripped_log/",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "post_foot": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_stairs",
+     "~^tfc:rock/cobble/.*_stairs$"
+    ],
+    "optional": true
+   },
+   "sup_post": {
+    "blocks": [
+     "tfc:wood/vertical_support/mangrove",
+     "~^tfc:wood/vertical_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "sup_beam": {
+    "blocks": [
+     "tfc:wood/horizontal_support/mangrove",
+     "~^tfc:wood/horizontal_support/"
+    ],
+    "items": [
+     "tfc:wood/support/mangrove",
+     "~^tfc:wood/support/"
+    ]
+   },
+   "wall_base": {
+    "blocks": [
+     "tfc:rock/cobble/basalt",
+     "~^tfc:rock/cobble/[a-z_]+$",
+     "~^tfc:rock/bricks/[a-z_]+$"
+    ]
+   },
+   "wall": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "~^tfc:wood/log/"
+    ]
+   },
+   "gable": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+     "tfc:thatch"
+    ]
+   },
+   "plinth": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_stairs",
+     "~^tfc:rock/cobble/.*_stairs$"
+    ],
+    "optional": true
+   },
+   "door": {
+    "blocks": [
+     "~^tfc:wood/planks/[a-z_]+_door$",
+     "~_door$"
+    ],
+    "optional": true
+   },
+   "window": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_trapdoor",
+     "~^tfc:wood/planks/.*_trapdoor$",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "shoji": {
+    "blocks": [
+     "vinery:mangrove_lattice",
+     "~lattice$"
+    ],
+    "optional": true
+   },
+   "rail": {
+    "blocks": [
+     "~^tfc:wood/planks/[a-z_]+_fence$",
+     "~_fence$"
+    ],
+    "optional": true
+   },
+   "partition": {
+    "blocks": [
+     "~^tfc:wood/planks/[a-z_]+_fence$",
+     "~_fence$"
+    ],
+    "optional": true
+   },
+   "floor": {
+    "blocks": [
+     "tfc:rock/cobble/basalt",
+     "~^tfc:rock/cobble/[a-z_]+$",
+     "keep"
+    ]
+   },
+   "floor_upper": {
+    "blocks": [
+     "tfc:wood/planks/mangrove",
+     "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+    ]
+   },
+   "ceiling": {
+    "blocks": [
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "engawa": {
+    "blocks": [
+     "tfc:rock/cobble/basalt",
+     "~^tfc:rock/cobble/[a-z_]+$",
+     "keep"
+    ]
+   },
+   "stairs": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_stairs",
+     "~^tfc:wood/planks/.*_stairs$"
+    ]
+   },
+   "step": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_stairs",
+     "~^tfc:rock/cobble/.*_stairs$"
+    ],
+    "optional": true
+   },
+   "eave": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_slab",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_wall": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "roof_slope": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_stairs",
+     "~^tfc:wood/planks/.*_stairs$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_fill": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "ridge": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_slab",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ],
+    "half": "bottom"
+   },
+   "roof_half": {
+    "blocks": [
+     "tfc:wood/planks/mangrove_slab",
+     "~^tfc:wood/planks/.*_slab$",
+     "tfc:thatch"
+    ]
+   },
+   "roof_flat": {
+    "blocks": [
+     "tfc:thatch"
+    ]
+   },
+   "roof_cap": {
+    "blocks": [
+     "tfc:rock/cobble/basalt_slab",
+     "~^tfc:rock/cobble/.*_slab$"
+    ],
+    "half": "bottom"
+   },
+   "chimney": {
+    "blocks": [
+     "tfc:rock/bricks/basalt",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:mud_bricks/[a-z_]+$"
+    ]
+   },
+   "hearth_floor": {
+    "blocks": [
+     "tfc:rock/bricks/basalt",
+     "~^tfc:rock/bricks/[a-z_]+$",
+     "~^tfc:rock/cobble/[a-z_]+$"
+    ]
+   },
+   "fire": {
+    "blocks": [
+     "tfc:firepit"
+    ],
+    "optional": true,
+    "makes": "a log and three sticks dropped on the ground, lit (col_firepit)"
+   },
+   "light": {
+    "blocks": [
+     "tfc:wall_torch",
+     "~wall_torch$"
+    ],
+    "items": [
+     "tfc:torch",
+     "~torch$"
+    ],
+    "optional": true
+   },
+   "bracket": {
+    "blocks": [
+     "~^tfc:wood/planks/.*_trapdoor$"
+    ],
+    "optional": true
+   },
+   "screen": {
+    "blocks": [
+     "~^tfc:wood/planks/[a-z_]+_fence$",
+     "~_fence$"
+    ],
+    "optional": true
+   },
+   "shelf": {
+    "blocks": [
+     "tfc:wood/jar_shelf/mangrove",
+     "~jar_shelf/"
+    ],
+    "optional": true
+   }
+  }
+ },
+ "styles": {
+  "minka": {
+   "why": "her first house: the farmhouse look for homes",
+   "frame": "minka",
+   "walls": "minka",
+   "floor": "minka",
+   "roof": "minka",
+   "hearth": "minka",
+   "decor": "minka",
+   "ceiling": "beams",
+   "base": "plinth"
+  },
+  "minka_doma": {
+   "why": "a minka whose floor is packed earth (doma): kitchens and work rooms",
+   "frame": "minka",
+   "walls": "minka",
+   "floor": "earthen",
+   "roof": "gatehouse",
+   "hearth": "minka",
+   "decor": "minka",
+   "ceiling": "beams",
+   "base": "plinth"
+  },
+  "kura": {
+   "why": "her communal storage made into a storehouse: earth walls, support ring, thatch roof under her basalt slab ridge",
+   "frame": "earthen",
+   "walls": "earthen",
+   "floor": "earthen",
+   "roof": "earthen",
+   "hearth": "earthen",
+   "decor": "earthen",
+   "ceiling": "support_ring",
+   "base": "none",
+   "upper": "minka"
+  },
+  "earthen": {
+   "why": "her communal storage as built: flat thatch roof, cobble slab cap",
+   "frame": "earthen",
+   "walls": "earthen",
+   "floor": "earthen",
+   "roof": "earthen",
+   "hearth": "earthen",
+   "decor": "earthen",
+   "ceiling": "support_ring",
+   "base": "none"
+  },
+  "gatehouse": {
+   "why": "her sky-island gatehouses: cobble footing, planks, thatch under plank stairs",
+   "frame": "gatehouse",
+   "walls": "gatehouse",
+   "floor": "gatehouse",
+   "roof": "gatehouse",
+   "hearth": "gatehouse",
+   "decor": "gatehouse",
+   "ceiling": "beams",
+   "base": "plinth"
+  },
+  "lean_to": {
+   "why": "her lean-to: earth walls, TFC support frame roof",
+   "frame": "earthen",
+   "walls": "earthen",
+   "floor": "earthen",
+   "roof": "gatehouse",
+   "hearth": "earthen",
+   "decor": "earthen",
+   "ceiling": "none",
+   "base": "none"
+  }
+ },
+ "purposes": {
+  "house": {
+   "why": "a home: tatami rooms round a sunken irori hearth (TFC firepit in the floor) with a smoke hole, beds in the quiet corner, an engawa veranda on the garden side when the lot has room",
+   "style": "minka",
+   "roof": [
+    "irimoya",
+    "hip",
+    "gable"
+   ],
+   "eave": 1,
+   "shape": "auto",
+   "walls": {
+    "front": "door_shoji",
+    "back": "window_solid",
+    "side": "window_solid",
+    "upper": "window"
+   },
+   "features": {
+    "irori": true,
+    "smoke_hole": true,
+    "plinth": true,
+    "engawa": 1,
+    "lights": true,
+    "engawa_inner": 2
+   },
+   "furniture": [
+    {
+     "what": "bed",
+     "count": [
+      1,
+      "occupants",
+      0
+     ],
+     "need": [
+      1,
+      "occupants",
+      0
+     ],
+     "place": "bed"
+    },
+    {
+     "what": "chest",
+     "count": [
+      1,
+      "occupants",
+      0
+     ],
+     "need": 1,
+     "place": "wall"
+    },
+    {
+     "what": "vessel",
+     "count": 1,
+     "place": "corner"
+    },
+    {
+     "what": "jar_shelf",
+     "count": 2,
+     "place": "hung"
+    }
+   ],
+   "styles": [
+    "minka",
+    "minka",
+    "minka_doma",
+    "earthen"
+   ],
+   "plans": {
+    "_why": "plan shapes per kitsune (deterministic by her house's name): a trade gets a lean-to workshop wing; else rect, an L round a little court with the engawa in its inner corner, or a loft over a smaller ground floor (tight lots)",
+    "trades": [
+     "potter",
+     "woodcutter",
+     "toolsmith"
+    ],
+    "pick": [
+     "rect",
+     "L_engawa",
+     "loft",
+     "L_engawa",
+     "rect"
+    ]
+   }
+  },
+  "storehouse": {
+   "why": "a kura for the colony's stock: thick earth walls, vessels and chests along every wall and shelving between the columns, a loft above when the lot is small for the stock",
+   "style": "kura",
+   "roof": [
+    "gable"
+   ],
+   "eave": 1,
+   "shape": "auto",
+   "walls": {
+    "front": "door_solid",
+    "back": "solid",
+    "side": "solid_window",
+    "upper": "window"
+   },
+   "features": {
+    "lights": true
+   },
+   "furniture": [
+    {
+     "what": "vessel",
+     "count": [
+      1,
+      "vessels",
+      0
+     ],
+     "need": [
+      0.5,
+      "vessels",
+      0
+     ],
+     "place": "corner"
+    },
+    {
+     "what": "chest",
+     "count": [
+      1,
+      "chests",
+      0
+     ],
+     "place": "wall"
+    },
+    {
+     "what": "jar_shelf",
+     "count": [
+      1,
+      "shelves",
+      0
+     ],
+     "place": "between_columns"
+    }
+   ]
+  },
+  "kitchen": {
+   "why": "the shared kitchen: an earth-floored doma with sunken firepits, a counter run along the longest wall, barrels and vessels, windows all round and smoke vents in the gables",
+   "style": "minka_doma",
+   "roof": [
+    "irimoya",
+    "gable"
+   ],
+   "eave": 1,
+   "shape": "auto",
+   "walls": {
+    "front": "door_window",
+    "back": "window",
+    "side": "window",
+    "upper": "window"
+   },
+   "features": {
+    "firepits": [
+     1,
+     "members",
+     6
+    ],
+    "smoke_hole": true,
+    "plinth": true,
+    "lights": true
+   },
+   "furniture": [
+    {
+     "what": "counter",
+     "count": [
+      0.25,
+      "members",
+      3
+     ],
+     "need": 3,
+     "place": "run"
+    },
+    {
+     "what": "barrel",
+     "count": 2,
+     "place": "corner"
+    },
+    {
+     "what": "vessel",
+     "count": [
+      0.34,
+      "members",
+      1
+     ],
+     "place": "wall"
+    },
+    {
+     "what": "quern",
+     "count": 1,
+     "place": "wall"
+    },
+    {
+     "what": "jar_shelf",
+     "count": 3,
+     "place": "hung"
+    }
+   ]
+  },
+  "smithy": {
+   "why": "the smithy: open-fronted timber shed on a cobble floor, the forge under open sky, anvil beside it, a quench barrel, tool racks between the columns on the back wall, a bench",
+   "style": "gatehouse",
+   "roof": [
+    "gable"
+   ],
+   "eave": 1,
+   "shape": "rect",
+   "walls": {
+    "front": "open",
+    "back": "solid",
+    "side": "half",
+    "upper": "open"
+   },
+   "features": {
+    "forge": true,
+    "open_sky": 1,
+    "lights": true
+   },
+   "furniture": [
+    {
+     "what": "anvil",
+     "count": 1,
+     "place": "near_forge"
+    },
+    {
+     "what": "barrel",
+     "count": 1,
+     "place": "near_forge"
+    },
+    {
+     "what": "workbench",
+     "count": 1,
+     "place": "corner"
+    },
+    {
+     "what": "tool_rack",
+     "count": 3,
+     "place": "between_columns"
+    },
+    {
+     "what": "vessel",
+     "count": 2,
+     "place": "corner"
+    }
+   ]
+  },
+  "kiln_shed": {
+   "why": "pit kilns under the sky in a cobble yard, a shed roof along the back for drying pots and keeping straw, logs and vessels dry",
+   "style": "gatehouse",
+   "roof": [
+    "shed"
+   ],
+   "eave": 1,
+   "shape": "yard",
+   "walls": {
+    "front": "open",
+    "back": "solid",
+    "side": "open",
+    "upper": "open"
+   },
+   "features": {
+    "kiln_pits": [
+     1,
+     "pits",
+     0
+    ],
+    "lights": true
+   },
+   "furniture": [
+    {
+     "what": "vessel",
+     "count": 3,
+     "place": "wall"
+    },
+    {
+     "what": "log_pile",
+     "count": 2,
+     "place": "wall"
+    },
+    {
+     "what": "jar_shelf",
+     "count": 2,
+     "place": "between_columns"
+    }
+   ]
+  },
+  "woodshed": {
+   "why": "her lean-to made to measure: earth back and side walls, open front, a low shed roof; log piles along the back wall, a sawpit and a chopping spot",
+   "style": "lean_to",
+   "roof": [
+    "shed"
+   ],
+   "eave": 1,
+   "shape": "rect",
+   "walls": {
+    "front": "open",
+    "back": "solid",
+    "side": "solid",
+    "upper": "open"
+   },
+   "features": {
+    "sawpit": true,
+    "lights": false
+   },
+   "furniture": [
+    {
+     "what": "log_pile",
+     "count": [
+      1,
+      "piles",
+      0
+     ],
+     "place": "wall"
+    },
+    {
+     "what": "workbench",
+     "count": 1,
+     "place": "corner"
+    },
+    {
+     "what": "tool_rack",
+     "count": 1,
+     "place": "between_columns"
+    }
+   ]
+  },
+  "cellar": {
+   "why": "cool store: her communal storage as she built it (earth walls, support ring, flat thatch roof under a cobble-slab cap), vessels and barrels along the walls",
+   "style": "earthen",
+   "roof": [
+    "flat"
+   ],
+   "eave": 0,
+   "shape": "rect",
+   "walls": {
+    "front": "door_solid",
+    "back": "solid",
+    "side": "solid",
+    "upper": "solid"
+   },
+   "features": {
+    "lights": true
+   },
+   "furniture": [
+    {
+     "what": "vessel",
+     "count": [
+      1,
+      "vessels",
+      0
+     ],
+     "need": 2,
+     "place": "corner"
+    },
+    {
+     "what": "barrel",
+     "count": 2,
+     "place": "wall"
+    }
+   ]
+  },
+  "shrine": {
+   "why": "shrine-ready: a raised stone floor, posts and a hip roof, open on every side, the altar spot at the back middle left free for Milk's shrine",
+   "style": "minka",
+   "roof": [
+    "hip",
+    "irimoya"
+   ],
+   "eave": 1,
+   "shape": "rect",
+   "walls": {
+    "front": "open",
+    "back": "open",
+    "side": "open",
+    "upper": "open"
+   },
+   "features": {
+    "shrine": true,
+    "lights": true
+   },
+   "furniture": []
+  }
+ },
+ "furniture": {
+  "bed": {
+   "blocks": [
+    "tfc:thatch_bed",
+    "~_bed$"
+   ],
+   "makes": "2 thatch side by side + a large raw hide",
+   "optional": false
+  },
+  "chest": {
+   "blocks": [
+    "tfc:wood/chest/mangrove",
+    "~^tfc:wood/chest/",
+    "~^tfc:ceramic/large_vessel"
+   ],
+   "optional": false
+  },
+  "vessel": {
+   "blocks": [
+    "~^tfc:ceramic/large_vessel",
+    "~^tfc:wood/chest/"
+   ],
+   "optional": false
+  },
+  "barrel": {
+   "blocks": [
+    "tfc:wood/barrel/mangrove",
+    "~^tfc:wood/barrel/"
+   ],
+   "optional": true
+  },
+  "jar_shelf": {
+   "blocks": [
+    "tfc:wood/jar_shelf/mangrove",
+    "~jar_shelf/"
+   ],
+   "optional": true
+  },
+  "tool_rack": {
+   "blocks": [
+    "tfc:wood/planks/mangrove_tool_rack",
+    "~tool_rack$"
+   ],
+   "optional": true,
+   "hung": true
+  },
+  "workbench": {
+   "blocks": [
+    "tfc:wood/planks/mangrove_workbench",
+    "~_workbench$"
+   ],
+   "optional": false
+  },
+  "counter": {
+   "blocks": [
+    "mcw_tfc_aio:furniture/mangrove_furniture/mangrove_cupboard_counter",
+    "~counter$",
+    "tfc:wood/planks/mangrove_workbench",
+    "~_workbench$"
+   ],
+   "optional": true
+  },
+  "quern": {
+   "blocks": [
+    "tfc:quern"
+   ],
+   "optional": true
+  },
+  "anvil": {
+   "blocks": [
+    "~^tfc:rock/anvil/",
+    "~^tfc:metal/anvil/"
+   ],
+   "optional": true,
+   "makes": "a raw stone block, hammered flat (TFC rock anvil)"
+  },
+  "log_pile": {
+   "blocks": [
+    "tfc:log_pile"
+   ],
+   "optional": true,
+   "makes": "logs set down on the spot (log pile)"
+  },
+  "firepit": {
+   "blocks": [
+    "tfc:firepit"
+   ],
+   "optional": true,
+   "makes": "a log and three sticks dropped on the ground, lit (col_firepit)"
+  },
+  "desk": {
+   "blocks": [
+    "furniture:mangrove_desk",
+    "~desk$"
+   ],
+   "optional": true
+  },
+  "dresser": {
+   "blocks": [
+    "furniture:mangrove_dresser",
+    "~dresser$"
+   ],
+   "optional": true
+  }
+ },
+ "touch": {
+  "_why": "Each kitsune's house carries her trade: a little of her work by her bed (role from colony_roles.json).",
+  "woodcutter": [
+   {
+    "what": "log_pile",
+    "count": 1,
+    "place": "corner"
+   },
+   {
+    "what": "tool_rack",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "potter": [
+   {
+    "what": "vessel",
+    "count": 2,
+    "place": "corner"
+   },
+   {
+    "what": "jar_shelf",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "cook": [
+   {
+    "what": "barrel",
+    "count": 1,
+    "place": "corner"
+   },
+   {
+    "what": "jar_shelf",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "farmer": [
+   {
+    "what": "vessel",
+    "count": 1,
+    "place": "wall"
+   },
+   {
+    "what": "tool_rack",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "mason": [
+   {
+    "what": "workbench",
+    "count": 1,
+    "place": "corner"
+   }
+  ],
+  "bamboo": [
+   {
+    "what": "jar_shelf",
+    "count": 2,
+    "place": "hung"
+   }
+  ],
+  "forager": [
+   {
+    "what": "vessel",
+    "count": 1,
+    "place": "wall"
+   },
+   {
+    "what": "jar_shelf",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "storekeeper": [
+   {
+    "what": "chest",
+    "count": 2,
+    "place": "wall"
+   }
+  ],
+  "builder": [
+   {
+    "what": "workbench",
+    "count": 1,
+    "place": "corner"
+   },
+   {
+    "what": "tool_rack",
+    "count": 1,
+    "place": "hung"
+   }
+  ],
+  "toolsmith": [
+   {
+    "what": "tool_rack",
+    "count": 2,
+    "place": "hung"
+   },
+   {
+    "what": "workbench",
+    "count": 1,
+    "place": "corner"
+   }
+  ],
+  "style": {
+   "mason": {
+    "walls": "gatehouse"
+   },
+   "bamboo": {
+    "decor": "minka"
+   }
+  }
+ },
+ "grid": {
+  "bay_max": 5,
+  "bay_min": 3,
+  "wall_h": 3,
+  "why": "posts at both ends of every wall run and every 5 or less between (her minka posts stand 5 and 4 apart; TFC beams span at most 5); 3 courses to a storey, the ceiling/floor layer on top"
+ }
+}

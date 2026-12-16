@@ -1,0 +1,12 @@
+{
+ "about": "RZ Planner (Milk 2026-12-08): skills for kitsune switched to 'your plans'. Merged over rz_teach/skills.json by zz_rz_planner.js.",
+ "skills": {
+  "col_plan_build": {
+   "why": "Build what she can of one of the player's plans (rz_plans/<name>.bp.json, world coordinates). Vars: bp ('rzplan.<name>'), at {x,y,z} = the nearest unbuilt cell.",
+   "steps": [
+    {"do": "journey", "x": "$at.x", "z": "$at.z", "try": true},
+    {"do": "build", "bp": "$bp", "x": 0, "y": 0, "z": 0, "limit": 300, "try": true}
+   ]
+  }
+ }
+}

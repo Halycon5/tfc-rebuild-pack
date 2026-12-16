@@ -1,0 +1,359 @@
+{
+ "format": 1,
+ "about": "Principles read from Milk's mineshaft gallery (gallery1, her single-player world around -290 -60 -340, scanned 2026-12-06). Each one is a hypothesis drawn from the cases listed, with the measurements behind it. Nothing here is a hard rule: a Hearth weighs these against the cases and the world. 'confirmed' = null until Milk reads it back; then true/false plus her words in 'milk_says'.",
+ "frame": "Measured in the task's own frame: 'along' = direction of travel, 'across' = sideways, 'up'. Gallery pieces are built above ground in loam/basalt shells that stand in for rock.",
+ "principles": [
+  {
+   "id": "maturity",
+   "topic": "all",
+   "statement": "Every working comes in two stages. Initial = the cramped pioneer cut that gets you through. Established/refined = the same working later widened, with fewer posts and longer beams. A Hearth pushes forward with initial work and comes back to establish it.",
+   "evidence": {
+    "initial": [
+     "gallery1_-269_-330",
+     "gallery1_-270_-341",
+     "gallery1_-269_-350",
+     "gallery1_-270_-362",
+     "gallery1_-270_-372"
+    ],
+    "established": [
+     "gallery1_-279_-330",
+     "gallery1_-280_-343",
+     "gallery1_-279_-355",
+     "gallery1_-283_-365",
+     "gallery1_-283_-378"
+    ]
+   },
+   "confidence": 0.8,
+   "confirmed": null,
+   "transfers_to": [
+    "any dug space",
+    "rooms",
+    "roads through rock"
+   ]
+  },
+  {
+   "id": "width",
+   "topic": "tunnel",
+   "statement": "Initial tunnels are 3 wide inside, established ones 5 wide. Both are 3 tall inside.",
+   "measured": {
+    "initial_width": [
+     3,
+     3,
+     3
+    ],
+    "established_width": [
+     5,
+     5,
+     5
+    ],
+    "height": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "evidence": [
+    "gallery1_-269_-330",
+    "gallery1_-279_-330",
+    "gallery1_-270_-341",
+    "gallery1_-280_-343",
+    "gallery1_-269_-350",
+    "gallery1_-279_-355"
+   ],
+   "confidence": 0.85,
+   "confirmed": null
+  },
+  {
+   "id": "headroom",
+   "topic": "all",
+   "statement": "Beams sit in the top row of the space (3rd block up), so there are 2 clear blocks to walk under them. Rock rests directly on the beams.",
+   "measured": {
+    "beam_level_above_floor": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   "confidence": 0.85,
+   "confirmed": null,
+   "transfers_to": [
+    "stairs (headroom measured from each step)",
+    "rooms"
+   ]
+  },
+  {
+   "id": "frame_spacing",
+   "topic": "tunnel",
+   "statement": "Initial tunnels get a frame every 2 blocks. Established tunnels get a frame every 6 (5 open blocks between), joined by one beam down the middle of the ceiling (a spine).",
+   "measured": {
+    "initial_period": [
+     2
+    ],
+    "established_period": [
+     6
+    ],
+    "established_spine": true,
+    "initial_spine": "short, joins frames in pairs"
+   },
+   "evidence": [
+    "gallery1_-269_-330",
+    "gallery1_-279_-330"
+   ],
+   "confidence": 0.7,
+   "confirmed": null
+  },
+  {
+   "id": "max_span",
+   "topic": "all",
+   "statement": "A beam never runs more than 5 blocks between supports (posts or other beams). Where a space is wider, she adds a post rather than a longer beam.",
+   "measured": {
+    "spans_seen": [
+     3,
+     3,
+     5,
+     5,
+     5,
+     5,
+     5,
+     2,
+     3
+    ],
+    "max": 5
+   },
+   "evidence": [
+    "gallery1_-279_-330",
+    "gallery1_-270_-341",
+    "gallery1_-280_-343",
+    "gallery1_-300_-353",
+    "gallery1_-294_-339",
+    "gallery1_-317_-339"
+   ],
+   "confidence": 0.75,
+   "confirmed": null,
+   "transfers_to": [
+    "any roof",
+    "bridges",
+    "big rooms"
+   ],
+   "note": "Span limit stands; with beams_hold, a 5-span also keeps every ceiling block within 4 of a beam."
+  },
+  {
+   "id": "joints",
+   "topic": "all",
+   "statement": "Posts are full columns from floor to beam height; the top block of a post is the joint the beams meet. Beams always end on a post or on another beam (T and cross joints on spines). No beam ends in the air or only in rock.",
+   "confidence": 0.85,
+   "confirmed": null
+  },
+  {
+   "id": "clear_walkway",
+   "topic": "all",
+   "statement": "Posts stand against the walls or in niches cut into them, never in the walking line. The only post in an open floor is the centre pillar of a big junction, and people walk around it.",
+   "evidence": [
+    "gallery1_-270_-372",
+    "gallery1_-283_-378",
+    "gallery1_-269_-330",
+    "gallery1_-280_-343"
+   ],
+   "confidence": 0.7,
+   "confirmed": null
+  },
+  {
+   "id": "junction",
+   "topic": "hub",
+   "statement": "A crossing gets a cross of spine beams through its centre, tied to the frame at each arm's mouth. Its corners are cut off diagonally (1 block initial, 2 established). A wide established crossing gets a centre pillar so no beam is longer than about 3.",
+   "evidence": [
+    "gallery1_-270_-341",
+    "gallery1_-280_-343"
+   ],
+   "confidence": 0.75,
+   "confirmed": null
+  },
+  {
+   "id": "turn",
+   "topic": "turn",
+   "statement": "A 90 degree turn gets an L-shaped frame: one post at the inside point of the bend with beams running into both arms. The outside corner is cut diagonally in the established version.",
+   "evidence": [
+    "gallery1_-269_-350",
+    "gallery1_-279_-355"
+   ],
+   "confidence": 0.65,
+   "confirmed": null
+  },
+  {
+   "id": "stairs",
+   "topic": "stairs",
+   "statement": "Stair tunnels drop 1 for every 1 along. Initial: a 1-wide walkway with posts in side niches, a frame every 2-3 steps. Established: a 3-wide walkway in a 5-wide cut, a frame every 4 along (3 down), side beams running lengthwise and a cross beam at the lower end of each frame.",
+   "evidence": [
+    "gallery1_-270_-372",
+    "gallery1_-283_-378"
+   ],
+   "confidence": 0.55,
+   "confirmed": null
+  },
+  {
+   "id": "shaft",
+   "topic": "shaft",
+   "statement": "Initial shaft: 3x3 inside, stacked cells every 4 blocks (2-high posts, a beam ring, then a solid floor with a ladder hole and a torch). Established shaft: 5x5 open, corner posts all the way down, a beam ring every 5, a stripped log column in the middle carrying the ladder, a rock collar at the top.",
+   "evidence": [
+    "gallery1_-270_-362",
+    "gallery1_-283_-365"
+   ],
+   "confidence": 0.7,
+   "confirmed": null,
+   "floors": {
+    "material": [
+     "cobble",
+     "sand",
+     "path"
+    ],
+    "note": "The loam floors in the initial shaft demo stand in for cobble or sand/path (best choice per Milk).",
+    "milk_says": "The flooring is best replaced with either cobble or sand/path.",
+    "confirmed": true,
+    "still_unknown": "whether the floors stay once the shaft is established"
+   }
+  },
+  {
+   "id": "headframe",
+   "topic": "shaft",
+   "statement": "An established shaft gets a covered station at its head: chests, barrel, large vessels and drawers for storage, tool racks, a workbench, log piles, a table and chairs, a lantern, under a slab roof on the corner posts.",
+   "evidence": [
+    "gallery1_-283_-365"
+   ],
+   "confidence": 0.6,
+   "confirmed": null,
+   "transfers_to": [
+    "any work site entrance"
+   ]
+  },
+  {
+   "id": "extraction",
+   "topic": "ore",
+   "statement": "Around ore, frames hug the ore body and leave the ore face open between them. Beams along the ore side tie the frames together. A 5-wide stope gets a centre post (3 posts across). An ore window in a wall is flanked by stacked post-beam-post cribs with a lintel beam over it. Ore in the floor or roof gets a box frame: a ring on the floor, posts every 2 on the long sides, a ring under the roof with a cross in the middle when wide; access by a log + ladder.",
+   "evidence": [
+    "gallery1_-317_-339",
+    "gallery1_-308_-330",
+    "gallery1_-308_-324",
+    "gallery1_-325_-330",
+    "gallery1_-317_-330"
+   ],
+   "confidence": 0.5,
+   "confirmed": null
+  },
+  {
+   "id": "temporary",
+   "topic": "all",
+   "statement": "Temporary supports are flat frames (posts + beams laid on the floor where you stand) placed before cutting into rock you can't frame first: before digging down, and while opening a large room (like an established hub) where the real frame can't go in until a big area is already mined. They hold the ground below and around you so you can dig into it.",
+   "evidence": [
+    "gallery1_-300_-353",
+    "gallery1_-294_-339",
+    "gallery1_-294_-331",
+    "gallery1_-286_-337",
+    "gallery1_-286_-341",
+    "gallery1_-284_-341",
+    "gallery1_-286_-347",
+    "gallery1_-286_-329",
+    "gallery1_-290_-329",
+    "gallery1_-290_-325",
+    "gallery1_-286_-327"
+   ],
+   "confidence": 0.9,
+   "confirmed": true,
+   "milk_says": "The flat layouts are temporary supports. When mining out and preparing to go down or mine into unsupported rock where you cannot lay out the supports first, it's important to place temporary supports so the rocks don't trigger a collapse. For large rooms like the established hub, you NEED to place temporary supports as you're mining it out, because you can't place the normal supports until you've mined a large area.",
+   "milk_says_2": "Look at my old temporary supports examples. You can use them to mine or the shape, then break them and place the actual intended supports. It's extremely useful. The low supports allow you to mine down because they're considered supporting the rocks below it, two blocks deep.",
+   "milk_says_2_at": "2026-12-12T00:38Z",
+   "pieces": "Read from her eleven pieces 2026-12-11: the flat ones are posts ONE high with a beam between them at floor level: a single bar (gallery1_-294_-331, 7 long), a 3x3 ring with the hole to dig in the middle (gallery1_-286_-327), the same two high (gallery1_-286_-329, -290_-329, -290_-325), and the 13x13 hub grid (gallery1_-300_-353). A beam at floor level holds the floor block and the block under it, 4 out to each side.",
+   "applied": "zz_rz_mine.js (2026-12-11): a lower stair starts under a temporary low beam laid between two of the upper tunnel's own posts (rzmLowBeam, m.low); the stair's first frame is cut beneath it; then the beam is taken out and comes back to her pack. Written, first run in rock still owed."
+  },
+  {
+   "id": "material",
+   "topic": "all",
+   "statement": "Any wood works for supports; arcane wood in the gallery is only a placeholder. A Hearth uses whatever support wood is available.",
+   "confidence": 1.0,
+   "confirmed": true,
+   "milk_says": "The wood is just placeholder, any wood works."
+  },
+  {
+   "id": "beams_hold",
+   "topic": "all",
+   "statement": "Only beams hold rock. A post on its own holds nothing; it only carries beams. A beam holds the rock within 4 blocks sideways and 2 blocks up or down of it. So frames in a tunnel only protect the level you stand on: the first block you dig downward is unsupported unless a beam lies within 2 above it, which is why you lay flat beam frames on the floor before digging down.",
+   "measured": {
+    "beam_reach_sideways": 4,
+    "beam_reach_vertical": 2,
+    "post_alone_holds": 0
+   },
+   "confidence": 1.0,
+   "confirmed": true,
+   "kind": "world fact (TFC), taught by Milk",
+   "milk_says": "The supports, themselves, DON'T actually support the stone. ONLY beams do. Supports on their own do nothing. To have anything you NEED a beam. And a beam supports 4 blocks out, and 2 blocks up or down. When mining down, the normal supports don't work cause they only support the ground next to you. The moment you dig down even one block you are digging into unsupported ground.",
+   "pack_note": "Checked in game 2026-12-08 (Support.isSupported): in this pack a lone wood post DOES hold a narrow column (rzpack:wood_post: 3 up, 3 down, 1 sideways); TFC itself gives posts nothing. Beams are still what hold a cut (4 sideways). Rule for kitsune unchanged: frames, never lone posts. Flag to Milk."
+  },
+  {
+   "id": "dig_sequence",
+   "topic": "all",
+   "statement": "Order of work follows from beams_hold: before every cut, check that a beam covers the block about to open (within 4 sideways, 2 up/down). If not, lay a temporary frame first from where you stand, then cut, then put in the real frame, then the temporary one may come out. Large rooms are cut in stages under temporary frames.",
+   "derived_from": [
+    "beams_hold",
+    "temporary"
+   ],
+   "confidence": 0.7,
+   "confirmed": null
+  },
+  {
+   "id": "establish_on_ore",
+   "topic": "all",
+   "statement": "A mineshaft stays initial (cramped pioneer cut) unless ore is found. Only a working that has found ore gets established (widened, refined frames, headframe station).",
+   "confidence": 1.0,
+   "confirmed": true,
+   "milk_says": "Only making established mineshafts when ore is found. Otherwise a mineshaft should stay initial.",
+   "modifies": [
+    "maturity"
+   ]
+  },
+  {
+   "id": "loose_ground",
+   "topic": "all building",
+   "statement": "Loose ground (dirt, grass, sand, gravel, cobble, mud, clay) slides in TFC. It only stands when it is braced: solid footing under every block, all the way down to real ground, anchors (posts, supports, stone) set first, then whole courses laid bottom up so each block has its neighbours. Never set loose ground over a gap, and never swap in a non-sliding block just to make it hold.",
+   "cases": [
+    "earthen_wall_20261206-002628",
+    "earthen_wall2_20261206-002739",
+    "courtyard wall 2026-12-07: cobble laid over dips in the ground slid until footing was filled"
+   ],
+   "applied": "build job: a loose block with a gap under it gets a footing cell first (zz_rz_hearth.js, 'earthen wall lesson')",
+   "confirmed": true,
+   "milk_says": "this is one of those things i want you to have a universal idea of. that's why i taught you how to build earthen walls."
+  }
+ ],
+ "open_questions": [],
+ "corrections": [
+  {
+   "at": "2026-12-06T08:21Z",
+   "by": "Milk",
+   "changed": [
+    "temporary",
+    "beams_hold (new)",
+    "dig_sequence (new)"
+   ]
+  },
+  {
+   "at": "2026-12-06T08:21:58Z",
+   "by": "Milk",
+   "changed": [
+    "material",
+    "shaft.floors"
+   ]
+  },
+  {
+   "at": "2026-12-12T00:38Z",
+   "by": "Milk",
+   "changed": [
+    "temporary (her second lesson: low supports hold two deep; temporary frames come out again)"
+   ]
+  }
+ ]
+}

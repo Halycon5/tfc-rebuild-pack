@@ -1,0 +1,670 @@
+{
+ "_about": "Building styles for the Hearths, read from Milk's own builds. A style names blocks by ROLE (what the block does in the building), with fallbacks in order: a Hearth uses the first one she has. 'optional' roles are skipped when she has none, so missing decoration never stops a build. Styles mix by GROUP: frame, walls, floor, roof, hearth, decor (a mix says which style each group comes from). Rules say where decoration may go. Facings: 'in' = into the room, 'out' = away from the wall, 'wall' = back against the wall.",
+ "groups": {
+  "frame": [
+   "post",
+   "beam",
+   "post_foot",
+   "strut"
+  ],
+  "walls": [
+   "wall_base",
+   "wall",
+   "plinth",
+   "door",
+   "window",
+   "partition",
+   "door_post",
+   "door_lintel",
+   "lining"
+  ],
+  "floor": [
+   "floor",
+   "ceiling"
+  ],
+  "roof": [
+   "eave",
+   "roof_wall",
+   "roof_slope",
+   "roof_fill",
+   "ridge",
+   "roof_flat"
+  ],
+  "hearth": [
+   "chimney",
+   "hearth_floor",
+   "mantel",
+   "fire"
+  ],
+  "decor": [
+   "light",
+   "peg",
+   "bracket",
+   "screen",
+   "shelf"
+  ]
+ },
+ "styles": {
+  "mangrove_minka": {
+   "from": "Milk's first house, x348-361 y122-130 z-2011..-1992, scanned 2026-12-07 01:40 UTC",
+   "mood": "Japanese farmhouse: dark exposed timber frame on a mud-brick base, tatami floors, open rooms divided by posts, beams and lattice screens, stepped hip roof of long mangrove tiles over a thatch body, stone hearth with its own chimney.",
+   "grid": {
+    "bay": 5,
+    "bay_min": 4,
+    "bay_max": 6,
+    "wall_h": 3,
+    "floor_sunk": true,
+    "eave": 1
+   },
+   "partition_kind": "open",
+   "roles": {
+    "post": {
+     "blocks": [
+      "tfc:wood/stripped_log/mangrove",
+      "~^tfc:wood/stripped_log/",
+      "~^tfc:wood/log/"
+     ],
+     "axis": "y"
+    },
+    "beam": {
+     "blocks": [
+      "tfc:wood/stripped_log/mangrove",
+      "~^tfc:wood/stripped_log/",
+      "~^tfc:wood/log/"
+     ],
+     "axis": "along"
+    },
+    "post_foot": {
+     "blocks": [
+      "minecraft:mangrove_stairs",
+      "~^tfc:wood/stairs/",
+      "~_stairs$"
+     ],
+     "facing": "wall",
+     "optional": true
+    },
+    "wall_base": {
+     "blocks": [
+      "tfc:mud_bricks/loam",
+      "~^tfc:mud_bricks/[a-z_]+$",
+      "~^tfc:rock/cobble/[a-z_]+$",
+      "~^tfc:wood/log/"
+     ]
+    },
+    "wall": {
+     "blocks": [
+      "tfc:wood/planks/mangrove",
+      "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+      "~^tfc:wood/log/"
+     ]
+    },
+    "plinth": {
+     "blocks": [
+      "tfc:mud_bricks/loam_stairs",
+      "~^tfc:mud_bricks/.*_stairs$",
+      "~^tfc:rock/cobble/.*_stairs$"
+     ],
+     "facing": "wall",
+     "optional": true
+    },
+    "door": {
+     "blocks": [
+      "fetzisasiandeco:japanese_door_mangrove",
+      "~_door$"
+     ],
+     "facing": "in",
+     "optional": true
+    },
+    "window": {
+     "blocks": [
+      "vinery:mangrove_lattice",
+      "~lattice$"
+     ],
+     "facing": "out",
+     "optional": true
+    },
+    "floor": {
+     "blocks": [
+      "farmersdelight:tatami",
+      "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$",
+      "keep"
+     ]
+    },
+    "ceiling": {
+     "blocks": [
+      "tfc:rock/bricks/basalt_slab",
+      "~^tfc:rock/bricks/.*_slab$",
+      "~^tfc:wood/planks/.*_slab$",
+      "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+     ],
+     "optional": false
+    },
+    "eave": {
+     "blocks": [
+      "fetzisasiandeco:roof_slab_long_mangrove",
+      "~roof_slab",
+      "~^tfc:wood/planks/.*_slab$",
+      "~^tfc:thatch$"
+     ],
+     "facing": "up_roof"
+    },
+    "roof_wall": {
+     "blocks": [
+      "fetzisasiandeco:roof_block_long_mangrove",
+      "~roof_block",
+      "~^tfc:thatch$"
+     ],
+     "facing": "up_roof"
+    },
+    "roof_slope": {
+     "blocks": [
+      "fetzisasiandeco:roof_stairs_long_mangrove",
+      "~roof_stairs",
+      "~^tfc:wood/planks/.*_stairs$",
+      "~^tfc:thatch$"
+     ],
+     "facing": "up_roof"
+    },
+    "roof_fill": {
+     "blocks": [
+      "tfc:thatch",
+      "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+     ]
+    },
+    "ridge": {
+     "blocks": [
+      "fetzisasiandeco:roof_small_long_mangrove",
+      "~roof_small",
+      "~^tfc:thatch$"
+     ]
+    },
+    "chimney": {
+     "blocks": [
+      "tfc:rock/bricks/basalt",
+      "~^tfc:rock/bricks/[a-z_]+$",
+      "~^tfc:rock/cobble/[a-z_]+$"
+     ]
+    },
+    "hearth_floor": {
+     "blocks": [
+      "tfc:rock/cobble/basalt",
+      "~^tfc:rock/cobble/[a-z_]+$",
+      "~^tfc:rock/bricks/[a-z_]+$"
+     ]
+    },
+    "mantel": {
+     "blocks": [
+      "tfc:rock/bricks/basalt_stairs",
+      "~^tfc:rock/bricks/.*_stairs$"
+     ],
+     "facing": "in",
+     "half": "top",
+     "optional": true
+    },
+    "fire": {
+     "blocks": [
+      "tfc:firepit"
+     ],
+     "optional": true
+    },
+    "light": {
+     "blocks": [
+      "minecraft:wall_torch",
+      "~wall_torch$"
+     ],
+     "item": [
+      "minecraft:torch",
+      "~torch$"
+     ],
+     "optional": true
+    },
+    "peg": {
+     "blocks": [
+      "embers:caminite_button",
+      "~_button$"
+     ],
+     "optional": true
+    },
+    "bracket": {
+     "blocks": [
+      "vinery:mangrove_lattice",
+      "~lattice$"
+     ],
+     "optional": true
+    },
+    "screen": {
+     "blocks": [
+      "vinery:mangrove_lattice",
+      "~lattice$"
+     ],
+     "optional": true
+    },
+    "shelf": {
+     "blocks": [
+      "fetzisasiandeco:mangrove_handrail",
+      "~handrail$"
+     ],
+     "optional": true
+    }
+   },
+   "rules": [
+    {
+     "what": "post",
+     "where": "every corner, and on every bay line along an outside wall (bays 4-6 apart: her posts stand 5 and 4 apart); runs the full wall height"
+    },
+    {
+     "what": "beam",
+     "where": "ceiling layer, along every bay line that has a post at each end; joins the posts like the frame of a paper screen"
+    },
+    {
+     "what": "wall_base",
+     "where": "first course of every outside wall between posts (a mud-brick wainscot)"
+    },
+    {
+     "what": "wall",
+     "where": "courses 2 and up between posts"
+    },
+    {
+     "what": "plinth",
+     "where": "outside the first course of every wall run, back against the wall; corners take the corner shape by themselves"
+    },
+    {
+     "what": "post_foot",
+     "where": "outside every outside post at the first course, back against the post (dark wood stair = the post's foot)"
+    },
+    {
+     "what": "floor",
+     "where": "every inside cell, sunk to ground level (the floor block replaces the ground)"
+    },
+    {
+     "what": "ceiling",
+     "where": "ceiling layer, every inside cell that is not a beam"
+    },
+    {
+     "what": "partition",
+     "where": "between rooms: open. Only posts + beams, with a screen on both sides of the post at the top course. Bedrooms may close one side with wall"
+    },
+    {
+     "what": "light",
+     "where": "on the INSIDE face of a post, course 2 (eye height), facing into the room; at most one per post; never above a bed head"
+    },
+    {
+     "what": "peg",
+     "where": "on the INSIDE face of a post, top course, facing into the room"
+    },
+    {
+     "what": "bracket",
+     "where": "on the OUTSIDE face of every outside post, top course, facing out"
+    },
+    {
+     "what": "screen",
+     "where": "both sides of a partition post, top course"
+    },
+    {
+     "what": "shelf",
+     "where": "course 2 of a wall above a run of low furniture (counter, chests), never above a bed"
+    },
+    {
+     "what": "hearth",
+     "where": "a 3-wide alcove pushed 1-2 cells out through an outside wall of the kitchen, all stone; fire in its middle, mantel stairs (upside-down) beside and above it, a 3x3 chimney with an open 1x1 flue rising 2 above the roof"
+    },
+    {
+     "what": "roof",
+     "where": "eave slabs one cell outside the walls at the ceiling layer, roof blocks on the wall line, then each layer steps in one cell: tiles on the edge facing uphill, thatch filling the body, ridge pieces along the top"
+    },
+    {
+     "what": "entry",
+     "where": "a narrow wing (3 inside) pushed out from the front wall, door at its far end facing out, its own lower roof joining the main one; storage shelves along its side walls"
+    },
+    {
+     "what": "porch",
+     "where": "optional: two fence posts 1-4 cells in front of the door with a small roof ridge between them"
+    }
+   ],
+   "furniture": {
+    "_rule": "Furniture stands against a wall, back to the wall, facing into the room; never on the path from a doorway to the middle of the room; never in front of the hearth; big pieces in corners first. 'count' = how many she puts if there is wall for them, 'need' = how many must fit (the room grows a size until they do).",
+    "sleep": [
+     {
+      "what": "bed",
+      "blocks": [
+       "tfc:thatch_bed",
+       "~_bed$"
+      ],
+      "size": [
+       1,
+       2
+      ],
+      "place": "corner farthest from the room's way in, head to the wall",
+      "makes": "2 thatch side by side + use a large raw hide"
+     },
+     {
+      "what": "dresser",
+      "blocks": [
+       "furniture:mangrove_dresser",
+       "~dresser$",
+       "~^tfc:wood/chest/"
+      ],
+      "place": "same wall as the bed, beside it",
+      "count": 2,
+      "optional": true
+     },
+     {
+      "what": "desk",
+      "blocks": [
+       "furniture:mangrove_desk",
+       "~desk$"
+      ],
+      "place": "another wall",
+      "count": 2,
+      "optional": true
+     }
+    ],
+    "kitchen": [
+     {
+      "what": "hearth",
+      "place": "outside wall of the room (see rules)"
+     },
+     {
+      "what": "counter",
+      "blocks": [
+       "mcw_tfc_aio:furniture/mangrove_furniture/stripped_mangrove_counter",
+       "~counter$"
+      ],
+      "place": "a free-standing run of 3, two rows back to back, 2 cells in front of the hearth",
+      "optional": true
+     },
+     {
+      "what": "stool",
+      "blocks": [
+       "extradelighttfc:mangrove_step_stool",
+       "~stool$"
+      ],
+      "place": "at the end of the counter run",
+      "optional": true
+     },
+     {
+      "what": "barrel",
+      "blocks": [
+       "tfc:wood/barrel/mangrove",
+       "~^tfc:wood/barrel/"
+      ],
+      "place": "wall, corner",
+      "optional": true
+     },
+     {
+      "what": "chest",
+      "blocks": [
+       "tfc:wood/chest/mangrove",
+       "~^tfc:wood/chest/",
+       "~^tfc:ceramic/large_vessel"
+      ],
+      "place": "wall, beside the barrel",
+      "count": 2,
+      "need": 1
+     },
+     {
+      "what": "sink",
+      "blocks": [
+       "extradelighttfc:mangrove_sink",
+       "~sink$"
+      ],
+      "place": "wall, after the chests",
+      "optional": true
+     },
+     {
+      "what": "rack",
+      "blocks": [
+       "vinery:mangrove_wine_rack_small",
+       "~wine_rack"
+      ],
+      "place": "wall, end of the run",
+      "optional": true
+     },
+     {
+      "what": "tool_rack",
+      "blocks": [
+       "tfc:wood/planks/mangrove_tool_rack",
+       "~tool_rack$"
+      ],
+      "place": "course 2 on a wall or post",
+      "optional": true
+     }
+    ],
+    "storage": [
+     {
+      "what": "vessel",
+      "blocks": [
+       "~^tfc:ceramic/large_vessel",
+       "~^tfc:wood/chest/"
+      ],
+      "place": "every free wall cell, corners first",
+      "count": 6,
+      "need": 2
+     },
+     {
+      "what": "jar_shelf",
+      "blocks": [
+       "tfc:wood/jar_shelf/mangrove",
+       "~jar_shelf$"
+      ],
+      "place": "walls, course 1",
+      "optional": true
+     }
+    ],
+    "work": [
+     {
+      "what": "workbench",
+      "blocks": [
+       "tfc:wood/planks/mangrove_workbench",
+       "~_workbench$"
+      ],
+      "place": "wall, corner"
+     },
+     {
+      "what": "tool_rack",
+      "blocks": [
+       "tfc:wood/planks/mangrove_tool_rack",
+       "~tool_rack$"
+      ],
+      "place": "course 2 above the workbench",
+      "optional": true
+     },
+     {
+      "what": "vessel",
+      "blocks": [
+       "~^tfc:ceramic/large_vessel"
+      ],
+      "place": "beside a post",
+      "optional": true
+     }
+    ],
+    "entry": [
+     {
+      "what": "jar_shelf",
+      "blocks": [
+       "tfc:wood/jar_shelf/mangrove",
+       "~jar_shelf$"
+      ],
+      "place": "one side wall of the wing, all along",
+      "optional": true
+     },
+     {
+      "what": "cabinet",
+      "blocks": [
+       "extradelighttfc:mangrove_half_cabinet",
+       "~half_cabinet$"
+      ],
+      "place": "inner corner by the way into the hall, stacked 2",
+      "optional": true
+     }
+    ]
+   }
+  },
+  "sunken_keep": {
+   "from": "Milk's sunken keep, x375-393 y122-128 z-2053..-2035, scanned 2026-12-07 02:00 UTC",
+   "mood": "Cheap and defensive, not pretty: one big open working room sunk into the ground behind two rings of packed earth or stone, a flat thatch roof on struts with an open gap under it for smoke and light. Everything before copper fits inside: storage, pit kilns, fire pits. Later it becomes the cellar of whatever is built on top.",
+   "grid": {
+    "kind": "pit",
+    "size": 13,
+    "size_min": 7,
+    "size_max": 21,
+    "sink": 1,
+    "wall_h": 3
+   },
+   "roles": {
+    "wall": {
+     "blocks": [
+      "tfc:rock/cobble/basalt",
+      "~^tfc:rock/cobble/[a-z_]+$",
+      "~^tfc:rock/(gravel|mossy_cobble)/[a-z_]+$",
+      "~^tfc:sand/[a-z_]+$",
+      "~^tfc:dirt/[a-z_]+$",
+      "~^tfc:mud/[a-z_]+$",
+      "~^tfc:(rock/(cobble|gravel|raw|hardened|bricks|smooth|mossy_cobble)/[a-z_]+|sand/[a-z_]+|dirt/[a-z_]+|grass/[a-z_]+|mud/[a-z_]+|clay/[a-z_]+|rooted_dirt/[a-z_]+)$"
+     ],
+     "why": "any packed fill: cobble, gravel, sand or soil all hold. Ground already standing there counts (the last entry), so she only fills the gaps."
+    },
+    "lining": {
+     "blocks": [
+      "~^tfc:rock/cobble/[a-z_]+$",
+      "~^tfc:rock/(raw|hardened|bricks|smooth)/[a-z_]+$"
+     ],
+     "why": "pits deeper than 1: the earth sides under the inner ring become stone, or TFC soil slides into the pit"
+    },
+    "beam": {
+     "blocks": [
+      "tfc:wood/stripped_log/mangrove",
+      "~^tfc:wood/stripped_log/",
+      "~^tfc:wood/log/"
+     ],
+     "axis": "along"
+    },
+    "post": {
+     "blocks": [
+      "tfc:wood/stripped_log/mangrove",
+      "~^tfc:wood/stripped_log/",
+      "~^tfc:wood/log/"
+     ],
+     "axis": "y",
+     "optional": true
+    },
+    "strut": {
+     "blocks": [
+      "tfc:wood/vertical_support/mangrove",
+      "~^tfc:wood/vertical_support/",
+      "~^tfc:wood/log/",
+      "~_fence$"
+     ],
+     "item": [
+      "tfc:wood/support/mangrove",
+      "~^tfc:wood/support/",
+      "~^tfc:wood/log/",
+      "~_fence$"
+     ]
+    },
+    "roof_flat": {
+     "blocks": [
+      "tfc:thatch",
+      "~^tfc:wood/planks/(acacia|ash|aspen|birch|blackwood|chestnut|douglas_fir|hickory|kapok|mangrove|maple|oak|palm|pine|rosewood|sequoia|spruce|sycamore|white_cedar|willow)$"
+     ]
+    },
+    "door_post": {
+     "blocks": [
+      "tfc:wood/vertical_support/mangrove",
+      "~^tfc:wood/vertical_support/"
+     ],
+     "item": [
+      "tfc:wood/support/mangrove",
+      "~^tfc:wood/support/"
+     ],
+     "optional": true
+    },
+    "door_lintel": {
+     "blocks": [
+      "tfc:wood/horizontal_support/mangrove",
+      "~^tfc:wood/horizontal_support/"
+     ],
+     "item": [
+      "tfc:wood/support/mangrove",
+      "~^tfc:wood/support/"
+     ],
+     "optional": true
+    }
+   },
+   "rules": [
+    {
+     "what": "pit",
+     "where": "a square sunk 1 below the ground (deeper if wanted); its floor is the ground itself. 13 across by default, 7 to 21 for what she needs; always odd so the door is centred"
+    },
+    {
+     "what": "inner ring",
+     "where": "one block thick on the pit's edge, 3 courses of fill, capped by a ring of stripped logs (the plate)"
+    },
+    {
+     "what": "outer ring",
+     "where": "hugging the inner ring, 4 courses: a parapet as high as the plate. Two thick, the walls can't be dug through quickly"
+    },
+    {
+     "what": "fill",
+     "where": "cobble, gravel, sand or soil, whatever she has: ground already standing where a wall goes counts as wall. The pit's own dug earth can build the walls"
+    },
+    {
+     "what": "post",
+     "where": "a log buttress outside the outer ring at each corner and post place, as high as the parapet. Post places: both ends of a wall, then every 4 in from each end while the middle span stays 4 or wider (13 inside: 0, 4, 10, 14)"
+    },
+    {
+     "what": "strut",
+     "where": "a support standing on the plate above every post place"
+    },
+    {
+     "what": "roof",
+     "where": "flat thatch over the whole inner ring, on the struts. The open gap between plate and roof stays open: it carries off pit-kiln and fire-pit smoke and lets light in"
+    },
+    {
+     "what": "door",
+     "where": "the middle of the front wall, 1 wide and 2 high through both rings, one step down into the pit; outside it a frame of supports: posts 2 to each side, 3 high, a lintel across the top"
+    },
+    {
+     "what": "lining",
+     "where": "only when sunk 2 or more: the pit sides under the inner ring turn to stone"
+    },
+    {
+     "what": "inside",
+     "where": "left open for work. Storage goes along the walls, corners first, never in front of the door; a fire pit may sit in the middle; pit kilns are dug into the floor when needed"
+    }
+   ],
+   "furniture": {
+    "_rule": "A working yard: everything against the walls, the middle and the door line left free.",
+    "yard": [
+     {
+      "what": "vessel",
+      "blocks": [
+       "~^tfc:ceramic/large_vessel",
+       "~^tfc:wood/chest/"
+      ],
+      "count": 4,
+      "optional": true,
+      "place": "corners first"
+     },
+     {
+      "what": "log_pile",
+      "blocks": [
+       "tfc:log_pile"
+      ],
+      "count": 1,
+      "optional": true,
+      "place": "a wall"
+     },
+     {
+      "what": "fire",
+      "blocks": [
+       "tfc:firepit"
+      ],
+      "where": "centre",
+      "optional": true
+     }
+    ]
+   }
+  }
+ }
+}
