@@ -4990,7 +4990,7 @@ hash = "f69b8ac277c15cee1974d51fb15526cf904d9cc161e715df9f510ebe7841d8a3"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "2d958d503aba256c085b48621829f3664b7ce29d21f33c9b28c2d0308a6b0f26"
+hash = "433ab235f2648c44a07b924d981f1052d34b46a9c78c02f2df4aa0f6d6a439a1"
 
 [[files]]
 file = "config/fancytoasts/general.json"
@@ -5466,7 +5466,7 @@ hash = "6b6884897e3345465a83e0eb1255808f1e22c93cbe89431180c594f20b82c4ff"
 
 [[files]]
 file = "config/oculus.properties"
-hash = "08daba7bfedc777a0751d40a9d37679e33a529958d69c94468b9f263fc69b4e5"
+hash = "c3b4568c43db41c247ed45286755c1e84320fb6fda667082a01af28ddc562af7"
 
 [[files]]
 file = "config/origins-common.toml"
@@ -5474,7 +5474,7 @@ hash = "1fda01334613ee6213df1c2a5b9303670d3b343e9ffcf99f45ed152ea9277df6"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "d8314613aa9409fa11f39a3f954ce93fd4bab1c782bfd77be3691f331a4150e4"
+hash = "9d60bb95e9ea183e45a4961776f19f5c56d80dd8150ed77336117a4117c4fd26"
 
 [[files]]
 file = "config/pamhc2crops.toml"
@@ -5546,7 +5546,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 
 [[files]]
 file = "config/powah.json5"
-hash = "0280c9c6b1cbb28e2e2526b431fb475c50d305a4b8e76d02363f42f07658708d"
+hash = "ecf6ac8e915c86e1d745a6db347f3fb66755d37d1856abc8dfb2abeddda8df63"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -5618,11 +5618,11 @@ hash = "6c666e9ea269a38f85ca46c9cdd145ee384d4f43b262052ba073a8dfb2b341d3"
 
 [[files]]
 file = "config/rztabs/report.tsv"
-hash = "5b85282a73355e26c035239cc0df33f37b040514d6c4b3ab164d56ef8877a2e6"
+hash = "463765737a203684abd3439a5dd325a632da6f53ad085f183093fd4f8890d90a"
 
 [[files]]
 file = "config/rztabs/untabbed.tsv"
-hash = "d2839eb2d72334af6d9b6223478a7af883b4da9a759bad4d15ec5017a238f539"
+hash = "7bf40668ee64878ce57b2229b9b8b04d1cb2b9da2ac7490f5ca1426f7d7acb12"
 
 [[files]]
 file = "config/rzyokai-combat.json"
@@ -11955,8 +11955,8 @@ file = "mods/rzrender-1.2.8.jar"
 hash = "0a966652f4e987ed3997905ac5cc5415137cae987b28247fa712f58d30fbbda3"
 
 [[files]]
-file = "mods/rzsengoku-0.8.0.jar"
-hash = "6f0e0fd57a81b5b82c4c5abfd1eec7a2b2ff022451abd0bd132e4f9aecd9f8d8"
+file = "mods/rzsengoku-0.8.1.jar"
+hash = "f2ff5d8260dc688a906e794bae21611b0f9cf2cd0605ba59d82d78d615a371d2"
 
 [[files]]
 file = "mods/rzshrine-0.29.0.jar"
